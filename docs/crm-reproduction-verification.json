@@ -1,0 +1,339 @@
+{
+  "figure_repo_commit": "6ecee6540bef611c496cc23df5cb119e4e1c86b0",
+  "acquisition_drive_reads_forbidden": true,
+  "review_artwork_or_scripts_available_to_build": false,
+  "new_inference": false,
+  "figures": {
+    "figure_1": {
+      "command": "uv run bfs-figures figure-1",
+      "baseline": "results/2026-11-17/figure_1/figure_1.pdf",
+      "baseline_sha256": "908e571c6b0aacab509c721691612d62fbbd756322bb5e6268e1af138697cabb",
+      "rebuilt_sha256": "908e571c6b0aacab509c721691612d62fbbd756322bb5e6268e1af138697cabb",
+      "byte_identical": true,
+      "pixel_identical_at_144_dpi": true,
+      "artwork_check_errors": [],
+      "inputs": [
+        {
+          "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/candidate_tracking_data.json.gz",
+          "sha256": "920d2ed8025da80c",
+          "bytes": 3779068
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/exclusion_transfer.csv",
+          "sha256": "dc5ded7692da7ed2",
+          "bytes": 90394
+        },
+        {
+          "path": "data/performance/october_2026/results/comparisons.csv",
+          "sha256": "16ec0d1e49ea2b35",
+          "bytes": 4001
+        },
+        {
+          "path": "data/performance/results.csv",
+          "sha256": "4282e4f69560f149",
+          "bytes": 3237
+        },
+        {
+          "path": "data/platform_examples/metadata.json",
+          "sha256": "c97a864e2b56195e",
+          "bytes": 60290
+        },
+        {
+          "path": "data/platform_examples/nikon_caax_volume.npz",
+          "sha256": "5c1458903e2addcf",
+          "bytes": 27231936
+        },
+        {
+          "path": "data/platform_examples/nikon_cells_3d.npz",
+          "sha256": "e8c92d86feb6f572",
+          "bytes": 28427889
+        },
+        {
+          "path": "data/platform_examples/nikon_classifier.json",
+          "sha256": "689f566155cb2e62",
+          "bytes": 3853
+        },
+        {
+          "path": "data/platform_examples/nikon_classifier_h2b_volume.npz",
+          "sha256": "e1eb9ebec92ec996",
+          "bytes": 20955118
+        },
+        {
+          "path": "data/platform_examples/nikon_classifier_nuclei_3d.npz",
+          "sha256": "2961a5e9464cb3df",
+          "bytes": 11875360
+        },
+        {
+          "path": "data/platform_examples/nikon_classifier_phenotypes.csv",
+          "sha256": "744cc486ef174760",
+          "bytes": 34332
+        },
+        {
+          "path": "data/platform_examples/nikon_classifier_xy.npz",
+          "sha256": "35c2e3a4094bf0a2",
+          "bytes": 674147
+        },
+        {
+          "path": "data/platform_examples/nikon_h2b_volume.npz",
+          "sha256": "3285c098a6fc125f",
+          "bytes": 25941752
+        },
+        {
+          "path": "data/platform_examples/nikon_nuclei_3d.npz",
+          "sha256": "d77b0834d7bc9475",
+          "bytes": 10408993
+        },
+        {
+          "path": "data/platform_examples/nikon_platform.json",
+          "sha256": "08fd5329a585cdc4",
+          "bytes": 6245
+        },
+        {
+          "path": "data/platform_examples/nikon_platform_xy.npz",
+          "sha256": "2c3c92e75a5cc7e0",
+          "bytes": 1237399
+        },
+        {
+          "path": "data/platform_examples/platform_division.json",
+          "sha256": "8812ec8af0bdfcdb",
+          "bytes": 3461
+        },
+        {
+          "path": "data/platform_examples/platform_division.npz",
+          "sha256": "6630dffa81d22129",
+          "bytes": 315765
+        },
+        {
+          "path": "data/platform_examples/restoration_blackref_volume.npz",
+          "sha256": "df44d5337d1a218c",
+          "bytes": 14483798
+        },
+        {
+          "path": "data/platform_examples/restoration_caax_blackref_volume.npz",
+          "sha256": "3b36cc4e8c6b9b96",
+          "bytes": 19467450
+        },
+        {
+          "path": "data/platform_examples/restoration_caax_denoised_volume.npz",
+          "sha256": "b0bbc86e76d75b6f",
+          "bytes": 35064570
+        },
+        {
+          "path": "data/platform_examples/restoration_caax_depth_volume.npz",
+          "sha256": "d1a1e07b221a90f8",
+          "bytes": 19514884
+        },
+        {
+          "path": "data/platform_examples/restoration_caax_raw_volume.npz",
+          "sha256": "5a3db34f8e57e9b0",
+          "bytes": 21238344
+        },
+        {
+          "path": "data/platform_examples/restoration_denoised_volume.npz",
+          "sha256": "29e870403ffcac27",
+          "bytes": 33605794
+        },
+        {
+          "path": "data/platform_examples/restoration_depth_volume.npz",
+          "sha256": "52ab8297e1bfa167",
+          "bytes": 14495523
+        },
+        {
+          "path": "data/platform_examples/restoration_raw_volume.npz",
+          "sha256": "667ba0c37d3ed583",
+          "bytes": 17040054
+        }
+      ]
+    },
+    "figure_2": {
+      "command": "uv run bfs-figures figure-2",
+      "baseline": "results/2026-11-17/figure_2/figure_2.pdf",
+      "baseline_sha256": "e0bb4edbff35a8b1372f4e7cfc5ad70843f53a509661bd240fbfb480d7270d1a",
+      "rebuilt_sha256": "e0bb4edbff35a8b1372f4e7cfc5ad70843f53a509661bd240fbfb480d7270d1a",
+      "byte_identical": true,
+      "pixel_identical_at_144_dpi": true,
+      "artwork_check_errors": [],
+      "inputs": [
+        {
+          "path": "data/figure2_matched/high_sections.npz",
+          "sha256": "8816dbc50ecb6c73",
+          "bytes": 3978456
+        },
+        {
+          "path": "data/figure2_matched/low_sections.npz",
+          "sha256": "e9f9e68bcbd53d9c",
+          "bytes": 4058315
+        },
+        {
+          "path": "data/figure2_matched/metadata.json",
+          "sha256": "75a44514140f876c",
+          "bytes": 7866
+        },
+        {
+          "path": "data/figure2_reference_options_2026-09-23/matched_cpdino/figure_2_nuclei_ap.csv",
+          "sha256": "eaa2aa877c525987",
+          "bytes": 12735
+        },
+        {
+          "path": "data/figure2_reference_options_2026-09-23/matched_cpdino/figure_2_nuclei_depth_and_cnr.csv",
+          "sha256": "c09c8b8f7243c75a",
+          "bytes": 44309
+        },
+        {
+          "path": "data/figure2_reference_options_2026-09-23/matched_cpdino/stack_scores.csv",
+          "sha256": "e678bb5af6ef8d27",
+          "bytes": 191354
+        }
+      ]
+    },
+    "figure_3": {
+      "command": "uv run bfs-figures figure-3",
+      "baseline": "results/2026-11-17/figure_3/figure_3.pdf",
+      "baseline_sha256": "aab6d9f608f3597e7207864fe3ad4f2bf57c7254ee397758ebb2830055892729",
+      "rebuilt_sha256": "aab6d9f608f3597e7207864fe3ad4f2bf57c7254ee397758ebb2830055892729",
+      "byte_identical": true,
+      "pixel_identical_at_144_dpi": true,
+      "artwork_check_errors": [],
+      "inputs": [
+        {
+          "path": "data/figure3_matched_review/high_sections.npz",
+          "sha256": "82ec6c3a31809f13",
+          "bytes": 7581815
+        },
+        {
+          "path": "data/figure3_matched_review/low_sections.npz",
+          "sha256": "5abae632d4c81e14",
+          "bytes": 14345666
+        },
+        {
+          "path": "data/figure3_matched_review/metadata.json",
+          "sha256": "844f6abfbf9658ee",
+          "bytes": 87952
+        },
+        {
+          "path": "data/figure3_reference_options_2026-09-23/matched_cpdino/figure_3_cell_by_nuclei_expand_ap.csv",
+          "sha256": "81c19ce4c265bc45",
+          "bytes": 13179
+        },
+        {
+          "path": "data/figure3_reference_options_2026-09-23/matched_cpdino/figure_3_cell_by_nuclei_expand_depth_and_cnr.csv",
+          "sha256": "5d48b05e30db611b",
+          "bytes": 46012
+        },
+        {
+          "path": "data/figure3_reference_options_2026-09-23/matched_cpdino/stack_scores.csv",
+          "sha256": "80877f7196492d22",
+          "bytes": 198383
+        }
+      ]
+    },
+    "figure_4": {
+      "command": "uv run bfs-figures figure-4",
+      "baseline": "results/2026-11-17/figure_4/figure_4.pdf",
+      "baseline_sha256": "706be4a052313f6d8ed16e3720ab337a58640f2dccd2a3ad61f0460b9537c1f7",
+      "rebuilt_sha256": "706be4a052313f6d8ed16e3720ab337a58640f2dccd2a3ad61f0460b9537c1f7",
+      "byte_identical": true,
+      "pixel_identical_at_144_dpi": true,
+      "artwork_check_errors": [],
+      "inputs": [
+        {
+          "path": "data/figure4_ablation_2026-09-23/ap_per_stack.csv",
+          "sha256": "0f18db6e1131e483",
+          "bytes": 683498
+        },
+        {
+          "path": "data/figure4_ablation_2026-09-23/miss_volume_by_depth.csv",
+          "sha256": "0768077b070900fa",
+          "bytes": 32504
+        },
+        {
+          "path": "data/figure4_ablation_2026-09-23/stack_scores.csv",
+          "sha256": "0b069e4a2fee79c4",
+          "bytes": 368050
+        },
+        {
+          "path": "data/figure4_overlays/F2-L-S21.npz",
+          "sha256": "b94f7719ac837d9b",
+          "bytes": 6359673
+        },
+        {
+          "path": "data/figure4_overlays/F3-L-S00.npz",
+          "sha256": "a0dc747951f163f8",
+          "bytes": 12951310
+        },
+        {
+          "path": "data/figure4_overlays/metadata.json",
+          "sha256": "c3fcc617489095c4",
+          "bytes": 146163
+        }
+      ]
+    },
+    "graphical_abstract": {
+      "command": "uv run bfs-figures graphical-abstract",
+      "baseline": "results/2026-11-17/graphical_abstract/graphical_abstract.pdf",
+      "baseline_sha256": "d8990d8e6675ef5e71ccb519bad13f720e9a28b7b918196633f43b87059b1d29",
+      "rebuilt_sha256": "d8990d8e6675ef5e71ccb519bad13f720e9a28b7b918196633f43b87059b1d29",
+      "byte_identical": true,
+      "pixel_identical_at_144_dpi": true,
+      "artwork_check_errors": [],
+      "inputs": [
+        {
+          "path": "data/abstract_modalities/metadata.json",
+          "sha256": "145d69486bac3705",
+          "bytes": 2944
+        },
+        {
+          "path": "data/abstract_modalities/tiles.npz",
+          "sha256": "195804179dba99ac",
+          "bytes": 3601493
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "python": "3.13.12",
+    "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "packages": {
+      "numpy": "2.5.2",
+      "matplotlib": "3.11.1",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-image": "0.26.0",
+      "pypdf": "6.16.2",
+      "pypdfium2": "5.13.0",
+      "pillow": "12.3.0"
+    },
+    "uv_lock_sha256": "fa624b0053ad6047f652483932b0d08b221974321f67b6abd94f122b3b94d902",
+    "fonts": [
+      {
+        "family": "Arial",
+        "weight": "normal",
+        "style": "normal",
+        "filename": "arial.ttf",
+        "sha256": "5f9f2d8104ad5e69e1be8107224063dc8c36f9e24680b2f9be324244c0b424a1"
+      },
+      {
+        "family": "Arial",
+        "weight": "bold",
+        "style": "normal",
+        "filename": "arialbd.ttf",
+        "sha256": "3680a1bbffab914f36b27d5fd97b193de5bccfab882c41b41b5f8f99457b4820"
+      },
+      {
+        "family": "Arial",
+        "weight": "normal",
+        "style": "italic",
+        "filename": "ariali.ttf",
+        "sha256": "c30c71d614e143c0d4e42aaf04d9a1f50f90b365a2654eb3f2c6598e5655af08"
+      },
+      {
+        "family": "Arial",
+        "weight": "bold",
+        "style": "italic",
+        "filename": "arialbi.ttf",
+        "sha256": "77a0b63c5f73eb85923f10359e68b8fc768487ae88ad902a1ea21276954e205b"
+      }
+    ]
+  },
+  "scope": "Current standard-build pages, not archived pre-CRM review layouts."
+}

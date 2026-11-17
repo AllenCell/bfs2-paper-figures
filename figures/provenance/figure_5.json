@@ -1,0 +1,335 @@
+{
+  "figure": "figure_5",
+  "versions": [
+    {
+      "figure": "figure_5",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:01:30+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "commit": "1f79d49aa3301921c4e1a6a9ee975bec94a20df1",
+        "ref": "BFS 2.41.0",
+        "version": null
+      },
+      "inputs": [
+        {
+          "path": "data/lattice_tracking_2026-10-06/acquisition_params.json",
+          "sha256": "3b3376f2d8a20184",
+          "bytes": 2069
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_DIVISION_RECOVERY.csv",
+          "sha256": "9a8998adb9c3dac1",
+          "bytes": 17271
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_FINAL.csv",
+          "sha256": "68423951a41c44ca",
+          "bytes": 16618
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_FINAL_v2.csv",
+          "sha256": "a0169aa7fbc594de",
+          "bytes": 17320
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_FINAL_v3.csv",
+          "sha256": "1dc27c1e5108e8e6",
+          "bytes": 23596
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_FINAL_v3_verdicts.csv",
+          "sha256": "1dc27c1e5108e8e6",
+          "bytes": 23596
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_FINAL_v4.csv",
+          "sha256": "e6160981282267de",
+          "bytes": 38727
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_FOLLOWUP3.csv",
+          "sha256": "dbc3046a8aadcb8c",
+          "bytes": 6150
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_GUARDED.csv",
+          "sha256": "1c86d148b0876926",
+          "bytes": 15600
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_NEW_DIVISIONS.csv",
+          "sha256": "4fb417fddf22d57c",
+          "bytes": 3136
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_RECOVERY_FINAL.csv",
+          "sha256": "d79241799e3992d6",
+          "bytes": 4747
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_REVIEW_CORRECT.csv",
+          "sha256": "4050fef47b8aca04",
+          "bytes": 7538
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_SCRIPTCHECK_2PASS.csv",
+          "sha256": "949b5fcd5571e25f",
+          "bytes": 23771
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_SPECKS.csv",
+          "sha256": "8176ac7b5a8ff86e",
+          "bytes": 4280
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_SPLIT_REVIEW.csv",
+          "sha256": "34ccfbc6649da0fb",
+          "bytes": 10526
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_UNEXPLAINED_37.csv",
+          "sha256": "7c7685e9862c7a01",
+          "bytes": 27773
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_VALIDATE_FULL_3PASS.csv",
+          "sha256": "cf287d00bbd6cb02",
+          "bytes": 23610
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/annotations/ANNOTATE_parentless_subset.csv",
+          "sha256": "9f11514128d3d6c3",
+          "bytes": 4907
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_bfs_review/annotations.csv",
+          "sha256": "73bcfdfb52372b03",
+          "bytes": 74910
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_bfs_review/coverage_audit.csv",
+          "sha256": "614ed6939ec14984",
+          "bytes": 27037
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_bfs_review/receipt.json",
+          "sha256": "9e9ddc6cac025a43",
+          "bytes": 898
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_bfs_review/template.csv",
+          "sha256": "0b6974b07dd4bca4",
+          "bytes": 73707
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_hoct_review/annotations.csv",
+          "sha256": "a6052b21714ab6b9",
+          "bytes": 78850
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_hoct_review/deduplication.csv",
+          "sha256": "3df801e831015eaf",
+          "bytes": 20746
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_hoct_review/deduplication_receipt.json",
+          "sha256": "14c6ccf3c5147262",
+          "bytes": 1414
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_hoct_review/prior_hoct_annotations.csv",
+          "sha256": "5fdd6142733509a3",
+          "bytes": 115265
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_hoct_review/prior_hoct_template.csv",
+          "sha256": "6475c4795a83c40d",
+          "bytes": 114569
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_hoct_review/receipt.json",
+          "sha256": "bf12319d301aab8d",
+          "bytes": 1967
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_hoct_review/template.csv",
+          "sha256": "41dc0dcb11c8646a",
+          "bytes": 75120
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_remaining_review/annotations.csv",
+          "sha256": "e6bd20d1b87f9a26",
+          "bytes": 49002
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_remaining_review/receipt.json",
+          "sha256": "f57fc55a9bbccb3a",
+          "bytes": 1986
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/completed_remaining_review/template.csv",
+          "sha256": "14eb8ae6ed132ec3",
+          "bytes": 46649
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/fiducials.csv",
+          "sha256": "999974c833184c38",
+          "bytes": 110352
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/frame_statistics_original.csv",
+          "sha256": "e3e58e203ef9485e",
+          "bytes": 9556
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/g_score_source.txt",
+          "sha256": "a346cf3f0feeeada",
+          "bytes": 15030
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/hoct_score.json",
+          "sha256": "db5baf931016764b",
+          "bytes": 84282
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/hoct_tracking_data.json.gz",
+          "sha256": "6fb8ea66a9ed99a5",
+          "bytes": 1855113
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/latest_partial_ctc/division_matches.csv",
+          "sha256": "befcb7d5e6f8b4cc",
+          "bytes": 2648
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/latest_partial_ctc/division_scores.csv",
+          "sha256": "be4c618b9ff046c6",
+          "bytes": 150
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/latest_partial_ctc/events.json",
+          "sha256": "7c064adf17862cc4",
+          "bytes": 28305
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/latest_partial_ctc/marker_overlaps.csv",
+          "sha256": "e44095078e36fa1d",
+          "bytes": 2854
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/latest_partial_ctc/prediction_lineage.txt",
+          "sha256": "dc58662e62529b8f",
+          "bytes": 5153
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/latest_partial_ctc/receipt.json",
+          "sha256": "0a61c40748b89cf9",
+          "bytes": 34811
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/latest_partial_ctc/reference_lineage.txt",
+          "sha256": "ffc12214b949dc05",
+          "bytes": 1526
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/mask_validation_notes.md",
+          "sha256": "eb2fedc3eeca1ca5",
+          "bytes": 10593
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/params_used.json",
+          "sha256": "266a415f4fd375bf",
+          "bytes": 1215
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/partial_ctc_metrics.json",
+          "sha256": "f0c538af53e94350",
+          "bytes": 1530
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/candidate_tracking_data.json.gz",
+          "sha256": "920d2ed8025da80c",
+          "bytes": 3779068
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/comparison_receipt.json",
+          "sha256": "d16491b116102856",
+          "bytes": 778
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/followup_reference.csv",
+          "sha256": "e0ae59617606a939",
+          "bytes": 3206
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/run_receipt.json",
+          "sha256": "dc0f1e5c16dab433",
+          "bytes": 37557
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/review_update_2026-10-21/annotations.csv",
+          "sha256": "33b224adaeb7b709",
+          "bytes": 2769
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/review_update_2026-10-21/comparison_exclusions.csv",
+          "sha256": "33e4e41dcf85709d",
+          "bytes": 2148
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/review_update_2026-10-21/corrected_reference_windows.csv",
+          "sha256": "3afbd2f89516e410",
+          "bytes": 27525
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/review_update_2026-10-21/rerun_tracking_data.json.gz",
+          "sha256": "07c627507511aa39",
+          "bytes": 3778384
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/score.json",
+          "sha256": "8ba590407f43668d",
+          "bytes": 76389
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/source_index.json",
+          "sha256": "079d2869303e19e4",
+          "bytes": 12027
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/tracking_data.json.gz",
+          "sha256": "20656842a8b08561",
+          "bytes": 3776996
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "lattice_tracking_current",
+          "title": "Validated AICS61 lattice tracking, June 2026 acquisition, T100\u2013T299",
+          "source_path": "D:\\BFS_repro_main_20261111\\fig5\\T3_1_rejoin_fix_main; D:\\BFS_tracking_figure\\exp\\rerun_rejoin_lineage_fix_20261022_v2",
+          "produced_by": "Current BFS rejoin-fix arm rerun on BFS main 1f79d49aa3301921c4e1a6a9ee975bec94a20df1 (v2.41.0, 11 November 2026) with the masks and parameters of the BFS PR842 full rerun at 8ec5ffe7531d538c0e854ba8fa830ca4bab93acb (merged to BFS main as 2f8bea617d60d9cad425818932c9198cdb52d9f1), staged by scripts/stage_from_run.py; its scoring tables are byte-identical to the PR842 run, whose verification records are kept; historical BFS PR777 run at 96dde40f8aedabc74df395177074455c30c81aec; hand-annotation scorer g_score.py; portable plotting reductions from archived tracking_data.json.gz, fiducials.csv and source score receipts."
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "figure_5.ai",
+          "sha256": "6ffbf9fbdf95ec8e"
+        },
+        "pdf": {
+          "name": "figure_5.pdf",
+          "sha256": "6ffbf9fbdf95ec8e"
+        },
+        "svg": {
+          "name": "figure_5.svg",
+          "sha256": "21d2e6a8c1d705e7"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

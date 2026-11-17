@@ -1,0 +1,115 @@
+{
+  "figure": "membrane_perimeter_review",
+  "versions": [
+    {
+      "figure": "membrane_perimeter_review",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:10:22+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/boundary_alignment_2026-09-28/figure3/provenance.json",
+          "sha256": "6a3d84b28a66639a",
+          "bytes": 1671
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/all_edges.csv",
+          "sha256": "05a7d147603ad0a8",
+          "bytes": 1116112
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/boundary_cells.csv",
+          "sha256": "2e7d8f2d620ba77d",
+          "bytes": 12544
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/boundary_cnr_bins.csv",
+          "sha256": "6b2286f6a54b58fc",
+          "bytes": 3442
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/examples.json",
+          "sha256": "4bbfd4732a59f358",
+          "bytes": 3693
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/examples.npz",
+          "sha256": "dadd7b77d360e4af",
+          "bytes": 388900
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/paired_edges.csv",
+          "sha256": "f3024aa9296eac64",
+          "bytes": 552419
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/provenance.json",
+          "sha256": "93cf873fcfe92f66",
+          "bytes": 4472
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "boundary_alignment",
+          "title": "Reference-free boundary validation (gradient alignment and normal offset) on the matched Figure 2/3 subset",
+          "source_path": "F:\\seg_boundary_alignment_score\\{matched_benchmark_results (all masks, restored image), matched_benchmark_results_raw_image (raw masks, raw image), matched_benchmark_results_preharmonization (CAAX cell_before_harmonization, restored image)}\\<stack>\\<model>_<input>{,_normal_offset}.csv",
+          "produced_by": "`bfs-figures boundary-alignment` (4 stacks per irradiance and channel; 8 predictions per stack)"
+        },
+        {
+          "manifest": "perimeter_human",
+          "title": "Shared human membrane perimeters with paired raw/restored mask errors",
+          "source_path": "F:\\BFS_membrane_perimeter_review_20261023; F:\\BFS_membrane_perimeter_round2_20261023; frozen reviews/perimeter-validation-2026-10-23, reviews/perimeter-round2-validation-2026-10-23 and reviews/perimeter-round2-human-2026-10-23",
+          "produced_by": "python scripts/rescore_perimeter_human_masks.py (both rounds, masks regenerated on BFS main defadd9e6); python scripts/stage_perimeter_human_review.py --round1/--round2/--crops pointing at reviews/perimeter-rescore-defadd9e6-2026-10-30; bfs-figures membrane-perimeter-review"
+        }
+      ],
+      "outputs": {
+        ".ai": {
+          "name": "membrane_perimeter_review.ai",
+          "sha256": "6ea4c9dd6d8a500a"
+        },
+        ".pdf": {
+          "name": "membrane_perimeter_review.pdf",
+          "sha256": "6ea4c9dd6d8a500a"
+        },
+        ".svg": {
+          "name": "membrane_perimeter_review.svg",
+          "sha256": "78a1d550d97c86b2"
+        },
+        "_page1.pdf": {
+          "name": "membrane_perimeter_review_page1.pdf",
+          "sha256": "42ab2bc7b62ab544"
+        },
+        "_page1.svg": {
+          "name": "membrane_perimeter_review_page1.svg",
+          "sha256": "78a1d550d97c86b2"
+        },
+        "_page2.pdf": {
+          "name": "membrane_perimeter_review_page2.pdf",
+          "sha256": "e2cb18d468fa7b66"
+        },
+        "_page2.svg": {
+          "name": "membrane_perimeter_review_page2.svg",
+          "sha256": "13d098398c8c8ced"
+        },
+        "_page3.pdf": {
+          "name": "membrane_perimeter_review_page3.pdf",
+          "sha256": "ce7aa4990861980c"
+        },
+        "_page3.svg": {
+          "name": "membrane_perimeter_review_page3.svg",
+          "sha256": "0ae5f1da813ab1b2"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

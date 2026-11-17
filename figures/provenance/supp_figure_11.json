@@ -1,0 +1,125 @@
+{
+  "figure": "supp_figure_11",
+  "versions": [
+    {
+      "figure": "supp_figure_11",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:09:12+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/assistant_screenshots_2026-10-27/B1.png",
+          "sha256": "b766c3315eec4d41",
+          "bytes": 358541
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/B2.png",
+          "sha256": "ca034d4f651f4695",
+          "bytes": 152115
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/C1.png",
+          "sha256": "f4859ad4bd67e12f",
+          "bytes": 337728
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/C2.png",
+          "sha256": "8d3d5bcb578425fa",
+          "bytes": 17104
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/D1.png",
+          "sha256": "3a15e08a1029f881",
+          "bytes": 241484
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/D2.png",
+          "sha256": "2cddcd055b4dbb8f",
+          "bytes": 223037
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/E1.png",
+          "sha256": "60eda9fcc2df01c6",
+          "bytes": 84061
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/E2.png",
+          "sha256": "1b56154bf362cacc",
+          "bytes": 76225
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/E3.png",
+          "sha256": "f4e0725ac501c9c8",
+          "bytes": 213139
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/E4.png",
+          "sha256": "b99ad7adf21e1336",
+          "bytes": 79175
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/E5.png",
+          "sha256": "104e088b5385927e",
+          "bytes": 52619
+        },
+        {
+          "path": "data/assistant_screenshots_2026-10-27/receipt.json",
+          "sha256": "0c805487be2aac0d",
+          "bytes": 19864
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "assistant_screenshots",
+          "title": "Recorded BFS2 assistant session, screenshot crops and Video S1",
+          "source_path": "F:\\seg_boundary_alignment_score\\s11_capture\\rec (full frames, raw recording, event log, projects)",
+          "produced_by": "Playwright-driven BFS2 session (docs/supp-figure-11-capture-plan.md); crops cut from full frames at device pixel ratio 3; video edited with ffmpeg from the session recording"
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "supp_figure_11.ai",
+          "sha256": "effa38a21505f77f"
+        },
+        "page1.pdf": {
+          "name": "supp_figure_11_page1.pdf",
+          "sha256": "c4de3c695ab78285"
+        },
+        "page2.pdf": {
+          "name": "supp_figure_11_page2.pdf",
+          "sha256": "68ae25d070be494a"
+        },
+        "page2.svg": {
+          "name": "supp_figure_11_page2.svg",
+          "sha256": "8c6f367ed1ad368a"
+        },
+        "page3.pdf": {
+          "name": "supp_figure_11_page3.pdf",
+          "sha256": "d172ece26db2f1bb"
+        },
+        "page3.svg": {
+          "name": "supp_figure_11_page3.svg",
+          "sha256": "4a6a51b1a6b3c588"
+        },
+        "pdf": {
+          "name": "supp_figure_11.pdf",
+          "sha256": "effa38a21505f77f"
+        },
+        "svg": {
+          "name": "supp_figure_11.svg",
+          "sha256": "979f044fee27662b"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

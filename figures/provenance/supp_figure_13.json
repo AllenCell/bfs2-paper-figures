@@ -1,0 +1,81 @@
+{
+  "figure": "supp_figure_13",
+  "versions": [
+    {
+      "figure": "supp_figure_13",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:09:23+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/platform_examples/restoration_blackref_volume.npz",
+          "sha256": "df44d5337d1a218c",
+          "bytes": 14483798
+        },
+        {
+          "path": "data/platform_examples/restoration_caax_blackref_volume.npz",
+          "sha256": "3b36cc4e8c6b9b96",
+          "bytes": 19467450
+        },
+        {
+          "path": "data/platform_examples/restoration_caax_depth_volume.npz",
+          "sha256": "d1a1e07b221a90f8",
+          "bytes": 19514884
+        },
+        {
+          "path": "data/platform_examples/restoration_depth_volume.npz",
+          "sha256": "52ab8297e1bfa167",
+          "bytes": 14495523
+        },
+        {
+          "path": "data/workstation_audit/attenuation_fits.csv",
+          "sha256": "44a020fbd35145e8",
+          "bytes": 13655
+        },
+        {
+          "path": "reviews/figure1-dual-channel/2026-09-23/provenance.json",
+          "sha256": "b700db30211fc02d",
+          "bytes": 21991
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "attenuation_fits",
+          "title": "Saved depth-attenuation exponential fits for the Nikon benchmark scenes",
+          "source_path": "F:\\Project_3.13_single tp_25%_488_40.6%_640\\preprocessed\\BROffsetCorrected_AttenuationCorrected_Crop; F:\\single_tp_3500008568_20260501_25_5\\preprocessed\\BROffsetCorrected_AttenuationCorrected_Crop",
+          "produced_by": "uv run python scripts/reconcile_workstation.py"
+        },
+        {
+          "manifest": "current_related_supplements",
+          "title": "Current sequential supplements and Figure 1 phenotype example",
+          "source_path": "Frozen figure tables; boundary v2 source checkout 4011961; archived classification/tracking outputs",
+          "produced_by": "bfs-figures supp-figure-N; scripts/extract_figure1_phenotypes.py"
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "supp_figure_13.ai",
+          "sha256": "4aa188ee435bd3b5"
+        },
+        "pdf": {
+          "name": "supp_figure_13.pdf",
+          "sha256": "4aa188ee435bd3b5"
+        },
+        "svg": {
+          "name": "supp_figure_13.svg",
+          "sha256": "45e68265dfaa14b8"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "figure": "supp_figure_12",
+  "versions": [
+    {
+      "figure": "supp_figure_12",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:09:18+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "commit": "1f79d49aa3301921c4e1a6a9ee975bec94a20df1",
+        "ref": "BFS 2.41.0",
+        "version": null
+      },
+      "inputs": [
+        {
+          "path": "data/data_viewer_screenshots_2026-11-12/A1.png",
+          "sha256": "743a791ec485125e",
+          "bytes": 631860
+        },
+        {
+          "path": "data/data_viewer_screenshots_2026-11-12/A2.png",
+          "sha256": "1bc9328f3020f86e",
+          "bytes": 64500
+        },
+        {
+          "path": "data/data_viewer_screenshots_2026-11-12/B.png",
+          "sha256": "b91fe1a284c55b5a",
+          "bytes": 108059
+        },
+        {
+          "path": "data/data_viewer_screenshots_2026-11-12/C.png",
+          "sha256": "061f7e32b276437d",
+          "bytes": 83376
+        },
+        {
+          "path": "data/data_viewer_screenshots_2026-11-12/D.png",
+          "sha256": "e6ae5c8a9b2dd287",
+          "bytes": 186456
+        },
+        {
+          "path": "data/data_viewer_screenshots_2026-11-12/E.png",
+          "sha256": "1728da6051bdbf18",
+          "bytes": 145605
+        },
+        {
+          "path": "data/data_viewer_screenshots_2026-11-12/receipt.json",
+          "sha256": "cc851775dd54008e",
+          "bytes": 16666
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/candidate_tracking_data.json.gz",
+          "sha256": "920d2ed8025da80c",
+          "bytes": 3779068
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "data_viewer_screenshots",
+          "title": "BFS2 Data Viewer on the released Figure 5 tracks, screenshot crops",
+          "source_path": "D:\\BFS_repro_main_20261111\\fig5\\T3_1_rejoin_fix_main",
+          "produced_by": "scripts/build_data_viewer_project.py (lays data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/candidate_tracking_data.json.gz out as the BFS2 project the viewer opens) and scripts/capture_data_viewer.py (starts python -m bfs2.ui.dashboard.launch from BFS 1f79d49aa3301921c4e1a6a9ee975bec94a20df1, v2.41.0, drives it in headless Chromium with Playwright and cuts the crops from full frames at device pixel ratio 3, and 4 for panel B)"
+        },
+        {
+          "manifest": "lattice_tracking_current",
+          "title": "Validated AICS61 lattice tracking, June 2026 acquisition, T100\u2013T299",
+          "source_path": "D:\\BFS_repro_main_20261111\\fig5\\T3_1_rejoin_fix_main; D:\\BFS_tracking_figure\\exp\\rerun_rejoin_lineage_fix_20261022_v2",
+          "produced_by": "Current BFS rejoin-fix arm rerun on BFS main 1f79d49aa3301921c4e1a6a9ee975bec94a20df1 (v2.41.0, 11 November 2026) with the masks and parameters of the BFS PR842 full rerun at 8ec5ffe7531d538c0e854ba8fa830ca4bab93acb (merged to BFS main as 2f8bea617d60d9cad425818932c9198cdb52d9f1), staged by scripts/stage_from_run.py; its scoring tables are byte-identical to the PR842 run, whose verification records are kept; historical BFS PR777 run at 96dde40f8aedabc74df395177074455c30c81aec; hand-annotation scorer g_score.py; portable plotting reductions from archived tracking_data.json.gz, fiducials.csv and source score receipts."
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "supp_figure_12.ai",
+          "sha256": "6163683be4ae39dd"
+        },
+        "page1.pdf": {
+          "name": "supp_figure_12_page1.pdf",
+          "sha256": "76daea8a19550cbd"
+        },
+        "page2.pdf": {
+          "name": "supp_figure_12_page2.pdf",
+          "sha256": "ef20ce360f3324cf"
+        },
+        "page2.svg": {
+          "name": "supp_figure_12_page2.svg",
+          "sha256": "aeddd60d1e9b446b"
+        },
+        "pdf": {
+          "name": "supp_figure_12.pdf",
+          "sha256": "6163683be4ae39dd"
+        },
+        "svg": {
+          "name": "supp_figure_12.svg",
+          "sha256": "ce18adbd233a616a"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "figure": "figure_7",
+  "versions": [
+    {
+      "figure": "figure_7",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:05:10+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "commit": "9785538734555098358e1cb0e4249ae64e5a8fc0",
+        "ref": "BFS feature reruns 2026-11-06/07",
+        "version": "2.39.0"
+      },
+      "inputs": [
+        {
+          "path": "data/mitotic_ablation_leaf3_sisters_reviewed_2026-11-10/importance_by_family.csv",
+          "sha256": "48652c5729815ed2",
+          "bytes": 1679
+        },
+        {
+          "path": "data/mitotic_ablation_leaf3_sisters_reviewed_2026-11-10/learning_curve.csv",
+          "sha256": "1441c365a902beaa",
+          "bytes": 2741
+        },
+        {
+          "path": "data/mitotic_ablation_leaf3_sisters_reviewed_2026-11-10/miss_rate_tests.csv",
+          "sha256": "ba77da899adb80b9",
+          "bytes": 1600
+        },
+        {
+          "path": "data/mitotic_ablation_leaf3_sisters_reviewed_2026-11-10/mitotic_fnr_vs_z.csv",
+          "sha256": "bc9393e0e4c00abc",
+          "bytes": 7614
+        },
+        {
+          "path": "data/mitotic_ablation_leaf3_sisters_reviewed_2026-11-10/phase_recall_tests.csv",
+          "sha256": "e748767d6a471c95",
+          "bytes": 1184
+        },
+        {
+          "path": "data/mitotic_ablation_leaf3_sisters_reviewed_2026-11-10/scores.csv",
+          "sha256": "040ca0683c98b56b",
+          "bytes": 4063
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "mitotic_phase_ablation",
+          "title": "Per-stage mitotic-phase classifiers on plate 3500008816 (Figure 7)",
+          "source_path": "D:\\classifier annotations_8816_nikon_mitotic",
+          "produced_by": "PY=\"$PY\" bash scripts/build_figure7_data.sh \"D:\\classifier annotations_8816_nikon_mitotic\" \"D:\\classifier annotations_8816_nikon_mitotic\\annotations\\mitotic_annotations_20261110_150913.csv\" sisters_reviewed 2026-11-10"
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "figure_7.ai",
+          "sha256": "c21613f13c841375"
+        },
+        "pdf": {
+          "name": "figure_7.pdf",
+          "sha256": "c21613f13c841375"
+        },
+        "svg": {
+          "name": "figure_7.svg",
+          "sha256": "44b016b1e451ab7d"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "figure": "figure_3_montage",
+  "versions": [
+    {
+      "figure": "figure_3_montage",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:09:54+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/figure3_matched_review/high_sections.npz",
+          "sha256": "82ec6c3a31809f13",
+          "bytes": 7581815
+        },
+        {
+          "path": "data/figure3_matched_review/low_sections.npz",
+          "sha256": "5abae632d4c81e14",
+          "bytes": 14345666
+        },
+        {
+          "path": "data/figure3_matched_review/metadata.json",
+          "sha256": "844f6abfbf9658ee",
+          "bytes": 87952
+        },
+        {
+          "path": "data/figure3_reference_options_2026-09-23/matched_cpdino/stack_scores.csv",
+          "sha256": "80877f7196492d22",
+          "bytes": 198383
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "current_related_supplements",
+          "title": "Current sequential supplements and Figure 1 phenotype example",
+          "source_path": "Frozen figure tables; boundary v2 source checkout 4011961; archived classification/tracking outputs",
+          "produced_by": "bfs-figures supp-figure-N; scripts/extract_figure1_phenotypes.py"
+        },
+        {
+          "manifest": "figure3_matched_review",
+          "title": "Figure 3 portable native sections and historical-reference layout archive",
+          "source_path": "F:\\BFS_final_figures_20260921",
+          "produced_by": "uv run python scripts/render_figure3_layout_review.py (portable redraw); scripts/stage_figure3_orthogonal.py --root /mnt/f/BFS_final_figures_20260921 (re-extract native sections); the stage step of D:/BFS_repro_main_20261027/republish_v5/fig3/assemble.sh (sections re-extracted from the masks regenerated on BFS main defadd9e6); scripts/audit_figure3_crop_support.py --root /mnt/f/BFS_final_figures_20260921 (full-volume crop control)."
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "figure_3_montage.ai",
+          "sha256": "da069bc2f7f34076"
+        },
+        "pdf": {
+          "name": "figure_3_montage.pdf",
+          "sha256": "da069bc2f7f34076"
+        },
+        "svg": {
+          "name": "figure_3_montage.svg",
+          "sha256": "7d11ec54cd116e96"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

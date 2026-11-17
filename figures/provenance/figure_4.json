@@ -1,0 +1,81 @@
+{
+  "figure": "figure_4",
+  "versions": [
+    {
+      "figure": "figure_4",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:01:17+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/figure4_ablation_2026-09-23/ap_per_stack.csv",
+          "sha256": "0f18db6e1131e483",
+          "bytes": 683498
+        },
+        {
+          "path": "data/figure4_ablation_2026-09-23/miss_volume_by_depth.csv",
+          "sha256": "0768077b070900fa",
+          "bytes": 32504
+        },
+        {
+          "path": "data/figure4_ablation_2026-09-23/stack_scores.csv",
+          "sha256": "0b069e4a2fee79c4",
+          "bytes": 368050
+        },
+        {
+          "path": "data/figure4_overlays/F2-L-S21.npz",
+          "sha256": "b94f7719ac837d9b",
+          "bytes": 6359673
+        },
+        {
+          "path": "data/figure4_overlays/F3-L-S00.npz",
+          "sha256": "a0dc747951f163f8",
+          "bytes": 12951310
+        },
+        {
+          "path": "data/figure4_overlays/metadata.json",
+          "sha256": "c3fcc617489095c4",
+          "bytes": 146163
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "current_related_supplements",
+          "title": "Current sequential supplements and Figure 1 phenotype example",
+          "source_path": "Frozen figure tables; boundary v2 source checkout 4011961; archived classification/tracking outputs",
+          "produced_by": "bfs-figures supp-figure-N; scripts/extract_figure1_phenotypes.py"
+        },
+        {
+          "manifest": "figure4_matched_ablation",
+          "title": "Complete matched four-stage H2B and CAAX segmentation ablation",
+          "source_path": "D:\\BFS_repro_main_20261027\\republish_v5\\fig4",
+          "produced_by": "scripts/prepare_figure4_ablation.py; frozen run_final_benchmark.py; scripts/score_figure4_ablation.py; scripts/prepare_figure4_roi_repair.py; scripts/finalize_figure4_roi_repair.py; scripts/stage_figure4_ablation.py; scripts/stage_figure4_overlays.py (native section extraction); D:/BFS_repro_main_20261027/republish_v5/fig4/assemble.sh (all 800 masks regenerated on BFS main defadd9e6, rescored with the 958e372 scorer and restaged, overlays included); bfs-figures figure-4 and bfs-figures figure-4-montage (portable redraw)."
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "figure_4.ai",
+          "sha256": "706be4a052313f6d"
+        },
+        "pdf": {
+          "name": "figure_4.pdf",
+          "sha256": "706be4a052313f6d"
+        },
+        "svg": {
+          "name": "figure_4.svg",
+          "sha256": "031ad1aa045fb84a"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

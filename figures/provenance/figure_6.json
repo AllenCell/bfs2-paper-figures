@@ -1,0 +1,515 @@
+{
+  "figure": "figure_6",
+  "versions": [
+    {
+      "figure": "figure_6",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:01:44+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "commit": "f75a19f2c0047dc8cc40d746e092d5792407740a",
+        "ref": "BFS main at the PR #903 merge (both arms segmented again on BFS main df2b8ce56, whose TensorRT engines follow PyTorch since PR #864; BFS tracking with track_reclaim_lag_frames=1, HOCT on the same masks)",
+        "version": null
+      },
+      "inputs": [
+        {
+          "path": "data/liberali_organoid_draft/README.md",
+          "sha256": "5a680787ddea9670",
+          "bytes": 2120
+        },
+        {
+          "path": "data/liberali_organoid_draft/acceptance_checks.csv",
+          "sha256": "a918e02e58cced58",
+          "bytes": 2273
+        },
+        {
+          "path": "data/liberali_organoid_draft/analysis_source.zip",
+          "sha256": "7104eb5ff1a5eb82",
+          "bytes": 659165
+        },
+        {
+          "path": "data/liberali_organoid_draft/captions.md",
+          "sha256": "f9d32d60be134893",
+          "bytes": 9880
+        },
+        {
+          "path": "data/liberali_organoid_draft/cellprob_calibration.csv",
+          "sha256": "8b701cb6ecf6f7a1",
+          "bytes": 352
+        },
+        {
+          "path": "data/liberali_organoid_draft/checks.md",
+          "sha256": "43f6735334b172c3",
+          "bytes": 3914
+        },
+        {
+          "path": "data/liberali_organoid_draft/code_manifest.csv",
+          "sha256": "5e33605abcc1ba03",
+          "bytes": 3570
+        },
+        {
+          "path": "data/liberali_organoid_draft/comparison.csv",
+          "sha256": "bfccd0ef34b5e686",
+          "bytes": 2248
+        },
+        {
+          "path": "data/liberali_organoid_draft/continuity.csv",
+          "sha256": "830f823c5eaf8cdf",
+          "bytes": 71229
+        },
+        {
+          "path": "data/liberali_organoid_draft/continuity_summary.csv",
+          "sha256": "5fe4298546cc8c0c",
+          "bytes": 290
+        },
+        {
+          "path": "data/liberali_organoid_draft/cost.csv",
+          "sha256": "862d7d3aba8ebdb2",
+          "bytes": 1419
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_dn_T12_xy.csv",
+          "sha256": "1aabbe4294c45c44",
+          "bytes": 246410
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_dn_T12_xz.csv",
+          "sha256": "ad9e89709016d7fd",
+          "bytes": 31691
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_dn_T13_xy.csv",
+          "sha256": "30fe81a8d3ea1fcd",
+          "bytes": 246284
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_dn_T13_xz.csv",
+          "sha256": "4c8d334fa57ceed0",
+          "bytes": 31688
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_dn_T14_xy.csv",
+          "sha256": "1c8a240d937cdea1",
+          "bytes": 247404
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_dn_T14_xz.csv",
+          "sha256": "6806c718db83a4d4",
+          "bytes": 31628
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_dn_T416_xy.csv",
+          "sha256": "6f90aed1e3193f60",
+          "bytes": 247702
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_dn_T416_xz.csv",
+          "sha256": "fd380ae02f6d2601",
+          "bytes": 29703
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_raw_T12_xy.csv",
+          "sha256": "7347f9d5bd6161d2",
+          "bytes": 142432
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_raw_T12_xz.csv",
+          "sha256": "b63a9ff9c68c7747",
+          "bytes": 18546
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_raw_T13_xy.csv",
+          "sha256": "4129e6387d663355",
+          "bytes": 141018
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_raw_T13_xz.csv",
+          "sha256": "59b213901ad388c2",
+          "bytes": 18762
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_raw_T14_xy.csv",
+          "sha256": "2ac7de444971023a",
+          "bytes": 142875
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_raw_T14_xz.csv",
+          "sha256": "5f01d60031aa2b29",
+          "bytes": 18578
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_raw_T416_xy.csv",
+          "sha256": "9b718df01bf1acf5",
+          "bytes": 171031
+        },
+        {
+          "path": "data/liberali_organoid_draft/crop_raw_T416_xz.csv",
+          "sha256": "e6afb060fe65b6b0",
+          "bytes": 19668
+        },
+        {
+          "path": "data/liberali_organoid_draft/ctc_biological.csv",
+          "sha256": "daee95bb89d046f9",
+          "bytes": 725
+        },
+        {
+          "path": "data/liberali_organoid_draft/ctc_determinism.csv",
+          "sha256": "4bd56b60f1c7e230",
+          "bytes": 193
+        },
+        {
+          "path": "data/liberali_organoid_draft/ctc_matches.csv",
+          "sha256": "634b446ab2e4fad2",
+          "bytes": 3023044
+        },
+        {
+          "path": "data/liberali_organoid_draft/ctc_roundtrip.csv",
+          "sha256": "010bb50b315e5251",
+          "bytes": 14974
+        },
+        {
+          "path": "data/liberali_organoid_draft/ctc_roundtrip_divisions.csv",
+          "sha256": "cb7ab1ece331b176",
+          "bytes": 113
+        },
+        {
+          "path": "data/liberali_organoid_draft/ctc_summary.csv",
+          "sha256": "9f6b72cc59517157",
+          "bytes": 3650
+        },
+        {
+          "path": "data/liberali_organoid_draft/ctc_truth_mask_checks.csv",
+          "sha256": "08985a09438dc1a6",
+          "bytes": 12798
+        },
+        {
+          "path": "data/liberali_organoid_draft/determinism.csv",
+          "sha256": "97505b147066c5c8",
+          "bytes": 2500
+        },
+        {
+          "path": "data/liberali_organoid_draft/division_summary.csv",
+          "sha256": "b12e5a70d8dff875",
+          "bytes": 4467
+        },
+        {
+          "path": "data/liberali_organoid_draft/divisions_matched.csv",
+          "sha256": "e603328443414c95",
+          "bytes": 44359
+        },
+        {
+          "path": "data/liberali_organoid_draft/divisions_truth.csv",
+          "sha256": "d208b560f9ab923e",
+          "bytes": 3771
+        },
+        {
+          "path": "data/liberali_organoid_draft/early_division_events.csv",
+          "sha256": "8df63c75e25a12bd",
+          "bytes": 2344
+        },
+        {
+          "path": "data/liberali_organoid_draft/example_contrast.csv",
+          "sha256": "299f694caf09b5ac",
+          "bytes": 141
+        },
+        {
+          "path": "data/liberali_organoid_draft/example_manifest.csv",
+          "sha256": "2309659c284d24b2",
+          "bytes": 6836
+        },
+        {
+          "path": "data/liberali_organoid_draft/example_outlines.csv",
+          "sha256": "61e44c8506767fc5",
+          "bytes": 224383
+        },
+        {
+          "path": "data/liberali_organoid_draft/figure6_caption.md",
+          "sha256": "7c3cf67e972d7a86",
+          "bytes": 5676
+        },
+        {
+          "path": "data/liberali_organoid_draft/figure_6.pdf",
+          "sha256": "04b07bd18ca4355c",
+          "bytes": 279256
+        },
+        {
+          "path": "data/liberali_organoid_draft/figure_6.svg",
+          "sha256": "8cb3a90fd844e2cf",
+          "bytes": 1306259
+        },
+        {
+          "path": "data/liberali_organoid_draft/founder_accuracy_evaluable.csv",
+          "sha256": "43b8896b8b408284",
+          "bytes": 1044
+        },
+        {
+          "path": "data/liberali_organoid_draft/founder_anchors.csv",
+          "sha256": "0a71e4efb75ba4db",
+          "bytes": 536
+        },
+        {
+          "path": "data/liberali_organoid_draft/founder_reference.json",
+          "sha256": "d7e87e6070264115",
+          "bytes": 1391
+        },
+        {
+          "path": "data/liberali_organoid_draft/founder_reference_coverage.csv",
+          "sha256": "2cfee29ad818861b",
+          "bytes": 149
+        },
+        {
+          "path": "data/liberali_organoid_draft/founder_reviewed.csv",
+          "sha256": "2d21b959a3f83cee",
+          "bytes": 461
+        },
+        {
+          "path": "data/liberali_organoid_draft/founder_tree_accuracy.csv",
+          "sha256": "c44fd4413c2606bf",
+          "bytes": 693
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_ctc.csv",
+          "sha256": "aa2f319e5bd7fb8b",
+          "bytes": 927
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_division_calls.csv",
+          "sha256": "8dea5415a33abee7",
+          "bytes": 10136
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_division_windows.csv",
+          "sha256": "b8d341e615087368",
+          "bytes": 1058
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_divisions.csv",
+          "sha256": "512b9176fe17e157",
+          "bytes": 1384
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_founder_anchors.csv",
+          "sha256": "b6524d74a19c7bdf",
+          "bytes": 106
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_founders.csv",
+          "sha256": "e24762789af4d0f1",
+          "bytes": 371
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_inputs.csv",
+          "sha256": "f69e93ea88b5fe9d",
+          "bytes": 419
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_lineage_flags.csv",
+          "sha256": "fe5a2d7f1f9c1888",
+          "bytes": 2323
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_lineage_summary.csv",
+          "sha256": "1143c56cb1f03bc9",
+          "bytes": 328
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_mask_inputs.csv",
+          "sha256": "1fd1d3bfd7145776",
+          "bytes": 26030
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_trees.csv",
+          "sha256": "ca26c0c9ccedc8bd",
+          "bytes": 1632
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_trees_display.csv",
+          "sha256": "d190589964d8b37b",
+          "bytes": 10391
+        },
+        {
+          "path": "data/liberali_organoid_draft/gold_v7_divisions.json",
+          "sha256": "a08438c1cfa40ee3",
+          "bytes": 10694
+        },
+        {
+          "path": "data/liberali_organoid_draft/goldmask_per_frame.csv",
+          "sha256": "3c48313459dce3ca",
+          "bytes": 61939
+        },
+        {
+          "path": "data/liberali_organoid_draft/goldmask_summary.csv",
+          "sha256": "7fb5ca49ad41b909",
+          "bytes": 408
+        },
+        {
+          "path": "data/liberali_organoid_draft/input_checks.csv",
+          "sha256": "8bf2bd350aba0ac0",
+          "bytes": 317
+        },
+        {
+          "path": "data/liberali_organoid_draft/output_detection_per_frame.csv",
+          "sha256": "55f7c6b64a5821cb",
+          "bytes": 114512
+        },
+        {
+          "path": "data/liberali_organoid_draft/output_detection_summary.csv",
+          "sha256": "8aa9abb1cd33ffae",
+          "bytes": 2422
+        },
+        {
+          "path": "data/liberali_organoid_draft/override_reproduction.csv",
+          "sha256": "2cfaca5b9482784f",
+          "bytes": 160
+        },
+        {
+          "path": "data/liberali_organoid_draft/progenitor_roots.csv",
+          "sha256": "af2a9352a86bd33b",
+          "bytes": 22
+        },
+        {
+          "path": "data/liberali_organoid_draft/protocol.csv",
+          "sha256": "2cfeb01d690d251b",
+          "bytes": 397
+        },
+        {
+          "path": "data/liberali_organoid_draft/reach.csv",
+          "sha256": "9905ec58c9883d6e",
+          "bytes": 849
+        },
+        {
+          "path": "data/liberali_organoid_draft/receipt.json",
+          "sha256": "4f2fdb0a0b31a95c",
+          "bytes": 8828
+        },
+        {
+          "path": "data/liberali_organoid_draft/reference_parity.csv",
+          "sha256": "44671c0e80e8197a",
+          "bytes": 956
+        },
+        {
+          "path": "data/liberali_organoid_draft/roi_calibration.csv",
+          "sha256": "94bbf07fd021fe35",
+          "bytes": 273
+        },
+        {
+          "path": "data/liberali_organoid_draft/runtime_versions.csv",
+          "sha256": "7580985f3c7ca321",
+          "bytes": 139
+        },
+        {
+          "path": "data/liberali_organoid_draft/seg_context_per_frame.csv",
+          "sha256": "d775202fa227e1dc",
+          "bytes": 55268
+        },
+        {
+          "path": "data/liberali_organoid_draft/seg_difference.csv",
+          "sha256": "e1b56947a6cabd64",
+          "bytes": 713
+        },
+        {
+          "path": "data/liberali_organoid_draft/seg_overlap_details.csv",
+          "sha256": "e6f79c8854939995",
+          "bytes": 4742729
+        },
+        {
+          "path": "data/liberali_organoid_draft/seg_per_frame.csv",
+          "sha256": "3f332801def75d13",
+          "bytes": 61762
+        },
+        {
+          "path": "data/liberali_organoid_draft/seg_summary.csv",
+          "sha256": "e2e559ecbacb34bc",
+          "bytes": 3895
+        },
+        {
+          "path": "data/liberali_organoid_draft/source_code_versions.csv",
+          "sha256": "180973d46c382bc0",
+          "bytes": 380
+        },
+        {
+          "path": "data/liberali_organoid_draft/source_manifest.csv",
+          "sha256": "b9b8cf7042e2323c",
+          "bytes": 4183
+        },
+        {
+          "path": "data/liberali_organoid_draft/stability.csv",
+          "sha256": "bfee642fb8847860",
+          "bytes": 57996
+        },
+        {
+          "path": "data/liberali_organoid_draft/stability_divisions.csv",
+          "sha256": "b0fbc472d7d6f99b",
+          "bytes": 23022
+        },
+        {
+          "path": "data/liberali_organoid_draft/stability_short_windows.csv",
+          "sha256": "a5d830bd228edadd",
+          "bytes": 837
+        },
+        {
+          "path": "data/liberali_organoid_draft/stability_summary.csv",
+          "sha256": "2015d28e1b1c5759",
+          "bytes": 351
+        },
+        {
+          "path": "data/liberali_organoid_draft/stability_tracks.csv",
+          "sha256": "d7433d5e66f1d1b6",
+          "bytes": 72915
+        },
+        {
+          "path": "data/liberali_organoid_draft/timing_checks.csv",
+          "sha256": "5b96e857994dfc7f",
+          "bytes": 806
+        },
+        {
+          "path": "data/liberali_organoid_draft/track_per_nucleus.csv",
+          "sha256": "2f7f0db63857baca",
+          "bytes": 9097447
+        },
+        {
+          "path": "data/liberali_organoid_draft/track_summary.csv",
+          "sha256": "1352112471b04efa",
+          "bytes": 4446
+        },
+        {
+          "path": "data/liberali_organoid_draft/trees.csv",
+          "sha256": "2cf76a64d62e80dd",
+          "bytes": 79979
+        },
+        {
+          "path": "data/liberali_organoid_draft/truth_summary.csv",
+          "sha256": "0fbceeea42077d52",
+          "bytes": 230
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "liberali_organoid_draft",
+          "title": "Mouse organoid preprocessing and tracking comparison (final Figure 6)",
+          "source_path": "D:\\BFS2_Projects\\Project_Liberali_Organoid",
+          "produced_by": "Project_Liberali_Organoid figure_preprocessing_ablation/v9; BFS PR #848 fine-tuned 2 x 2 runs"
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "figure_6.ai",
+          "sha256": "4ef8d0d126a7aeb8"
+        },
+        "pdf": {
+          "name": "figure_6.pdf",
+          "sha256": "4ef8d0d126a7aeb8"
+        },
+        "svg": {
+          "name": "figure_6.svg",
+          "sha256": "5aa8e5d2c7a9d776"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

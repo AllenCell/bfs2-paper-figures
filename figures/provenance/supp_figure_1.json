@@ -1,0 +1,120 @@
+{
+  "figure": "supp_figure_1",
+  "versions": [
+    {
+      "figure": "supp_figure_1",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:05:33+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/platform_examples/megaseg_detail_3d.npz",
+          "sha256": "a362115a8d13ee48",
+          "bytes": 187309
+        },
+        {
+          "path": "data/platform_examples/megaseg_overview_3d.npz",
+          "sha256": "8c16e4e00c1a8694",
+          "bytes": 11397318
+        },
+        {
+          "path": "data/platform_examples/metadata.json",
+          "sha256": "c97a864e2b56195e",
+          "bytes": 60290
+        },
+        {
+          "path": "data/platform_examples/nellie_detail_3d.npz",
+          "sha256": "124815173c2bb0e2",
+          "bytes": 108864
+        },
+        {
+          "path": "data/platform_examples/nellie_overview_3d.npz",
+          "sha256": "960ece43501b67be",
+          "bytes": 6250608
+        },
+        {
+          "path": "data/platform_examples/tom20_detail_volume.npz",
+          "sha256": "afe33c8c4b66eee7",
+          "bytes": 163281
+        },
+        {
+          "path": "data/platform_examples/tom20_label_free.json",
+          "sha256": "b2bd983cb2e8ce59",
+          "bytes": 7915
+        },
+        {
+          "path": "data/platform_examples/tom20_label_free_brightfield_xy.npz",
+          "sha256": "5f030fbb95a15aec",
+          "bytes": 1005687
+        },
+        {
+          "path": "data/platform_examples/tom20_label_free_cells_3d.npz",
+          "sha256": "c22b60288221ab4f",
+          "bytes": 16492151
+        },
+        {
+          "path": "data/platform_examples/tom20_label_free_cells_volume.npz",
+          "sha256": "c3ad2f6a6730901e",
+          "bytes": 13816471
+        },
+        {
+          "path": "data/platform_examples/tom20_label_free_cells_xy.npz",
+          "sha256": "a279edb8b03f9e34",
+          "bytes": 239742
+        },
+        {
+          "path": "data/platform_examples/tom20_label_free_nuclei_3d.npz",
+          "sha256": "92001829bd860b21",
+          "bytes": 6237156
+        },
+        {
+          "path": "data/platform_examples/tom20_label_free_nuclei_volume.npz",
+          "sha256": "795d715301bc0728",
+          "bytes": 10718301
+        },
+        {
+          "path": "data/platform_examples/tom20_label_free_nuclei_xy.npz",
+          "sha256": "f1154587f9d06fa4",
+          "bytes": 224695
+        },
+        {
+          "path": "data/platform_examples/tom20_overview_volume.npz",
+          "sha256": "2784f9e19612854b",
+          "bytes": 10849427
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "current_related_supplements",
+          "title": "Current sequential supplements and Figure 1 phenotype example",
+          "source_path": "Frozen figure tables; boundary v2 source checkout 4011961; archived classification/tracking outputs",
+          "produced_by": "bfs-figures supp-figure-N; scripts/extract_figure1_phenotypes.py"
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "supp_figure_1.ai",
+          "sha256": "59064c66e46a8732"
+        },
+        "pdf": {
+          "name": "supp_figure_1.pdf",
+          "sha256": "59064c66e46a8732"
+        },
+        "svg": {
+          "name": "supp_figure_1.svg",
+          "sha256": "02696d04a2ba919d"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

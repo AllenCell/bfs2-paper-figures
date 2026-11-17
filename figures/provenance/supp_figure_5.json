@@ -1,0 +1,128 @@
+{
+  "figure": "supp_figure_5",
+  "versions": [
+    {
+      "figure": "supp_figure_5",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:07:58+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/boundary_alignment_2026-09-28/figure3/provenance.json",
+          "sha256": "6a3d84b28a66639a",
+          "bytes": 1671
+        },
+        {
+          "path": "data/boundary_alignment_2026-10-15/figure3/curves.csv",
+          "sha256": "23d9993e6a51c06e",
+          "bytes": 1464773
+        },
+        {
+          "path": "data/boundary_alignment_2026-10-15/figure3/reference_objects.csv.gz",
+          "sha256": "b95d48166ee8ff41",
+          "bytes": 4312642
+        },
+        {
+          "path": "data/boundary_paired_2026-10-22/stack_summary.csv",
+          "sha256": "a57640493629f9fc",
+          "bytes": 12312
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/all_edges.csv",
+          "sha256": "05a7d147603ad0a8",
+          "bytes": 1116112
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/boundary_cells.csv",
+          "sha256": "2e7d8f2d620ba77d",
+          "bytes": 12544
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/boundary_cnr_bins.csv",
+          "sha256": "6b2286f6a54b58fc",
+          "bytes": 3442
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/paired_edges.csv",
+          "sha256": "f3024aa9296eac64",
+          "bytes": 552419
+        },
+        {
+          "path": "data/perimeter_human_2026-10-23/provenance.json",
+          "sha256": "93cf873fcfe92f66",
+          "bytes": 4472
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "boundary_alignment",
+          "title": "Reference-free boundary validation (gradient alignment and normal offset) on the matched Figure 2/3 subset",
+          "source_path": "F:\\seg_boundary_alignment_score\\{matched_benchmark_results (all masks, restored image), matched_benchmark_results_raw_image (raw masks, raw image), matched_benchmark_results_preharmonization (CAAX cell_before_harmonization, restored image)}\\<stack>\\<model>_<input>{,_normal_offset}.csv",
+          "produced_by": "`bfs-figures boundary-alignment` (4 stacks per irradiance and channel; 8 predictions per stack)"
+        },
+        {
+          "manifest": "current_related_supplements",
+          "title": "Current sequential supplements and Figure 1 phenotype example",
+          "source_path": "Frozen figure tables; boundary v2 source checkout 4011961; archived classification/tracking outputs",
+          "produced_by": "bfs-figures supp-figure-N; scripts/extract_figure1_phenotypes.py"
+        },
+        {
+          "manifest": "perimeter_human",
+          "title": "Shared human membrane perimeters with paired raw/restored mask errors",
+          "source_path": "F:\\BFS_membrane_perimeter_review_20261023; F:\\BFS_membrane_perimeter_round2_20261023; frozen reviews/perimeter-validation-2026-10-23, reviews/perimeter-round2-validation-2026-10-23 and reviews/perimeter-round2-human-2026-10-23",
+          "produced_by": "python scripts/rescore_perimeter_human_masks.py (both rounds, masks regenerated on BFS main defadd9e6); python scripts/stage_perimeter_human_review.py --round1/--round2/--crops pointing at reviews/perimeter-rescore-defadd9e6-2026-10-30; bfs-figures membrane-perimeter-review"
+        },
+        {
+          "manifest": "supplement_validation_2026_10_22",
+          "title": "Paired CAAX boundary effects and current-code CTC validation",
+          "source_path": "Existing reviewed CAAX boundary table; D:\\BFS_tracking_figure\\supp7_validation_20261022\\bfs_ctc",
+          "produced_by": "scripts/stage_boundary_paired.py; scripts/score_ctc_reusing_identical.py; scripts/audit_ctc_validation.py; scripts/stage_current_ctc_review.py"
+        }
+      ],
+      "outputs": {
+        ".ai": {
+          "name": "supp_figure_5.ai",
+          "sha256": "380a8ac99980338f"
+        },
+        ".pdf": {
+          "name": "supp_figure_5.pdf",
+          "sha256": "380a8ac99980338f"
+        },
+        ".svg": {
+          "name": "supp_figure_5.svg",
+          "sha256": "5e992072e136f2a5"
+        },
+        "_page1.pdf": {
+          "name": "supp_figure_5_page1.pdf",
+          "sha256": "9a33afa10c905c29"
+        },
+        "_page2.pdf": {
+          "name": "supp_figure_5_page2.pdf",
+          "sha256": "2571f32df11992b7"
+        },
+        "_page2.svg": {
+          "name": "supp_figure_5_page2.svg",
+          "sha256": "4bc742e0e6a4fc8c"
+        },
+        "_page3.pdf": {
+          "name": "supp_figure_5_page3.pdf",
+          "sha256": "18863de9294f2fef"
+        },
+        "_page3.svg": {
+          "name": "supp_figure_5_page3.svg",
+          "sha256": "4a7ff1691ff1fdef"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

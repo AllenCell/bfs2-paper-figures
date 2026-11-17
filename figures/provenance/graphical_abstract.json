@@ -1,0 +1,55 @@
+{
+  "figure": "graphical_abstract",
+  "versions": [
+    {
+      "figure": "graphical_abstract",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:09:29+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/abstract_modalities/metadata.json",
+          "sha256": "145d69486bac3705",
+          "bytes": 2944
+        },
+        {
+          "path": "data/abstract_modalities/tiles.npz",
+          "sha256": "195804179dba99ac",
+          "bytes": 3601493
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "abstract_modalities",
+          "title": "Graphical-abstract image tiles cropped from the BFS2 summary renders",
+          "source_path": "D:\\bfs_movies",
+          "produced_by": "BFS_ABSTRACT_RENDERS=/mnt/d/bfs_movies bfs-figures extract-abstract-tiles"
+        }
+      ],
+      "outputs": {
+        ".pdf": {
+          "name": "graphical_abstract.pdf",
+          "sha256": "d8990d8e6675ef5e"
+        },
+        ".png": {
+          "name": "graphical_abstract.png",
+          "sha256": "c005ea482e902037"
+        },
+        ".tif": {
+          "name": "graphical_abstract.tif",
+          "sha256": "9e2082e16eb69601"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

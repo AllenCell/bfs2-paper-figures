@@ -1,0 +1,194 @@
+{
+  "figure": "figure_1",
+  "versions": [
+    {
+      "figure": "figure_1",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:00:30+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/candidate_tracking_data.json.gz",
+          "sha256": "920d2ed8025da80c",
+          "bytes": 3779068
+        },
+        {
+          "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/exclusion_transfer.csv",
+          "sha256": "dc5ded7692da7ed2",
+          "bytes": 90394
+        },
+        {
+          "path": "data/performance/october_2026/results/comparisons.csv",
+          "sha256": "16ec0d1e49ea2b35",
+          "bytes": 4001
+        },
+        {
+          "path": "data/performance/results.csv",
+          "sha256": "4282e4f69560f149",
+          "bytes": 3237
+        },
+        {
+          "path": "data/platform_examples/metadata.json",
+          "sha256": "c97a864e2b56195e",
+          "bytes": 60290
+        },
+        {
+          "path": "data/platform_examples/nikon_caax_volume.npz",
+          "sha256": "5c1458903e2addcf",
+          "bytes": 27231936
+        },
+        {
+          "path": "data/platform_examples/nikon_cells_3d.npz",
+          "sha256": "e8c92d86feb6f572",
+          "bytes": 28427889
+        },
+        {
+          "path": "data/platform_examples/nikon_classifier.json",
+          "sha256": "689f566155cb2e62",
+          "bytes": 3853
+        },
+        {
+          "path": "data/platform_examples/nikon_classifier_h2b_volume.npz",
+          "sha256": "e1eb9ebec92ec996",
+          "bytes": 20955118
+        },
+        {
+          "path": "data/platform_examples/nikon_classifier_nuclei_3d.npz",
+          "sha256": "2961a5e9464cb3df",
+          "bytes": 11875360
+        },
+        {
+          "path": "data/platform_examples/nikon_classifier_phenotypes.csv",
+          "sha256": "744cc486ef174760",
+          "bytes": 34332
+        },
+        {
+          "path": "data/platform_examples/nikon_classifier_xy.npz",
+          "sha256": "35c2e3a4094bf0a2",
+          "bytes": 674147
+        },
+        {
+          "path": "data/platform_examples/nikon_h2b_volume.npz",
+          "sha256": "3285c098a6fc125f",
+          "bytes": 25941752
+        },
+        {
+          "path": "data/platform_examples/nikon_nuclei_3d.npz",
+          "sha256": "d77b0834d7bc9475",
+          "bytes": 10408993
+        },
+        {
+          "path": "data/platform_examples/nikon_platform.json",
+          "sha256": "08fd5329a585cdc4",
+          "bytes": 6245
+        },
+        {
+          "path": "data/platform_examples/nikon_platform_xy.npz",
+          "sha256": "2c3c92e75a5cc7e0",
+          "bytes": 1237399
+        },
+        {
+          "path": "data/platform_examples/platform_division.json",
+          "sha256": "8812ec8af0bdfcdb",
+          "bytes": 3461
+        },
+        {
+          "path": "data/platform_examples/platform_division.npz",
+          "sha256": "6630dffa81d22129",
+          "bytes": 315765
+        },
+        {
+          "path": "data/platform_examples/restoration_blackref_volume.npz",
+          "sha256": "df44d5337d1a218c",
+          "bytes": 14483798
+        },
+        {
+          "path": "data/platform_examples/restoration_caax_blackref_volume.npz",
+          "sha256": "3b36cc4e8c6b9b96",
+          "bytes": 19467450
+        },
+        {
+          "path": "data/platform_examples/restoration_caax_denoised_volume.npz",
+          "sha256": "b0bbc86e76d75b6f",
+          "bytes": 35064570
+        },
+        {
+          "path": "data/platform_examples/restoration_caax_depth_volume.npz",
+          "sha256": "d1a1e07b221a90f8",
+          "bytes": 19514884
+        },
+        {
+          "path": "data/platform_examples/restoration_caax_raw_volume.npz",
+          "sha256": "5a3db34f8e57e9b0",
+          "bytes": 21238344
+        },
+        {
+          "path": "data/platform_examples/restoration_denoised_volume.npz",
+          "sha256": "29e870403ffcac27",
+          "bytes": 33605794
+        },
+        {
+          "path": "data/platform_examples/restoration_depth_volume.npz",
+          "sha256": "52ab8297e1bfa167",
+          "bytes": 14495523
+        },
+        {
+          "path": "data/platform_examples/restoration_raw_volume.npz",
+          "sha256": "667ba0c37d3ed583",
+          "bytes": 17040054
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "current_related_supplements",
+          "title": "Current sequential supplements and Figure 1 phenotype example",
+          "source_path": "Frozen figure tables; boundary v2 source checkout 4011961; archived classification/tracking outputs",
+          "produced_by": "bfs-figures supp-figure-N; scripts/extract_figure1_phenotypes.py"
+        },
+        {
+          "manifest": "lattice_tracking_current",
+          "title": "Validated AICS61 lattice tracking, June 2026 acquisition, T100\u2013T299",
+          "source_path": "D:\\BFS_repro_main_20261111\\fig5\\T3_1_rejoin_fix_main; D:\\BFS_tracking_figure\\exp\\rerun_rejoin_lineage_fix_20261022_v2",
+          "produced_by": "Current BFS rejoin-fix arm rerun on BFS main 1f79d49aa3301921c4e1a6a9ee975bec94a20df1 (v2.41.0, 11 November 2026) with the masks and parameters of the BFS PR842 full rerun at 8ec5ffe7531d538c0e854ba8fa830ca4bab93acb (merged to BFS main as 2f8bea617d60d9cad425818932c9198cdb52d9f1), staged by scripts/stage_from_run.py; its scoring tables are byte-identical to the PR842 run, whose verification records are kept; historical BFS PR777 run at 96dde40f8aedabc74df395177074455c30c81aec; hand-annotation scorer g_score.py; portable plotting reductions from archived tracking_data.json.gz, fiducials.csv and source score receipts."
+        },
+        {
+          "manifest": "performance_benchmark",
+          "title": "Segmentation and denoise throughput against the Cellpose default configuration",
+          "source_path": "F:\\BFS2_perf_benchmark_20261022",
+          "produced_by": "python scripts/reduce_october_throughput.py"
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "figure_1.ai",
+          "sha256": "908e571c6b0aacab"
+        },
+        "pdf": {
+          "name": "figure_1.pdf",
+          "sha256": "908e571c6b0aacab"
+        },
+        "svg": {
+          "name": "figure_1.svg",
+          "sha256": "4b16140b13d3d19e"
+        }
+      },
+      "panel_producers": {
+        "panel_d": {
+          "commit": "2f8bea617d60d9cad425818932c9198cdb52d9f1",
+          "ref": "throughput control 2026-10-22",
+          "version": null
+        }
+      },
+      "version": 1
+    }
+  ]
+}

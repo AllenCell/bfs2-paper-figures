@@ -1,0 +1,134 @@
+{
+  "figure": "supp_figure_4",
+  "versions": [
+    {
+      "figure": "supp_figure_4",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:07:37+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/figure3_matched_review/alternative_models.json",
+          "sha256": "0b147d8aebd73c36",
+          "bytes": 5567
+        },
+        {
+          "path": "data/figure3_matched_review/cpdino-vitb_high_sections.npz",
+          "sha256": "0148e554b913243a",
+          "bytes": 100320
+        },
+        {
+          "path": "data/figure3_matched_review/cpdino-vitb_low_sections.npz",
+          "sha256": "1f2feb6d11207c1e",
+          "bytes": 186568
+        },
+        {
+          "path": "data/figure3_matched_review/cpdino_high_sections.npz",
+          "sha256": "0c4321fe164ded74",
+          "bytes": 100012
+        },
+        {
+          "path": "data/figure3_matched_review/cpdino_low_sections.npz",
+          "sha256": "90d6380bedd8ea29",
+          "bytes": 186642
+        },
+        {
+          "path": "data/figure3_matched_review/cpsam_v2_high_sections.npz",
+          "sha256": "ee1bdfccf84d6f34",
+          "bytes": 100588
+        },
+        {
+          "path": "data/figure3_matched_review/cpsam_v2_low_sections.npz",
+          "sha256": "b341465c0dfdf230",
+          "bytes": 186512
+        },
+        {
+          "path": "data/figure3_matched_review/high_sections.npz",
+          "sha256": "82ec6c3a31809f13",
+          "bytes": 7581815
+        },
+        {
+          "path": "data/figure3_matched_review/low_sections.npz",
+          "sha256": "5abae632d4c81e14",
+          "bytes": 14345666
+        },
+        {
+          "path": "data/figure3_matched_review/metadata.json",
+          "sha256": "844f6abfbf9658ee",
+          "bytes": 87952
+        },
+        {
+          "path": "data/figure3_reference_options_2026-09-23/matched_cpdino/stack_scores.csv",
+          "sha256": "80877f7196492d22",
+          "bytes": 198383
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "current_related_supplements",
+          "title": "Current sequential supplements and Figure 1 phenotype example",
+          "source_path": "Frozen figure tables; boundary v2 source checkout 4011961; archived classification/tracking outputs",
+          "produced_by": "bfs-figures supp-figure-N; scripts/extract_figure1_phenotypes.py"
+        },
+        {
+          "manifest": "figure3_matched_review",
+          "title": "Figure 3 portable native sections and historical-reference layout archive",
+          "source_path": "F:\\BFS_final_figures_20260921",
+          "produced_by": "uv run python scripts/render_figure3_layout_review.py (portable redraw); scripts/stage_figure3_orthogonal.py --root /mnt/f/BFS_final_figures_20260921 (re-extract native sections); the stage step of D:/BFS_repro_main_20261027/republish_v5/fig3/assemble.sh (sections re-extracted from the masks regenerated on BFS main defadd9e6); scripts/audit_figure3_crop_support.py --root /mnt/f/BFS_final_figures_20260921 (full-volume crop control)."
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "supp_figure_4.ai",
+          "sha256": "f0efe371234b20bf"
+        },
+        "page1.pdf": {
+          "name": "supp_figure_4_page1.pdf",
+          "sha256": "544ef09cb9c8d9d5"
+        },
+        "page2.pdf": {
+          "name": "supp_figure_4_page2.pdf",
+          "sha256": "a23320ca2bfaff86"
+        },
+        "page2.svg": {
+          "name": "supp_figure_4_page2.svg",
+          "sha256": "5fd27691e64378d2"
+        },
+        "page3.pdf": {
+          "name": "supp_figure_4_page3.pdf",
+          "sha256": "cb160ee9d6c3b8b9"
+        },
+        "page3.svg": {
+          "name": "supp_figure_4_page3.svg",
+          "sha256": "9af447db858b10b6"
+        },
+        "page4.pdf": {
+          "name": "supp_figure_4_page4.pdf",
+          "sha256": "49722ed7048a341f"
+        },
+        "page4.svg": {
+          "name": "supp_figure_4_page4.svg",
+          "sha256": "2d21e21e05cfb30f"
+        },
+        "pdf": {
+          "name": "supp_figure_4.pdf",
+          "sha256": "f0efe371234b20bf"
+        },
+        "svg": {
+          "name": "supp_figure_4.svg",
+          "sha256": "5e916c3f5e09e056"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

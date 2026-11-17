@@ -1,0 +1,310 @@
+{
+  "figure": "supp_figure_8",
+  "versions": [
+    {
+      "figure": "supp_figure_8",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:08:44+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/object_counts.json",
+          "sha256": "1d7c90a7860319e5",
+          "bytes": 3330
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/per_tile.csv",
+          "sha256": "90930ed538651e72",
+          "bytes": 1017
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce100_u32/point.json",
+          "sha256": "9e89484eac48f3ba",
+          "bytes": 4279
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce144_f10_u32/point.json",
+          "sha256": "07b6021dee9b1254",
+          "bytes": 4401
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce144_u32/point.json",
+          "sha256": "bcdf982b5761762c",
+          "bytes": 4289
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce16/point.json",
+          "sha256": "7f8c534a03fad632",
+          "bytes": 4089
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce16_f10/point.json",
+          "sha256": "2099e18206c2da40",
+          "bytes": 4110
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce225_f10_u32/point.json",
+          "sha256": "b6dbf64f9175d54f",
+          "bytes": 4408
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce324_f10_u32/point.json",
+          "sha256": "d529ad4b20abf386",
+          "bytes": 4412
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce36/point.json",
+          "sha256": "920a34b9f47303b2",
+          "bytes": 4090
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce400_f10_u32/point.json",
+          "sha256": "94a2b04a9cd351a6",
+          "bytes": 4410
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce576_f10_u32/point.json",
+          "sha256": "79959ac87345064a",
+          "bytes": 5277
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce64/point.json",
+          "sha256": "79a4ca15baa7b5a8",
+          "bytes": 4092
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_ce9/point.json",
+          "sha256": "77218cb8801280ec",
+          "bytes": 4088
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_trif_c2/point.json",
+          "sha256": "ac3ad81cc55f8e6a",
+          "bytes": 4284
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_trif_c4/point.json",
+          "sha256": "9b826adac82d5a3a",
+          "bytes": 4277
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_trif_c8/point.json",
+          "sha256": "4a8b9a7c4ed38d5d",
+          "bytes": 4278
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_trif_t2/point.json",
+          "sha256": "3d7420dcbd9c18d8",
+          "bytes": 4277
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_trif_t4/point.json",
+          "sha256": "c20a9cef821009f1",
+          "bytes": 4278
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_trif_t8/point.json",
+          "sha256": "62625396d24eeada",
+          "bytes": 4284
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/bfs_trif_x1/point.json",
+          "sha256": "9c41d5910fa25456",
+          "bytes": 4276
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_ce144_f10/point.json",
+          "sha256": "98fd6d9ed92d02df",
+          "bytes": 4401
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_ce16/point.json",
+          "sha256": "268897079eab518d",
+          "bytes": 3908
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_ce16_f10/point.json",
+          "sha256": "81b8eeb8376a229b",
+          "bytes": 3921
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_ce225_f10/point.json",
+          "sha256": "51ea1536778024bd",
+          "bytes": 4278
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_ce36/point.json",
+          "sha256": "0c75717c0d52e0e2",
+          "bytes": 4374
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_ce64/point.json",
+          "sha256": "12b516067b49bd1a",
+          "bytes": 4448
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_ce9/point.json",
+          "sha256": "e34a504834279a17",
+          "bytes": 3904
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_trif_c2/point.json",
+          "sha256": "a8c16c4ce4415b7e",
+          "bytes": 3925
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_trif_c4/point.json",
+          "sha256": "b098fe206b352b97",
+          "bytes": 3917
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_trif_c8/point.json",
+          "sha256": "db500b731cf84504",
+          "bytes": 3923
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_trif_t2/point.json",
+          "sha256": "150a5e33fbbba14f",
+          "bytes": 3923
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_trif_t4/point.json",
+          "sha256": "39dd29653a0e1973",
+          "bytes": 3925
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_trif_t8/point.json",
+          "sha256": "46b73c137c435eb3",
+          "bytes": 3929
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/receipts/hoct_trif_x1/point.json",
+          "sha256": "e4f7fa25555504f6",
+          "bytes": 3924
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/scaling_fits.csv",
+          "sha256": "633ccda279db2ae9",
+          "bytes": 8790
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/raw/tracking/scaling_limits.csv",
+          "sha256": "8eee5a50a1503564",
+          "bytes": 20096
+        },
+        {
+          "path": "data/performance_scaling_2026-10-05/source_index.json",
+          "sha256": "ab5ec071b5e8f50f",
+          "bytes": 312967
+        },
+        {
+          "path": "data/tracking_fresh_2026-10-24/fits.csv",
+          "sha256": "c69a9e09f038b73d",
+          "bytes": 261
+        },
+        {
+          "path": "data/tracking_fresh_2026-10-24/job5/synth_ctl1000k_r7.json",
+          "sha256": "67ddd754493625aa",
+          "bytes": 2067
+        },
+        {
+          "path": "data/tracking_fresh_2026-10-24/job5/synth_syn1000k.json",
+          "sha256": "0a84fb18aaa26c12",
+          "bytes": 2083
+        },
+        {
+          "path": "data/tracking_fresh_2026-10-24/job5/synth_syn100k.json",
+          "sha256": "4c09f6e2d61029c1",
+          "bytes": 2047
+        },
+        {
+          "path": "data/tracking_fresh_2026-10-24/job5/synth_syn250k.json",
+          "sha256": "3b92a7228acfa736",
+          "bytes": 2057
+        },
+        {
+          "path": "data/tracking_fresh_2026-10-24/job5/synth_syn500k.json",
+          "sha256": "bcb0daa18ec6662c",
+          "bytes": 2057
+        },
+        {
+          "path": "data/tracking_fresh_2026-10-24/job5/synth_syn50k.json",
+          "sha256": "538feb94847a9ca9",
+          "bytes": 2021
+        },
+        {
+          "path": "data/tracking_fresh_2026-10-24/ladder.csv",
+          "sha256": "50d2b3e8a1941ed0",
+          "bytes": 2345
+        },
+        {
+          "path": "data/tracking_fresh_2026-10-24/points.csv",
+          "sha256": "13af40ba0afbada4",
+          "bytes": 2866
+        },
+        {
+          "path": "data/tracking_fresh_2026-10-24/source_audit.json",
+          "sha256": "7b00fa84201ebf1b",
+          "bytes": 16077
+        },
+        {
+          "path": "data/tracking_ooc_2026-10-22/points.csv",
+          "sha256": "b4b25394691cc59b",
+          "bytes": 1967
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "capacity_scaling",
+          "title": "Hash-verified segmentation and tracking scaling receipts",
+          "source_path": "D:\\BFS_tracking_figure\\scaling2; D:\\BFS_tracking_figure\\segooc; D:\\BFS_tracking_figure\\segscale\\beaker_tvox_seg; D:\\BFS_tracking_figure\\fresh_2026-10-22",
+          "produced_by": "Frozen imports of the producer's compiled tables and per-run receipts, each indexed with source paths and SHA-256 hashes in its source_index.json or source_audit.json; python scripts/stage_fresh_queue_tracking.py for the synthetic tracking ladder"
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "supp_figure_8.ai",
+          "sha256": "2701ed48bfc6aef1"
+        },
+        "page1.pdf": {
+          "name": "supp_figure_8_page1.pdf",
+          "sha256": "c01d692596cc38f3"
+        },
+        "page2.pdf": {
+          "name": "supp_figure_8_page2.pdf",
+          "sha256": "e5668877ae0370ce"
+        },
+        "page2.svg": {
+          "name": "supp_figure_8_page2.svg",
+          "sha256": "c4e7e8c1c6804ac0"
+        },
+        "page3.pdf": {
+          "name": "supp_figure_8_page3.pdf",
+          "sha256": "10418a63c1e15888"
+        },
+        "page3.svg": {
+          "name": "supp_figure_8_page3.svg",
+          "sha256": "2fd873fd97b767d3"
+        },
+        "pdf": {
+          "name": "supp_figure_8.pdf",
+          "sha256": "2701ed48bfc6aef1"
+        },
+        "svg": {
+          "name": "supp_figure_8.svg",
+          "sha256": "9208ff15f2f579a3"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

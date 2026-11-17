@@ -1,0 +1,81 @@
+{
+  "figure": "figure_2",
+  "versions": [
+    {
+      "figure": "figure_2",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:00:45+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/figure2_matched/high_sections.npz",
+          "sha256": "8816dbc50ecb6c73",
+          "bytes": 3978456
+        },
+        {
+          "path": "data/figure2_matched/low_sections.npz",
+          "sha256": "e9f9e68bcbd53d9c",
+          "bytes": 4058315
+        },
+        {
+          "path": "data/figure2_matched/metadata.json",
+          "sha256": "75a44514140f876c",
+          "bytes": 7866
+        },
+        {
+          "path": "data/figure2_reference_options_2026-09-23/matched_cpdino/figure_2_nuclei_ap.csv",
+          "sha256": "eaa2aa877c525987",
+          "bytes": 12735
+        },
+        {
+          "path": "data/figure2_reference_options_2026-09-23/matched_cpdino/figure_2_nuclei_depth_and_cnr.csv",
+          "sha256": "c09c8b8f7243c75a",
+          "bytes": 44309
+        },
+        {
+          "path": "data/figure2_reference_options_2026-09-23/matched_cpdino/stack_scores.csv",
+          "sha256": "e678bb5af6ef8d27",
+          "bytes": 191354
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "current_related_supplements",
+          "title": "Current sequential supplements and Figure 1 phenotype example",
+          "source_path": "Frozen figure tables; boundary v2 source checkout 4011961; archived classification/tracking outputs",
+          "produced_by": "bfs-figures supp-figure-N; scripts/extract_figure1_phenotypes.py"
+        },
+        {
+          "manifest": "figure2_matched",
+          "title": "Figure 2 native sections and historical-reference matched benchmark",
+          "source_path": "F:\\BFS_final_figures_20260921",
+          "produced_by": "bfs-figures figure-2 (portable redraw); scripts/stage_figure2_matched.py --root /mnt/f/BFS_final_figures_20260921 (re-extract native sections); the stage step of D:/BFS_repro_main_20261027/republish_v5/fig2/assemble.sh (sections re-extracted from the masks regenerated on BFS main defadd9e6); scripts/score_matched_benchmark.py and scripts/export_matched_benchmark_tables.py (score/export from separately manifested full inputs)."
+        }
+      ],
+      "outputs": {
+        "ai": {
+          "name": "figure_2.ai",
+          "sha256": "e0bb4edbff35a8b1"
+        },
+        "pdf": {
+          "name": "figure_2.pdf",
+          "sha256": "e0bb4edbff35a8b1"
+        },
+        "svg": {
+          "name": "figure_2.svg",
+          "sha256": "ebd5805f492a0cc4"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

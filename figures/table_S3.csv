@@ -1,0 +1,6 @@
+tracker,true_positive_checks,false_negative_checks,false_positive_checks,true_negative_checks,reviewed_positive_checks,reviewed_negative_checks,predicted_divisions,precision,recall,f1,unreviewed_prediction_parents,scope,initial_cells,predicted_divisions_accounting,later_starts_without_parent,ends_without_children,final_cells,track_ids,object_frame_observations,shown_in_figure_5
+BFS original,105,1,1,88,106,89,106,0.9905660377358492,0.9905660377358492,0.9905660377358492,,,131,106,2,6,233,351,36982,False
+BFS rerun,105,1,1,88,106,89,106,0.9905660377358492,0.9905660377358492,0.9905660377358492,,,131,106,4,8,233,353,36989,False
+HOCT,75,31,82,7,106,89,157,0.4777070063694267,0.7075471698113207,0.5703422053231939,,,131,157,32,86,234,477,37057,True
+BFS merge fix,106,0,1,88,106,89,107,0.9906542056074766,1.0,0.9953051643192488,,Same annotated event windows; daughter identity evaluated separately,131,107,5,10,233,353,36991,False
+BFS rejoin fix,106,0,1,88,106,89,107,0.9906542056074766,1.0,0.9953051643192488,,Same annotated event windows; daughter identity evaluated separately,131,107,6,11,233,354,36990,True

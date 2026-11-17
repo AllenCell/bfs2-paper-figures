@@ -1,0 +1,25 @@
+Capability,What it lets a user do,Evidence in this study,Where
+Black-reference subtraction and depth-attenuation correction,Removes the camera offset and equalises intensity with depth using a fitted exponential,Benchmarked,"Figures 1B, 4, 7 and S13"
+Photobleaching correction,Keeps intensities comparable across a time series,Available,STAR Methods
+Denoising with the Cellpose3 network (PyTorch or TensorRT),Recovers nuclei and membranes from low-light acquisitions,Benchmarked,"Figures 2 to 4, 6 and 7"
+"Nuclear and whole-cell instance segmentation in 2D and 3D, with base or fine-tuned Cellpose models",Produces masks for both compartments of each cell,Benchmarked,"Figures 2, 3 and 6"
+Compartment harmonisation,Gives each nucleus and its cell one identifier so their measurements join,Demonstrated,Figure 3; STAR Methods
+Merged-object detection and local re-segmentation,Flags and splits fused nuclei,Available,STAR Methods
+Segmentation fine-tuning from reviewed masks,Adapts a model to a new specimen or microscope,Demonstrated,Checkpoints of Figures 2 to 6; STAR Methods
+"Label-free prediction of nuclear and cellular channels, with fine-tuning",Gives nuclear and cell masks without dedicated nuclear or membrane reporters,Benchmarked for nuclei on four held-out volumes; cell predictor scored for one loss comparison,Figure S1; STAR Methods
+"Structure segmentation (MegaSeg, Nellie)",Segments a tagged structure or individual organelles,Demonstrated,Figure S1
+Tracking with division detection and a corrective second pass,Follows nuclei and their divisions through a movie,Benchmarked,"Figures 5, 6 and S7"
+"GPU measurements: intensity, size and shape, texture, granularity, radial distribution and colocalisation",Measures each object in physical units,Demonstrated,Classifier features of Figure 7; STAR Methods
+Annotation in napari and classifier training,Turns reviewed labels into a phenotype classifier applied to every cell,Benchmarked for sensitivity to image preparation,Figures 1C and 7
+Data Viewer,"Plots measurements, lineages and selections and links them to the images",Demonstrated,Figure S12
+"Data Viewer curve fits, plate maps, embeddings and project comparison with batch-effect QC","Fits growth and dose-response curves, maps plates, embeds objects and grades batch effects between projects",Available,STAR Methods
+"Plugins (spheroid thickness, cell-sorting kinetics, tissue fluidisation and others)",Adds laboratory-specific analyses to the interface and batch runs,Available,STAR Methods
+"Graphical, command-line and Python interfaces on one saved configuration",Tunes settings on one volume and reruns them unchanged on a batch,Demonstrated,Figure 6 stages ran from one saved parameter file; STAR Methods
+TensorRT acceleration,Shortens inference while preserving the objects,Benchmarked,Figures 1D and S10
+Out-of-core segmentation and tracking,Processes volumes and object counts larger than memory,Benchmarked for capacity and output agreement,"Figures S8, S9 and S14"
+Container and GPU-cluster execution,Runs the same configuration on other machines,Demonstrated,Teravoxel run of Figure S9; STAR Methods
+"Run records, recipes and presets","Records the settings, versions and models behind each output",Available,STAR Methods
+OME-Zarr export with measurement tables,Keeps images and labels readable by other bioimaging tools,Available,STAR Methods
+Language-model assistant (optional),Configures and checks a project from a written request,Demonstrated,Figure S11; Video S1
+Assistant analysis tools (optional),"Queries feature tables, fits curves and answers questions about a Data Viewer chart",Available,STAR Methods
+"Windows and Linux installers, documentation and example datasets",Starts a first analysis without programming experience,Available,"STAR Methods, Getting started"

@@ -1,0 +1,78 @@
+{
+  "figure": "supp_figure_3",
+  "versions": [
+    {
+      "figure": "supp_figure_3",
+      "complete_figure": true,
+      "built_at": "2026-11-17T12:06:15+00:00",
+      "figure_repo": {
+        "commit": "6ecee65",
+        "branch": "main",
+        "dirty": false
+      },
+      "bfs": {
+        "version": "2.41.0",
+        "ref": "origin/main",
+        "commit": "51c3a5e59"
+      },
+      "inputs": [
+        {
+          "path": "data/boundary_alignment_2026-09-28/figure2/provenance.json",
+          "sha256": "5e09adb07a19a276",
+          "bytes": 1555
+        },
+        {
+          "path": "data/boundary_alignment_2026-10-15/figure2/curves.csv",
+          "sha256": "3f026606bb55a962",
+          "bytes": 617107
+        },
+        {
+          "path": "data/boundary_alignment_2026-10-15/figure2/reference_objects.csv.gz",
+          "sha256": "e125654726569a7f",
+          "bytes": 1851237
+        }
+      ],
+      "primary_data": [
+        {
+          "manifest": "boundary_alignment",
+          "title": "Reference-free boundary validation (gradient alignment and normal offset) on the matched Figure 2/3 subset",
+          "source_path": "F:\\seg_boundary_alignment_score\\{matched_benchmark_results (all masks, restored image), matched_benchmark_results_raw_image (raw masks, raw image), matched_benchmark_results_preharmonization (CAAX cell_before_harmonization, restored image)}\\<stack>\\<model>_<input>{,_normal_offset}.csv",
+          "produced_by": "`bfs-figures boundary-alignment` (4 stacks per irradiance and channel; 8 predictions per stack)"
+        },
+        {
+          "manifest": "current_related_supplements",
+          "title": "Current sequential supplements and Figure 1 phenotype example",
+          "source_path": "Frozen figure tables; boundary v2 source checkout 4011961; archived classification/tracking outputs",
+          "produced_by": "bfs-figures supp-figure-N; scripts/extract_figure1_phenotypes.py"
+        }
+      ],
+      "outputs": {
+        ".ai": {
+          "name": "supp_figure_3.ai",
+          "sha256": "849a29feafa1fbca"
+        },
+        ".pdf": {
+          "name": "supp_figure_3.pdf",
+          "sha256": "849a29feafa1fbca"
+        },
+        ".svg": {
+          "name": "supp_figure_3.svg",
+          "sha256": "7a7eb5b86b8558b6"
+        },
+        "_page1.pdf": {
+          "name": "supp_figure_3_page1.pdf",
+          "sha256": "23ff6a66756a4775"
+        },
+        "_page2.pdf": {
+          "name": "supp_figure_3_page2.pdf",
+          "sha256": "38ea37b79126d559"
+        },
+        "_page2.svg": {
+          "name": "supp_figure_3_page2.svg",
+          "sha256": "da54cdabcd84afcb"
+        }
+      },
+      "version": 1
+    }
+  ]
+}
