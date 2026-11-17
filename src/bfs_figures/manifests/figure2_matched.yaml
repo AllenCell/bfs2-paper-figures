@@ -1,0 +1,33 @@
+name: figure2_matched
+title: Figure 2 native sections and historical-reference matched benchmark
+kind: numerical-tables-and-lossless-native-sections
+related_figures: [figure_2]
+source_path: 'F:\BFS_final_figures_20260921'
+local_paths:
+  - data/figure2_matched/
+  - data/matched_benchmark_complete_2026-09-22/figure_2_nuclei_ap.csv
+  - data/matched_benchmark_complete_2026-09-22/figure_2_nuclei_depth_and_cnr.csv
+produced_by: >-
+  bfs-figures figure-2 (portable redraw); scripts/stage_figure2_matched.py
+  --root /mnt/f/BFS_final_figures_20260921 (re-extract native sections); the stage step of
+  D:/BFS_repro_main_20261027/republish_v5/fig2/assemble.sh (sections re-extracted from the masks
+  regenerated on BFS main defadd9e6);
+  scripts/score_matched_benchmark.py and scripts/export_matched_benchmark_tables.py
+  (score/export from separately manifested full inputs).
+n_stacks: 50
+n_scenes: 50
+n_predictions: 400
+s3uri: null
+primary_data:
+  study: data/matched_benchmark_complete_2026-09-22/study.json
+  source_image_and_mask_hashes: data/figure2_matched/metadata.json
+  full_input_release_inventory: release/manifests/by-figure/figure_2.csv
+notes: >-
+  Both powers use the same restored-trained checkpoints at CP0, anisotropy3.09,
+  downsampling2 and z2/XY0 flow smoothing, without cell-guided nuclear harmonization.
+  Current matched-cpdino numerical tables are declared in figure2_reference_options.yaml.
+  These native sections are shared with the current submission figure; the declared
+  matched_benchmark_complete tables retain historical CPSAM-derived scoring references.
+  Native sections are sufficient to reproduce the approved artwork, not to repeat
+  the full segmentation experiment. Full volumes/checkpoints/settings are separately
+  inventoried. S3 destination/public availability has not yet been established.

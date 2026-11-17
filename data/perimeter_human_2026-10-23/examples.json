@@ -1,0 +1,170 @@
+[
+  {
+    "slot": 0,
+    "plane_id": "MB07_F3-H-S00_ref58",
+    "stack": "F3-H-S00",
+    "power": "H",
+    "depth_band": "shallow",
+    "depth_um": 22.46,
+    "plane_depth_um": 23.0,
+    "xy_um": 0.161888,
+    "crop_yx_start": [
+      46,
+      36
+    ],
+    "crop_yx_stop": [
+      214,
+      236
+    ],
+    "native_z": 46,
+    "asset": "crops/MB07_F3-H-S00_ref58.npz",
+    "asset_sha256": "e6ef7fa49e6151dfaa53523d839d160b6fc1f66d13334fe60dea719acc1c69a4"
+  },
+  {
+    "slot": 1,
+    "plane_id": "MB03R_F3-H-S00_ref105",
+    "stack": "F3-H-S00",
+    "power": "H",
+    "depth_band": "middle",
+    "depth_um": 37.19,
+    "plane_depth_um": 37.5,
+    "xy_um": 0.161888,
+    "crop_yx_start": [
+      41,
+      46
+    ],
+    "crop_yx_stop": [
+      134,
+      168
+    ],
+    "native_z": 63,
+    "asset": "crops/MB03_F3-H-S00_ref105.npz",
+    "asset_sha256": "2e9020f1fe2c97c11e291580d77bca6ff15b42c86bf29e68aa05e1ce778fd86c"
+  },
+  {
+    "slot": 2,
+    "plane_id": "MB05R_F3-H-S00_ref198",
+    "stack": "F3-H-S00",
+    "power": "H",
+    "depth_band": "deep",
+    "depth_um": 72.61,
+    "plane_depth_um": 81.5,
+    "xy_um": 0.161888,
+    "crop_yx_start": [
+      13,
+      76
+    ],
+    "crop_yx_stop": [
+      108,
+      186
+    ],
+    "native_z": 73,
+    "asset": "crops/MB05_F3-H-S00_ref198.npz",
+    "asset_sha256": "df5663263497441841fe72cc44d3c97ad42ae17d623c29547f50ed7ef536d420"
+  },
+  {
+    "slot": 3,
+    "plane_id": "MB14_F3-H-S13_ref472",
+    "stack": "F3-H-S13",
+    "power": "H",
+    "depth_band": "deepest",
+    "depth_um": 95.12,
+    "plane_depth_um": 95.5,
+    "xy_um": 0.161888,
+    "crop_yx_start": [
+      18,
+      16
+    ],
+    "crop_yx_stop": [
+      174,
+      148
+    ],
+    "native_z": 65,
+    "asset": "crops/MB14_F3-H-S13_ref472.npz",
+    "asset_sha256": "a4e6099eddc52112093cabda65616ba2a54334e94bae618510c63ca12781a690"
+  },
+  {
+    "slot": 4,
+    "plane_id": "MB22_F3-L-S08_ref89",
+    "stack": "F3-L-S08",
+    "power": "L",
+    "depth_band": "shallow",
+    "depth_um": 17.35,
+    "plane_depth_um": 16.0,
+    "xy_um": 0.1625,
+    "crop_yx_start": [
+      34,
+      20
+    ],
+    "crop_yx_stop": [
+      145,
+      134
+    ],
+    "native_z": 32,
+    "asset": "crops/MB22_F3-L-S08_ref89.npz",
+    "asset_sha256": "6bf611dfbd0b180453739b74e7cb61ac20f187d05976b755d5657825f0cb2a78"
+  },
+  {
+    "slot": 5,
+    "plane_id": "MB23_F3-L-S08_ref1008",
+    "stack": "F3-L-S08",
+    "power": "L",
+    "depth_band": "middle",
+    "depth_um": 43.25,
+    "plane_depth_um": 43.5,
+    "xy_um": 0.1625,
+    "crop_yx_start": [
+      21,
+      24
+    ],
+    "crop_yx_stop": [
+      128,
+      107
+    ],
+    "native_z": 51,
+    "asset": "crops/MB23_F3-L-S08_ref1008.npz",
+    "asset_sha256": "4177d6c47a24c3dd33623962de09ebf55b23e2295cd000cb9c432ce830076671"
+  },
+  {
+    "slot": 6,
+    "plane_id": "MB06R_F3-L-S00_ref549",
+    "stack": "F3-L-S00",
+    "power": "L",
+    "depth_band": "deep",
+    "depth_um": 76.16,
+    "plane_depth_um": 76.0,
+    "xy_um": 0.1625,
+    "crop_yx_start": [
+      18,
+      34
+    ],
+    "crop_yx_stop": [
+      178,
+      156
+    ],
+    "native_z": 56,
+    "asset": "crops/MB06R_F3-L-S00_ref549.npz",
+    "asset_sha256": "c94aba6373b83b96d01cd5173a5949d8a93bcbeeba9d936bafa4cdca117c5947"
+  },
+  {
+    "slot": 7,
+    "plane_id": "MB10_F3-L-S00_ref643",
+    "stack": "F3-L-S00",
+    "power": "L",
+    "depth_band": "deepest",
+    "depth_um": 91.56,
+    "plane_depth_um": 92.5,
+    "xy_um": 0.1625,
+    "crop_yx_start": [
+      24,
+      20
+    ],
+    "crop_yx_stop": [
+      106,
+      124
+    ],
+    "native_z": 79,
+    "asset": "crops/MB10_F3-L-S00_ref643.npz",
+    "asset_sha256": "0290af2eaf0759df9ef07defe7b0f6515a4116a037fc8f4a6b94caff858129f5"
+  }
+]

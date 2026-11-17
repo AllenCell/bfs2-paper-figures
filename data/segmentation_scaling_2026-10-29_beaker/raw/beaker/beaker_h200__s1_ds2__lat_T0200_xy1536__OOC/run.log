@@ -1,0 +1,85 @@
+2026-10-25 17:14:53,624 INFO tvox_seg bfs2 from /data/tvox_seg/code/bfs2/__init__.py
+2026-10-25 17:15:01,727 INFO matplotlib.font_manager generated new fontManager
+2026-10-25 17:16:14,059 INFO dinov3 using base=100 for rope new
+2026-10-25 17:16:14,059 INFO dinov3 using min_period=None for rope new
+2026-10-25 17:16:14,059 INFO dinov3 using max_period=None for rope new
+2026-10-25 17:16:14,059 INFO dinov3 using normalize_coords=separate for rope new
+2026-10-25 17:16:14,059 INFO dinov3 using shift_coords=None for rope new
+2026-10-25 17:16:14,059 INFO dinov3 using rescale_coords=2 for rope new
+2026-10-25 17:16:14,059 INFO dinov3 using jitter_coords=None for rope new
+2026-10-25 17:16:14,059 INFO dinov3 using dtype=fp32 for rope new
+2026-10-25 17:16:14,059 INFO dinov3 using mlp layer as FFN
+2026-10-25 17:16:17,308 INFO cellpose.models >>>> loading model /data/tvox_seg/models/h2b_cpdino_f2/H2B_3D_compare_cpdino
+2026-10-25 17:16:18,306 INFO bfs2.segmentation.trt_compile No cached engine found — building TRT engine (this takes ~2 minutes on first run; free VRAM=140699 MB)...
+2026-10-25 17:16:19,046 INFO bfs2.segmentation.trt_compile Net emits a random placeholder style; exporting it as zeros so TensorRT can compile the graph
+2026-10-25 17:16:23,339 INFO bfs2.segmentation.trt_compile Exported ONNX: /data/trt_cache/trt_engines_NVIDIA_H200_sm90/H2B_3D_compare_cpdino_c1_b32_384x384_fp16_v4.onnx
+2026-10-25 17:16:26,042 INFO bfs2.segmentation.trt_compile Building strongly typed TRT engine: batch=[1,32], spatial=384x384, input dtype=DataType.HALF, workspace=12000MB
+2026-10-25 17:17:55,282 INFO bfs2.segmentation.trt_compile Saved TRT engine: /data/trt_cache/trt_engines_NVIDIA_H200_sm90/H2B_3D_compare_cpdino_c1_b32_384x384_fp16_v4.plan (616.6 MB)
+2026-10-25 17:17:58,497 INFO bfs2.segmentation.trt_compile TRT engine loaded: input=input (torch.float16), outputs=['y', 'style'] ([torch.float16, torch.float16]), device=cuda:0
+2026-10-25 17:17:58,497 INFO bfs2.segmentation.trt_compile TRT engine active (torch.float16 I/O) — model.net replaced with TRTEngineModule (carried 6 net attr(s): ['backbone', 'model_name', 'nout', 'ps', 'rdrop', 'training'])
+2026-10-25 17:17:58,502 INFO tvox_seg model ready in 113 s, device used 2.87 GiB
+2026-10-25 17:17:58,503 INFO bfs2.segmentation.orchestrator Anisotropy override check: raw='true', parsed=True
+2026-10-25 17:17:58,503 INFO bfs2.segmentation.orchestrator Using explicit anisotropy override: 1.0
+2026-10-25 17:17:58,503 INFO bfs2.segmentation.orchestrator seg_load_from_seg_crops param: parsed=False
+2026-10-25 17:17:58,505 INFO bfs2.segmentation.orchestrator Starting segmentation: nuclei=True, cyto=False, filtering=False
+2026-10-25 17:17:58,505 INFO bfs2.segmentation.orchestrator Nuclei Cellpose parameters: flow_threshold=0.0, cellprob_threshold=0.0, flow3D_smooth=2.0, min_size=1000, batch_size=32, anisotropy=1.0, normalize=True, niter=0
+2026-10-25 17:18:19,612 INFO bfs2.segmentation.orchestrator Read volume shape from header: /data/tvox_seg/volumes/lat_T0200_xy1536.tif -> (702, 31040, 48672)
+2026-10-25 17:18:19,620 INFO bfs2.segmentation.orchestrator Loading nuclei channel from override: /data/tvox_seg/volumes/lat_T0200_xy1536.tif
+2026-10-25 17:18:19,620 INFO bfs2.segmentation.orchestrator Segmentation GPU device: 0
+2026-10-25 17:18:19,620 INFO bfs2.segmentation.orchestrator Using pre-loaded nuclei model (batch mode)
+2026-10-25 17:18:19,634 INFO bfs2.utils.gpu_scheduler cuBLAS warmup complete on cuda:0 (bf16=False)
+2026-10-25 17:18:20,772 INFO bfs2.segmentation.ooc_store out-of-core segmentation: scratch (2839.72 GiB) in /results/tvox_scratch: seg_ooc_dir=/results/tvox_scratch
+2026-10-25 17:23:36,649 INFO bfs2.segmentation.ooc_input out-of-core input: lat_T0200_xy1536.tif (702, 31040, 48672) -> (351, 15520, 24336) (every 2th plane, 351 read by strips) in 309.0s
+2026-10-25 17:23:36,662 INFO bfs2.utils.timer {'event': 'load_nuclei_volume completed in 314.7574s | mem_delta=236949.00MB | gpu_mem_delta=0.00MB | scene=volumes | timepoint=T0200', 'level': 'info', 'logger': 'bfs2.utils.timer', 'timestamp': '2026-10-25T17:23:36.662794'}
+2026-10-25 17:23:36,664 INFO bfs2.segmentation.channel_utils ROI detection using nuclei channel (C0)
+2026-10-25 17:24:19,712 INFO bfs2.segmentation.ooc_roi out-of-core ROI threshold (GPU robust): percentile = 405.8 (fg 15.00% of 2,761,892,640 samples; candidates percentile 405.8, otsu 4367.0); + mode 44.2
+2026-10-25 17:24:19,713 INFO bfs2.segmentation.ooc_roi out-of-core ROI using robust threshold: 450.0 (via percentile)
+2026-10-25 17:33:24,500 INFO bfs2.segmentation.ooc_roi out-of-core ROI: 15360 2D components, 3072 kept; XY box Y[35:15463] X[50:24319]
+2026-10-25 17:37:20,086 INFO bfs2.segmentation.roi_detection GPU ROI: Adaptive Z threshold=2.01%, passing=304/351 slices
+2026-10-25 17:37:33,027 INFO bfs2.segmentation.roi_detection Z-edge extension: Z[17:321] -> Z[7:331] (low_threshold=10.0, min_signal_frac=0.001)
+2026-10-25 17:37:33,028 INFO bfs2.segmentation.ooc_roi out-of-core GPU-path ROI (2, 336, 27, 15471, 42, 24327) covers 94.5% (836.4s)
+2026-10-25 17:37:33,028 INFO bfs2.segmentation.ooc_roi out-of-core ROI: coverage in (85%, 95%]: CPU 3D connected components, as the in-RAM path
+2026-10-25 18:52:01,227 INFO bfs2.segmentation.ooc_roi out-of-core CPU ROI: 319309824 3D components, largest 12,451,882, keeping 1536 (>= 62259); raw bounds Z[5:333] Y[31:15493] X[46:24318] (4468.2s)
+2026-10-25 18:52:10,502 INFO bfs2.segmentation.roi_detection Z-edge extension: Z[5:333] -> Z[0:343] (low_threshold=10.0, min_signal_frac=0.001)
+2026-10-25 18:52:57,240 INFO bfs2.segmentation.roi_detection Dim-edge extension: Z[0:351] Y[23:15501] X[38:24326] -> Z[0:351] Y[23:15501] X[25:24326] (low_threshold=10.0, plane share >= 1.96%; box 19.3%, background 0.490%)
+2026-10-25 18:52:57,242 INFO bfs2.utils.timer {'event': 'roi_detection completed in 5360.5778s | mem_delta=2333.97MB | gpu_mem_delta=0.00MB | scene=volumes | timepoint=T0200 | method=robust', 'level': 'info', 'logger': 'bfs2.utils.timer', 'timestamp': '2026-10-25T18:52:57.242729'}
+2026-10-25 18:52:57,243 INFO bfs2.segmentation.ooc out-of-core ROI detected: (0, 351, 23, 15501, 25, 24326)
+2026-10-25 18:52:57,243 INFO bfs2.segmentation.ooc ROI visualisation (PNG and binary ROI mask) skipped: seg_memfix ooc does not render it (the segmentation masks are unaffected)
+2026-10-26 15:45:14,084 INFO bfs2.segmentation.band_run3d anchored run_3D (crop only): box (0, 351, 23, 15501, 25, 24326) at (0, 0, 0), network planes (0, 351), 51 x 40 blocks, 8464023 tiles, 264613 full forwards (3593 padding tiles), stride 307
+2026-10-27 03:09:28,194 WARNING bfs2.segmentation.ooc_masks more than 65535 masks in image, masks returned as np.uint32
+2026-10-27 06:12:08,074 INFO bfs2.segmentation.ooc_masks Out-of-core dynamics (pixel): 10125059568 points, escapes per halo level [1340, 0], seeds 319353, occupied bins 1024071, 10363.5s follow + 4676.0s assemble + 15330.8s tail
+2026-10-27 06:12:26,008 INFO bfs2.utils.timer {'event': 'nuclei_cellpose_inference completed in 124431.1633s | mem_delta=2466.18MB | gpu_mem_delta=0.00MB | scene=volumes | timepoint=T0200 | method=3d_flows', 'level': 'info', 'logger': 'bfs2.utils.timer', 'timestamp': '2026-10-27T06:12:26.008706'}
+2026-10-27 06:30:35,763 INFO bfs2.segmentation.ooc out-of-core segmentation done in 133936.0s: nuclei 309175, cells None, scratch 2706.0 GiB, RAM budget 16.0 GiB
+2026-10-27 06:30:35,790 INFO bfs2.segmentation.orchestrator Saved segmentation metadata: /data/tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/volumes/PreprocessCrops/lat_T0200_xy1536_nuclei_3d_flows_masks_metadata.json
+2026-10-27 07:21:14,731 ERROR tvox_seg segmentation failed
+Traceback (most recent call last):
+  File "/data/tvox_seg/code/tvox_seg_job.py", line 246, in <module>
+    orch.save_segmentation_results(nm, cm, OUT / "masks", nuclei_filename="nuclei", cyto_filename=None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/tvox_seg/code/bfs2/segmentation/orchestrator.py", line 6132, in save_segmentation_results
+    _save_mask(nuclei_masks, nuclei_stem, "nuclei")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/tvox_seg/code/bfs2/segmentation/orchestrator.py", line 6095, in _save_mask
+    masks.write_tiff(out_file)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/data/tvox_seg/code/bfs2/segmentation/ooc.py", line 426, in write_tiff
+    tifffile.imwrite(fh, self.pages(dtype), shape=self.full_shape, dtype=dtype, **kw)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/tifffile/tifffile.py", line 1550, in imwrite
+    return tif.write(
+           ~~~~~~~~~^
+        data,
+        ^^^^^
+    ...<29 lines>...
+        returnoffset=returnoffset,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/app/.venv/lib/python3.13/site-packages/tifffile/tifffile.py", line 3920, in write
+    pack(offsetformat, offset if size > 0 else 0)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/.venv/lib/python3.13/site-packages/tifffile/tifffile.py", line 4396, in _pack
+    return struct.pack(fmt, *val)
+           ~~~~~~~~~~~^^^^^^^^^^^
+struct.error: 'I' format requires 0 <= number <= 4294967295
+2026-10-27 07:21:17,249 INFO tvox_seg done: failed: error: 'I' format requires 0 <= number <= 4294967295; scratch left 0.0 GiB (removed=True)

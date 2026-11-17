@@ -1,0 +1,5 @@
+power,model,located_sites,paired_crossings,raw_paired_median_um,restored_paired_median_um,median_delta_um,improved,worsened,unchanged
+H,cpdino,9,8,0.5525895514720013,0.39070155147200125,0.0,3,1,4
+H,cpsam,9,9,0.4056595979520019,0.3475019815040044,0.0,3,0,6
+L,cpdino,8,7,0.3477885125000022,0.426181600000001,0.0,1,3,3
+L,cpsam,8,7,0.3477885125000022,0.550296499999999,0.0,2,2,3

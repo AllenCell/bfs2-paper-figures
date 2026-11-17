@@ -1,0 +1,760 @@
+{
+  "training": {
+    "n_slices": 200,
+    "n_volumes": 23,
+    "plane_counts": {
+      "YX": 100,
+      "YZ": 50,
+      "XZ": 50
+    },
+    "objects_in_sampled_slices": 6573,
+    "epochs": "200, corroborated by saved loss plot and reconstructed recipe; preprocessed command not retained"
+  },
+  "evaluation_cells": [
+    {
+      "dataset": "high",
+      "condition": "raw",
+      "model": "cpsam",
+      "n_stacks": 25,
+      "n_objects": 8266,
+      "training_scene_overlap": 23
+    },
+    {
+      "dataset": "low",
+      "condition": "raw",
+      "model": "cpsam",
+      "n_stacks": 25,
+      "n_objects": 4938,
+      "training_scene_overlap": 0,
+      "mean_best_iou_all_references": 0.6754765278379716,
+      "mean_iou_detected_only": 0.8395904990574401
+    },
+    {
+      "dataset": "high",
+      "condition": "preprocessed",
+      "model": "cpsam",
+      "n_stacks": 25,
+      "n_objects": 8266,
+      "training_scene_overlap": 23
+    },
+    {
+      "dataset": "low",
+      "condition": "preprocessed",
+      "model": "cpsam",
+      "n_stacks": 25,
+      "n_objects": 4938,
+      "training_scene_overlap": 0,
+      "mean_best_iou_all_references": 0.8669468694811184,
+      "mean_iou_detected_only": 0.9119386185917426
+    },
+    {
+      "dataset": "high",
+      "condition": "raw",
+      "model": "cpsam_v2",
+      "n_stacks": 25,
+      "n_objects": 8266,
+      "training_scene_overlap": 23
+    },
+    {
+      "dataset": "low",
+      "condition": "raw",
+      "model": "cpsam_v2",
+      "n_stacks": 25,
+      "n_objects": 4938,
+      "training_scene_overlap": 0,
+      "mean_best_iou_all_references": 0.6801562976004941,
+      "mean_iou_detected_only": 0.8542407740341571
+    },
+    {
+      "dataset": "high",
+      "condition": "preprocessed",
+      "model": "cpsam_v2",
+      "n_stacks": 25,
+      "n_objects": 8266,
+      "training_scene_overlap": 23
+    },
+    {
+      "dataset": "low",
+      "condition": "preprocessed",
+      "model": "cpsam_v2",
+      "n_stacks": 25,
+      "n_objects": 4938,
+      "training_scene_overlap": 0,
+      "mean_best_iou_all_references": 0.8626574302267201,
+      "mean_iou_detected_only": 0.9114120749483452
+    },
+    {
+      "dataset": "high",
+      "condition": "raw",
+      "model": "cpdino",
+      "n_stacks": 25,
+      "n_objects": 8266,
+      "training_scene_overlap": 23
+    },
+    {
+      "dataset": "low",
+      "condition": "raw",
+      "model": "cpdino",
+      "n_stacks": 25,
+      "n_objects": 4938,
+      "training_scene_overlap": 0,
+      "mean_best_iou_all_references": 0.7334446413893582,
+      "mean_iou_detected_only": 0.8602561050446733
+    },
+    {
+      "dataset": "high",
+      "condition": "preprocessed",
+      "model": "cpdino",
+      "n_stacks": 25,
+      "n_objects": 8266,
+      "training_scene_overlap": 23
+    },
+    {
+      "dataset": "low",
+      "condition": "preprocessed",
+      "model": "cpdino",
+      "n_stacks": 25,
+      "n_objects": 4938,
+      "training_scene_overlap": 0,
+      "mean_best_iou_all_references": 0.8657941991114522,
+      "mean_iou_detected_only": 0.9117206111705797
+    },
+    {
+      "dataset": "high",
+      "condition": "raw",
+      "model": "cpdino-vitb",
+      "n_stacks": 25,
+      "n_objects": 8266,
+      "training_scene_overlap": 23
+    },
+    {
+      "dataset": "low",
+      "condition": "raw",
+      "model": "cpdino-vitb",
+      "n_stacks": 25,
+      "n_objects": 4938,
+      "training_scene_overlap": 0,
+      "mean_best_iou_all_references": 0.6781244744543258,
+      "mean_iou_detected_only": 0.8403506538168715
+    },
+    {
+      "dataset": "high",
+      "condition": "preprocessed",
+      "model": "cpdino-vitb",
+      "n_stacks": 25,
+      "n_objects": 8266,
+      "training_scene_overlap": 23
+    },
+    {
+      "dataset": "low",
+      "condition": "preprocessed",
+      "model": "cpdino-vitb",
+      "n_stacks": 25,
+      "n_objects": 4938,
+      "training_scene_overlap": 0,
+      "mean_best_iou_all_references": 0.8644978989920179,
+      "mean_iou_detected_only": 0.9119210866105276
+    }
+  ],
+  "low_means": {
+    "preprocessed": 0.8953673005104065,
+    "raw": 0.6710762989521026
+  },
+  "low_spreads": {
+    "preprocessed": 0.011458156108856254,
+    "raw": 0.08427639722824098
+  },
+  "low_gain": 0.22429100155830384,
+  "low_reference_keys_identical": true,
+  "metric_checks": [
+    {
+      "condition": "raw",
+      "model": "cpsam",
+      "high_mean_iou_all_reference_max_error": 0.0
+    },
+    {
+      "condition": "preprocessed",
+      "model": "cpsam",
+      "high_mean_iou_all_reference_max_error": 0.0
+    },
+    {
+      "condition": "raw",
+      "model": "cpsam_v2",
+      "high_mean_iou_all_reference_max_error": 0.0
+    },
+    {
+      "condition": "preprocessed",
+      "model": "cpsam_v2",
+      "high_mean_iou_all_reference_max_error": 0.0
+    },
+    {
+      "condition": "raw",
+      "model": "cpdino",
+      "high_mean_iou_all_reference_max_error": 0.0
+    },
+    {
+      "condition": "preprocessed",
+      "model": "cpdino",
+      "high_mean_iou_all_reference_max_error": 1.1102230246251565e-16
+    },
+    {
+      "condition": "raw",
+      "model": "cpdino-vitb",
+      "high_mean_iou_all_reference_max_error": 0.0
+    },
+    {
+      "condition": "preprocessed",
+      "model": "cpdino-vitb",
+      "high_mean_iou_all_reference_max_error": 0.0
+    }
+  ],
+  "h2b_intensity": [
+    {
+      "z_min_um": 0,
+      "z_max_um": 40,
+      "n": 3629,
+      "median_object_mean_counts": 237.563
+    },
+    {
+      "z_min_um": 40,
+      "z_max_um": 80,
+      "n": 3247,
+      "median_object_mean_counts": 143.272
+    },
+    {
+      "z_min_um": 80,
+      "z_max_um": 120,
+      "n": 1169,
+      "median_object_mean_counts": 99.323
+    }
+  ],
+  "attenuation_summary": [
+    {
+      "project": "high",
+      "channel": "C0",
+      "count": 25,
+      "median": 28.044103804202617,
+      "min": 17.955782893004375,
+      "max": 35.723000798439664
+    },
+    {
+      "project": "high",
+      "channel": "C1",
+      "count": 25,
+      "median": 38.06196215959069,
+      "min": 22.16466383624816,
+      "max": 58.01765003469538
+    },
+    {
+      "project": "low",
+      "channel": "C0",
+      "count": 25,
+      "median": 30.975938064237237,
+      "min": 15.113522198069914,
+      "max": 39.05428276807384
+    },
+    {
+      "project": "low",
+      "channel": "C1",
+      "count": 25,
+      "median": 68.65024718926338,
+      "min": 43.707159732635986,
+      "max": 103.42799181075195
+    }
+  ],
+  "calibration": {
+    "488": {
+      "slope_mw_per_percent": 0.08984181818181819,
+      "irradiance_mw_cm2": {
+        "3.15": 139.7539393939394,
+        "25.2": 1118.0315151515151,
+        "25.23": 1119.362505050505
+      }
+    },
+    "640": {
+      "slope_mw_per_percent": 0.09078727272727273,
+      "irradiance_mw_cm2": {
+        "5": 224.16610549943883,
+        "40.6": 1820.2287766554434
+      }
+    }
+  },
+  "author_confirmation": "2026-09-18: same calibration and 450 x 450 um illuminated field apply to both acquisitions.",
+  "sources": [
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_models_200_epoch/_full/training_set.csv",
+      "archived": "data/workstation_audit/training_set.csv",
+      "sha256": "3729394f880e993dae153e777b897a92c72ed112e17d7eb821294b1f97da17ed"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_models_200_epoch/model_sweep_results.csv",
+      "archived": "data/workstation_audit/model_sweep_results.csv",
+      "sha256": "d97a06a5df6ae120fcd9b90ecd628d9ec2d18bf9816455726a07f643701c6196"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_models_200_epoch/loss_curve_comparison.png",
+      "archived": "data/workstation_audit/loss_curve_comparison.png",
+      "sha256": "50d81b5513a631aeee44b00531478af2637ba6dd4954bfa11812464688c3820f"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/EVAL_AND_TRAINING_REPORT.md",
+      "archived": "data/workstation_audit/original_training_report.md",
+      "sha256": "6835e34cb807c3226d34cf2c5899679a119e662439d0cd397b4b3e2ea02dd7d3"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_raw_models/eval_raw_models_25stacks/eval_command.txt",
+      "archived": "data/workstation_audit/high_raw_eval_command.txt",
+      "sha256": "5ea64d87f735d9abc79146455141a4365051c6d3f4c6832d2e0f3bb9d10362e0"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_raw_models/model_cpsam/training_command.txt",
+      "archived": "data/workstation_audit/raw_training_command_cpsam.txt",
+      "sha256": "d1197bda4fc7f9ea50562975aa1aa99c204dfe43c95f830bd3c6c09897e16fae"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_raw_models/model_cpsam_v2/training_command.txt",
+      "archived": "data/workstation_audit/raw_training_command_cpsam_v2.txt",
+      "sha256": "d6fe8275924eb74dcb0912ab7f427747014745a111a79334e9a7d5216be5302e"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_raw_models/model_cpdino/training_command.txt",
+      "archived": "data/workstation_audit/raw_training_command_cpdino.txt",
+      "sha256": "6d9e01957894e667926404061bd4f704f8ccb992692d16f35ce74f6adeddf5ee"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_raw_models/model_cpdino-vitb/training_command.txt",
+      "archived": "data/workstation_audit/raw_training_command_cpdino-vitb.txt",
+      "sha256": "5627ed0fc756a534b5d8f41dfb5a4868c9e88610c3e375ae6b0998c3571ca9ed"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/rescore_filtered_25stacks.py",
+      "archived": "data/workstation_audit/original_scripts/rescore_filtered_25stacks.py",
+      "sha256": "4e3ff8a4525ade02c501fd83611efe12891006e2228d68e6091c6449690328c1"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/plot_aggregate_25stacks.py",
+      "archived": "data/workstation_audit/original_scripts/plot_aggregate_25stacks.py",
+      "sha256": "e32c1385bd7416fe34f56b544a3ca3e1d8245bebc383598bd76c0f4800b65793"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/make_montage.py",
+      "archived": "data/workstation_audit/original_scripts/make_montage.py",
+      "sha256": "03ff5b2373dc42d70ec8943c3e09070201ef0e20885aea530e6b0b533f850aa4"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/plot_accuracy_panels.py",
+      "archived": "data/workstation_audit/original_scripts/plot_accuracy_panels.py",
+      "sha256": "98af5e1ee39c4058c79721a703ffe03ca5085f84ea466b6569088570b6087215"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/plot_phenotype_panels.py",
+      "archived": "data/workstation_audit/original_scripts/plot_phenotype_panels.py",
+      "sha256": "323ff182f8552d593315a009ba7f4a801fa013ee9caf803fc72cd2daa6eb1373"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/plot_raw_vs_preprocessed.py",
+      "archived": "data/workstation_audit/original_scripts/plot_raw_vs_preprocessed.py",
+      "sha256": "f162f3df132e483640bdc1c094dc877b943e698f8229eb0e5898d73f0a7e14fb"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/head_to_head_summary.csv",
+      "archived": "data/workstation_audit/low_head_to_head_summary.csv",
+      "sha256": "7589d7e347d6cf344abeb626c25e517998f9f2d66c3dca2f56dd8c1b1a83e643"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/raw_vs_preprocessed_4model_eval.csv",
+      "archived": "data/h2b_lowpower_25/raw_vs_preprocessed_4model_eval.csv",
+      "sha256": "cd8c656e5eee1fa3d773f4c26ab89a465be9fbf113f6b4cb0e0d9499a2b16fc8"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_raw_models/eval_raw_models_25stacks/raw/model_cpsam/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/high/raw_cpsam_objects.csv",
+      "sha256": "7437681fd72a58d3208a42477286480787b1d5896413ae0265df4651fcfe8d4c"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/raw/model_cpsam/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/low/raw_cpsam_objects.csv",
+      "sha256": "34fc1673e70343105ca7541594a0cc0be4197379a42e1e5e2ec7892b704e487a"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/raw/model_cpsam/eval_metrics.csv",
+      "archived": "data/workstation_audit/low/raw_cpsam_metrics.csv",
+      "sha256": "63af75fd7dfdc6b1e2a8ac7949e6155454cd4fa26391ca506ca3956d098601cf"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_models_200_epoch/model_cpsam/eval_25stacks/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/high/preprocessed_cpsam_objects.csv",
+      "sha256": "088791d175401d7417b85a0cbfbb2bd056aa69400fa23906858de2d524de044f"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/preprocessed/model_cpsam/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/low/preprocessed_cpsam_objects.csv",
+      "sha256": "28c8ff2233a499d078c1a1dfd692fbfcbe3a1e678cbaa1332d3e966dac23e744"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/preprocessed/model_cpsam/eval_metrics.csv",
+      "archived": "data/workstation_audit/low/preprocessed_cpsam_metrics.csv",
+      "sha256": "62d126f771129d3025cb8139a32abd8ea2271ea6bba262fb6765c9c3f5ee9597"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_raw_models/eval_raw_models_25stacks/raw/model_cpsam_v2/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/high/raw_cpsam_v2_objects.csv",
+      "sha256": "02bb58c0b4216b1409904a68ce417bd6949f9b0ad897915c198954fd9ffb7b4e"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/raw/model_cpsam_v2/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/low/raw_cpsam_v2_objects.csv",
+      "sha256": "21e4b3b5d6539faa55de809a819e6e8c0d34247164d5455a495cab5690c810bc"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/raw/model_cpsam_v2/eval_metrics.csv",
+      "archived": "data/workstation_audit/low/raw_cpsam_v2_metrics.csv",
+      "sha256": "853a0aed05832a93623e516348a8cd70ee3b1f665abf004cbd83171a5f59e925"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_models_200_epoch/model_cpsam_v2/eval_25stacks/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/high/preprocessed_cpsam_v2_objects.csv",
+      "sha256": "b82babb965fdeb3e6afc0b825f08829da5ae79d2d6b0163afb6faedd3a8e0acf"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/preprocessed/model_cpsam_v2/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/low/preprocessed_cpsam_v2_objects.csv",
+      "sha256": "0bb03696caa2b650daa83de996f3a22e033016961d0dc8b405474a8c229210ad"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/preprocessed/model_cpsam_v2/eval_metrics.csv",
+      "archived": "data/workstation_audit/low/preprocessed_cpsam_v2_metrics.csv",
+      "sha256": "5be4e7b3e2c46620fce8413fd3954b70c10a9bdfdacd22fc1c81f5b06b286c46"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_raw_models/eval_raw_models_25stacks/raw/model_cpdino/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/high/raw_cpdino_objects.csv",
+      "sha256": "a0b3006d3357b6606f86aff4829a3c7879a18505b2d4a83f991d5a024fc49b7d"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/raw/model_cpdino/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/low/raw_cpdino_objects.csv",
+      "sha256": "ab3b404fa88d264dd805c9bbe33bd048acab36aa5e804b2d1e02d4ace3c9f25b"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/raw/model_cpdino/eval_metrics.csv",
+      "archived": "data/workstation_audit/low/raw_cpdino_metrics.csv",
+      "sha256": "7e9f0d84cde4ab77f2a5d8dce038b7ffc4eac13bdf7923e637254866c2997326"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_models_200_epoch/model_cpdino/eval_25stacks/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/high/preprocessed_cpdino_objects.csv",
+      "sha256": "5fdc32450718ac6d594e5983d6969e6e5f64b3a7d7b21d6045742377c37a0f28"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/preprocessed/model_cpdino/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/low/preprocessed_cpdino_objects.csv",
+      "sha256": "73d03635437339f95ce856ece185f48119713050f0b610fa365ec064cd074da9"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/preprocessed/model_cpdino/eval_metrics.csv",
+      "archived": "data/workstation_audit/low/preprocessed_cpdino_metrics.csv",
+      "sha256": "157a05424a94815c7c16d29e8105f002cc1e5bfd75aad924f22f31063af766f2"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_raw_models/eval_raw_models_25stacks/raw/model_cpdino-vitb/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/high/raw_cpdino-vitb_objects.csv",
+      "sha256": "c25cadf85c9d1596b3c36f98186da72bef6f2b984605b9842a8d3a110a637526"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/raw/model_cpdino-vitb/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/low/raw_cpdino-vitb_objects.csv",
+      "sha256": "608ec8ac80c8f422747c9866a654506d036dd386a345af1f23eaa16d89ab09d6"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/raw/model_cpdino-vitb/eval_metrics.csv",
+      "archived": "data/workstation_audit/low/raw_cpdino-vitb_metrics.csv",
+      "sha256": "984995b5ecc1bcd85a4eff9b69d9015b2cea8ef8d9acfa608cc9276133238d55"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_models_200_epoch/model_cpdino-vitb/eval_25stacks/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/high/preprocessed_cpdino-vitb_objects.csv",
+      "sha256": "e087e4ebd55e2af3f6d6cb7075b85215341d3964673829911731b0d650914f5c"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/preprocessed/model_cpdino-vitb/volumetric_object_eval.csv",
+      "archived": "data/workstation_audit/low/preprocessed_cpdino-vitb_objects.csv",
+      "sha256": "71804066f567802d5885e561cf76d3ca1d62dfd759acf19195128d59dfd0975e"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected/preprocessed/model_cpdino-vitb/eval_metrics.csv",
+      "archived": "data/workstation_audit/low/preprocessed_cpdino-vitb_metrics.csv",
+      "sha256": "667a940bc939d6e52fd1233a9b1c321cce8eaf8ec1564d56c3bb49ee72b5e8ea"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S0/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S0.csv",
+      "sha256": "f6771855210b80fed4109e8166f992e801a786df5ead388d03251f82c227a411"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S1/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S1.csv",
+      "sha256": "dd026ff54db3b03ee0ebbbf1a42e4f37da6e6dbced4277b701680ed2be61b1cb"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S10/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S10.csv",
+      "sha256": "883441f6ab08561b2405ac8c8b8c8ccd6002542f529144a7abee96254d041f9c"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S11/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S11.csv",
+      "sha256": "6814d79619a8d428d493d040cd44d4e0dbe6c998bae94853193ce911af1cde83"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S12/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S12.csv",
+      "sha256": "842375c786590274a2ecf37133eaba0485688ffa35c0f88cb55f0f71a931667a"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S13/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S13.csv",
+      "sha256": "85a07d53b4afdb6440028d8e3ab46b7414cc465a7e44d898db8b933d33be7dac"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S14/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S14.csv",
+      "sha256": "e83496fc66ea1c56b5e8040663f2836e0bdada8a8ede312b3d759aded556de46"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S15/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S15.csv",
+      "sha256": "002ad1092012532cfb37094edc5b3d7d5329d7934a8ab985ad80024fea20931e"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S16/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S16.csv",
+      "sha256": "f5e24bfa2bab45bde31663fafb8e7ab16ad7f56fd2136e158da2c431f4d4a179"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S17/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S17.csv",
+      "sha256": "f1186cab3fb8b6b2211ca1df35700d981d3f428ac6f52a8b455b4902de403fbe"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S18/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S18.csv",
+      "sha256": "e68fcffaebd21fe6edca54a23f8c6e62f33f3f385dc59a40e6a5a0f084be2add"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S19/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S19.csv",
+      "sha256": "5e9021c40aa930a521b9d94995484da295356701d8bd42fb2a44f659d65175d6"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S2/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S2.csv",
+      "sha256": "250ac1230efd2f4d988eed19cdfacef1a2eb822367df0a0dc8559a6283a45972"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S20/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S20.csv",
+      "sha256": "11fd67a9960439a69cec206ef3719ce9298ab27cb5c700164d1a37aa2e24b3c0"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S21/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S21.csv",
+      "sha256": "df867e6cb03e95bad5b2668b8608854fd78c19544f832437893a5901eb456f8f"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S22/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S22.csv",
+      "sha256": "3e9a1839c848a1fe51d1addd4b02f246791777a096590f5d448de3e130bb03dd"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S23/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S23.csv",
+      "sha256": "196fe395646e79b2ac80ca1fe1c39543f5ac5b3758dbf5bf0bb6336b9f70ab67"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S24/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S24.csv",
+      "sha256": "0fc76d0d593948864aa5ddf2200f4688b6ede338f2332eb29c3c785b712a74ef"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S3/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S3.csv",
+      "sha256": "0c4d5931476f368c4ad53362b63e0c7e0806f8c95fcb72b227033cbdd4623a51"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S4/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S4.csv",
+      "sha256": "f5b082f9408e3c19a71d331f405eabb464e51330fd450ae45dbde7382fd34f31"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S5/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S5.csv",
+      "sha256": "466d21a9807e010eb0513f02c83add07407df14f7e19e44a9ba40fb318c747fc"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S6/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S6.csv",
+      "sha256": "21128aa552a3883c34be63f4d6d2f262603205d29e1ee853817a696538b61160"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S7/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S7.csv",
+      "sha256": "965c49630c9afd633ff5842a126337874d9909fed11648f66c55950ac0e564f5"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S8/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S8.csv",
+      "sha256": "247d7af81a8bbc18d3688d87e387b1063b0fb14f4a34ff03356e9862d1bdc2f7"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008161_20251118_Nikon1_25.23_40.6_S9/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/high/3500008161_20251118_Nikon1_25.23_40.6_S9.csv",
+      "sha256": "a8b6e12ce717e83e261113979d89a4cc3181e2ee8702dd69b4dd76901755d488"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S0/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S0.csv",
+      "sha256": "f912f6bfdadc822bb96b0af51d99b5503501f852bc6b9fb61ae7538b66ed0381"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S1/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S1.csv",
+      "sha256": "acd81fa3f13210222cd8f33d92c6d6da9b4f58028a727a5056375c0c86e32205"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S10/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S10.csv",
+      "sha256": "ae94884495e7900779ee56579f48c3d07230775e6743dea806d21222226bbe92"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S11/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S11.csv",
+      "sha256": "f138b85aa3433b1fc07e35e940e396ff98a246055c51444c934135926276a076"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S12/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S12.csv",
+      "sha256": "5941008c23a6b603b19e66881712aa0b49b15bdaf51691b515870a5a16302f92"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S13/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S13.csv",
+      "sha256": "aa4ecdf0a1509dae1e0de724b1e8a20f36fdea84590a9bec5ab52bd7e0e9e270"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S14/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S14.csv",
+      "sha256": "4d5922a4b0a5c7060966edbd993e88d052678f2144cad662ce724ef7ab34bd9a"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S15/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S15.csv",
+      "sha256": "23afbbacc65759769d123099eda75e4b9e8cda4e26276e5f77ec5135883e38df"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S16/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S16.csv",
+      "sha256": "2aec8a3b9ef6fb2a3fdb04182e33afe59275de7b1bc8960bb353b681c926b51b"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S17/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S17.csv",
+      "sha256": "2bdfbd8d14b7b88e19c86e2fe831fcbb17d2ac70b999c9a3c8275c5386026f66"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S18/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S18.csv",
+      "sha256": "1f98dab0540765510f1f4e3a526b4b55eb0321f825277b4b38c0c4dc058a5e44"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S19/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S19.csv",
+      "sha256": "d375e790bf57ab11751232c0624f873884eb36e7cd710263cf7b255020d6b3e8"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S2/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S2.csv",
+      "sha256": "cc40f6787e23c6d417b9bfd6487bdd0c2a4188ffb11930ce88a0ea022c131eb4"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S20/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S20.csv",
+      "sha256": "ccef8e08ce1faa1636b3f6e95ab809ffe9c823196ad6df82fd2619699e43508b"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S21.csv",
+      "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S22/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S22.csv",
+      "sha256": "39313b9c2871c38272848f80b403ffa16b69b8787981df2142c5e04873cbc71f"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S23/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S23.csv",
+      "sha256": "5c6a4d39556d3f387044944496f5bf09d4d42e757f8f6e76db5a6c29f086321a"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S24/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S24.csv",
+      "sha256": "b6e5617530920e272065e8a72fb6c542ccba9ea2220025920f0c53f20232ea1b"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S3/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S3.csv",
+      "sha256": "fb5a1bf306d3bc73c0328b07ae70b7a5a0da3bed1683d64adb5d5fcc6decf604"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S4/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S4.csv",
+      "sha256": "285d385d22ebdbaa2dfe0538c6ef024e5e35528ac0d573f1c668af830d82ec76"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S5/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S5.csv",
+      "sha256": "399b73ef7c82d275e9f10964ffd435567e41689a1ae8b507ed285964b1ae90f9"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S6/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S6.csv",
+      "sha256": "b587d638b59eb42b75c7f1d737518d3cb1da531cfa32c984483ea13f6744280a"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S7/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S7.csv",
+      "sha256": "3b98165e3cad1233ac25bc0e32d4aa5c461bb8e7c356b0b2ce0e51ec70acb294"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S8/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S8.csv",
+      "sha256": "d85ddf9609256308f25daacb0c69d4b0be2537b017c9e5b73c25ec21b2a12596"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S9/QC_Diagnostics/z_fit_params.csv",
+      "archived": "data/workstation_audit/fits/low/3500008568_20260501_25_5_S9.csv",
+      "sha256": "ddef375274687675edd3b4c25aa36384b20ba8f4da820f22d86ea1c088a52c1e"
+    },
+    {
+      "source": "/mnt/f/bfs_figure3/cnr_output_v3/cnr_master.csv",
+      "sha256": "e869a5b538541ae89c73ddc1b145cce5b39f56a4965e29e4e13ea3c2d52f50c5",
+      "selection": "C1, Black Ref, laser_power_pct 25.2; all selected rows retained"
+    },
+    {
+      "source": "/mnt/f/irradiance/quarep_irradiance/power_calibration/Nikon1_ArgoPower_SLPM115_20250923.csv",
+      "archived": "data/workstation_audit/calibration/Nikon1_ArgoPower_SLPM115_20250923.csv",
+      "sha256": "e755aca9141f282c724416555223d2b12e91c217dcf7c3d2126790c2f73a5497"
+    },
+    {
+      "source": "/mnt/f/irradiance/quarep_irradiance/power_calibration/fit_power_calibration.py",
+      "archived": "data/workstation_audit/calibration/fit_power_calibration.py",
+      "sha256": "ca94b3e35586f63ea160a77d8628fac87194251fd1571b8bbc45eead0d62b07c"
+    },
+    {
+      "source": "/mnt/f/irradiance/quarep_irradiance/PROVENANCE.md",
+      "archived": "data/workstation_audit/calibration/original_provenance.md",
+      "sha256": "35c68656dd28e2f35a6f3925dc95c3c2af36f4e22067fc69cca77a00f1999fd6"
+    }
+  ]
+}

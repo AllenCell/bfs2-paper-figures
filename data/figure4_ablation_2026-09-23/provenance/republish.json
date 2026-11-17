@@ -1,0 +1,59 @@
+{
+  "what": "Figure 4 masks regenerated on BFS main defadd9e6 (#857 + #864) with seg_roi_extend_dim_edges=False",
+  "tree_head": "defadd9e6cc561e2b37fd8c3c4d491e2b65c4849",
+  "versions": {
+    "torch": "2.15.0+cu134",
+    "tensorrt": "11.4.0.106",
+    "cellpose": "4.2.1.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "tifffile": "2026.9.20",
+    "cupy-cuda13x": "14.2.0",
+    "scikit-image": "0.26.0",
+    "tensorrt_note": "loaded library tensorrt-cu13 11.4.0.106 (tensorrt.__version__); the run receipts report the stale 'tensorrt' meta-package distribution, 11.1.0.106"
+  },
+  "settings_added_to_published_project": {
+    "seg_tile_grid": "cellpose",
+    "seg_tile_grid_halo": "False",
+    "seg_roi_extend_dim_edges": "False"
+  },
+  "engines": {
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/engines/H2B_3D_compare_cpdino/trt_engines_NVIDIA_RTX_PRO_5000_Blackwell_sm120/H2B_3D_compare_cpdino_c1_b32_384x384_fp16_v5.plan": {
+      "sha256": "0b79d8750c4e9f38cb5609dee4c6803d05795f5066733b3acbd6015611a92f72",
+      "weights": "/mnt/c/dev/BFS2_2.30.1_3.13/BFS/models/segmentation_models/nuclei/H2B_3D_compare_cpdino",
+      "weights_sha256": "614022963be86e765802c14bf13aedb3dc6130b074edec87c409f80284027acc"
+    },
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/engines/CAAX_cell_3D_compare_cpdino/trt_engines_NVIDIA_RTX_PRO_5000_Blackwell_sm120/CAAX_cell_3D_compare_cpdino_c2_b32_384x384_fp16_v5.plan": {
+      "sha256": "e0ddad8376a6dd3203f7c5580eda8fba1414061f309f2c4eb813a9ceea3b7f9c",
+      "weights": "/mnt/f/CAAX_FineTuning/training/training/CAAX_cell_3D_compare_cpdino/models/models/CAAX_cell_3D_compare_cpdino",
+      "weights_sha256": "b287c73d40f5b410134ffc1b466dbfb617106554ceff720262b855a845e9e0a9"
+    },
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/engines/CAAX_cell_3D_compare_cpsam/trt_engines_NVIDIA_RTX_PRO_5000_Blackwell_sm120/CAAX_cell_3D_compare_cpsam_c2_b32_256x256_fp16_v5.plan": {
+      "sha256": "a1ae8d95db00690165c2ebad57ecebb43a016ad79e5930dcae99dccbf6454351",
+      "weights": "/mnt/f/CAAX_FineTuning/training/training/CAAX_cell_3D_compare_cpsam/models/models/CAAX_cell_3D_compare_cpsam",
+      "weights_sha256": "8ffcbad47cca04e1bce4e2c3f6b52fbc1b00e7b33fc9ac7554b1560caa610a24"
+    },
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/engines/H2B_3D_compare_cpsam/trt_engines_NVIDIA_RTX_PRO_5000_Blackwell_sm120/H2B_3D_compare_cpsam_c1_b32_256x256_fp16_v5.plan": {
+      "sha256": "3f32cf40acdf9d7d96570dba2f1c7ec1984c9a8f3d9d368404f19d183bfc854b",
+      "weights": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_FineTunedModel/training/H2B_3D_compare_models_200_epoch/model_cpsam/models/models/H2B_3D_compare_cpsam",
+      "weights_sha256": "c5a5f0b2bac9de767b6ae307a0bd50052728d0e19dd97bd5afb59ddb555bc390"
+    }
+  },
+  "fig2_fig3_masks": "raw/restored predictions and the restored cpdino references come from the Figure 2/3 republish (republish_v5/fig2, republish_v5/fig3), matched by the published mask sha256",
+  "assembly_status": {
+    "mode": "republish",
+    "partial": false,
+    "cases_scored": 800,
+    "cases_missing": 0,
+    "stacks": 100,
+    "finished": 1793382924.6130028,
+    "tables": {
+      "ap_per_stack.csv": "0f18db6e1131e48388a8e5ab29cfa3bf8de293e48a541a65b266336f3e842ea3",
+      "coverage.csv": "cd56e6343b440eccb2ba999a60fa5baf8ac6172275250b6690df3b9ee591f656",
+      "miss_volume_by_depth.csv": "0768077b070900facc6e6d909010063acfc1cb99111e3bfc85f9fd0d0cfbd383",
+      "model_summary.csv": "d9c1576156b9ddde4e3304886a4b19530bb0f6d39601d367c7ccbfc130309dbf",
+      "reference_object_scores.csv.gz": "410c404282ade3308618f1209f899fc9bd9f9767cbe98bbb5e0567636235fb8e",
+      "stack_scores.csv": "0b069e4a2fee79c4b4f188194b8bc79ccdbfb210b305b45eeb1bc5115da6d09b"
+    }
+  }
+}

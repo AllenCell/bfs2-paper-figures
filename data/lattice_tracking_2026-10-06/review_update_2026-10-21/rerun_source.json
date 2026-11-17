@@ -1,0 +1,51 @@
+{
+  "source": "/home/derekt/bfs_local/lattice_aics61_full/tracked/FixedOffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows_tracked/stitched_with_metadata_S0/tracking_data.json",
+  "sha256_uncompressed": "1f05b908f7432c59fa6ef5ba82cc48046b03d20763c87c7be1047efa1f21ddab",
+  "comparison_receipt": {
+    "old_archive": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/tracking_data.json.gz",
+    "new_tracking": "/home/derekt/bfs_local/lattice_aics61_full/tracked/FixedOffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows_tracked/stitched_with_metadata_S0/tracking_data.json",
+    "old_sha256": "20656842a8b08561354db41295d8122fe9f62c7d4fdee0e4172a14c45d4a28c1",
+    "new_sha256": "1f05b908f7432c59fa6ef5ba82cc48046b03d20763c87c7be1047efa1f21ddab",
+    "centroid_match_tolerance_um": 2,
+    "spacing_um": 0.14499219272808386,
+    "whole_track_exclusions": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      205,
+      273,
+      321,
+      339,
+      357,
+      362,
+      370,
+      406,
+      418,
+      422,
+      434,
+      454,
+      501,
+      506
+    ],
+    "unmapped_old_exclusions": [
+      {
+        "old_track": 204,
+        "annotation_class": "apoptotic_debris",
+        "candidate_count": 0
+      },
+      {
+        "old_track": 331,
+        "annotation_class": "bead",
+        "new_track": 334,
+        "matched_frames": 3,
+        "old_frames": 3,
+        "new_frames": 8,
+        "old_fraction": 1.0,
+        "new_fraction": 0.375,
+        "candidate_count": 1
+      }
+    ]
+  }
+}

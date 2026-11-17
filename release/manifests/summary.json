@@ -1,0 +1,232 @@
+{
+  "unique_files": 17200,
+  "local_bytes": 2306174908845,
+  "original_containers": 268,
+  "black_reference_files": 5,
+  "hash_status": {
+    "changed_since_recorded_receipt": 1,
+    "directory_present_200_files": 1,
+    "directory_present_8246_files": 1,
+    "pending_full_hash": 2853,
+    "unavailable_in_this_environment": 799,
+    "verified_cached_size_mtime": 13544,
+    "verified_full_content": 1
+  },
+  "gaps": 1,
+  "archive_status": {
+    "archived": 5157,
+    "fms": 272,
+    "not_archived": 11363,
+    "repository": 408
+  },
+  "figures": [
+    {
+      "figure": "figure_1",
+      "files": 102,
+      "local_bytes": 5987348984,
+      "original_containers": 4,
+      "unavailable": 8,
+      "pending_hash": 39
+    },
+    {
+      "figure": "figure_2",
+      "files": 5069,
+      "local_bytes": 45333557257,
+      "original_containers": 2,
+      "unavailable": 4,
+      "pending_hash": 168
+    },
+    {
+      "figure": "figure_3",
+      "files": 1340,
+      "local_bytes": 96886677504,
+      "original_containers": 2,
+      "unavailable": 4,
+      "pending_hash": 321
+    },
+    {
+      "figure": "figure_4",
+      "files": 1438,
+      "local_bytes": 97161721847,
+      "original_containers": 3,
+      "unavailable": 6,
+      "pending_hash": 321
+    },
+    {
+      "figure": "figure_5",
+      "files": 260,
+      "local_bytes": 1539790061344,
+      "original_containers": 0,
+      "unavailable": 0,
+      "pending_hash": 200
+    },
+    {
+      "figure": "figure_6",
+      "files": 108,
+      "local_bytes": 31900438432,
+      "original_containers": 1,
+      "unavailable": 0,
+      "pending_hash": 0
+    },
+    {
+      "figure": "figure_7",
+      "files": 3032,
+      "local_bytes": 576732915756,
+      "original_containers": 263,
+      "unavailable": 790,
+      "pending_hash": 2112
+    },
+    {
+      "figure": "supp_figure_1",
+      "files": 36,
+      "local_bytes": 333895178,
+      "original_containers": 1,
+      "unavailable": 2,
+      "pending_hash": 2
+    },
+    {
+      "figure": "supp_figure_2",
+      "files": 18,
+      "local_bytes": 8486178,
+      "original_containers": 2,
+      "unavailable": 4,
+      "pending_hash": 0
+    },
+    {
+      "figure": "supp_figure_3",
+      "files": 97,
+      "local_bytes": 4730765275,
+      "original_containers": 2,
+      "unavailable": 4,
+      "pending_hash": 16
+    },
+    {
+      "figure": "supp_figure_4",
+      "files": 46,
+      "local_bytes": 1332001784,
+      "original_containers": 2,
+      "unavailable": 4,
+      "pending_hash": 4
+    },
+    {
+      "figure": "supp_figure_5",
+      "files": 1343,
+      "local_bytes": 96871884884,
+      "original_containers": 2,
+      "unavailable": 4,
+      "pending_hash": 321
+    },
+    {
+      "figure": "supp_figure_6",
+      "files": 15,
+      "local_bytes": 35064232,
+      "original_containers": 3,
+      "unavailable": 6,
+      "pending_hash": 0
+    },
+    {
+      "figure": "supp_figure_7",
+      "files": 5,
+      "local_bytes": 23396,
+      "original_containers": 0,
+      "unavailable": 1,
+      "pending_hash": 0
+    },
+    {
+      "figure": "supp_figure_8",
+      "files": 50,
+      "local_bytes": 520647,
+      "original_containers": 0,
+      "unavailable": 1,
+      "pending_hash": 0
+    },
+    {
+      "figure": "supp_figure_9",
+      "files": 285,
+      "local_bytes": 1539778962929,
+      "original_containers": 0,
+      "unavailable": 0,
+      "pending_hash": 200
+    },
+    {
+      "figure": "supp_figure_10",
+      "files": 36,
+      "local_bytes": 32705078931,
+      "original_containers": 2,
+      "unavailable": 2,
+      "pending_hash": 14
+    },
+    {
+      "figure": "supp_figure_11",
+      "files": 214,
+      "local_bytes": 1539777303116,
+      "original_containers": 0,
+      "unavailable": 0,
+      "pending_hash": 200
+    },
+    {
+      "figure": "supp_figure_12",
+      "files": 210,
+      "local_bytes": 1539780463614,
+      "original_containers": 0,
+      "unavailable": 0,
+      "pending_hash": 200
+    },
+    {
+      "figure": "supp_figure_13",
+      "files": 9,
+      "local_bytes": 68004586,
+      "original_containers": 1,
+      "unavailable": 2,
+      "pending_hash": 2
+    },
+    {
+      "figure": "supp_figure_14",
+      "files": 291,
+      "local_bytes": 1539778977058,
+      "original_containers": 0,
+      "unavailable": 1,
+      "pending_hash": 200
+    },
+    {
+      "figure": "graphical_abstract",
+      "files": 214,
+      "local_bytes": 1539794873389,
+      "original_containers": 2,
+      "unavailable": 4,
+      "pending_hash": 200
+    },
+    {
+      "figure": "figure_3_montage",
+      "files": 1338,
+      "local_bytes": 96886618313,
+      "original_containers": 2,
+      "unavailable": 4,
+      "pending_hash": 321
+    },
+    {
+      "figure": "figure_3_matched_review",
+      "files": 7560,
+      "local_bytes": 73003826811,
+      "original_containers": 2,
+      "unavailable": 4,
+      "pending_hash": 218
+    }
+  ],
+  "known_gaps": [
+    "Original network acquisition containers and black references must be mounted or downloaded, hashed and checked before upload; source URI is provenance, not a public-access assertion.",
+    "Classifier/denoiser/label-free/semantic checkpoints and training examples are not all traced by the historical run receipts; a full retraining/inference release needs those resolved.",
+    "Historical tracking radius sweep is transcribed from measured notes; six original machine-readable sweep runs are not retained in the figure source.",
+    "No S3 destination bucket or publication-access policy has been supplied. No upload or access-policy change is performed.",
+    "Figure 5 now uses the June 26 lattice acquisition: all 200 stitched TP100-TP299 OME-TIFF inputs are inventoried separately from upstream microscope originals. The original microscope container and black-reference source remain unidentified in this snapshot; February inputs belong only to Figure 6.",
+    "Figure 6 is now the organoid figure. The retired multiscale lattice figure that used the number before (acquisition lattice_20260220) is no longer in the release; its provenance remains in the history of the original figure repository.",
+    "The Figure 6 organoid acquisition is an OME-Zarr directory: it is recorded with its file count and total size, not a content hash.",
+    "Figure S11 and Video S1: the crops, receipt and edited video are committed in data/assistant_screenshots_2026-10-27/; the full stills, the raw 31-minute recording, the event log and the session's projects stay at F:\\seg_boundary_alignment_score\\s11_capture\\rec, with their SHA-256 in receipt.json.",
+    "The historical Figure S1 irradiance-CNR analysis (12.6% and 6.3% acquisitions and the F:/bfs_figure3 CNR master) is no longer in the release; its provenance remains in the history of the original figure repository. Figure S3 lists Figure 2's eight scored stacks; its per-object boundary results under F:/seg_boundary_alignment_score are not inventoried.",
+    "Figure 7's nucleus and cell masks are listed at the lumenoid backup, as the archive index records them: the working copy on E: failed in November 2026, so they are not hashed here. The BFS version of the July segmentation that made them is not recorded (BFS reproducibility/fig7_mitotic/, open issue 1).",
+    "Figures S7 to S14 list their acquisitions and their committed render inputs. S7, S8 and S14 take the public Cell Tracking Challenge sequences (one archived folder, not hashed here) and S8 also synthetic sequences; S11 is a recorded session and S12 screenshots of BFS2's Data Viewer on the Figure 5 lattice tracks. Their run folders are not inventoried file by file; docs/data_provenance.md gives each manifest's run folder and where it is archived.",
+    "The graphical abstract is cut from four BFS2 summary renders in D:\\bfs_movies (being copied to the VAST archive when this inventory was built); the scripts and inputs that rendered them are not recorded."
+  ],
+  "upload_performed": false,
+  "destination_bucket": null
+}

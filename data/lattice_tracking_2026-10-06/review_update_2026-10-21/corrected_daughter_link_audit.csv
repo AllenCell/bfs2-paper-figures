@@ -1,0 +1,3 @@
+tracker,case_id,verdict,confirmed_rerun_ids,actual_division_timepoint,missing_rerun_ids,scope,notes
+BFS original,"T210:parent136:children347,351",partly_correct,334 349 350,211,349,Reviewed daughter-link error; separate from event-window recall,both figure 5 and rerun linked bead as one of the daughters instead of the correct 349 350 in the rerun
+BFS rerun,"T210:parent136:children347,351",partly_correct,334 349 350,211,349,Reviewed daughter-link error; separate from event-window recall,both figure 5 and rerun linked bead as one of the daughters instead of the correct 349 350 in the rerun

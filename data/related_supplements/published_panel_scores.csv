@@ -1,0 +1,49 @@
+dataset,dimension,method,CLB,LNK,BIO,source,source_date,evidence_scope
+BF-C2DL-HSC,2D,Trackastra,0.6348048749999999,0.964751,0.30485875,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+BF-C2DL-MuSC,2D,Trackastra,0.7341973125000001,0.9708565,0.497538125,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+DIC-C2DH-HeLa,2D,Trackastra,0.936119,0.9872345,0.8850035,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C2DL-MSC,2D,Trackastra,0.788782125,0.921014,0.65655025,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DH-A549,3D,Trackastra,1.0,1.0,1.0,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DH-H157,3D,Trackastra,0.97197725,0.981752,0.9622025,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DL-MDA231,3D,Trackastra,0.92059575,0.9579705,0.8832209999999999,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N2DH-GOWT1,2D,Trackastra,0.8480673750000001,0.977883,0.7182517500000001,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N2DL-HeLa,2D,Trackastra,0.954430625,0.995331,0.91353025,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N3DH-CE,3D,Trackastra,0.876922,0.9713595,0.7824844999999999,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N3DH-CHO,3D,Trackastra,0.97381325,0.99284,0.9547865,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+PhC-C2DH-U373,2D,Trackastra,0.97207975,0.9949195,0.94924,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+PhC-C2DL-PSC,2D,Trackastra,0.90127275,0.99062,0.8119255,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DH-A549-SIM,3D,Trackastra,1.0,1.0,1.0,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N2DH-SIM+,2D,Trackastra,0.9883008125,0.999166,0.977435625,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N3DH-SIM+,3D,Trackastra,0.95681325,0.9946025,0.919024,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+BF-C2DL-HSC,2D,ByoTrack,0.8731555625,0.990512,0.755799125,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+BF-C2DL-MuSC,2D,ByoTrack,0.8893276875,0.9848965,0.7937588750000001,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+DIC-C2DH-HeLa,2D,ByoTrack,0.923077,0.9885685,0.8575855,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C2DL-MSC,2D,ByoTrack,0.837198625,0.947293,0.72710425,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DH-A549,3D,ByoTrack,1.0,1.0,1.0,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DH-H157,3D,ByoTrack,0.99270075,0.9854015,1.0,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DL-MDA231,3D,ByoTrack,0.9158975,0.956868,0.874927,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N2DH-GOWT1,2D,ByoTrack,0.886968875,0.9863935,0.7875442500000001,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N2DL-HeLa,2D,ByoTrack,0.973533375,0.9961065,0.9509602499999998,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N3DH-CE,3D,ByoTrack,0.922065,0.982239,0.8618910000000001,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N3DH-CHO,3D,ByoTrack,0.93484175,0.9882405,0.881443,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+PhC-C2DH-U373,2D,ByoTrack,0.924969,0.9936815,0.8562565,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+PhC-C2DL-PSC,2D,ByoTrack,0.9267875,0.9918175,0.8617575,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DH-A549-SIM,3D,ByoTrack,1.0,1.0,1.0,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N2DH-SIM+,2D,ByoTrack,0.98346775,0.998609,0.9683265,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N3DH-SIM+,3D,ByoTrack,0.9916678125,0.999256,0.984079625,CTC public workbook,2025-01-31,Published hidden-test dataset means; not the local CTC training sequences
+BF-C2DL-HSC,2D,HOCT,0.845,0.992,0.699,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+BF-C2DL-MuSC,2D,HOCT,0.902,0.986,0.819,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+DIC-C2DH-HeLa,2D,HOCT,0.943,0.991,0.895,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C2DL-MSC,2D,HOCT,0.825,0.936,0.713,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DH-A549,3D,HOCT,1.0,1.0,1.0,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DH-H157,3D,HOCT,1.0,1.0,1.0,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DL-MDA231,3D,HOCT,0.929,0.957,0.902,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N2DH-GOWT1,2D,HOCT,0.882,0.982,0.783,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N2DL-HeLa,2D,HOCT,0.978,0.997,0.959,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N3DH-CE,3D,HOCT,0.95,0.986,0.913,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N3DH-CHO,3D,HOCT,0.962,0.993,0.931,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+PhC-C2DH-U373,2D,HOCT,0.925,0.993,0.856,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+PhC-C2DL-PSC,2D,HOCT,0.948,0.994,0.902,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-C3DH-A549-SIM,3D,HOCT,1.0,1.0,1.0,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N2DH-SIM+,2D,HOCT,0.982,0.998,0.966,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences
+Fluo-N3DH-SIM+,3D,HOCT,0.993,0.999,0.988,Supplied HOCT preprint Table 6,2026-07-13,Published hidden-test dataset means; not the local CTC training sequences

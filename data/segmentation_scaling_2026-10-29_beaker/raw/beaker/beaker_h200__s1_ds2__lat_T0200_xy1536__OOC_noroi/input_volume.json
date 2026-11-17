@@ -1,0 +1,45 @@
+{
+ "src": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/preprocessed/FixedOffsetCorrected_AttenuationCorrected_Denoised_Crop/stitched_with_metadata_S0/stitched_with_metadata_S0_C1_T0200.tif",
+ "src_info": {
+  "shape": [
+   702,
+   970,
+   1014
+  ],
+  "dtype": "uint16",
+  "compression": "ZSTD",
+  "predictor": 1,
+  "rowsperstrip": 129,
+  "pages": 702,
+  "tiled": false,
+  "bigtiff": false,
+  "bytes": 257044440
+ },
+ "crop": null,
+ "tile_zyx": [
+  1,
+  32,
+  48
+ ],
+ "mirror": false,
+ "labels": false,
+ "label_offset_per_copy": null,
+ "shape": [
+  702,
+  31040,
+  48672
+ ],
+ "dtype": "uint16",
+ "voxels": 1060566773760,
+ "raw_bytes": 2121133547520,
+ "file_bytes": 9521830608,
+ "method": "plain translation copies of the source crop, C order over (z, y, x) tiles",
+ "read_s": 4.5,
+ "write_s": 294.0,
+ "created": "2026-10-25 10:05:00",
+ "verified_planes": [
+  0,
+  351,
+  701
+ ]
+}

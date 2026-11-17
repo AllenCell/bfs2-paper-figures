@@ -1,0 +1,20 @@
+{
+  "source_script": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/validation_scripts/view_tracking.py",
+  "source_sha256": "bfa30f5c935a85039b668084016730283d79839ea3fdd54ced42bc066eecbbc3",
+  "python": "C:\\dev\\BFS2_2.34.0_3.13\\BFS\\.venv\\Scripts\\python.exe",
+  "napari_version": "0.9.1",
+  "checks": [
+    "BFS current CSV dry run: 76 rows, 200 frames",
+    "HOCT current CSV dry run: 150 rows, 200 frames",
+    "CORRECT_FULL / ANNOTATE_REVIEW_CORRECT.csv dry run: 14 rows, 200 frames",
+    "BFS and HOCT .cmd launcher dry runs",
+    "Real napari/Qt synthetic-data keyboard, paired-frame labels and CSV-save smoke test",
+    "Real HOCT lazy XY slice and selected display label"
+  ],
+  "csv_templates": {
+    "BFS": 76,
+    "HOCT": 150
+  },
+  "working_csv_folder": "reviews/lattice-annotations-2026-10-06/user_annotations",
+  "notes": "CSV only. Original script and source annotations unchanged. GUI smoke test uses temporary data and writes no human annotations."
+}

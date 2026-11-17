@@ -1,0 +1,256 @@
+{
+  "published": {
+    "state": "applied",
+    "reason": "BR+attenuation auto ROI excluded 99.9927% of reference foreground",
+    "selection": "geometrical crop failure; not AP-based parameter selection",
+    "reference_unchanged": true,
+    "original_tables": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/original_tables",
+    "cases": [
+      {
+        "model": "cpsam",
+        "input": "raw",
+        "stack": "F3-H-S10",
+        "figure": 3,
+        "job_id": "R_F3_HS10_cpsam_raw_no_roi",
+        "project": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpsam_raw_no_roi",
+        "project_sha256": "930a9a8df1c5557512b54a9820dd88a749abf19d8ab71990f6ae2cb8f0d48b7e",
+        "receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpsam_raw_no_roi/runs/cpsam/F3-H-S10/a3.09_p-6_normal/result.json",
+        "score_receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/scores/analysis/cases/F3-H-S10/cpsam/raw/complete.json",
+        "score_receipt_sha256": "36e9078aafb6de20e777b275c4e110cade49f6c1e4c6233a4d6fbe9aeebdb1b1",
+        "superseded_prediction_sha256": "d0ccfe33a2efb67010eec0485195c6c41aaa04e1a127d61836553b8fdaa3444b",
+        "parameter_changes": {
+          "seg_roi_enable": {
+            "old": "true",
+            "new": "false"
+          }
+        },
+        "original_ap50": 0.9597701149425288,
+        "corrected_ap50": 0.9431818181818182,
+        "corrected_recall05": 0.9764705882352941
+      },
+      {
+        "model": "cpsam",
+        "input": "br",
+        "stack": "F3-H-S10",
+        "figure": 3,
+        "job_id": "R_F3_HS10_cpsam_br_no_roi",
+        "project": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpsam_br_no_roi",
+        "project_sha256": "acac1d7e435c40142dc607882ce1336c56a0e479f7abb5ad9c3b7973aadeda6c",
+        "receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpsam_br_no_roi/runs/cpsam/F3-H-S10/a3.09_p-6_normal/result.json",
+        "score_receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/scores/analysis/cases/F3-H-S10/cpsam/br/complete.json",
+        "score_receipt_sha256": "38140f38babcc2aa45a177cbf987aa75a99846be91d025808b406f173f556ef9",
+        "superseded_prediction_sha256": "e048d996add32c9a57a0d1fe2fe209994b722732399da10f614ff4b1dbeb05d9",
+        "parameter_changes": {
+          "seg_roi_enable": {
+            "old": "true",
+            "new": "false"
+          }
+        },
+        "original_ap50": 0.9542857142857144,
+        "corrected_ap50": 0.96,
+        "corrected_recall05": 0.9882352941176471
+      },
+      {
+        "model": "cpsam",
+        "input": "br_atten",
+        "stack": "F3-H-S10",
+        "figure": 3,
+        "job_id": "D_F3_HS10_cpsam_br_atten_no_roi",
+        "project": "/mnt/f/BFS_figure4_ablation_20260923/diagnostics/roi_control_F3-H-S10/D_F3_HS10_cpsam_br_atten_no_roi",
+        "project_sha256": "8369d543ef75c54ebc7af83697687e276f887c72165c454405de8b5a569214e6",
+        "receipt": "/mnt/f/BFS_figure4_ablation_20260923/diagnostics/roi_control_F3-H-S10/D_F3_HS10_cpsam_br_atten_no_roi/runs/cpsam/F3-H-S10/a3.09_p-6_normal/result.json",
+        "score_receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/scores/analysis/cases/F3-H-S10/cpsam/br_atten/complete.json",
+        "score_receipt_sha256": "f3baf436bbf3e09e1b6aecc4bb8f420d5215a583e20e112ca00c40f25da9598a",
+        "superseded_prediction_sha256": "ecb05a9112ecbdb9c5882c49d84e14aafb46ac391e66c52be1065495aef9f0b2",
+        "parameter_changes": {
+          "seg_roi_enable": {
+            "old": "true",
+            "new": "false"
+          }
+        },
+        "original_ap50": 0.0,
+        "corrected_ap50": 0.9431818181818182,
+        "corrected_recall05": 0.9764705882352941
+      },
+      {
+        "model": "cpsam",
+        "input": "restored",
+        "stack": "F3-H-S10",
+        "figure": 3,
+        "job_id": "R_F3_HS10_cpsam_restored_no_roi",
+        "project": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpsam_restored_no_roi",
+        "project_sha256": "bc74e32605ba1c08c2f646325d7dbf4b362c7591ae3e70d64648c003b7df03a5",
+        "receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpsam_restored_no_roi/runs/cpsam/F3-H-S10/a3.09_p-6_normal/result.json",
+        "score_receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/scores/analysis/cases/F3-H-S10/cpsam/restored/complete.json",
+        "score_receipt_sha256": "8c65f7a8d619224d1d3b100e3c1eba20fe16aab917be3e48b2612911f994b888",
+        "superseded_prediction_sha256": "03133708476078bda8227eb66f75a08f6ff023a445ad8b98d1ed5e9abe486d83",
+        "parameter_changes": {
+          "seg_roi_enable": {
+            "old": "true",
+            "new": "false"
+          }
+        },
+        "original_ap50": 0.971264367816092,
+        "corrected_ap50": 0.9825581395348837,
+        "corrected_recall05": 0.9941176470588236
+      },
+      {
+        "model": "cpdino",
+        "input": "raw",
+        "stack": "F3-H-S10",
+        "figure": 3,
+        "job_id": "R_F3_HS10_cpdino_raw_no_roi",
+        "project": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpdino_raw_no_roi",
+        "project_sha256": "84a7abe328b7eb9df23b56b4d60e78b8fb7f869640c544db088927f1970aa2b5",
+        "receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpdino_raw_no_roi/runs/cpdino/F3-H-S10/a3.09_p-6_normal/result.json",
+        "score_receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/scores/analysis/cases/F3-H-S10/cpdino/raw/complete.json",
+        "score_receipt_sha256": "24e11b63e4a9adea2557345cd90f7bb88143dbfd4dd28bb2a25fca289e5d2005",
+        "superseded_prediction_sha256": "5bedc3c0f1518e03c812250d2ee3fb7e847d852a51710828eb40314059ab3f8c",
+        "parameter_changes": {
+          "seg_roi_enable": {
+            "old": "true",
+            "new": "false"
+          }
+        },
+        "original_ap50": 0.971264367816092,
+        "corrected_ap50": 0.96,
+        "corrected_recall05": 0.9882352941176471
+      },
+      {
+        "model": "cpdino",
+        "input": "br",
+        "stack": "F3-H-S10",
+        "figure": 3,
+        "job_id": "R_F3_HS10_cpdino_br_no_roi",
+        "project": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpdino_br_no_roi",
+        "project_sha256": "2307ef54c7bb70c9b71d95c4a77435f882db0a9ed649dfec4d29c4454253db11",
+        "receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpdino_br_no_roi/runs/cpdino/F3-H-S10/a3.09_p-6_normal/result.json",
+        "score_receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/scores/analysis/cases/F3-H-S10/cpdino/br/complete.json",
+        "score_receipt_sha256": "a1ca1a108d96b75f368653c95b66bd60a1b6d42ed642311a2e12c17f8ccfebdd",
+        "superseded_prediction_sha256": "3fc854e0e91e9520fe69754822ecbc1ae824feb3959d8a1d2b1652497606517b",
+        "parameter_changes": {
+          "seg_roi_enable": {
+            "old": "true",
+            "new": "false"
+          }
+        },
+        "original_ap50": 0.971264367816092,
+        "corrected_ap50": 0.96,
+        "corrected_recall05": 0.9882352941176471
+      },
+      {
+        "model": "cpdino",
+        "input": "br_atten",
+        "stack": "F3-H-S10",
+        "figure": 3,
+        "job_id": "D_F3_HS10_cpdino_br_atten_no_roi",
+        "project": "/mnt/f/BFS_figure4_ablation_20260923/diagnostics/roi_control_F3-H-S10/D_F3_HS10_cpdino_br_atten_no_roi",
+        "project_sha256": "0a395c9cb9b7ad5e6552a2b7e7aab5be9716260d07ade6c8c0240e4c21fa9d4c",
+        "receipt": "/mnt/f/BFS_figure4_ablation_20260923/diagnostics/roi_control_F3-H-S10/D_F3_HS10_cpdino_br_atten_no_roi/runs/cpdino/F3-H-S10/a3.09_p-6_normal/result.json",
+        "score_receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/scores/analysis/cases/F3-H-S10/cpdino/br_atten/complete.json",
+        "score_receipt_sha256": "eee24b0ea7315dac477a99d459c79e4c18481a8e9c5d7a467e734514c8bc3c5c",
+        "superseded_prediction_sha256": "ecb05a9112ecbdb9c5882c49d84e14aafb46ac391e66c52be1065495aef9f0b2",
+        "parameter_changes": {
+          "seg_roi_enable": {
+            "old": "true",
+            "new": "false"
+          }
+        },
+        "original_ap50": 0.0,
+        "corrected_ap50": 0.96,
+        "corrected_recall05": 0.9882352941176471
+      },
+      {
+        "model": "cpdino",
+        "input": "restored",
+        "stack": "F3-H-S10",
+        "figure": 3,
+        "job_id": "R_F3_HS10_cpdino_restored_no_roi",
+        "project": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpdino_restored_no_roi",
+        "project_sha256": "a097289e6a186a42dbbf70e9741601137e9375a606b5980cbc0c42f03f4094e4",
+        "receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/R_F3_HS10_cpdino_restored_no_roi/runs/cpdino/F3-H-S10/a3.09_p-6_normal/result.json",
+        "score_receipt": "/mnt/f/BFS_figure4_ablation_20260923/repairs/F3-H-S10_full_field/scores/analysis/cases/F3-H-S10/cpdino/restored/complete.json",
+        "score_receipt_sha256": "597d5c78106fdd467db814f6769b55545f7feb83bb79d68d6068f9697496f07b",
+        "superseded_prediction_sha256": "be55ea50f31f31891442e4d0f3521aaacaef39ff5c593ef8ccbe56d9f08475f6",
+        "parameter_changes": {
+          "seg_roi_enable": {
+            "old": "true",
+            "new": "false"
+          }
+        },
+        "original_ap50": 1.0,
+        "corrected_ap50": 1.0,
+        "corrected_recall05": 1.0
+      }
+    ]
+  },
+  "republished": {
+    "note": "Same registered F3-H-S10 full-field correction (seg_roi_enable false), re-run on BFS main defadd9e6 (#857 + #864); superseded ROI masks were not regenerated.",
+    "cases": [
+      {
+        "model": "cpsam",
+        "input": "raw",
+        "ap50": 0.9431818181818182,
+        "recall05": 0.976470588235294,
+        "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig4/fig4_R_F3_HS10_cpsam_raw_no_roi/runs/cpsam/F3-H-S10/a3.09_p-6_normal/cell.tif",
+        "prediction_sha256": "04241f341f5a1af9ee997ada5dbdecf92da964eec6a9f1fa84d8809fa195da47"
+      },
+      {
+        "model": "cpsam",
+        "input": "br",
+        "ap50": 0.96,
+        "recall05": 0.9882352941176472,
+        "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig4/fig4_R_F3_HS10_cpsam_br_no_roi/runs/cpsam/F3-H-S10/a3.09_p-6_normal/cell.tif",
+        "prediction_sha256": "fbee3cf1464ec5c61d679359ca2e8fc45c13c9f66de56d0a222882e3475a1972"
+      },
+      {
+        "model": "cpsam",
+        "input": "br_atten",
+        "ap50": 0.9431818181818182,
+        "recall05": 0.976470588235294,
+        "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig4/fig4_D_F3_HS10_cpsam_br_atten_no_roi/runs/cpsam/F3-H-S10/a3.09_p-6_normal/cell.tif",
+        "prediction_sha256": "e064a9565b5ca4885b60b1241cc8cfcfeb411961fce1e2315c8d6e43f05aafbe"
+      },
+      {
+        "model": "cpsam",
+        "input": "restored",
+        "ap50": 0.9825581395348836,
+        "recall05": 0.9941176470588236,
+        "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig4/fig4_R_F3_HS10_cpsam_restored_no_roi/runs/cpsam/F3-H-S10/a3.09_p-6_normal/cell.tif",
+        "prediction_sha256": "0f76a2a671a1b18510b1a19a63eb34f2b490180b166c095cc57ce083a7fb9490"
+      },
+      {
+        "model": "cpdino",
+        "input": "raw",
+        "ap50": 0.96,
+        "recall05": 0.9882352941176472,
+        "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig4/fig4_R_F3_HS10_cpdino_raw_no_roi/runs/cpdino/F3-H-S10/a3.09_p-6_normal/cell.tif",
+        "prediction_sha256": "c431400673bd8bc00f2aabafbaafe512fd75e45196dc6b7594e93873a9425aa4"
+      },
+      {
+        "model": "cpdino",
+        "input": "br",
+        "ap50": 0.96,
+        "recall05": 0.9882352941176472,
+        "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig4/fig4_R_F3_HS10_cpdino_br_no_roi/runs/cpdino/F3-H-S10/a3.09_p-6_normal/cell.tif",
+        "prediction_sha256": "e49877965d2afd9e2772b1b8301211a2d031ab2962d76e0f43628a9fc7e5460e"
+      },
+      {
+        "model": "cpdino",
+        "input": "br_atten",
+        "ap50": 0.96,
+        "recall05": 0.9882352941176472,
+        "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig4/fig4_D_F3_HS10_cpdino_br_atten_no_roi/runs/cpdino/F3-H-S10/a3.09_p-6_normal/cell.tif",
+        "prediction_sha256": "39cafe17460ec9b3efb7d7c981cc798a32186d1d787d856707f6ba29a7385783"
+      },
+      {
+        "model": "cpdino",
+        "input": "restored",
+        "ap50": 1.0,
+        "recall05": 1.0,
+        "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig4/fig4_R_F3_HS10_cpdino_restored_no_roi/runs/cpdino/F3-H-S10/a3.09_p-6_normal/cell.tif",
+        "prediction_sha256": "16a7450d0dcca893bae604b49ae315013a19df70c4621f9b457fbf7e6823ab82"
+      }
+    ]
+  }
+}

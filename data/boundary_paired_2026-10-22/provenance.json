@@ -1,0 +1,9 @@
+{
+  "source": "data/boundary_alignment_2026-10-15/figure3/reference_objects.csv.gz",
+  "sha256": "b95d48166ee8ff41b2d3bc5959fb69c09fc43bf1408738e73a8d529de7efff9b",
+  "sign": "restored minus raw, same reference object/model/stack",
+  "scoring": "same restored-image ridge map",
+  "replication": "four stacks per irradiance; median of within-object changes per stack; no pooled-cell significance test",
+  "missing": "Each metric requires finite measurements in both inputs. Counts are per metric; objects touching the field edge lack roughness.",
+  "scope": "Matched reference objects detected/scored in both inputs only; missing detections are outside this conditional boundary analysis. Reference matches need not be one-to-one with predictions."
+}

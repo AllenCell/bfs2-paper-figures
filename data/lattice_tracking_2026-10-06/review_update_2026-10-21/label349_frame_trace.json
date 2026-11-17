@@ -1,0 +1,208 @@
+{
+  "frames": [
+    {
+      "timepoint": 209,
+      "mask_label": 334,
+      "voxels": 355912,
+      "centroid_zyx": [
+        550.3517835869541,
+        586.2928926251433,
+        422.26933624041897
+      ],
+      "segmentation_overlap": {
+        "193": 355912
+      }
+    },
+    {
+      "timepoint": 209,
+      "mask_label": 349,
+      "voxels": 0,
+      "centroid_zyx": null,
+      "segmentation_overlap": {}
+    },
+    {
+      "timepoint": 209,
+      "mask_label": 350,
+      "voxels": 0,
+      "centroid_zyx": null,
+      "segmentation_overlap": {}
+    },
+    {
+      "timepoint": 209,
+      "mask_label": 353,
+      "voxels": 0,
+      "centroid_zyx": null,
+      "segmentation_overlap": {}
+    },
+    {
+      "timepoint": 210,
+      "mask_label": 334,
+      "voxels": 0,
+      "centroid_zyx": null,
+      "segmentation_overlap": {}
+    },
+    {
+      "timepoint": 210,
+      "mask_label": 349,
+      "voxels": 132552,
+      "centroid_zyx": [
+        563.616784356328,
+        624.1268935964754,
+        421.2894260365743
+      ],
+      "segmentation_overlap": {
+        "208": 132552
+      }
+    },
+    {
+      "timepoint": 210,
+      "mask_label": 350,
+      "voxels": 150760,
+      "centroid_zyx": [
+        573.8011408861767,
+        524.2098434598037,
+        457.98442557707614
+      ],
+      "segmentation_overlap": {
+        "205": 150760
+      }
+    },
+    {
+      "timepoint": 210,
+      "mask_label": 353,
+      "voxels": 221056,
+      "centroid_zyx": [
+        516.5253329473074,
+        618.1451939779965,
+        429.2836566299942
+      ],
+      "segmentation_overlap": {
+        "182": 221056
+      }
+    },
+    {
+      "timepoint": 211,
+      "mask_label": 334,
+      "voxels": 0,
+      "centroid_zyx": null,
+      "segmentation_overlap": {}
+    },
+    {
+      "timepoint": 211,
+      "mask_label": 349,
+      "voxels": 0,
+      "centroid_zyx": null,
+      "segmentation_overlap": {}
+    },
+    {
+      "timepoint": 211,
+      "mask_label": 350,
+      "voxels": 132560,
+      "centroid_zyx": [
+        549.9317441158721,
+        508.99293904646953,
+        468.0116475558238
+      ],
+      "segmentation_overlap": {
+        "199": 132560
+      }
+    },
+    {
+      "timepoint": 211,
+      "mask_label": 353,
+      "voxels": 270944,
+      "centroid_zyx": [
+        533.490138183536,
+        620.287291838904,
+        425.9687610723987
+      ],
+      "segmentation_overlap": {
+        "181": 270944
+      }
+    },
+    {
+      "timepoint": 212,
+      "mask_label": 334,
+      "voxels": 0,
+      "centroid_zyx": null,
+      "segmentation_overlap": {}
+    },
+    {
+      "timepoint": 212,
+      "mask_label": 349,
+      "voxels": 0,
+      "centroid_zyx": null,
+      "segmentation_overlap": {}
+    },
+    {
+      "timepoint": 212,
+      "mask_label": 350,
+      "voxels": 212096,
+      "centroid_zyx": [
+        574.0779269764635,
+        527.50429993965,
+        471.06721484610745
+      ],
+      "segmentation_overlap": {
+        "203": 212096
+      }
+    },
+    {
+      "timepoint": 212,
+      "mask_label": 353,
+      "voxels": 313520,
+      "centroid_zyx": [
+        542.5503189589181,
+        628.3008165348303,
+        424.6864761418729
+      ],
+      "segmentation_overlap": {
+        "183": 313520
+      }
+    }
+  ],
+  "temporal_overlaps": [
+    {
+      "from_timepoint": 209,
+      "to_timepoint": 210,
+      "from_label": 334,
+      "overlaps": {
+        "0": 220952,
+        "353": 94544,
+        "349": 31632,
+        "227": 8784
+      }
+    },
+    {
+      "from_timepoint": 210,
+      "to_timepoint": 211,
+      "from_label": 349,
+      "overlaps": {
+        "353": 87904,
+        "0": 44640,
+        "505": 8
+      }
+    },
+    {
+      "from_timepoint": 210,
+      "to_timepoint": 211,
+      "from_label": 350,
+      "overlaps": {
+        "0": 97560,
+        "350": 50232,
+        "339": 2968
+      }
+    },
+    {
+      "from_timepoint": 210,
+      "to_timepoint": 211,
+      "from_label": 353,
+      "overlaps": {
+        "353": 158096,
+        "0": 59184,
+        "505": 2536,
+        "135": 1240
+      }
+    }
+  ]
+}

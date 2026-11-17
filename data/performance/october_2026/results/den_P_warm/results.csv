@@ -1,0 +1,2 @@
+variant,stage,wall_s,nuclei_inference_s,cyto_inference_s,denoise_phase_s,nuclei_objects,cyto_objects,dims,peak_gpu_mem_mib,peak_gpu_util_pct,mean_gpu_util_pct,gpu_busy_fraction,gpu_telemetry_ok,gpu_telemetry_errors,gpu_telemetry_last_error,trt_engaged,trt_fell_back,succeeded,returncode,timed_out,gpu_samples,overrides
+P_pytorch,preprocess,75.1,,,69.505338,,,,4374,95,19.9,0.25,True,0,,False,False,True,0,False,68,"{""denoise_skip_if_exists"": ""False"", ""denoise_use_bfloat16"": ""False"", ""denoise_use_tensorrt"": ""False"", ""label_free_enabled"": ""false""}"

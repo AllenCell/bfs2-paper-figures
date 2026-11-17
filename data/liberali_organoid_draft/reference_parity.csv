@@ -1,0 +1,15 @@
+arm,first,last,f1,source,pipeline_f1,matches
+bfs_dn,7,100,0.5,live reference score_div.py,0.5,True
+bfs_dn,101,200,0.5,live reference score_div.py,0.5,True
+bfs_dn,201,300,0.378,live reference score_div.py,0.3783783784,True
+bfs_dn,301,400,0.278,live reference score_div.py,0.2784810127,True
+bfs_dn,401,500,0.366,live reference score_div.py,0.3655913978,True
+bfs_dn,501,600,0.275,live reference score_div.py,0.2745098039,True
+bfs_dn,7,600,0.34,live reference score_div.py,0.3402777778,True
+bfs_raw,7,100,0.182,live reference score_div.py,0.1818181818,True
+bfs_raw,101,200,0.417,live reference score_div.py,0.4166666667,True
+bfs_raw,201,300,0.457,live reference score_div.py,0.4571428571,True
+bfs_raw,301,400,0.265,live reference score_div.py,0.265060241,True
+bfs_raw,401,500,0.387,live reference score_div.py,0.3870967742,True
+bfs_raw,501,600,0.351,live reference score_div.py,0.350877193,True
+bfs_raw,7,600,0.35,live reference score_div.py,0.3498349835,True

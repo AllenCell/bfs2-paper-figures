@@ -1,0 +1,42 @@
+name: performance_benchmark_august_2026
+title: Archived August 2026 segmentation and denoise throughput benchmark
+kind: tidy-csv
+produced_by: python scripts/benchmark_performance.py
+source_path: 'F:\BFS2_perf_benchmark_20260826'
+local_path: data/performance/results_august_2026.csv
+sha256: 0fa215a052036e9fefaa29b27fb0f714803bd26f41f5075a5e88e06e2fb5d717
+s3uri: null
+n_rows: 12
+build: BFS2 2.31.2 installer, Python 3.14t free-threaded, Windows
+hardware: 1x NVIDIA RTX PRO 5000 Blackwell (48 GB), single idle GPU per run
+dataset: 'scene 3500008816_20260624_B2_1_S0, cropped 197x810x803 (ZxYxX), single timepoint'
+related_figures: [historical_supp_figure_6]
+columns:
+  variant: Configuration label (A-H segmentation, P-R denoise).
+  stage: segment or denoise.
+  backend: PyTorch, TensorRT or torch.compile.
+  precision: Numeric precision; TensorRT fp16 pins 27 precision-sensitive layers to fp32.
+  roi_crop: Whether ROI bounding-box cropping was enabled.
+  downsample: Lateral downsample factor.
+  dims_processed: Volume dimensions actually processed.
+  n_stacks: Number of distinct stacks (one).
+  nuclei_inference_s: Nuclei inference wall time, seconds.
+  cyto_inference_s: Cell inference wall time, seconds.
+  nuclei_objects: Nuclei detected.
+  cyto_objects: Cells detected.
+  inference_total_s: Sum of the two inference times.
+  wall_s: Full CLI invocation, including IO.
+  speedup_vs_cellpose_default: 'Segmentation: baseline A inference time divided by this row''s;
+    denoising: cold P phase time divided by this row''s.'
+  notes: Free text from the benchmark run.
+notes: >-
+  The August table that was data/performance/results.csv until the 22 October
+  matched control (manifest performance_benchmark) replaced it; byte-identical to
+  that earlier file. Only the historical Figure S6 reads it. Archived single-stack
+  timing benchmark, measured before the TensorRT timing-cache repair. Variant F
+  (TensorRT + ROI + 2x downsample) takes 34.5 s versus 1509.8 s for the Cellpose
+  default (43.8x). These timings do not establish current segmentation accuracy.
+  The recorded object counts vary between some configurations; this experiment
+  does not isolate resolution from engine-build or backend effects. No
+  resolution-only causal interpretation is supported. Single-stack, single-GPU
+  inference times exclude the one-time engine build.

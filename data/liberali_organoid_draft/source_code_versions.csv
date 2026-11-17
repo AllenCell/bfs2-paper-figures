@@ -1,0 +1,3 @@
+component,commit,note
+BFS_preprocess_segment,df2b8ce56281106ed1968f6f6c7e757db0f6409c,"segmentation on BFS main (PR #864 TensorRT engines) of the published preprocessing (e0babdffa plus the membrane-folder change in 172e3ef74, PR #848)"
+BFS_tracking,f75a19f2c0047dc8cc40d746e092d5792407740a,PR #903 merged on main: the main-segmented masks tracked with track_reclaim_lag_frames=1

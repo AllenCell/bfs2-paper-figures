@@ -1,0 +1,15 @@
+{
+  "cells": 32,
+  "guides": 768,
+  "holdout_cells": 8,
+  "initial_csv_sha256": "f4945ba7f7e8abd9bb95911328f4ece171b763b3b6213e9bc9eb8325763c9e46",
+  "manifest_sha256": "ba867bff10c89fd76a5318cff6acb157e2b93d59aa5954cf7d96580c88702e7f",
+  "prior_csv_unchanged": true,
+  "windows_gui_smoke": {
+    "real_canvas_click_and_shortcuts": true,
+    "first_and_last_cells": true,
+    "disposable_csv_only": true
+  },
+  "source_builder_at_generation": "af4af037dac3eede7d95c4ee934124929f1e6b53183c0720eeb7250e518db64b",
+  "formatted_source_sha256": "e0c4698bfeefc53dc3cc00ae0bfe3855c8c0fc7678ac8d24ab542ed760ceaa29"
+}

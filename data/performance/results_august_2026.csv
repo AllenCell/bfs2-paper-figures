@@ -1,0 +1,13 @@
+variant,stage,backend,precision,roi_crop,downsample,dims_processed,n_stacks,nuclei_inference_s,cyto_inference_s,nuclei_objects,cyto_objects,inference_total_s,wall_s,speedup_vs_cellpose_default,notes
+A,segment,PyTorch,fp32,off,1,197x810x803,1,748.6,761.2,189,241,1509.8,1528.9,1.0x,Cellpose default baseline
+B,segment,PyTorch,bf16,off,1,197x810x803,1,413.5,426.6,191,242,840.1,863.5,1.8x,"bf16 weights, detection unchanged"
+C,segment,PyTorch,fp32,on,1,197x699x671 (71.7% kept),1,670.7,682.2,181,228,1352.9,1374.5,1.1x,ROI gain tracks crop ratio; small on dense samples
+D,segment,PyTorch,fp32,off,2,99x405x402,1,140.7,141.3,175,201,282.0,298.7,5.4x,biggest single lever; slight object-count drop
+E,segment,PyTorch,fp32,on,2,99x405x402 roi,1,52.4,53.4,176,199,105.8,123.8,14.3x,BFS default
+F,segment,TensorRT,fp16(27 fp32 layers),on,2,99x405x402 roi,1,16.8,17.7,176,199,34.5,60.4,43.8x,"OPTIMAL; wall excludes one-time engine build (~40-60s/model, cached)"
+G,segment,TensorRT,fp16(27 fp32 layers),off,1,197x810x803,1,233.8,242.8,190,242,476.6,494.7,3.2x,"max fidelity: full-res TRT, counts match baseline"
+H,segment,torch.compile,fp32,on,2,99x405x402 roi,1,76.0,53.4,176,199,129.4,147.5,11.7x,NO benefit: dynamo falls back on Cellpose ViT; adds warmup
+P,denoise,PyTorch,fp32,-,-,197x810x803 x2ch,1,,,,,82.4,94.8,1.0x,cold (first-run warmup incl.)
+P2,denoise,PyTorch,fp32,-,-,197x810x803 x2ch,1,,,,,61.7,64.6,1.3x,warm pytorch baseline
+Q,denoise,PyTorch,bf16,-,-,197x810x803 x2ch,1,,,,,61.5,66.9,1.3x,bf16: no measurable gain for CP3 denoise
+R,denoise,TensorRT,fp16,-,-,197x810x803 x2ch,1,,,,,29.1,34.4,2.8x (2.1x vs warm),"OPTIMAL; one-time engine build ~30s, cached"

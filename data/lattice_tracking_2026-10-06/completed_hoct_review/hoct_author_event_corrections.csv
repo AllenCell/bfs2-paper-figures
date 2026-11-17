@@ -1,0 +1,6 @@
+"case_id","proposed_parent","supplied_parent","supplied_daughters","confirmed_birth","bfs_later_division_match","original_false_event_retained","notes"
+"T127:parent46:children183,185","46","46","190,191","131","True","True",""
+"T186:parent105:children324,325","105","105","347,348","192","True","True","prophase nucleus split into 2 pieces "
+"T225:parent64:children466,467","64","64","497,498","232","True","True","prophase split into 2 pieces"
+"T252:parent176:children541,542","176","176","553,554","257","True","True","prophase nucleus split into 2 pieces"
+"T254:parent96:children546,549","96","96","560,561","260","True","True","prophase nucleus split into pieces"

@@ -1,0 +1,52 @@
+{
+ "tiles": [
+  1,
+  1,
+  1
+ ],
+ "pad": [
+  2,
+  16,
+  16
+ ],
+ "frames": [
+  {
+   "t": 0,
+   "objects_tile": 300,
+   "objects_big": 300,
+   "gvox_big": 0.303369408,
+   "fg_fraction": 0.10460520132603482,
+   "bytes_big": 2789588,
+   "write_s": 1.6
+  },
+  {
+   "t": 1,
+   "objects_tile": 304,
+   "objects_big": 304,
+   "gvox_big": 0.303369408,
+   "fg_fraction": 0.10451086089735191,
+   "bytes_big": 2809172,
+   "write_s": 1.5
+  },
+  {
+   "t": 2,
+   "objects_tile": 304,
+   "objects_big": 304,
+   "gvox_big": 0.303369408,
+   "fg_fraction": 0.10497072598697889,
+   "bytes_big": 2794436,
+   "write_s": 1.4
+  }
+ ],
+ "offset": 305,
+ "tile_shape": [
+  64,
+  419,
+  419
+ ],
+ "big_shape": [
+  192,
+  1257,
+  1257
+ ]
+}

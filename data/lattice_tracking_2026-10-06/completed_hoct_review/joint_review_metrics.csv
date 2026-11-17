@@ -1,0 +1,3 @@
+tracker,true_positive_checks,false_negative_checks,false_positive_checks,true_negative_checks,reviewed_positive_checks,reviewed_negative_checks,precision,recall,f1,scope
+BFS,105,1,1,60,106,61,0.9905660377358491,0.9905660377358491,0.9905660377358491,Joint prediction-selected human review; not exhaustive whole-movie F1. Transferred biological classes do not certify HOCT links.
+HOCT,75,31,54,7,106,61,0.5813953488372093,0.7075471698113207,0.6382978723404256,Joint prediction-selected human review; not exhaustive whole-movie F1. Transferred biological classes do not certify HOCT links.

@@ -1,0 +1,52 @@
+{
+  "snapshot_date": "2026-10-06",
+  "scope": "Regenerated input-volume tables; 77 rows, 18 superseded Windows attempts; 352-class completion absent at import",
+  "previous_snapshots": [
+    "performance_scaling_2026-10-05",
+    "segmentation_scaling_2026-10-06_windows"
+  ],
+  "files": [
+    {
+      "file": "data/segmentation_scaling_2026-10-06_corrected/raw/segmentation/points.csv",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/analysis/points.csv",
+      "sha256": "7a4273e740f5c47a95100ec95d611128fc37e096a6e32c62ef6bedef9d636c29",
+      "bytes": 9449
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-06_corrected/raw/segmentation/fits.csv",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/analysis/fits.csv",
+      "sha256": "b9a191d21d42e1fcb21aa9f9d41a8be256c50e1ec3bfc9e4adf299f269796c1b",
+      "bytes": 2236
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-06_corrected/raw/segmentation/stages.csv",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/analysis/stages.csv",
+      "sha256": "838b6e07fe4532a68a1aff92c4263c1489b6dc2dc0721819a72ca1e7f39009a2",
+      "bytes": 12322
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-06_corrected/raw/segmentation/scaling_s1_ds1.png",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/analysis/scaling_s1_ds1.png",
+      "sha256": "d2080a6bd8308b896aa96ca9e84c8960e1fb166f2e06710237ecb08d063a3498",
+      "bytes": 122044
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-06_corrected/raw/segmentation/scaling_s1_ds2.png",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/analysis/scaling_s1_ds2.png",
+      "sha256": "03891e9007c804706ec447a8e9ba9ebf863baa5621c18bda838b3184bb611f28",
+      "bytes": 162941
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-06_corrected/raw/segmentation/scaling_s3.png",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/analysis/scaling_s3.png",
+      "sha256": "1a2af0b3848a6fa52bf7a09944a02dfd79f24ef0dedc45ccd32bb01984f1c13e",
+      "bytes": 127358
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-06_corrected/raw/protocols/analyze_ooc.py.txt",
+      "source": "/mnt/d/BFS_tracking_figure/work/segooc/analyze_ooc.py",
+      "sha256": "75a76db910350862190fa251076777ef8c8fbef0e0fecc55fe03b16517c0db0c",
+      "bytes": 12947
+    }
+  ]
+}

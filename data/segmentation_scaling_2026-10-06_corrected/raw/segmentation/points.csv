@@ -1,0 +1,78 @@
+series,point,variant,platform,ok,status,x_gvox,cellpose_gvox,wall_s,ram_gb,ram_tree_gb,gpu_gb,scratch_gb,n_nuclei,n_cells,code_sha,superseded
+s1_ds1,lat_T0200_x1,C0,wsl,True,ok,0.69047316,0.550322136,440.8,,35.19,16.6,,208,,71fa5d368,False
+s1_ds1,lat_T0200_x4,C0,wsl,False,"GPU limit (90% cap, WDDM spill): torch OutOfMemoryError",2.76189264,0.0,1786.9,,147.36,46.96,,,,71fa5d368,False
+s1_ds1,lat_T0200_x1,F3,wsl,True,ok,0.69047316,0.550322136,437.5,,18.84,5.3,,208,,0ff373b5d,False
+s1_ds1,lat_T0200_x4,F3,wsl,True,ok,2.76189264,2.407249194,1830.3,,75.86,10.86,,827,,0ff373b5d,False
+s1_ds1,lat_T0200_xy8,F3,wsl,False,hit host-RAM cap at 150 GB (tree RSS 150.3 GB > 150 GB at 15.6 min),5.52378528,0.0,936.7,,150.32,18.68,,,,,False
+s1_ds1,lat_T0200_x1,F5,wsl,True,ok,0.69047316,0.550322136,441.7,,20.1,5.3,,208,,0ff373b5d,False
+s1_ds1,lat_T0200_x4,F5,wsl,True,ok,2.76189264,2.407249194,1791.9,,82.38,10.86,,827,,0ff373b5d,False
+s1_ds1,lat_T0200_xy8,F5,wsl,True,ok,5.52378528,4.952557518,5880.6,110.31,154.13,18.67,,1654,,584a3468f,False
+s1_ds1,lat_T0200_xy16,F5,wsl,False,hit host-RAM cap at 128 GB anonymous (system available 39.9 GB < 40 GB (tree RSS 160.3 GB) at 4.7 min),11.04757056,0.0,289.5,127.56,160.29,34.32,,,,,False
+s1_ds1,lat_T0200_x1,OOC,wsl,True,ok,0.69047316,0.550322136,462.4,16.38,26.59,5.25,10.9,208,,fb976f7e7,False
+s1_ds1,lat_T0200_x4,OOC,wsl,True,ok,2.76189264,2.407249194,1813.1,21.73,58.63,5.25,47.05,827,,fb976f7e7,False
+s1_ds1,lat_T0200_xy8,OOC,wsl,True,ok,5.52378528,4.952557518,3638.0,22.88,106.41,5.25,96.42,1654,,fb976f7e7,False
+s1_ds2,lat_T0200_x1,C0,wsl,True,ok,0.69047316,0.06207072,54.9,,6.69,6.8,,199,,71fa5d368,False
+s1_ds2,lat_T0200_x4,C0,wsl,True,ok,2.76189264,0.28614582,199.0,,23.64,20.31,,800,,71fa5d368,False
+s1_ds2,lat_T0200_xy8,C0,wsl,True,ok,5.52378528,0.64563642,397.4,,49.63,37.59,,1606,,71fa5d368,False
+s1_ds2,lat_T0200_xy16,C0,wsl,False,"GPU limit (90% cap, WDDM spill): GPU over 90% of the card (whole device 47.0 GB)",11.04757056,1.31907204,857.5,,98.46,46.96,,3226,,71fa5d368,False
+s1_ds2,lat_T0200_xy32,C0,wsl,False,hit host-RAM cap at 152 GB anonymous (anonymous RSS 152.1 GB > 150 GB (tree RSS 160.8 GB) at 25.1 min),22.09514112,0.0,1507.5,152.09,160.82,10.88,,,,,False
+s1_ds2,lat_T0200_xy8,C0-win,win32,True,complete,5.52378528,,399.1,69.38,47.49,37.42,,1606,,e29bda9bc,False
+s1_ds2,lat_T0200_xy8,C0-win,win32,True,complete,5.52378528,,400.3,69.4,47.72,37.42,,1606,,a4a795c4b,True
+s1_ds2,lat_T0200_xy8,C0-win,win32,True,complete,5.52378528,,399.1,69.38,47.49,37.42,,1606,,e29bda9bc,True
+s1_ds2,lat_T0200_xy8,C0-win,win32,True,complete,5.52378528,,422.8,69.33,47.93,37.42,,1606,,e9e607fc7,True
+s1_ds2,lat_T0200_xy8,C0-win,win32,True,complete,5.52378528,,397.5,69.42,47.77,37.42,,1606,,fb976f7e7,True
+s1_ds2,lat_T0200_x1,F3,wsl,True,ok,0.69047316,0.06207072,52.0,3.89,5.11,5.72,,199,,584a3468f,False
+s1_ds2,lat_T0200_x4,F3,wsl,True,ok,2.76189264,0.28614582,187.4,13.61,15.59,12.95,,800,,584a3468f,False
+s1_ds2,lat_T0200_xy8,F3,wsl,True,ok,5.52378528,0.64563642,373.9,21.45,22.72,16.7,,1606,,584a3468f,False
+s1_ds2,lat_T0200_xy16,F3,wsl,True,ok,11.04757056,1.31907204,763.6,42.16,42.89,16.7,,3226,,584a3468f,False
+s1_ds2,lat_T0200_xy32,F3,wsl,True,ok,22.09514112,2.670121584,1541.6,84.03,84.76,16.89,,6435,,584a3468f,False
+s1_ds2,lat_T0200_xy64,F3,wsl,False,hit host-RAM cap at 150 GB anonymous (anonymous RSS 150.2 GB > 150 GB (tree RSS 150.9 GB) at 17.5 min),44.19028224,0.0,1052.2,150.19,150.92,18.71,,,,,False
+s1_ds2,lat_T0200_x1,F5,wsl,True,ok,0.69047316,0.06207072,51.2,4.3,5.52,5.72,,199,,584a3468f,False
+s1_ds2,lat_T0200_x4,F5,wsl,True,ok,2.76189264,0.28614582,186.8,13.83,15.8,12.93,,800,,584a3468f,False
+s1_ds2,lat_T0200_xy8,F5,wsl,True,ok,5.52378528,0.64563642,381.0,20.72,23.29,16.7,,1606,,584a3468f,False
+s1_ds2,lat_T0200_xy16,F5,wsl,True,ok,11.04757056,1.31907204,789.8,38.53,46.07,16.7,,3226,,584a3468f,False
+s1_ds2,lat_T0200_xy32,F5,wsl,True,ok,22.09514112,2.670121584,2076.3,69.08,84.0,16.89,,6435,,584a3468f,False
+s1_ds2,lat_T0200_xy64,F5,wsl,True,ok,44.19028224,5.399329104,4847.5,131.73,167.88,18.71,,12857,,584a3468f,False
+s1_ds2,lat_T0200_x1,OOC,wsl,True,ok,0.69047316,0.06207072,52.0,3.96,5.78,5.22,1.2,199,,fb976f7e7,False
+s1_ds2,lat_T0200_x4,OOC,wsl,True,ok,2.76189264,0.28614582,193.1,16.27,21.9,5.23,5.64,800,,fb976f7e7,False
+s1_ds2,lat_T0200_xy8,OOC,wsl,True,ok,5.52378528,0.64563642,388.1,16.41,28.05,5.23,12.5,1606,,fb976f7e7,False
+s1_ds2,lat_T0200_xy16,OOC,wsl,True,ok,11.04757056,1.31907204,787.9,16.64,39.38,5.23,25.47,3226,,fb976f7e7,False
+s1_ds2,lat_T0200_xy32,OOC,wsl,True,ok,22.09514112,2.670121584,1540.3,22.04,63.0,5.25,51.48,6435,,fb976f7e7,False
+s1_ds2,lat_T0200_xy64,OOC,wsl,True,ok,44.19028224,5.399329104,3290.3,23.29,113.93,5.2,103.95,12857,,fb976f7e7,False
+s1_ds2,lat_T0200_xy8,OOC-win,win32,True,complete,5.52378528,0.64563642,523.2,21.82,17.34,6.5,12.89,1606,,7285986cf,False
+s1_ds2,lat_T0200_xy64,OOC-win,win32,True,complete,44.19028224,5.399329104,4219.2,32.09,34.95,6.62,104.74,12857,,7285986cf,False
+s1_ds2,lat_T0200_xy256,OOC-win,win32,True,complete,176.76112896,21.845521152,17709.5,32.62,39.88,6.62,421.98,51514,,7285986cf,False
+s1_ds2,lat_T0200_xy8,OOC-win,win32,True,complete,5.52378528,0.64563642,451.5,21.82,23.82,6.84,12.52,1606,,6fdbdb955,True
+s1_ds2,lat_T0200_xy8,OOC-win,win32,True,complete,5.52378528,0.64563642,451.2,22.7,17.77,5.32,12.52,1606,,a4a795c4b,True
+s1_ds2,lat_T0200_xy8,OOC-win,win32,True,complete,5.52378528,0.64563642,459.0,22.75,24.11,5.32,12.52,1606,,e29bda9bc,True
+s1_ds2,lat_T0200_xy8,OOC-win,win32,True,complete,5.52378528,0.64563642,463.8,22.7,24.38,5.32,12.52,1606,,e9e607fc7,True
+s1_ds2,lat_T0200_xy8,OOC-win,win32,True,complete,5.52378528,0.64563642,415.6,21.83,28.2,5.32,12.52,1606,,fb976f7e7,True
+s1_ds2,lat_T0200_xy64,OOC-win,win32,True,complete,44.19028224,5.399329104,4461.7,32.09,34.95,19.92,111.94,12857,,6fdbdb955,True
+s1_ds2,lat_T0200_xy64,OOC-win,win32,True,complete,44.19028224,5.399329104,3820.9,32.09,24.66,5.44,103.97,12857,,a4a795c4b,True
+s1_ds2,lat_T0200_xy64,OOC-win,win32,True,complete,44.19028224,5.399329104,4554.0,32.08,33.55,5.44,103.97,12857,,e29bda9bc,True
+s1_ds2,lat_T0200_xy64,OOC-win,win32,True,complete,44.19028224,5.399329104,4564.4,31.18,32.56,5.44,103.97,12857,,e9e607fc7,True
+s1_ds2,lat_T0200_xy256,OOC-win,win32,False,stopped,176.76112896,,,33.45,,,,,,6fdbdb955,True
+s1_ds2,lat_T0200_xy256,OOC-win,win32,False,Windows free 19.9 GiB < 20 GiB,176.76112896,,,32.64,,,,,,a4a795c4b,True
+s1_ds2,lat_T0200_xy256,OOC-win,win32,False,stopped,176.76112896,,,32.34,,,367.8,,,e29bda9bc,True
+s1_ds2,lat_T0200_xy256,OOC-win,win32,False,stopped,176.76112896,,,32.26,,,420.0,,,e9e607fc7,True
+s1_ds2,lat_T0200_xy256,OOC-win,win32,False,Windows free 19.5 GiB < 20 GiB,176.76112896,,,33.6,,,,,,fb976f7e7,True
+s3,F3-H-S00_x1,C0,wsl,True,ok,0.27770372,0.018028032,143.6,8.31,11.18,7.12,,302,316,71fa5d368,False
+s3,F3-H-S00_x4,C0,wsl,True,ok,1.11081488,0.09016557,455.3,28.24,37.49,19.74,,1211,1272,71fa5d368,False
+s3,F3-H-S00_xy8,C0,wsl,False,"GPU limit (90% cap, WDDM spill): GPU over 90% of the card (whole device 43.1 GB)",2.22162976,0.18825543,974.2,54.85,72.63,43.12,,2419,2550,71fa5d368,False
+s3,F3-H-S00_xy16,C0,wsl,False,GPU over 90% of the card (whole device 46.8 GB),4.44325952,0.399697122,1973.2,108.0,142.76,46.8,,4830,5129,71fa5d368,False
+s3,F3-H-S00_xy32,C0,wsl,False,hit host-RAM cap at 150 GB anonymous (anonymous RSS 150.3 GB > 150 GB (tree RSS 155.0 GB) at 8.8 min),8.88651904,0.0,529.5,150.26,154.99,10.02,,,,,False
+s3,F3-H-S00_x1,F3,wsl,True,ok,0.27770372,0.018028032,139.0,5.71,8.71,7.86,,302,316,584a3468f,False
+s3,F3-H-S00_x4,F3,wsl,True,ok,1.11081488,0.09016557,440.1,19.22,28.72,17.17,,1211,1272,584a3468f,False
+s3,F3-H-S00_xy8,F3,wsl,True,ok,2.22162976,0.18825543,917.6,37.66,55.66,37.86,,2419,2550,584a3468f,False
+s3,F3-H-S00_xy16,F3,wsl,False,"GPU limit (90% cap, WDDM spill): 1 CuPy OOM(s), finished on the CPU fallback",4.44325952,0.399697122,1955.5,74.27,108.54,37.81,,4830,5129,584a3468f,False
+s3,F3-H-S00_xy32,F3,wsl,False,hit host-RAM cap at 117 GB anonymous (system available 39.7 GB < 40 GB (tree RSS 160.1 GB) at 63.0 min),8.88651904,0.0,3795.7,116.57,160.11,37.77,,,,,False
+s3,F3-H-S00_x1,F5,wsl,True,ok,0.27770372,0.018028032,138.3,5.68,8.68,7.12,,302,316,584a3468f,False
+s3,F3-H-S00_x4,F5,wsl,True,ok,1.11081488,0.09016557,435.9,19.39,28.89,13.98,,1211,1272,584a3468f,False
+s3,F3-H-S00_xy8,F5,wsl,True,ok,2.22162976,0.18825543,923.6,37.32,55.33,37.86,,2419,2550,584a3468f,False
+s3,F3-H-S00_xy16,F5,wsl,False,"GPU limit (90% cap, WDDM spill): 1 CuPy OOM(s), finished on the CPU fallback",4.44325952,0.399697122,2322.1,73.82,108.08,37.8,,4830,5129,584a3468f,False
+s3,F3-H-S00_xy32,F5,wsl,False,hit host-RAM cap at 94 GB anonymous (system available 39.7 GB < 40 GB (tree RSS 160.1 GB) at 145.6 min),8.88651904,0.0,8750.9,93.56,160.08,37.77,,,,,False
+s3,F3-H-S00_x1,OOC,wsl,True,ok,0.27770372,0.018028032,133.0,2.16,4.38,7.1,1.41,302,316,fb976f7e7,False
+s3,F3-H-S00_x4,OOC,wsl,True,ok,1.11081488,0.09016557,415.5,5.74,13.17,7.1,6.9,1211,1272,fb976f7e7,False
+s3,F3-H-S00_xy8,OOC,wsl,True,ok,2.22162976,0.18825543,860.8,9.48,22.51,7.1,14.36,2419,2550,fb976f7e7,False
+s3,F3-H-S00_xy16,OOC,wsl,True,ok,4.44325952,0.399697122,1814.5,10.38,38.9,7.1,30.36,4830,5129,fb976f7e7,False
+s3,F3-H-S00_xy32,OOC,wsl,True,ok,8.88651904,0.81621881,3726.9,10.41,70.48,7.1,61.91,9672,10258,fb976f7e7,False

@@ -1,0 +1,146 @@
+{
+  "selection": "scene 0 in each acquisition, retained from prior review; fixed z planes independent of scores",
+  "powers": [
+    {
+      "power": "high",
+      "scene": "3500008161_20251118_Nikon1_25.23_40.6_S0",
+      "xy_um": 0.161888,
+      "z_um": [
+        15,
+        45,
+        75,
+        95
+      ],
+      "z_indices": [
+        30,
+        90,
+        150,
+        190
+      ],
+      "depth_bands_um": [
+        "0-30",
+        "30-60",
+        "60-90",
+        "90-130"
+      ],
+      "source_shape_zyx": [
+        305,
+        994,
+        916
+      ],
+      "crop": "largest complete colony footprint in reference XY projection across four planes, 6-pixel closing, plus 10% bounding-box margin; identical views",
+      "irradiance_mW_cm2": 1120,
+      "model": "cpsam",
+      "reference_model": "cpdino",
+      "raw_best_iou_max_error": 1.1102230246251565e-16,
+      "preprocessed_best_iou_max_error": 1.1102230246251565e-16,
+      "xy_crop_y0_y1_x0_x1": [
+        74,
+        994,
+        4,
+        916
+      ]
+    },
+    {
+      "power": "low",
+      "scene": "3500008161_20251118_Nikon1_3.15_40.6_S0",
+      "xy_um": 0.1625,
+      "z_um": [
+        15,
+        45,
+        75,
+        95
+      ],
+      "z_indices": [
+        30,
+        90,
+        150,
+        190
+      ],
+      "depth_bands_um": [
+        "0-30",
+        "30-60",
+        "60-90",
+        "90-130"
+      ],
+      "source_shape_zyx": [
+        223,
+        1789,
+        1210
+      ],
+      "crop": "largest complete colony footprint in reference XY projection across four planes, 6-pixel closing, plus 10% bounding-box margin; identical views",
+      "irradiance_mW_cm2": 140,
+      "model": "cpsam",
+      "reference_model": "cpdino",
+      "raw_best_iou_max_error": 1.1102230246251565e-16,
+      "preprocessed_best_iou_max_error": 1.1102230246251565e-16,
+      "xy_crop_y0_y1_x0_x1": [
+        151,
+        1244,
+        0,
+        1120
+      ]
+    }
+  ],
+  "prediction_filter": "full 3D prediction volume >=2000 voxels; XY crop affects display only",
+  "sources": [
+    {
+      "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_gt_cpdino_high/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C0_T0001_cp_masks.tif",
+      "sha256": "44d38fdbfc04bc82ee76585998f43c4ec5ee95cff25d83b6267efe08f9f82a70"
+    },
+    {
+      "source": "/mnt/f/CAAX_FineTuning/preprocessed/Raw_Crop/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C0_T0001.tif",
+      "sha256": "f389053e074c346d269e034b510f0f4fd6e668b0d7ca0016923a5066c5512ec6"
+    },
+    {
+      "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_high/raw/model_cpsam/eval_masks/3500008161_20251118_Nikon1_25.23_40.6_S0_C0_T0001_cp_masks.tif",
+      "sha256": "7e25d8f64b829703fabc25cb44e4e00753e4a922d57bde9c639208c0ba0b4d51"
+    },
+    {
+      "source": "data/workstation_audit/caax_high_raw_cpsam_objects.csv",
+      "sha256": "20af880e5c7c46ea4f1528b6d2b838459074b219b49cc0bcbc0aa45aeb7d3c52"
+    },
+    {
+      "source": "/mnt/f/CAAX_FineTuning/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C0_T0001.tif",
+      "sha256": "a1e649dfe877861df0c9c890caaa10d58261ccaef690e7ccd838e6ff93ac4044"
+    },
+    {
+      "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_high/preprocessed/model_cpsam/eval_masks/3500008161_20251118_Nikon1_25.23_40.6_S0_C0_T0001_cp_masks.tif",
+      "sha256": "81c9116b0bf4096c45ab44aae4a5f43151b22001824d959021bb0a939a3da56c"
+    },
+    {
+      "source": "data/workstation_audit/caax_high_preprocessed_cpsam_objects.csv",
+      "sha256": "4685faa802d6bcd860f8e1a815627ec5f37b6287fc5999259f048086037ae54f"
+    },
+    {
+      "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_gt_cpdino_low/3500008161_20251118_Nikon1_3.15_40.6_S0/3500008161_20251118_Nikon1_3.15_40.6_S0_C0_T0001_cp_masks.tif",
+      "sha256": "bcab0f170b5d3bb8aba9aa128128970508a9fde30f3b609b419558dd74e1ebc5"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_3.15%_488_40.7%_640/preprocessed/Raw_Crop/3500008161_20251118_Nikon1_3.15_40.6_S0/3500008161_20251118_Nikon1_3.15_40.6_S0_C0_T0001.tif",
+      "sha256": "7b1ca45576438064c53326fa5b53a7f0a1fa879834c41120c3c7a98a618944d0"
+    },
+    {
+      "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_low/raw/model_cpsam/eval_masks/3500008161_20251118_Nikon1_3.15_40.6_S0_C0_T0001_cp_masks.tif",
+      "sha256": "4116585014011715d9aaff9ba5a292dcba32374e8be7aa4ffef72270975ebe30"
+    },
+    {
+      "source": "data/workstation_audit/caax_low_raw_cpsam_objects.csv",
+      "sha256": "9cccc03e6918fd65dbde61929531984cf66cfa454fd72e2fb9e5e4555b6fb7a3"
+    },
+    {
+      "source": "/mnt/f/Project_3.13_single tp_3.15%_488_40.7%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_3.15_40.6_S0/3500008161_20251118_Nikon1_3.15_40.6_S0_C0_T0001.tif",
+      "sha256": "e176e43b5e0eb09a1086b0b17a7b385f2e01bbab8e5b2040125f8a418a5b5c75"
+    },
+    {
+      "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_low/preprocessed/model_cpsam/eval_masks/3500008161_20251118_Nikon1_3.15_40.6_S0_C0_T0001_cp_masks.tif",
+      "sha256": "7f18c1163c14dc58771e2774ef1a7ba5eb5760fb6018bb7c07adc56dd1cc6d85"
+    },
+    {
+      "source": "data/workstation_audit/caax_low_preprocessed_cpsam_objects.csv",
+      "sha256": "6c61c43945cab89321bd4e7f93dda8974861ab02e8585b9e6443e5216224a013"
+    }
+  ],
+  "display": "1st-99.7th percentiles shared across powers and depths within each condition; separate raw/restored limits",
+  "score_scope": "3D best-overlap IoU for reference objects intersecting the displayed plane; not a 2D score or the 25-stack binned estimate"
+}

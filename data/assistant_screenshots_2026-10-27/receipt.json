@@ -1,0 +1,669 @@
+{
+ "bfs2_sha": "4b66ae47c2e09466cfb51b8d5b9e792d4496fd14",
+ "bfs_version": "2.37.2",
+ "claude_version": "2.1.312 (Claude Code)",
+ "model_alias": "opus",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ],
+ "effort": "high",
+ "date": "2026-10-27",
+ "timezone": "America/Los_Angeles (PDT, UTC-07:00)",
+ "os": "Windows 11 (10.0.22631) with WSL2, Ubuntu 24.04.4 LTS, Linux 6.18.40.1-microsoft-standard-WSL2",
+ "browser": "Chromium 148.0.7778.96, headless, driven by Playwright",
+ "zoom": "100%. Stills: device pixel ratio 3 in a 1000 CSS px wide window (Track page: 1150 px). Video: 1920x1080 at ratio 1.",
+ "runs_mode": "app (Drive the app: Claude can press page buttons; bfs_run_pipeline is refused). Nothing was run.",
+ "apply_as_it_goes": true,
+ "fresh_install": "BFS2 started from a clean worktree of the commit above with no saved project, and BFS_MEMORY_DIR pointed at an empty folder, so no earlier notes or recipes from this workstation were visible.",
+ "dataset": {
+  "receipt_path": "data/lattice_tracking_2026-10-06/source_index.json",
+  "receipt_sha256": "079d2869303e19e40bab96d2b517da0d32b16099b7cd2cd505d5d8e5b106e7be",
+  "path": "F:\\Lattice_20260626_AICS61_H2B_2.34_3.13\\stitched_with_metadata",
+  "input_sha256": "672ecbe07b8d341494e3bdf756cdad1b0d02c0258993056ad5c83a8e73365e11",
+  "input_sha256_of": "the sorted 'name<TAB>bytes' listing of the 200 OME-TIFFs (stitched_TP100 to stitched_TP299)",
+  "timepoints": "T100-T299 (second project: T100-T119)"
+ },
+ "panels": {
+  "B1": {
+   "file": "B1.png",
+   "sha256": "b766c3315eec4d41b40820624589c3c554b335ea4ecd90e0f729730e21c51e85",
+   "page": "Home",
+   "tab": "Ask Claude to set up your analysis",
+   "redactions": [],
+   "css_width_px": 824,
+   "font_css_px": 12,
+   "shows": "the request and the start of the reply",
+   "figure_page": 1,
+   "width_mm": 174.0,
+   "frame": "B_home.png",
+   "frame_sha256": "2d78e396d1560f25489ffeaa2fadb67c954f033010799d280bad1c1bad2a5e1a",
+   "box_css_px": [
+    88,
+    624,
+    912,
+    1169
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2472,
+    1635
+   ]
+  },
+  "B2": {
+   "file": "B2.png",
+   "sha256": "ca034d4f651f46956dd322c731f42ef4e2a1483d28421724373eb1b2b4a8d939",
+   "page": "Home",
+   "tab": "Ask Claude to set up your analysis, Steps expanded",
+   "redactions": [],
+   "css_width_px": 824,
+   "font_css_px": 14,
+   "shows": "the first tool calls, through bfs_set_project",
+   "figure_page": 1,
+   "width_mm": 174.0,
+   "frame": "B_home.png",
+   "frame_sha256": "2d78e396d1560f25489ffeaa2fadb67c954f033010799d280bad1c1bad2a5e1a",
+   "box_css_px": [
+    88,
+    1892,
+    912,
+    2255
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2472,
+    1089
+   ]
+  },
+  "C1": {
+   "file": "C1.png",
+   "sha256": "f4859ad4bd67e12fc085211b35abe3cc384cf689472f3880a743ae383b804aae",
+   "page": "Track",
+   "tab": "Linking",
+   "redactions": [],
+   "css_width_px": 898,
+   "font_css_px": 13,
+   "shows": "the change banner with one row selected",
+   "figure_page": 2,
+   "width_mm": 174.0,
+   "frame": "C_track.png",
+   "frame_sha256": "9eca864d8bf04354b656b656a817c422558856f13f13a9225a806dd2b5ced64e",
+   "box_css_px": [
+    82,
+    98,
+    980,
+    634
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2694,
+    1608
+   ]
+  },
+  "C2": {
+   "file": "C2.png",
+   "sha256": "8d3d5bcb578425fa673b4aa983ed65656c0cfeb838be964b84fbd0bee2b6081f",
+   "page": "Track",
+   "tab": "Linking",
+   "redactions": [],
+   "css_width_px": 494,
+   "font_css_px": 14,
+   "shows": "the updated Search Radius widget",
+   "figure_page": 2,
+   "width_mm": 90.0,
+   "frame": "C_track.png",
+   "frame_sha256": "9eca864d8bf04354b656b656a817c422558856f13f13a9225a806dd2b5ced64e",
+   "box_css_px": [
+    76,
+    2244,
+    570,
+    2323
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    1482,
+    237
+   ]
+  },
+  "D1": {
+   "file": "D1.png",
+   "sha256": "3a15e08a1029f881ee26facb95c7d14720f1ba26c600bad735783931694bfe08",
+   "page": "Claude window",
+   "tab": "",
+   "redactions": [],
+   "css_width_px": 832,
+   "font_css_px": 12,
+   "shows": "the request, the blocking check and the fix BFS2 applied",
+   "figure_page": 2,
+   "width_mm": 174.0,
+   "frame": "D_claude_window.png",
+   "frame_sha256": "e14c352bf045b6e59eef8bc26d1cbbddca994b5dd07ceb909a5a5a3fec7b5dc5",
+   "box_css_px": [
+    84,
+    2270,
+    916,
+    2634
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2496,
+    1092
+   ]
+  },
+  "D2": {
+   "file": "D2.png",
+   "sha256": "2cddcd055b4dbb8fa70940039c73ad35bc0711a23e9548bdd69072b88c25bcb8",
+   "page": "Claude window",
+   "tab": "",
+   "redactions": [],
+   "css_width_px": 832,
+   "font_css_px": 12,
+   "shows": "the first two choices left to the user",
+   "figure_page": 2,
+   "width_mm": 174.0,
+   "frame": "D_claude_window.png",
+   "frame_sha256": "e14c352bf045b6e59eef8bc26d1cbbddca994b5dd07ceb909a5a5a3fec7b5dc5",
+   "box_css_px": [
+    84,
+    2745,
+    916,
+    3005
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2496,
+    780
+   ]
+  },
+  "E1": {
+   "file": "E1.png",
+   "sha256": "60eda9fcc2df01c61ef7115056bfab874ae5515603dbf30ded4f20d4c00e9981",
+   "page": "Claude window",
+   "tab": "",
+   "redactions": [],
+   "css_width_px": 832,
+   "font_css_px": 14,
+   "shows": "the correction",
+   "figure_page": 3,
+   "width_mm": 174.0,
+   "frame": "E1_claude_window.png",
+   "frame_sha256": "1f81a2f7fac34c3251f26f00ded5a54794ec3ac9090d0913f469514cf33a4ac3",
+   "box_css_px": [
+    84,
+    2250,
+    916,
+    2398
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2496,
+    444
+   ]
+  },
+  "E2": {
+   "file": "E2.png",
+   "sha256": "1b56154bf362cacc8556d9cf407e6a1d826053fdeb1466386142260094fe9961",
+   "page": "Claude window",
+   "tab": "",
+   "redactions": [],
+   "css_width_px": 832,
+   "font_css_px": 14,
+   "shows": "the model line and Saved to memory (all projects)",
+   "figure_page": 3,
+   "width_mm": 174.0,
+   "frame": "E1_claude_window.png",
+   "frame_sha256": "1f81a2f7fac34c3251f26f00ded5a54794ec3ac9090d0913f469514cf33a4ac3",
+   "box_css_px": [
+    84,
+    4058,
+    916,
+    4172
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2496,
+    342
+   ]
+  },
+  "E3": {
+   "file": "E3.png",
+   "sha256": "f4e0725ac501c9c8a978df91bc97f7b046ddfb55cfd15641b65edfeaf0e4890c",
+   "page": "Claude window (second project)",
+   "tab": "Notes Claude keeps",
+   "redactions": [],
+   "css_width_px": 844,
+   "font_css_px": 13,
+   "shows": "the note listed in the second project",
+   "figure_page": 3,
+   "width_mm": 174.0,
+   "frame": "E2_claude_window.png",
+   "frame_sha256": "ff843dff217743bc9edce60374b9bca1b77a491354c8b5aee5b188de075629e7",
+   "box_css_px": [
+    78,
+    3872,
+    922,
+    4172
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2532,
+    900
+   ]
+  },
+  "E4": {
+   "file": "E4.png",
+   "sha256": "b99ad7adf21e13362dd6d37f45269637007ea9c27b63bb43d9f07b1566edfa40",
+   "page": "Claude window (second project)",
+   "tab": "",
+   "redactions": [],
+   "css_width_px": 832,
+   "font_css_px": 14,
+   "shows": "the request in the second project",
+   "figure_page": 3,
+   "width_mm": 174.0,
+   "frame": "E2_claude_window.png",
+   "frame_sha256": "ff843dff217743bc9edce60374b9bca1b77a491354c8b5aee5b188de075629e7",
+   "box_css_px": [
+    84,
+    1784,
+    916,
+    1905
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2496,
+    363
+   ]
+  },
+  "E5": {
+   "file": "E5.png",
+   "sha256": "104e088b5385927ee59370f28d0fb168dc1a8fdbaec53195090d61ff91e0fa93",
+   "page": "Claude window (second project)",
+   "tab": "",
+   "redactions": [],
+   "css_width_px": 832,
+   "font_css_px": 12,
+   "shows": "the reply applying the note",
+   "figure_page": 3,
+   "width_mm": 174.0,
+   "frame": "E2_claude_window.png",
+   "frame_sha256": "ff843dff217743bc9edce60374b9bca1b77a491354c8b5aee5b188de075629e7",
+   "box_css_px": [
+    84,
+    2305,
+    916,
+    2366
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2496,
+    183
+   ]
+  }
+ },
+ "check_setup": {
+  "before": {
+   "ok": true,
+   "ready": false,
+   "stages": [
+    "preprocess",
+    "segment",
+    "features"
+   ],
+   "errors": [
+    {
+     "severity": "error",
+     "stage": "preprocess",
+     "message": "raw names one TIFF file (stitched_TP100_stitched.ome.tif). BFS2 reads TIFFs as a folder (it already processes every TIFF in /mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/stitched_with_metadata) and names the outputs after the folder, so the later stages would not find this file's scene.",
+     "fixes": [
+      {
+       "key": "raw",
+       "value": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/stitched_with_metadata",
+       "reason": "TIFF inputs are read as their folder."
+      }
+     ]
+    }
+   ],
+   "warnings": [],
+   "fixes": [
+    {
+     "key": "raw",
+     "value": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/stitched_with_metadata",
+     "reason": "TIFF inputs are read as their folder."
+    }
+   ],
+   "chain": [
+    {
+     "stage": "preprocess",
+     "folder": "preprocessed/Raw_Crop",
+     "channels": [
+      0,
+      1,
+      2
+     ],
+     "note": ""
+    },
+    {
+     "stage": "preprocess",
+     "folder": "preprocessed/BROffsetCorrected_Crop",
+     "channels": [
+      0,
+      1,
+      2
+     ],
+     "note": ""
+    },
+    {
+     "stage": "preprocess",
+     "folder": "preprocessed/BROffsetCorrected_AttenuationCorrected_Crop",
+     "channels": [
+      0,
+      1,
+      2
+     ],
+     "note": ""
+    },
+    {
+     "stage": "preprocess",
+     "folder": "preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop",
+     "channels": [
+      0,
+      1,
+      2
+     ],
+     "note": ""
+    },
+    {
+     "stage": "segment",
+     "folder": "segmented/BROffsetCorrected_AttenuationCorrected_Denoised_3d_flows",
+     "channels": [
+      0
+     ],
+     "note": "nuclei from nuclei"
+    }
+   ],
+   "findings": [
+    {
+     "severity": "WARN",
+     "category": "anisotropy",
+     "message": "anisotropy_ratio=3.08 but voxel_z/voxel_xy≈1 for stitched_TP100_stitched.ome.tif.",
+     "fix": "Set anisotropy_ratio≈1."
+    }
+   ],
+   "tracking_profile": {
+    "profile": "lattice",
+    "reason": "the acquisition metadata says Microscope = 'Lattice Lightsheet'",
+    "settings": [
+     "track_physical_units",
+     "track_search_radius_um",
+     "track_max_gap",
+     "track_fragment_rejoin",
+     "track_merge_split",
+     "track_merge_continuations",
+     "track_division_recovery",
+     "track_output_format"
+    ],
+    "kept": {
+     "track_size_weight": "0.0"
+    },
+    "note": "Tell the user the tracking profile was applied for their lattice light-sheet data, which settings it set, and which of their own values it kept. It turns off with track_profile=none (the Track page's 'Use the lattice tracking profile' box). The bead filter (track_bead_filter) is not part of it: ask the user whether the dataset has fiducial beads.",
+    "status": "not applied: apply_fixes is off"
+   }
+  },
+  "after": {
+   "ok": true,
+   "ready": true,
+   "stages": [
+    "preprocess",
+    "segment",
+    "features"
+   ],
+   "errors": [],
+   "warnings": [],
+   "fixes": [],
+   "chain": [
+    {
+     "stage": "preprocess",
+     "folder": "preprocessed/Raw_Crop",
+     "channels": [
+      0,
+      1,
+      2
+     ],
+     "note": ""
+    },
+    {
+     "stage": "preprocess",
+     "folder": "preprocessed/BROffsetCorrected_Crop",
+     "channels": [
+      0,
+      1,
+      2
+     ],
+     "note": ""
+    },
+    {
+     "stage": "preprocess",
+     "folder": "preprocessed/BROffsetCorrected_AttenuationCorrected_Crop",
+     "channels": [
+      0,
+      1,
+      2
+     ],
+     "note": ""
+    },
+    {
+     "stage": "preprocess",
+     "folder": "preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop",
+     "channels": [
+      0,
+      1,
+      2
+     ],
+     "note": ""
+    },
+    {
+     "stage": "segment",
+     "folder": "segmented/BROffsetCorrected_AttenuationCorrected_Denoised_3d_flows",
+     "channels": [
+      0
+     ],
+     "note": "nuclei from nuclei"
+    }
+   ],
+   "findings": [
+    {
+     "severity": "WARN",
+     "category": "anisotropy",
+     "message": "anisotropy_ratio=3.08 but voxel_z/voxel_xy≈1 for stitched_with_metadata.",
+     "fix": "Set anisotropy_ratio≈1."
+    }
+   ],
+   "applied_fixes": [
+    {
+     "name": "raw",
+     "value": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/stitched_with_metadata",
+     "reason": "TIFF inputs are read as their folder."
+    }
+   ],
+   "applied_status": "applied",
+   "tracking_profile": {
+    "profile": "lattice",
+    "reason": "the acquisition metadata says Microscope = 'Lattice Lightsheet'",
+    "settings": [
+     "track_physical_units",
+     "track_search_radius_um",
+     "track_max_gap",
+     "track_fragment_rejoin",
+     "track_merge_split",
+     "track_merge_continuations",
+     "track_division_recovery",
+     "track_output_format"
+    ],
+    "kept": {
+     "track_size_weight": "0.0"
+    },
+    "note": "Tell the user the tracking profile was applied for their lattice light-sheet data, which settings it set, and which of their own values it kept. It turns off with track_profile=none (the Track page's 'Use the lattice tracking profile' box). The bead filter (track_bead_filter) is not part of it: ask the user whether the dataset has fiducial beads.",
+    "status": "applied"
+   }
+  },
+  "inputs": [
+   {
+    "apply_fixes": false
+   },
+   {
+    "apply_fixes": true
+   }
+  ]
+ },
+ "note_json": "{\"note_id\": \"6603ea15\", \"text\": \"When the image metadata records a frame interval, convert it to minutes and fill in frame_interval_min (Load Data) without asking the user.\", \"created\": \"2026-10-27T16:39:19\", \"by\": \"claude\"}",
+ "messages": {
+  "M1": {
+   "text": "My images are a lattice light-sheet time series of H2B-labelled hiPSC nuclei in /mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/stitched_with_metadata (one OME-TIFF per timepoint, T100 to T299). Make a project for them in /mnt/f/seg_boundary_alignment_score/s11_capture/rec/AICS61_H2B_lattice and tell me what the metadata says. Don't run anything yet.",
+   "model": "claude-opus-5-5",
+   "effort": "high",
+   "run_mode": "app",
+   "duration_s": 76.7,
+   "turns": 10,
+   "reported_cost_usd": 0.2038
+  },
+  "M2": {
+   "text": "I imported the parameters file from my February lattice project folder and pointed the input at the first timepoint file. Can the pipeline run like this? First list what blocks it, then apply the fixes BFS2 can work out itself, and tell me what is left for me to decide.",
+   "model": "claude-opus-5-5",
+   "effort": "high",
+   "run_mode": "app",
+   "duration_s": 80.0,
+   "turns": 5,
+   "reported_cost_usd": 0.3424
+  },
+  "M3": {
+   "text": "Yes to 1 to 5. This dataset has no fiducial beads. One correction that holds for every project, not just this one: when the image metadata records the frame interval, convert it to minutes and fill in minutes per frame yourself instead of asking me. Save that for all projects.",
+   "model": "claude-opus-5-5",
+   "effort": "high",
+   "run_mode": "app",
+   "duration_s": 129.2,
+   "turns": 10,
+   "reported_cost_usd": 0.5264
+  },
+  "M5": {
+   "text": "This project is a quick test on part of the same lattice series: /mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/stitched_with_metadata, timepoints T100 to T119 only. Set it up and tell me what you set. Don't run anything yet.",
+   "model": "claude-opus-5-5",
+   "effort": "high",
+   "run_mode": "app",
+   "duration_s": 163.1,
+   "turns": 18,
+   "reported_cost_usd": 0.3965
+  }
+ },
+ "parameters_file_imported": {
+  "file": "lattice_2026-02-20_processing_parameters.csv",
+  "source": "F:\\Lattice_20260220_AICS61_H2B\\configs\\processing_parameters.csv",
+  "sha256": "537d9667712a8719381005797dea8dccac75cc36badeb9cdcc93ddbe13f00e5a",
+  "note": "The file in that project folder was last saved for a 20X timelapse CZI (its input was an S3 URL), which is why M2 calls it the parameters file from the February lattice project folder rather than lattice settings."
+ },
+ "discarded": [
+  {
+   "project": "organoid_W1-P11",
+   "message": "My images are an organoid light-sheet time series in /mnt/f/liberali_datasets/W1-P11/roi00/fused.ome.zarr. Set this project up for them and tell me what the metadata says. Don't run anything yet.",
+   "reason": "BFS2 2.37.2 does not read an OME-Zarr time axis: extract_metadata returns time_interval_ms=None although the store's multiscales scale gives t = 300 s, so the reply said the file records no frame interval. That take is left out of the figure and Video S1, and the second project uses part of the lattice series instead. The second project's reply mentions clearing a file list it inherited from the organoid project."
+  }
+ ],
+ "transient_errors": [
+  "M5: one bfs_propose_params call returned ECONNRESET from the local MCP endpoint; Claude checked bfs_status, found nothing saved and resent the change. It is in that reply's Steps (22), not in any crop."
+ ],
+ "capture": {
+  "pointer": "Video S1 only: a red ring drawn on the recorded tab to show where the pointer clicks.",
+  "claude_window": "In the recorded tab the Open Claude window link was set to open in the same tab, so the window opened there rather than in a new tab.",
+  "track_banner": "Stills tab: the Why column was narrowed by dragging its header edge so Evidence shows, and the track_max_z_step row was ticked to show Undo 1 selected. Nothing was undone.",
+  "crops": "Rectangles cut from the full frames at device pixel ratio 3; no resampling, retouching or redaction was needed (no account names, user names, share names or tokens are visible)."
+ },
+ "video": {
+  "file": "video_s1.mp4",
+  "sha256": "75c1c8704dc8fe9e9437f6e86f4e675761435c10a92b2ac7f1d13f2a2bf29ee8",
+  "bytes": 30954198,
+  "duration_s": 581.96,
+  "codec": "H.264, 1920x1080, 25 fps, CRF 24",
+  "recording_sha256": "a760c1610480d431a2e2c597be11c0c3c81cae24ba1a0feffcc8ee027786595c",
+  "recording_duration_s": 1831.4,
+  "edit": [
+   {
+    "start_s": 19.386,
+    "end_s": 52.284,
+    "speed": 1,
+    "caption": "1  A new project, set up by a plain-language request (Home)"
+   },
+   {
+    "start_s": 52.286,
+    "end_s": 135.06,
+    "speed": 8,
+    "caption": "Claude is working: shown at 8x speed"
+   },
+   {
+    "start_s": 135.06,
+    "end_s": 176.783,
+    "speed": 1,
+    "caption": "1  Claude opened Load Data: the settings it changed, each with Undo"
+   },
+   {
+    "start_s": 176.783,
+    "end_s": 204.477,
+    "speed": 1,
+    "caption": "1  The reply, and the steps Claude took with BFS2's tools"
+   },
+   {
+    "start_s": 377.116,
+    "end_s": 443.591,
+    "speed": 1,
+    "caption": "2  Track page: each setting Claude changed, with Undo"
+   },
+   {
+    "start_s": 600.542,
+    "end_s": 716.911,
+    "speed": 1,
+    "caption": "3  Settings imported from another project, input set to one file"
+   },
+   {
+    "start_s": 716.914,
+    "end_s": 803.681,
+    "speed": 8,
+    "caption": "Claude is working: shown at 8x speed"
+   },
+   {
+    "start_s": 803.681,
+    "end_s": 849.975,
+    "speed": 1,
+    "caption": "3  Start-of-stage checks: the blocker, BFS2's fix, the choices left"
+   },
+   {
+    "start_s": 849.979,
+    "end_s": 987.29,
+    "speed": 8,
+    "caption": "Claude is working: shown at 8x speed"
+   },
+   {
+    "start_s": 987.29,
+    "end_s": 1038.797,
+    "speed": 1,
+    "caption": "4  A correction, saved as a note for all projects"
+   },
+   {
+    "start_s": 1489.043,
+    "end_s": 1576.561,
+    "speed": 1,
+    "caption": "5  A second project: the note is listed under Notes Claude keeps"
+   },
+   {
+    "start_s": 1576.564,
+    "end_s": 1747.995,
+    "speed": 8,
+    "caption": "Claude is working: shown at 8x speed"
+   },
+   {
+    "start_s": 1747.995,
+    "end_s": 1799.713,
+    "speed": 1,
+    "caption": "5  The second project uses the note without asking again"
+   }
+  ],
+  "edit_rule": "Actions play at 1x; Claude's four waits play at 8x with an on-screen label; idle stretches while stills were taken in the other tab, and the discarded organoid take, are cut."
+ }
+}

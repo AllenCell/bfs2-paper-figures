@@ -1,0 +1,21 @@
+check,status,detail
+Resolved truth: daughter multiplicity,PASS,0 mothers with >2 daughters; no family exclusions
+Resolved truth: birth order,PASS,0 daughters born on/before mother last frame
+CTC truth self-test,PASS,"DET, TRA and LNK equal 1 on the full uncensored curated graph"
+Division truth self-test,PASS,"159 scored divisions; precision=1, recall=1"
+Founder/generation self-test,PASS,Founder-eligible accuracy 1.00000000; all-nucleus accuracy 0.90999161. 2253 founder-5 observations remain in the all-nucleus denominator.
+Centroid identity self-test,PASS,All 594 frames reproduce every object eligible for the predicted-volume gate; 0 reference observations below that gate
+Continuity self-test,EXPLAINED,68 reference tracks contain observation gaps; identity switches=0. Missing observations are not filled.
+CTC round trip,PASS,600 frames; max centroid error 1.74e-14 µm; original/readback/matched divisions 145/145/145
+Live reference scorer parity,PASS,14 BFS window comparisons match sweeps/divfix/score_div.py within rounding; exact TP/FP/FN and founder-tree counts also checked
+Source freshness,PASS,"Truth, override, arm JSON/CTC lineage, configurations and resources still match load-time SHA256 hashes"
+Unit tests,PASS,"13 passed, 17 warnings in 3.57s"
+B7 LUT reproduction,PASS,25362/25362 rows; unmatched=0; track differences=0
+B7 parent reproduction,PASS,CSV parent differences=0/391; JSON parent differences=0; tracks=391/391
+B7 mask reproduction,PASS,600/600 masks identical
+B7 GEFF reproduction,PASS,330/330 parent links; missing=0; extra=0
+B7 raw detection-frame lists,EXPLAINED,367/391 match unique override frame sets in the supplied checker. Multiple fragments can produce multiple detections in one track/frame; this diagnostic is not a reproduction failure.
+determinism.csv,PASS,16/16 repeated metric CSVs are byte-identical
+ctc_determinism.csv,PASS,1/1 repeated metric CSVs are byte-identical
+Measured preprocessing sample,PASS,6 retained successful measured samples
+Runtime comparability,PASS,"Every tracking step was timed with its GPU idle at the start (4/4 from idle-GPU reruns of the scored steps, which shared the GPUs with other jobs). The retained 40-frame preprocessing samples used idle checks; no full-pipeline total is extrapolated."

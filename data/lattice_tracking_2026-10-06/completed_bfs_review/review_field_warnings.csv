@@ -1,0 +1,3 @@
+case_id,field,supplied_value,effective_value,reason
+"T130:parent15:children171,172",confirmed_parent_track_id,"171,172",15,Good verdict confirms displayed IDs; redundant field not applied
+"T141:parent7:children186,187",confirmed_parent_track_id,"186,187",7,Good verdict confirms displayed IDs; redundant field not applied

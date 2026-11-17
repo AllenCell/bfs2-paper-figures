@@ -1,0 +1,79 @@
+{
+  "sources": {
+    "reviews/perimeter-validation-2026-10-23/ANNOTATE_PERIMETERS.csv": "2473b196d1e472ec3d74c8c1369aa2584d2fe7355449721e4b4124ee7030cf75",
+    "reviews/perimeter-rescore-defadd9e6-2026-10-30/round1/manifest.json": "18797007af6728a11a03db5e47b3efebcda90b18e1d950e85c1eb7452bbf2320",
+    "reviews/perimeter-rescore-defadd9e6-2026-10-30/round1/mask_measurements_with_coverage.csv": "ef18ffdfd4d20bc70e41b68c656995d934887ca3d417d63bff8b80266ccf5919",
+    "reviews/perimeter-validation-2026-10-23/cnr_orientation_diagnostic.csv": "e5f50630ab044ac9f742b5fced9245276642942a37764d3a68ccee3ce165bed4",
+    "reviews/perimeter-validation-2026-10-23/frozen_locator/measurements.csv": "52d21612391a27a64b3cd811c823bda0996f13e28f631a1e130e6837d0381f9c",
+    "reviews/perimeter-round2-validation-2026-10-23/ANNOTATE_PERIMETERS.csv": "b9cf5df1abfce2ac5a5133e45e7ab7ae8afc6a5ec26f7842ca6248288e2d5261",
+    "reviews/perimeter-round2-validation-2026-10-23/manifest.json.gz": "b9ae8d8fdf2b6096a48749bde58c096349a3932cc6e02f2c62a3789a54fcf0b0",
+    "reviews/perimeter-rescore-defadd9e6-2026-10-30/round2/mask_measurements_with_coverage.csv": "2bfe4a6bd644a2246151fd51147ef1560601a94f9ff817cb95bf1ddf778a4c21",
+    "reviews/perimeter-rescore-defadd9e6-2026-10-30/round2/cnr_orientation_diagnostic.csv": "8cffe248df7c3f759a959c2f019d406847ef8b808078f195449ce3bdea970a5f",
+    "reviews/perimeter-rescore-defadd9e6-2026-10-30/round2/human_metadata.csv": "dab6a6dec2dd8b99f5ce0d2b691a5b29701f047ba498ceb39d0331eaaf5e2613",
+    "reviews/perimeter-rescore-defadd9e6-2026-10-30/round2/receipt.json": "fd7971c0ed91b5746c8e640719bd452cf98c436cd4e4ee6aff81e4da10787db0",
+    "reviews/perimeter-validation-2026-10-23/cell_identity_review.csv": "5a5d41697526ae269cc1ed5658671311da71a42e0d96f6e6fd2df6c94f3fc0fd"
+  },
+  "guides": 1344,
+  "located": 1214,
+  "cells": 51,
+  "stacks": 8,
+  "rounds": [
+    {
+      "review_round": 1,
+      "guides": 576,
+      "located": 550
+    },
+    {
+      "review_round": 2,
+      "guides": 768,
+      "located": 664
+    }
+  ],
+  "human_status_counts": {
+    "located": 1214,
+    "unreviewed": 127,
+    "ambiguous": 2,
+    "no_visible_boundary": 1
+  },
+  "pair_counts": [
+    {
+      "power": "H",
+      "model": "cpdino",
+      "edges": 641
+    },
+    {
+      "power": "H",
+      "model": "cpsam",
+      "edges": 638
+    },
+    {
+      "power": "L",
+      "model": "cpdino",
+      "edges": 515
+    },
+    {
+      "power": "L",
+      "model": "cpsam",
+      "edges": 512
+    }
+  ],
+  "conditional_boundary_view": {
+    "excluded_cells": [
+      {
+        "plane_id": "MB15_F3-H-S07_ref336",
+        "boundary_panel_role": "fragmentation_reported_separately",
+        "human_note": "mask fragmented",
+        "audit": "Native restored cpdino labels 336 and 62 partition the human-marked cell; label 336 is the correct selected reference but only one fragment. Raw/restored and both models remain in full-data tables."
+      }
+    ],
+    "cells": 50,
+    "rule": "Human-flagged fragmented cell excluded as a whole from both models and inputs; full-data paired_edges/cells/cnr tables retained. This is conditional boundary placement, not overall segmentation quality."
+  },
+  "measurement": "Absolute radial mask-to-human distance on same native XY plane; one shared human boundary for both inputs. Not shortest surface distance or subpixel resolution.",
+  "missing": "One target-label exit and origin inside target required; absent and multiple exits remain coverage failures, not zero errors. Pairing is per edge/model.",
+  "cnr": "Raw-image membrane band at human point, normal from adjacent HUMAN perimeter points. Native pixels: signal +/-0.20 um, tangent +/-0.65 um, flanks 0.65-1.30 um, flank-centered MAD noise. Not legacy cell-wide intrinsic CNR.",
+  "cnr_missing": "CNR plot uses positive unflagged bands with both adjacent human points. Other edges remain in depth and paired plots. Complete CSVs preserve exclusions.",
+  "cnr_aggregation": "Fixed CNR bins 0,0.5,1,2,4,8,inf. Average paired edges within cell/bin, then cells within stack/bin, then equal stack means. No fitted trend or significance test.",
+  "independence": "Development annotations on eight previously inspected stacks. Repeated edges are not independent cells or stacks. Automatic locator accuracy is separate.",
+  "examples": "Original review: one plane per power/depth stratum, nearest band centre among planes with >=20 located edges; selection does not use model error."
+}

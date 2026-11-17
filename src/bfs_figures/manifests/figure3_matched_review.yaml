@@ -1,0 +1,33 @@
+name: figure3_matched_review
+title: Figure 3 portable native sections and historical-reference layout archive
+kind: numerical-tables-and-lossless-native-sections
+related_figures: [figure_3]
+source_path: 'F:\BFS_final_figures_20260921'
+local_paths:
+  - data/figure3_matched_review/
+  - data/figure3_crop_audit_2026-09-23/
+  - data/matched_benchmark_complete_2026-09-22/figure_3_cell_by_nuclei_expand_ap.csv
+  - data/matched_benchmark_complete_2026-09-22/figure_3_cell_by_nuclei_expand_depth_and_cnr.csv
+  - data/matched_benchmark_complete_2026-09-22/figure_3_cell_by_nuclei_expand_cnr_depth_facets.csv
+produced_by: >-
+  uv run python scripts/render_figure3_layout_review.py (portable redraw);
+  scripts/stage_figure3_orthogonal.py --root /mnt/f/BFS_final_figures_20260921
+  (re-extract native sections); the stage step of D:/BFS_repro_main_20261027/republish_v5/fig3/assemble.sh
+  (sections re-extracted from the masks regenerated on BFS main defadd9e6); scripts/audit_figure3_crop_support.py
+  --root /mnt/f/BFS_final_figures_20260921 (full-volume crop control).
+n_stacks: 50
+n_predictions: 400
+s3uri: null
+primary_data:
+  study: data/matched_benchmark_complete_2026-09-22/study.json
+  source_image_and_mask_hashes: data/figure3_matched_review/metadata.json
+  crop_source_records: data/figure3_crop_audit_2026-09-23/source_records.json
+  full_input_release_inventory: release/manifests/by-figure/figure_3.csv
+notes: >-
+  Canonical Figure 3 uses the matched-cpdino reference and these same native sections. Quantitative
+  data cover 50 scenes; image examples are S00 from each power. Archived historical overlays retain the earlier cpdino-derived reference; canonical
+  overlays use the saved new_cpdino channel at CP-6. Historical CP0 was reconstructed
+  from archived code and is not a directly logged run parameter. Current cell
+  predictions use CP-6, anisotropy3.09, downsampling2, Z/XY smoothing2/0 and cell-by-nuclei
+  harmonization with boundary expansion. Native sections reproduce artwork, not the
+  full inference experiment. S3 destination/public availability remains unset.

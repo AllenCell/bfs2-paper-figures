@@ -1,0 +1,110 @@
+[build-system]
+requires = ["uv_build>=0.9,<0.13"]
+build-backend = "uv_build"
+
+[project]
+name = "bfs-figures"
+version = "0.1.0"
+description = "Regenerates every figure in the BFS2 Cell Reports Methods manuscript"
+readme = "README.md"
+license = "BSD-3-Clause"
+requires-python = ">=3.13"
+authors = [{ name = "Derek Thirstrup" }]
+keywords = ["microscopy", "3d-segmentation", "reproducibility", "figures", "cellpose"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+
+# Pinned tightly on purpose: a figure that redraws differently after a minor
+# matplotlib release is a figure whose provenance record is wrong.
+dependencies = [
+    "matplotlib>=3.11,<3.12",
+    "numpy>=2.5,<3",
+    "pandas>=2.3,<3",
+    "scipy>=1.18,<2",
+    "pyyaml>=6.0,<7",
+    # Composes the panel PDFs onto one page by transforming page objects, so the
+    # figure stays vector and its text stays editable in Illustrator.
+    "pypdf>=6,<7",
+    "pillow>=12,<13",
+    # build-supp-tables writes the tables as markdown and as a workbook.
+    "tabulate>=0.9",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+# Only needed by the workflows that read masks or intensity volumes directly:
+# the inter-model consensus re-analysis and the micrograph panels.
+images = [
+    "tifffile>=2026.8",
+    "scikit-image>=0.26,<0.27",
+    "imagecodecs>=2026.1",
+]
+membrane-review = [
+    "scikit-learn>=1.7,<2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.14",
+    "mypy>=1.18",
+    # Renders the built PDFs so check-figure-layout can inspect what actually
+    # ships, rather than what matplotlib was asked to draw.
+    "pypdfium2>=5",
+    "pre-commit>=4",
+]
+
+[project.scripts]
+bfs-figures = "bfs_figures.cli:main"
+
+[project.urls]
+Repository = "https://github.com/AllenCell/bfs2-paper-figures"
+Software = "https://github.com/derekthirstrup/BFS"
+
+[tool.uv.build-backend]
+module-root = "src"
+module-name = "bfs_figures"
+
+[tool.ruff]
+# Frozen evidence: scripts committed byte-for-byte with their snapshots.
+extend-exclude = [
+    "data/workstation_audit",
+    "data/segmentation_scaling_2026-10-29_beaker",
+    "data/performance/october_2026",
+    "scripts/vendor",
+]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = [
+    # Micrometres, multiplication signs, greater-or-equal and en dashes are the
+    # correct characters for a scientific figure and its legend. Ruff flags them
+    # as ambiguous unicode; here they are deliberate.
+    "RUF001",
+    "RUF002",
+    "RUF003",
+]
+
+# Figure modules carry their legends and panel tables in docstrings. A markdown
+# table cannot be wrapped without breaking it, and a caption reads worse split
+# mid-sentence, so line length is not enforced on the text-heavy modules.
+[tool.ruff.lint.per-file-ignores]
+"src/bfs_figures/workflows/figures/*.py" = ["E501"]
+"src/bfs_figures/library/visualize/platform_panels.py" = ["E501"]
+"src/bfs_figures/workflows/production/build_supp_tables.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.13"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Tests run against the source tree, so a plain `pytest` works without an install.
+pythonpath = ["src"]
+markers = ["needs_primary_data: requires primary data that is not committed here"]

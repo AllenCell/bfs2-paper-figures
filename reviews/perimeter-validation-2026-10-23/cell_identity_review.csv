@@ -1,0 +1,2 @@
+plane_id,boundary_panel_role,human_note,audit
+MB15_F3-H-S07_ref336,fragmentation_reported_separately,mask fragmented,"Native restored cpdino labels 336 and 62 partition the human-marked cell; label 336 is the correct selected reference but only one fragment. Raw/restored and both models remain in full-data tables."

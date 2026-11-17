@@ -1,0 +1,57 @@
+{
+ "results_roots": {
+  "restored_image": "/mnt/d/BFS_repro_main_20261027/republish_v5/s3s5/matched_benchmark_results",
+  "own_input_raw": "/mnt/d/BFS_repro_main_20261027/republish_v5/s3s5/matched_benchmark_results_raw_image",
+  "edge_ceiling_shifts": "/mnt/d/BFS_repro_main_20261027/republish_v5/s3s5/matched_benchmark_results_shifts",
+  "pre_harmonization": null
+ },
+ "scorings": [
+  "own_input",
+  "restored_image"
+ ],
+ "metric_script": "/mnt/f/seg_boundary_alignment_score/optimized/boundary_alignment_metric.py",
+ "metric_script_sha256": "414be59f9d328e1f51437ce06ac694ab5f08fe0e88f6b46da691ef38cecb9b3d",
+ "stacks": [
+  "F2-H-S00",
+  "F2-H-S05",
+  "F2-H-S17",
+  "F2-H-S24",
+  "F2-L-S05",
+  "F2-L-S11",
+  "F2-L-S14",
+  "F2-L-S21"
+ ],
+ "excluded_reference_objects": {
+  "list": "excluded_objects.csv",
+  "n_listed_for_figure": 161,
+  "n_applied": 26,
+  "rule": "hand-reviewed debris and pieces of other cells, left out"
+ },
+ "planned_stacks": [
+  "F2-H-S24",
+  "F2-H-S17",
+  "F2-H-S00",
+  "F2-H-S05",
+  "F2-L-S21",
+  "F2-L-S14",
+  "F2-L-S11",
+  "F2-L-S05"
+ ],
+ "reference_table": "figure2_reference_options_2026-09-23/matched_cpdino/reference_object_scores.csv.gz",
+ "gradient": "sobel (H2B)",
+ "normal_offset": {
+  "search_um": 1.5,
+  "step_um": 0.05,
+  "k_sigma": 3.0,
+  "max_samples": 2000
+ },
+ "psf_fwhm_um": {
+  "lateral": 0.286,
+  "axial": 1.192,
+  "objective": "Nikon Plan Apo 40x/1.25 NA water",
+  "emission_um": 0.7
+ },
+ "paired": "raw vs restored compared on reference objects both inputs of the model scored",
+ "binning": "z: floor(z/10)*10+5; CNR: floor(cnr)+0.5 for 0<=cnr<20; SA:V ratio: 0.05 bins 0.95-1.6; n>=30",
+ "shape": "sa_v_ratio = smoothed-surface area (marching cubes at 0.5 on the mask blurred by 1 voxel) / area of the ellipsoid with the object's second-moment axes scaled to its volume (Thomsen p=1.6075); objects touching the stack edge excluded"
+}

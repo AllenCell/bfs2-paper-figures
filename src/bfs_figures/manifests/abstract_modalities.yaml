@@ -1,0 +1,22 @@
+name: abstract_modalities
+title: Graphical-abstract image tiles cropped from the BFS2 summary renders
+kind: figure-source
+related_figures: [graphical_abstract]
+source_path: 'D:\bfs_movies'
+local_path: data/abstract_modalities/
+sha256: 195804179dba99ac37e3b692720f54dc898ea7ed39000ee86f43e7cfb129551b
+produced_by: BFS_ABSTRACT_RENDERS=/mnt/d/bfs_movies bfs-figures extract-abstract-tiles
+s3uri: null
+files:
+  tiles.npz: Ten RGB crops in source pixels, without resampling or display adjustment.
+  metadata.json: Source render hashes, frame times, crop boxes and source scale-bar lengths.
+notes: >-
+  The tiles are crops of rendered summary movies and stills (ref_lumenoid_S21_16x9.mp4,
+  rotation_S21_still.png, lattice_tracks_1x1_still.png, labelfree_tom20_16x9.mp4), not of
+  the primary acquisitions. The renders and the script that produced them are not in this
+  repository, so the acquisitions, masks and display windows behind each render still
+  need to be recorded here by the author. Movie frames were decoded with ffmpeg and
+  carry H.264 compression. Scale-bar lengths are the 20 um bars drawn by each render; in
+  perspective 3D views they apply at the render's reference plane only. The modality of
+  rotation_S21_still.png (its caption reads Nikon 40x spinning disk) was assigned by the
+  author and should be confirmed against acquisition metadata before submission.

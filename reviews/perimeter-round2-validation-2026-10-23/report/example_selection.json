@@ -1,0 +1,26 @@
+[
+  [
+    "P2_F3-L-S18_70-80_ref416_A060",
+    "Largest reserved-stack error"
+  ],
+  [
+    "P2_F3-L-S18_50-60_ref375_A165",
+    "Other reserved-stack error above 1 \u00b5m"
+  ],
+  [
+    "P2_F3-H-S07_50-60_ref175_A165",
+    "Largest high-irradiance error"
+  ],
+  [
+    "P2_F3-L-S00_50-60_ref421_A015",
+    "Largest development low-irradiance error"
+  ],
+  [
+    "P2_F3-H-S17_80-90_ref364_A000",
+    "Reserved high: withheld deep boundary"
+  ],
+  [
+    "P2_F3-L-S18_80-90_ref431_A000",
+    "Reserved low: withheld deep boundary"
+  ]
+]

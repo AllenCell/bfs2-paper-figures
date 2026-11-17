@@ -1,0 +1,286 @@
+{
+  "object_table_sha256": "410c404282ade3308618f1209f899fc9bd9f9767cbe98bbb5e0567636235fb8e",
+  "selection": "Illustrative object-level diagnostic cases. Cell examples are chosen by rule in the final plotted low-CAAX depth bin (120-130 um, CPSAM): cell-excess is the restored detection whose volume ratio is nearest the bin median; cell-miss is the highest-IoU restored miss that a raw prediction also overlaps, or the highest-IoU restored miss when none does (the case on the masks regenerated on BFS main defadd9e6). The rules return the original labels 1132 and 899 on the published masks. Nuclear examples keep their original labels, whose descriptions still hold. These examples do not select or change the cohort scores.",
+  "cases": [
+    {
+      "key": "nuclear_recovery",
+      "stack": "F2-L-S21",
+      "gt_label": 170,
+      "title": "E/F: nuclear recovery",
+      "spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "crop_zyx": [
+        128,
+        190,
+        493,
+        645,
+        511,
+        657
+      ],
+      "center_zyx": [
+        160,
+        568,
+        587
+      ],
+      "reference_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-L-S21_cpdino_restored/nuclei.tif",
+      "reference_sha256": "b77d8504e095a5ccd4cc030843b7ddf879dab5c668b3c13215de9248f3c504a6",
+      "sources": {
+        "raw": {
+          "image_path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/Raw_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+          "image_sha256": "85c9f2eb088068743809046a7f0144151325ad66e3dc5c7dc2e230c0d0f035d2",
+          "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-L-S21_cpsam_raw/nuclei.tif",
+          "prediction_sha256": "28c0d0097fb9b0595f6276d6836174cd98fcf5a3ef50ef63504c2c0bb33ed38f"
+        },
+        "restored": {
+          "image_path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+          "image_sha256": "0087138b2a88103b2ec01881347264084b4d52c7e149def92471c08597863c86",
+          "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-L-S21_cpsam_restored/nuclei.tif",
+          "prediction_sha256": "30c32f63cea10f1bc8e464d63077fb83f7efa0514833c2bc790a80ffc7ff7709"
+        }
+      },
+      "limits": {
+        "raw": [
+          95.0,
+          138.0
+        ],
+        "restored": [
+          5412.73,
+          29165.045
+        ]
+      },
+      "metrics": {
+        "raw": {
+          "best_iou": 0,
+          "detected": false,
+          "reference_volume_um3": 1050.1237500000002,
+          "prediction_volume_um3": null,
+          "ratio_pct": null,
+          "prediction_id": null
+        },
+        "restored": {
+          "best_iou": 0.9014141008925886,
+          "detected": true,
+          "reference_volume_um3": 1050.1237500000002,
+          "prediction_volume_um3": 952.420625,
+          "ratio_pct": 90.69603701468516,
+          "prediction_id": 161
+        }
+      },
+      "asset": "nuclear_recovery.npz",
+      "asset_sha256": "d7d627d54a2fd318719781516c93522850c41a4a51d4c448fb78541eb8e0a5c0"
+    },
+    {
+      "key": "nuclear_residual",
+      "stack": "F2-L-S21",
+      "gt_label": 171,
+      "title": "E: residual nuclear mismatch",
+      "spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "crop_zyx": [
+        112,
+        178,
+        81,
+        251,
+        407,
+        577
+      ],
+      "center_zyx": [
+        154,
+        176,
+        495
+      ],
+      "reference_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-L-S21_cpdino_restored/nuclei.tif",
+      "reference_sha256": "b77d8504e095a5ccd4cc030843b7ddf879dab5c668b3c13215de9248f3c504a6",
+      "sources": {
+        "raw": {
+          "image_path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/Raw_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+          "image_sha256": "85c9f2eb088068743809046a7f0144151325ad66e3dc5c7dc2e230c0d0f035d2",
+          "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-L-S21_cpsam_raw/nuclei.tif",
+          "prediction_sha256": "28c0d0097fb9b0595f6276d6836174cd98fcf5a3ef50ef63504c2c0bb33ed38f"
+        },
+        "restored": {
+          "image_path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+          "image_sha256": "0087138b2a88103b2ec01881347264084b4d52c7e149def92471c08597863c86",
+          "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-L-S21_cpsam_restored/nuclei.tif",
+          "prediction_sha256": "30c32f63cea10f1bc8e464d63077fb83f7efa0514833c2bc790a80ffc7ff7709"
+        }
+      },
+      "limits": {
+        "raw": [
+          93.0,
+          139.0
+        ],
+        "restored": [
+          3534.99,
+          31470.515000000003
+        ]
+      },
+      "metrics": {
+        "raw": {
+          "best_iou": 0,
+          "detected": false,
+          "reference_volume_um3": 780.251875,
+          "prediction_volume_um3": null,
+          "ratio_pct": null,
+          "prediction_id": null
+        },
+        "restored": {
+          "best_iou": 0.34671479440027314,
+          "detected": false,
+          "reference_volume_um3": 780.251875,
+          "prediction_volume_um3": null,
+          "ratio_pct": null,
+          "prediction_id": 145
+        }
+      },
+      "asset": "nuclear_residual.npz",
+      "asset_sha256": "4a32f9073d1e11357af50d8e398678b5cae93f580a1ee920ea99b10349b2963a"
+    },
+    {
+      "key": "cell_excess",
+      "stack": "F3-L-S08",
+      "gt_label": 915,
+      "title": "F: larger predicted cell",
+      "spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "crop_zyx": [
+        198,
+        274,
+        807,
+        989,
+        743,
+        901
+      ],
+      "center_zyx": [
+        243,
+        893,
+        820
+      ],
+      "reference_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S08__cpdino__restored/cell.tif",
+      "reference_sha256": "16359e059a739ce6933636e19df04de63605cae9da1ac15b51f868d2eb5788b3",
+      "sources": {
+        "raw": {
+          "image_path": "/mnt/f/Project_3.13_single tp_3.15%_488_40.7%_640/preprocessed/Raw_Crop/3500008161_20251118_Nikon1_3.15_40.6_S8/3500008161_20251118_Nikon1_3.15_40.6_S8_C0_T0001.tif",
+          "image_sha256": "c224035b04bcab68b0fa7140ef7dc1c8e4dc1d68fd94474a608da31b1bd250eb",
+          "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S08__cpsam__raw/cell.tif",
+          "prediction_sha256": "cb5a9a6850e92cd24bbcf1d1afdf1a0b18b6d7144c1193cc8739c9fcc492c9fc"
+        },
+        "restored": {
+          "image_path": "/mnt/f/Project_3.13_single tp_3.15%_488_40.7%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_3.15_40.6_S8/3500008161_20251118_Nikon1_3.15_40.6_S8_C0_T0001.tif",
+          "image_sha256": "5312726aeaf92f3ca4dc04f9ac1e51654d3a82e54cd5bab11860578786203f7b",
+          "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S08__cpsam__restored/cell.tif",
+          "prediction_sha256": "16cdb570f93427cf9318522cbce901a2b50dda435716a9ac8c79684f8228becc"
+        }
+      },
+      "limits": {
+        "raw": [
+          94.0,
+          137.0
+        ],
+        "restored": [
+          2385.55,
+          9134.674999999996
+        ]
+      },
+      "metrics": {
+        "raw": {
+          "best_iou": 0,
+          "detected": false,
+          "reference_volume_um3": 1955.7525000000005,
+          "prediction_volume_um3": null,
+          "ratio_pct": null,
+          "prediction_id": null
+        },
+        "restored": {
+          "best_iou": 0.8789861393816032,
+          "detected": true,
+          "reference_volume_um3": 1955.7525000000005,
+          "prediction_volume_um3": 2139.4343750000003,
+          "ratio_pct": 109.39187729531214,
+          "prediction_id": 915
+        }
+      },
+      "asset": "cell_excess.npz",
+      "asset_sha256": "6bc967469bb951f445180f7bdcf69bc9d3804d42b08b473b45a014bd7db5328d"
+    },
+    {
+      "key": "cell_miss",
+      "stack": "F3-L-S08",
+      "gt_label": 928,
+      "title": "E: residual cell mismatch",
+      "spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "crop_zyx": [
+        200,
+        292,
+        785,
+        969,
+        549,
+        711
+      ],
+      "center_zyx": [
+        252,
+        875,
+        632
+      ],
+      "reference_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S08__cpdino__restored/cell.tif",
+      "reference_sha256": "16359e059a739ce6933636e19df04de63605cae9da1ac15b51f868d2eb5788b3",
+      "sources": {
+        "raw": {
+          "image_path": "/mnt/f/Project_3.13_single tp_3.15%_488_40.7%_640/preprocessed/Raw_Crop/3500008161_20251118_Nikon1_3.15_40.6_S8/3500008161_20251118_Nikon1_3.15_40.6_S8_C0_T0001.tif",
+          "image_sha256": "c224035b04bcab68b0fa7140ef7dc1c8e4dc1d68fd94474a608da31b1bd250eb",
+          "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S08__cpsam__raw/cell.tif",
+          "prediction_sha256": "cb5a9a6850e92cd24bbcf1d1afdf1a0b18b6d7144c1193cc8739c9fcc492c9fc"
+        },
+        "restored": {
+          "image_path": "/mnt/f/Project_3.13_single tp_3.15%_488_40.7%_640/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_3.15_40.6_S8/3500008161_20251118_Nikon1_3.15_40.6_S8_C0_T0001.tif",
+          "image_sha256": "5312726aeaf92f3ca4dc04f9ac1e51654d3a82e54cd5bab11860578786203f7b",
+          "prediction_path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S08__cpsam__restored/cell.tif",
+          "prediction_sha256": "16cdb570f93427cf9318522cbce901a2b50dda435716a9ac8c79684f8228becc"
+        }
+      },
+      "limits": {
+        "raw": [
+          89.0,
+          135.0
+        ],
+        "restored": [
+          3734.14,
+          9598.965
+        ]
+      },
+      "metrics": {
+        "raw": {
+          "best_iou": 0,
+          "detected": false,
+          "reference_volume_um3": 2589.0800000000004,
+          "prediction_volume_um3": null,
+          "ratio_pct": null,
+          "prediction_id": null
+        },
+        "restored": {
+          "best_iou": 0.4692005242463958,
+          "detected": false,
+          "reference_volume_um3": 2589.0800000000004,
+          "prediction_volume_um3": null,
+          "ratio_pct": null,
+          "prediction_id": 941
+        }
+      },
+      "asset": "cell_miss.npz",
+      "asset_sha256": "4bcb8f5729f801ac727a52411fe7a91ec4ea25ba9c20bf0843073246e6719eb5"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "figure": "membrane_boundary_review",
+  "complete_figure": true,
+  "built_at": "2026-10-23T19:32:37+00:00",
+  "figure_repo": {
+    "commit": "b927aa7",
+    "branch": "fix/label-free-full-field-views",
+    "dirty": false
+  },
+  "bfs": {
+    "version": "2.32.0",
+    "ref": "origin/main",
+    "commit": "458e2bfe"
+  },
+  "inputs": [
+    {
+      "path": "data/membrane_validation_2026-10-23/all_mask_review.csv",
+      "sha256": "c2c369d6db60bdb7",
+      "bytes": 25039
+    },
+    {
+      "path": "data/membrane_validation_2026-10-23/examples.json",
+      "sha256": "c11c0adbae9efc36",
+      "bytes": 7738
+    },
+    {
+      "path": "data/membrane_validation_2026-10-23/examples.npz",
+      "sha256": "1c431c2852173eb7",
+      "bytes": 227604
+    },
+    {
+      "path": "data/membrane_validation_2026-10-23/localizer_review.csv",
+      "sha256": "d4df155ac38dad93",
+      "bytes": 6964
+    },
+    {
+      "path": "data/membrane_validation_2026-10-23/paired_mask_review.csv",
+      "sha256": "3e5cd8027f7603ed",
+      "bytes": 4369
+    },
+    {
+      "path": "data/membrane_validation_2026-10-23/provenance.json",
+      "sha256": "62b0a0997d176653",
+      "bytes": 2008
+    }
+  ],
+  "primary_data": [
+    {
+      "manifest": "membrane_validation",
+      "title": "Human-reviewed membrane boundaries and experimental localizer coverage",
+      "source_path": "F:\\BFS_membrane_boundary_review_20261023; frozen reviews/s5-membrane-validation-2026-10-23 and reviews/s5-spatial-refinement-2026-10-23",
+      "produced_by": "python scripts/stage_membrane_validation_supplement.py; bfs-figures membrane-boundary-review"
+    }
+  ],
+  "outputs": {
+    ".ai": {
+      "name": "membrane_boundary_review.ai",
+      "sha256": "485cef44deacf64b"
+    },
+    ".pdf": {
+      "name": "membrane_boundary_review.pdf",
+      "sha256": "485cef44deacf64b"
+    },
+    ".svg": {
+      "name": "membrane_boundary_review.svg",
+      "sha256": "d665bd25c1878e7e"
+    },
+    "_page1.pdf": {
+      "name": "membrane_boundary_review_page1.pdf",
+      "sha256": "a0c8a1d100c6deb0"
+    },
+    "_page1.svg": {
+      "name": "membrane_boundary_review_page1.svg",
+      "sha256": "d665bd25c1878e7e"
+    },
+    "_page2.pdf": {
+      "name": "membrane_boundary_review_page2.pdf",
+      "sha256": "efe94990cfd44bd9"
+    },
+    "_page2.svg": {
+      "name": "membrane_boundary_review_page2.svg",
+      "sha256": "7ddfcb6c01452c4e"
+    },
+    "_page3.pdf": {
+      "name": "membrane_boundary_review_page3.pdf",
+      "sha256": "cdf706d9d8ebd438"
+    },
+    "_page3.svg": {
+      "name": "membrane_boundary_review_page3.svg",
+      "sha256": "18d77f9d5ce58585"
+    },
+    "_page4.pdf": {
+      "name": "membrane_boundary_review_page4.pdf",
+      "sha256": "569c9c9f0fbbc1f4"
+    },
+    "_page4.svg": {
+      "name": "membrane_boundary_review_page4.svg",
+      "sha256": "d5930f6d4666c667"
+    },
+    "_page5.pdf": {
+      "name": "membrane_boundary_review_page5.pdf",
+      "sha256": "c153dbda0cfaa6cc"
+    },
+    "_page5.svg": {
+      "name": "membrane_boundary_review_page5.svg",
+      "sha256": "b6e559163d0c42fb"
+    },
+    "_page6.pdf": {
+      "name": "membrane_boundary_review_page6.pdf",
+      "sha256": "baa04296af9b4ad5"
+    },
+    "_page6.svg": {
+      "name": "membrane_boundary_review_page6.svg",
+      "sha256": "a1c23a4ee8a708d1"
+    }
+  }
+}

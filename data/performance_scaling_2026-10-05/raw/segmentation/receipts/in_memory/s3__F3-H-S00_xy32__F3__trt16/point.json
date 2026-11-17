@@ -1,0 +1,119 @@
+{
+ "arm": "s3__F3-H-S00_xy32__F3__trt16",
+ "series": "s3",
+ "point": "xy32",
+ "mode": "pipeline",
+ "variant": "F3",
+ "backend": "trt16",
+ "dataset": "F3-H-S00_xy32",
+ "x_vox": 8886519040.0,
+ "cellpose_voxels": null,
+ "network_voxels": null,
+ "input_voxels": null,
+ "code_sha": null,
+ "wt": "/home/derekt/bfs_wt/segpr",
+ "cap": "torch 0.9 + CuPy 90% + whole device 90%",
+ "started": "2026-10-03 12:01:08",
+ "returncode": -9,
+ "process_wall_s": 3795.7,
+ "job_s": null,
+ "wall_s": 3795.7,
+ "peak_ram_gb": 160.11,
+ "peak_ram_anon_gb": 116.57,
+ "min_avail_gb": 39.7,
+ "gpu_device_peak_gb": 37.77,
+ "gpu_idle_gb": 0.73,
+ "torch_peak_alloc_gb": null,
+ "torch_peak_resv_gb": null,
+ "cupy_peak_total_gb": null,
+ "trt_static_gb": null,
+ "gpu_own_peak_gb": 0,
+ "n_nuclei": null,
+ "n_cells": null,
+ "oom": {},
+ "killed": "system available 39.7 GB < 40 GB (tree RSS 160.1 GB) at 63.0 min",
+ "status": "hit host-RAM cap at 117 GB anonymous (system available 39.7 GB < 40 GB (tree RSS 160.1 GB) at 63.0 min)",
+ "kind": "timing",
+ "shared": false,
+ "gpu_uuid": "GPU-3f190142-b569-f3f6-3d56-95c91d7642f1",
+ "retry_solo": false,
+ "contaminated": false,
+ "shared_gpu_memory": {
+  "max_gb": 65.9,
+  "t_min": 1.0,
+  "note": "own shared GPU memory +65.9 GB with the device at 37.8 GB: page-locked host memory (or a spill at another limit), not contamination"
+ },
+ "timing_valid": false,
+ "contamination": [],
+ "contamination_ignored": [],
+ "gpu_clean_verified": "YES; gate open 2026-10-03 12:01:06; unaccounted max 1.7 GB; spill max 65.9 GB",
+ "load1_max": 2.87,
+ "windows_free_min_gb": 82.3,
+ "gate": {
+  "event": "GATE_OPEN",
+  "label": "s3__F3-H-S00_xy32__F3__trt16",
+  "time": "2026-10-03 12:01:06",
+  "waited_s": 61,
+  "samples": 7,
+  "window_s": 60.5,
+  "target_uuid": "GPU-3f190142-b569-f3f6-3d56-95c91d7642f1",
+  "target_mem_max_mib": 747.0,
+  "target_util_max": 0.0,
+  "all_gpus_last": [
+   {
+    "index": "0",
+    "uuid": "GPU-f59eb010-73da-4b37-4fbf-a89519cd3b92",
+    "mem_mib": 89.0,
+    "util": 0.0
+   },
+   {
+    "index": "1",
+    "uuid": "GPU-3f190142-b569-f3f6-3d56-95c91d7642f1",
+    "mem_mib": 747.0,
+    "util": 0.0
+   }
+  ],
+  "other_gpu_mem_max_mib": 89.0,
+  "load": [
+   1.02,
+   1.3,
+   1.32
+  ],
+  "foreign": {
+   "pattern": [],
+   "libcuda": [],
+   "cvd_target": []
+  },
+  "compute_apps": "",
+  "disk": {
+   "d_read_mean_mbs": 0.0,
+   "d_write_mean_mbs": 0.0,
+   "f_total_mean_mbs": 0.0,
+   "c_total_mean_mbs": 0.1,
+   "win_cpu_mean_mbs": 0.8,
+   "d_read_max_mbs": 0.0,
+   "d_write_max_mbs": 0.0,
+   "f_total_max_mbs": 0.0,
+   "c_total_max_mbs": 0.6,
+   "win_cpu_max_mbs": 2.5,
+   "d_total_mean_mbs": 0.0,
+   "d_total_max_mbs": 0.0,
+   "samples": 30,
+   "wsl_io_hogs": []
+  },
+  "windows": {
+   "shared": {
+    "luid_0x00000000_0x0001f50a_phys_0": 32661504,
+    "luid_0x00000000_0x00020691_phys_0": 8192,
+    "luid_0x00000000_0x000206c1_phys_0": 1597440
+   },
+   "dedicated": {
+    "luid_0x00000000_0x0001f50a_phys_0": 795611136,
+    "luid_0x00000000_0x00020691_phys_0": 0,
+    "luid_0x00000000_0x000206c1_phys_0": 99966976
+   },
+   "win_free_gb": 213.0
+  },
+  "mode": "timing"
+ }
+}

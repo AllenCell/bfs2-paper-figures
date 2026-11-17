@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "kind": "lossless native sections, not raw-volume replacement",
+  "study_sha256": "8ed45d0bd41e0b7891f6cc5bc372e802b572997c405a90fc05ec606f87e1c16d",
+  "powers": {
+    "high": {
+      "asset": "high_sections.npz",
+      "asset_sha256": "8816dbc50ecb6c73a14e941a64fb52f505404310c75c1f7cea577ca8496d9857",
+      "bytes": 3978456,
+      "metadata": {
+        "scene": "F2-H-S24",
+        "irradiance_mW_cm2": 1820,
+        "panel": "E",
+        "spacing_zyx_um": [
+          0.5,
+          0.161888,
+          0.161888
+        ],
+        "shape_zyx": [
+          220,
+          880,
+          895
+        ],
+        "sections": [
+          {
+            "z": 50,
+            "y": 212,
+            "x": 438,
+            "crop_zyx": [
+              0,
+              101,
+              58,
+              367,
+              284,
+              593
+            ],
+            "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+          },
+          {
+            "z": 170,
+            "y": 201,
+            "x": 392,
+            "crop_zyx": [
+              119,
+              220,
+              47,
+              356,
+              238,
+              547
+            ],
+            "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+          }
+        ],
+        "sources": {
+          "raw": {
+            "path": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/Raw_Crop_nuclei_train/3500008161_20251118_Nikon1_25.23_40.6_S24_C1_T0001.tif",
+            "sha256": "7c8632a5d55baaade938e3a3d6151fb0e4da509c707df7b8bffb81ab96df2287"
+          },
+          "restored": {
+            "path": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/Training/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_nuclei_train/3500008161_20251118_Nikon1_25.23_40.6_S24_C1_T0001.tif",
+            "sha256": "50d71c3883965e2ad6572871ec16b67db429b1def74ab82f244308567f6229a8"
+          },
+          "comparison": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-H-S24_cpdino_restored/nuclei.tif",
+            "sha256": "b860f032fdea132981eb7ac8aa350330d624649cd20b00229545af62122e3201",
+            "scoring_receipt": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/assembly/study_root/analysis/cases/F2-H-S24/cpdino/restored/nuclei/complete.json",
+            "model": "cpdino",
+            "input": "restored",
+            "nuclear_cellprob": 0
+          },
+          "raw_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-H-S24_cpsam_raw/nuclei.tif",
+            "sha256": "c71e4561b6d5ea34caa73c67a23e72e166b2af75112366f0528276f70f8e5dd8",
+            "scoring_receipt": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/assembly/study_root/analysis/cases/F2-H-S24/cpsam/raw/nuclei/complete.json",
+            "model": "cpsam",
+            "input": "raw",
+            "nuclear_cellprob": 0
+          },
+          "restored_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-H-S24_cpsam_restored/nuclei.tif",
+            "sha256": "da72d45f1952e204f6ed019b9751fea9a37f707d3a98ad11c52e6cdc03900f9b",
+            "scoring_receipt": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/assembly/study_root/analysis/cases/F2-H-S24/cpsam/restored/nuclei/complete.json",
+            "model": "cpsam",
+            "input": "restored",
+            "nuclear_cellprob": 0
+          }
+        },
+        "image_limits": {
+          "raw": [
+            103.0,
+            475.0
+          ],
+          "restored": [
+            0.0,
+            50133.00499999989
+          ]
+        },
+        "xy_matches_existing_main_panels": true,
+        "contours": "2D boundaries of native mask sections; no projection",
+        "all_inputs_share_section_coordinates": true
+      }
+    },
+    "low": {
+      "asset": "low_sections.npz",
+      "asset_sha256": "e9f9e68bcbd53d9cebb3cddafabb41637dcbd550f43513044fd0c7ffd070dbcb",
+      "bytes": 4058315,
+      "metadata": {
+        "scene": "F2-L-S21",
+        "irradiance_mW_cm2": 224,
+        "panel": "F",
+        "spacing_zyx_um": [
+          0.5,
+          0.1625,
+          0.1625
+        ],
+        "shape_zyx": [
+          221,
+          807,
+          917
+        ],
+        "sections": [
+          {
+            "z": 50,
+            "y": 180,
+            "x": 430,
+            "crop_zyx": [
+              0,
+              101,
+              26,
+              335,
+              276,
+              585
+            ],
+            "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+          },
+          {
+            "z": 170,
+            "y": 199,
+            "x": 432,
+            "crop_zyx": [
+              120,
+              221,
+              45,
+              354,
+              278,
+              587
+            ],
+            "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+          }
+        ],
+        "sources": {
+          "raw": {
+            "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/Raw_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+            "sha256": "85c9f2eb088068743809046a7f0144151325ad66e3dc5c7dc2e230c0d0f035d2"
+          },
+          "restored": {
+            "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+            "sha256": "0087138b2a88103b2ec01881347264084b4d52c7e149def92471c08597863c86"
+          },
+          "comparison": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-L-S21_cpdino_restored/nuclei.tif",
+            "sha256": "b77d8504e095a5ccd4cc030843b7ddf879dab5c668b3c13215de9248f3c504a6",
+            "scoring_receipt": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/assembly/study_root/analysis/cases/F2-L-S21/cpdino/restored/nuclei/complete.json",
+            "model": "cpdino",
+            "input": "restored",
+            "nuclear_cellprob": 0
+          },
+          "raw_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-L-S21_cpsam_raw/nuclei.tif",
+            "sha256": "28c0d0097fb9b0595f6276d6836174cd98fcf5a3ef50ef63504c2c0bb33ed38f",
+            "scoring_receipt": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/assembly/study_root/analysis/cases/F2-L-S21/cpsam/raw/nuclei/complete.json",
+            "model": "cpsam",
+            "input": "raw",
+            "nuclear_cellprob": 0
+          },
+          "restored_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/F2-L-S21_cpsam_restored/nuclei.tif",
+            "sha256": "30c32f63cea10f1bc8e464d63077fb83f7efa0514833c2bc790a80ffc7ff7709",
+            "scoring_receipt": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig2/assembly/study_root/analysis/cases/F2-L-S21/cpsam/restored/nuclei/complete.json",
+            "model": "cpsam",
+            "input": "restored",
+            "nuclear_cellprob": 0
+          }
+        },
+        "image_limits": {
+          "raw": [
+            92.0,
+            145.0
+          ],
+          "restored": [
+            0.0,
+            39563.814999999944
+          ]
+        },
+        "xy_matches_existing_main_panels": true,
+        "contours": "2D boundaries of native mask sections; no projection",
+        "all_inputs_share_section_coordinates": true
+      }
+    }
+  }
+}

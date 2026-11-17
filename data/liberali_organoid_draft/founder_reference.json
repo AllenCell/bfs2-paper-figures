@@ -1,0 +1,27 @@
+{
+ "run_right_overrides": {
+  "100070": 3,
+  "100039": 3,
+  "100059": 2,
+  "100046": 1,
+  "100047": 1,
+  "100858": 2,
+  "100048": 1,
+  "100061": 3,
+  "100069": 2,
+  "100063": 3,
+  "100062": 4,
+  "100045": 3,
+  "100024": 1,
+  "100064": 2
+ },
+ "pending_user_check": [],
+ "note": "14 founder_check corrections, all verified 2026-10-26 (last: case 31022 T270)",
+ "user_answers": {
+  "founder_check2_case1": "2026-10-27: T110 #22 is #11's daughter -> 100042/100043 founder 4 (= curated); reviewed override 3 dropped",
+  "founder_check2_case2": "2026-10-27: user painted T122 apart and relabelled: the T121 daughter #21 continues as old #27 (T123-T126), neighbour is #26 throughout -> 100024 founder 1 (#12's lineage; curated said 4)",
+  "founder_check2_case3": "2026-10-27: user painted #33 apart from #54 T294-T296 and relabelled the T297-T300 pieces: T300 #77 (100064) is the #33 nucleus (same as case 31014) -> founder decided by cases 4-5 (both yes -> 2, case 5 '17' -> 3 = curated)",
+  "founder_check2_case4": "2026-10-27: user relabelled T128-T132 #33 -> #36 and painted #36 out of #23 at T127: #33 at T128 is the T125 daughter #36 (yes)",
+  "founder_check2_case5": "2026-10-27: user kept #33 continuous T141->T142 (only trimmed the #36/#33 boundary at T142); #17's daughters stay #37/#36 (gold division case 1002) -> with cases 3-4, 100064 = founder 2 (#14's lineage; curated said 3)"
+ }
+}

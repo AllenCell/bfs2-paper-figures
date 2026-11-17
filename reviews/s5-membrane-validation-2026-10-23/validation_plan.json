@@ -1,0 +1,30 @@
+{
+  "purpose": "Diagnostic validation, not replacement whole-volume S5 scores",
+  "partition": "16 calibration sites; 8 held-out sites; no held-out error inspection before selection freeze",
+  "step_um": 0.05,
+  "guide_half_length_um": 4,
+  "legacy_mask_window_um": 1.5,
+  "candidates": [
+    "nearest_ridge_legacy",
+    "strongest_ridge_mask_window",
+    "dominant_ridge_shared_guide",
+    "dominant_intensity_shared_guide"
+  ],
+  "dominant_rule": "peak local prominence >= 25% profile range; strongest prominence must exceed twice second; otherwise abstain",
+  "intensity_smoothing_um": 0.1625,
+  "eligibility": "located verdicts with finite point, on same XY plane and <=0.1625 um off guide; ambiguous/no_visible_boundary retained as abstention controls, not accuracy labels",
+  "selection": "lowest site-weighted median localization error among candidates with >=75% located-site output coverage; ties by higher coverage then listed order",
+  "pilot_pass_gates": {
+    "located_output_coverage_min": 0.75,
+    "located_within_0_5_um_fraction_min": 0.8,
+    "located_max_error_um": 1.0,
+    "unresolved_false_resolvable_fraction_max": 0.25
+  },
+  "gate_scope": "Engineering screen on this small targeted sample, not validated clinical/scientific tolerance or population confidence bound",
+  "notes": "No relocation of held-out MB11 after its poor-site note; report original failure arc separately; ROI-normalized ridge and XY guide are diagnostic proxies for full-volume 3D normal metric",
+  "input_sha256": {
+    "ANNOTATE_MEMBRANES.csv": "50fdf24bfb5596412eeb57c0b85b62a5cc5a8a3953ad6ba78705e6402728029e",
+    "ORIGINAL_SHARED_BOUNDARIES.csv": "c0dfc84466a9b075cc896db0e02c23292c9c98c8a90b274eb4f303c7a26aadca",
+    "manifest.json": "ed0a5f6cbc1f6c1cbb083d212ad0a6c67015004d5881747bc3ff45c8b919f36c"
+  }
+}

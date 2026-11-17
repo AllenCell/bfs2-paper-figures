@@ -1,0 +1,41 @@
+name: perimeter_human
+title: Shared human membrane perimeters with paired raw/restored mask errors
+kind: human-perimeter-development-review
+status: DEVELOPMENT_REVIEW
+local_path: data/perimeter_human_2026-10-23/
+source_path: 'F:\BFS_membrane_perimeter_review_20261023; F:\BFS_membrane_perimeter_round2_20261023; frozen reviews/perimeter-validation-2026-10-23, reviews/perimeter-round2-validation-2026-10-23 and reviews/perimeter-round2-human-2026-10-23'
+produced_by: >-
+  python scripts/rescore_perimeter_human_masks.py (both rounds, masks regenerated on BFS main
+  defadd9e6); python scripts/stage_perimeter_human_review.py --round1/--round2/--crops pointing at
+  reviews/perimeter-rescore-defadd9e6-2026-10-30; bfs-figures membrane-perimeter-review
+related_figures: [membrane_perimeter_review]
+s3uri: null
+files:
+  all_edges.csv: All 5376 guide/model/input rows from both review rounds, preserving human and mask coverage statuses.
+  paired_edges.csv: Paired raw/restored errors to the same human edge with human-normal membrane CNR.
+  cells.csv: Mean paired error per cell plane, without treating edges as independent cells.
+  boundary_cells.csv: Conditional boundary-placement view excluding one human-flagged split cell in both models and inputs; complete cells.csv retained.
+  boundary_cnr_bins.csv: Conditional membrane-CNR summaries with the same whole-cell exclusion.
+  cnr_cells.csv: Fixed-CNR-bin means per cell, before stack aggregation.
+  cnr_stacks.csv: Equal-cell means per stack and CNR bin.
+  cnr_bins.csv: Equal-stack mean error in each CNR bin, with complete counts and stack ranges.
+  examples.npz: Lossless native XY images, masks and human coordinates for eight power/depth strata.
+  examples.json: Native crop coordinates, spacing, source checksums and selection criteria.
+  provenance.json: Source annotation hashes, measurement definitions, exclusions and development limits.
+notes: >-
+  1,344 guides over two review rounds; 1,214 human-located edges across 51 planes and
+  eight stacks. Two ambiguous, one invisible and 127 unreviewed guides are retained in
+  coverage. Same human boundary
+  for raw and restored. Distances follow radial guides and are not shortest surface
+  distances. Membrane CNR uses native raw intensities oriented by adjacent human points;
+  this is not the whole-cell intrinsic CNR used in Figures 2 and 3. It is development
+  evidence. The human-flagged fragmented cell MB15 is reported separately from the
+  conditional boundary-placement panels; its full-data scores are retained. Dashed
+  reference lines show the theoretical lateral PSF FWHM of 0.208 um, not a measured
+  localization floor. This is not independent validation of the automatic locator.
+  Figure S5 panels A-E keep the automated nearest-ridge measure on all saved masks; these
+  annotations do not validate it.
+  Rescored 2026-10-30 on the masks regenerated on BFS main defadd9e6: same human points,
+  guides, crop boxes and raw images; reference cells remapped by mutual best match (IoU >= 0.994);
+  targets are the boundary-alignment table's best matches, the rule that reproduces all 224
+  original targets. The MB15 fragment flag is carried over from the original review.

@@ -1,0 +1,37 @@
+2026-10-27 18:23:34,015 INFO tvox_seg bfs2 from /data/tvox_seg/code/bfs2/__init__.py
+2026-10-27 18:23:43,472 INFO matplotlib.font_manager generated new fontManager
+2026-10-27 18:24:49,206 INFO dinov3 using base=100 for rope new
+2026-10-27 18:24:49,206 INFO dinov3 using min_period=None for rope new
+2026-10-27 18:24:49,206 INFO dinov3 using max_period=None for rope new
+2026-10-27 18:24:49,206 INFO dinov3 using normalize_coords=separate for rope new
+2026-10-27 18:24:49,206 INFO dinov3 using shift_coords=None for rope new
+2026-10-27 18:24:49,206 INFO dinov3 using rescale_coords=2 for rope new
+2026-10-27 18:24:49,206 INFO dinov3 using jitter_coords=None for rope new
+2026-10-27 18:24:49,206 INFO dinov3 using dtype=fp32 for rope new
+2026-10-27 18:24:49,208 INFO dinov3 using mlp layer as FFN
+2026-10-27 18:24:52,483 INFO cellpose.models >>>> loading model /data/tvox_seg/models/h2b_cpdino_f2/H2B_3D_compare_cpdino
+2026-10-27 18:24:55,424 INFO bfs2.segmentation.trt_compile Loading cached TRT engine: /data/trt_cache/trt_engines_NVIDIA_H200_sm90/H2B_3D_compare_cpdino_c1_b32_384x384_fp16_v4.plan
+2026-10-27 18:24:57,917 INFO bfs2.segmentation.trt_compile TRT engine loaded: input=input (torch.float16), outputs=['y', 'style'] ([torch.float16, torch.float16]), device=cuda:0
+2026-10-27 18:24:57,918 INFO bfs2.segmentation.trt_compile TRT engine active (torch.float16 I/O) — model.net replaced with TRTEngineModule (carried 6 net attr(s): ['backbone', 'model_name', 'nout', 'ps', 'rdrop', 'training'])
+2026-10-27 18:24:57,938 INFO tvox_seg model ready in 10 s, device used 2.83 GiB
+2026-10-27 18:24:57,939 INFO bfs2.segmentation.orchestrator Anisotropy override check: raw='true', parsed=True
+2026-10-27 18:24:57,939 INFO bfs2.segmentation.orchestrator Using explicit anisotropy override: 1.0
+2026-10-27 18:24:57,939 INFO bfs2.segmentation.orchestrator seg_load_from_seg_crops param: parsed=False
+2026-10-27 18:24:57,942 INFO bfs2.segmentation.orchestrator Starting segmentation: nuclei=True, cyto=False, filtering=False
+2026-10-27 18:24:57,942 INFO bfs2.segmentation.orchestrator Nuclei Cellpose parameters: flow_threshold=0.0, cellprob_threshold=0.0, flow3D_smooth=2.0, min_size=1000, batch_size=32, anisotropy=1.0, normalize=True, niter=0
+2026-10-27 18:25:03,208 INFO bfs2.segmentation.orchestrator Read volume shape from header: /data/tvox_seg/volumes/lat_T0200_xy1536.tif -> (702, 31040, 48672)
+2026-10-27 18:25:03,209 INFO bfs2.segmentation.orchestrator Loading nuclei channel from override: /data/tvox_seg/volumes/lat_T0200_xy1536.tif
+2026-10-27 18:25:03,209 INFO bfs2.segmentation.orchestrator Segmentation GPU device: 0
+2026-10-27 18:25:03,210 INFO bfs2.segmentation.orchestrator Using pre-loaded nuclei model (batch mode)
+2026-10-27 18:25:03,225 INFO bfs2.utils.gpu_scheduler cuBLAS warmup complete on cuda:0 (bf16=False)
+2026-10-27 18:25:04,391 INFO bfs2.segmentation.ooc_store out-of-core segmentation: scratch (2839.72 GiB) in /results/tvox_scratch: seg_ooc_dir=/results/tvox_scratch
+2026-10-27 18:29:40,579 INFO bfs2.segmentation.ooc_input out-of-core input: lat_T0200_xy1536.tif (702, 31040, 48672) -> (351, 15520, 24336) (every 2th plane, 351 read by strips) in 269.8s
+2026-10-27 18:29:40,585 INFO bfs2.utils.timer {'event': 'load_nuclei_volume completed in 274.7319s | mem_delta=244422.11MB | gpu_mem_delta=0.00MB | scene=volumes | timepoint=T0200', 'level': 'info', 'logger': 'bfs2.utils.timer', 'timestamp': '2026-10-27T18:29:40.585560'}
+2026-10-28 23:01:41,765 INFO bfs2.segmentation.band_run3d anchored run_3D (crop only): box (0, 351, 0, 15520, 0, 24336) at (0, 0, 0), network planes (0, 351), 51 x 40 blocks, 8523485 tiles, 266486 full forwards (4067 padding tiles), stride 307
+2026-10-29 11:28:34,488 WARNING bfs2.segmentation.ooc_masks more than 65535 masks in image, masks returned as np.uint32
+2026-10-29 14:26:42,555 INFO bfs2.segmentation.ooc_masks Out-of-core dynamics (pixel): 13416317204 points, escapes per halo level [594973, 0], seeds 303242, occupied bins 968424, 11331.8s follow + 4281.9s assemble + 14690.0s tail
+2026-10-29 14:26:48,587 INFO bfs2.utils.timer {'event': 'nuclei_cellpose_inference completed in 151873.5216s | mem_delta=7416.59MB | gpu_mem_delta=0.00MB | scene=volumes | timepoint=T0200 | method=3d_flows', 'level': 'info', 'logger': 'bfs2.utils.timer', 'timestamp': '2026-10-29T14:26:48.586856'}
+2026-10-29 14:43:41,856 INFO bfs2.segmentation.ooc out-of-core segmentation done in 159518.6s: nuclei 300945, cells None, scratch 2716.3 GiB, RAM budget 16.0 GiB
+2026-10-29 14:43:41,883 INFO bfs2.segmentation.orchestrator Saved segmentation metadata: /data/tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/volumes/PreprocessCrops/lat_T0200_xy1536_nuclei_3d_flows_masks_metadata.json
+2026-10-29 15:05:32,729 INFO bfs2.segmentation.orchestrator Saved nuclei masks (uint32): /data/tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/masks/nuclei_cp_masks.tif (5466.53 MB, streamed)
+2026-10-29 15:06:01,967 INFO tvox_seg done: complete; scratch left 0.0 GiB (removed=True)

@@ -1,0 +1,51 @@
+name: figure4_matched_ablation
+title: Complete matched four-stage H2B and CAAX segmentation ablation
+kind: numerical-tables-lossless-native-sections-and-inference-provenance
+related_figures: [figure_4, figure_4_montage]
+source_path: 'D:\BFS_repro_main_20261027\republish_v5\fig4'
+local_paths:
+  - data/figure4_ablation_2026-09-23/
+  - data/figure4_overlays/
+  - data/figure4_object_examples/
+  - data/figure4_harmonization_diagnostic/
+  - data/figure4_depth_diagnostic/
+produced_by: >-
+  scripts/prepare_figure4_ablation.py; frozen run_final_benchmark.py;
+  scripts/score_figure4_ablation.py; scripts/prepare_figure4_roi_repair.py;
+  scripts/finalize_figure4_roi_repair.py; scripts/stage_figure4_ablation.py;
+  scripts/stage_figure4_overlays.py (native section extraction);
+  D:/BFS_repro_main_20261027/republish_v5/fig4/assemble.sh (all 800 masks regenerated on BFS main
+  defadd9e6, rescored with the 958e372 scorer and restaged, overlays included);
+  bfs-figures figure-4 and bfs-figures figure-4-montage (portable redraw).
+n_stacks: 100
+n_predictions: 800
+s3uri: null
+primary_data:
+  input_images: data/figure4_ablation_2026-09-23/provenance/stage_inputs.json
+  scored_masks: data/figure4_ablation_2026-09-23/mask_manifest.csv
+  checkpoints: data/figure4_ablation_2026-09-23/provenance/checkpoint_hashes.json
+  nuclear_harmonization_trial: data/figure4_harmonization_diagnostic/run_receipts.json
+  object_examples: data/figure4_object_examples/metadata.json
+  image_sections_and_source_hashes: data/figure4_overlays/metadata.json
+  crop_corrections: data/figure4_ablation_2026-09-23/crop_corrections.json
+notes: >-
+  Fifty H2B scene records and fifty CAAX scene records, each evaluated using
+  both fine-tuned models and four cumulative preprocessing stages. The two
+  low-irradiance cohorts are distinct acquisitions. Original restored cpdino
+  references remain fixed. F3-H-S10 uses a full-field crop correction across
+  both models and all stages; its restored cpdino prediction is not the saved
+  scoring reference. Original masks and superseded scores are retained.
+  Main image panels use low-irradiance H2B/CAAX; the companion includes both
+  irradiances. Native stage images and scored CPSAM masks use fixed restored
+  cpdino references, inherited scene selections, and identical section coordinates.
+  No new inference or scoring is performed for these overlays.
+  Historical shared-mask classification evidence remains a separate companion.
+  Republished 2026-10-30: every mask regenerated on BFS main defadd9e6 with TensorRT 11.4
+  engines that match PyTorch FP32 (BFS #864); F2-L-S01 cpsam raw is a diagnosed empty
+  prediction scored AP 0. figure4_object_examples were re-extracted from the regenerated
+  masks with the same reference labels; figure4_harmonization_diagnostic and
+  figure4_depth_diagnostic are diagnostics on the originally published masks and were not
+  regenerated.
+  Diagnostic nuclei_by_cell/reassign masks remain separate from the benchmark;
+  32 cached-mask cases cover the four image examples. H2B cell guidance is historical
+  and explicitly distinguished from the current CAAX pre-harmonization guidance.

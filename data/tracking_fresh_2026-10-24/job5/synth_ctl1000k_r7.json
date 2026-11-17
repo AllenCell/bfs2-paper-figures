@@ -1,0 +1,117 @@
+{
+ "args": {
+  "n": 125000,
+  "frames": 10,
+  "out": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/CTC",
+  "name": "ctl1000k_r7",
+  "radius_um": 7.0,
+  "control_of": 1000000,
+  "div_rate": 0.045,
+  "seed": 0,
+  "perfect_res": false,
+  "no_write": false
+ },
+ "shape": [
+  40,
+  10337,
+  10337
+ ],
+ "voxel_um": [
+  1.0,
+  0.41,
+  0.41
+ ],
+ "packing": 0.25,
+ "sigma_um": 0.91,
+ "drift_um": [
+  0.0,
+  0.21,
+  0.35000000000000003
+ ],
+ "marker_um": 3.15,
+ "frames": [
+  {
+   "t": 0,
+   "objects": 125000,
+   "divisions": 0,
+   "nn_over_diam_median": 1.104,
+   "mask_objects": 125000,
+   "voxels_per_object": 7098.1
+  },
+  {
+   "t": 1,
+   "objects": 125970,
+   "divisions": 970,
+   "nn_over_diam_median": 1.1,
+   "mask_objects": 125970,
+   "voxels_per_object": 7045.4
+  },
+  {
+   "t": 2,
+   "objects": 126973,
+   "divisions": 1003,
+   "nn_over_diam_median": 1.096,
+   "mask_objects": 126973,
+   "voxels_per_object": 6996.8
+  },
+  {
+   "t": 3,
+   "objects": 127907,
+   "divisions": 934,
+   "nn_over_diam_median": 1.093,
+   "mask_objects": 127907,
+   "voxels_per_object": 6952.9
+  },
+  {
+   "t": 4,
+   "objects": 128846,
+   "divisions": 939,
+   "nn_over_diam_median": 1.09,
+   "mask_objects": 128846,
+   "voxels_per_object": 6912.8
+  },
+  {
+   "t": 5,
+   "objects": 129789,
+   "divisions": 943,
+   "nn_over_diam_median": 1.087,
+   "mask_objects": 129789,
+   "voxels_per_object": 6877.5
+  },
+  {
+   "t": 6,
+   "objects": 130797,
+   "divisions": 1008,
+   "nn_over_diam_median": 1.085,
+   "mask_objects": 130797,
+   "voxels_per_object": 6840.3
+  },
+  {
+   "t": 7,
+   "objects": 131718,
+   "divisions": 921,
+   "nn_over_diam_median": 1.083,
+   "mask_objects": 131718,
+   "voxels_per_object": 6814.1
+  },
+  {
+   "t": 8,
+   "objects": 132630,
+   "divisions": 912,
+   "nn_over_diam_median": 1.081,
+   "mask_objects": 132630,
+   "voxels_per_object": 6790.5
+  },
+  {
+   "t": 9,
+   "objects": 133564,
+   "divisions": 934,
+   "nn_over_diam_median": 1.079,
+   "mask_objects": 133564,
+   "voxels_per_object": 6767.1
+  }
+ ],
+ "tracks": 142128,
+ "divisions": 17128,
+ "seconds": 1703.0
+}

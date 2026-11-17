@@ -1,0 +1,31 @@
+{
+  "reviewer_confirmed_labels": [
+    349,
+    350
+  ],
+  "reviewer_confirmed_timepoint": 211,
+  "mask_source": "/home/derekt/bfs_local/lattice_aics61_full/tracked/FixedOffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows_tracked/stitched_with_metadata_S0/stitched_with_metadata_S0_C1_T0211_tracked.tif",
+  "mask_sha256": "198dc8f1a9bbac450e28ea1b99ff940341916e935010a6899ac2c1b58aed6519",
+  "full_stack_voxel_counts": {
+    "349": 0,
+    "350": 132560,
+    "353": 270944
+  },
+  "json_daughters_of_parent334": [
+    350,
+    353
+  ],
+  "status": "Resolved mask/JSON population mismatch: label349 exists in T210 TIFF and segmentation object208, absent from final filtered JSON. T211 object353 spatially merges its prior footprint with prior353.",
+  "event_scores_require_exact_daughter_ids": false,
+  "moved_project": "D:\\BFS_tracking_figure\\exp\\rerun_2.37.2_dualgpu",
+  "t210_voxels": {
+    "349": 132552,
+    "350": 150760,
+    "353": 221056
+  },
+  "t210_349_segmentation_object": 208,
+  "t210_349_overlap_with_t211_353": 87904,
+  "t210_349_overlap_fraction": 0.6631661536604503,
+  "removal_rule_evidence": "v2.37.2 orchestrator writes tracked TIFFs before quality filtering, explicitly does not retroactively filter TIFF labels; track_min_length=3; log removes90 short and24 gappy tracks; individual349 removal reason not logged",
+  "exact_curated_lineage_repaired": false
+}

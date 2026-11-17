@@ -1,0 +1,17 @@
+name: review_views
+title: Paired nuclear and membrane image planes
+kind: npz
+produced_by: uv run python scripts/extract_review_views.py && uv run python scripts/extract_high_review_views.py
+source_path: 'F: workstation acquisitions; source paths and SHA-256 in data/review_views/metadata.json'
+local_path: data/review_views/
+related_figures:
+- figure_2
+- figure_3
+files:
+  h2b_high_planes.npz: high-power nuclear images and masks, paired at two depths
+  h2b_planes.npz: two depths, raw/restored nuclear intensities and real mask slices
+  caax_planes.npz: paired raw/restored membrane planes, two different specimens
+  metadata.json: selection rules, voxel sizes, source identities and SHA-256
+notes: No synthetic images. Single planes, no projections. Display transforms are
+  in each legend. Nuclear view follows median restored-CNR selection used by the original
+  montage script.

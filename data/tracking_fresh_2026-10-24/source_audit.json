@@ -1,0 +1,325 @@
+{
+  "sources": [
+    {
+      "path": "/mnt/d/BFS_tracking_figure/work/fresh_queue/JOBS.md",
+      "sha256": "5eb2a658cc9fa0265a26b57874266ada824d6dff870faef331b808daa10bfb2b"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/summary.md",
+      "sha256": "d6a2938e3e315e66889949b6d05231d7e2f1b063c802973fcccbb9f479b3741a"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/gen_tvox.log",
+      "sha256": "c1a1aaafba641983859ad2a282a34e0f32a3e3c9343523b1f19e0b1c4c2ea8a0"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/gen_tvox.guard.json",
+      "sha256": "32ea4436b71083b25a1125f1ead4e6d8db7bdf25b13062042a7387e6916126ac"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/gen_ref.log",
+      "sha256": "15e6c121afd219e7b92c7753fc1fcbe95d57a1174f3718e983025324eb3d986f"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/gen_ref.guard.json",
+      "sha256": "2eb8b1ea3376bc77205e815de4a1eb1b2c298047620adddbcb355fef75c88d77"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/tvox/tiles.json",
+      "sha256": "7be6a60562d51453b76939aca8811c5b6c883b42a1f4fc71b0b5cb5958297265"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/ref/tiles.json",
+      "sha256": "9e7949e662d8047442ecf1e323de20e997d1fc8df794721ebfbdee830b8247d4"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/runs/tvox_ooc/app/tracked/ctc_S0/frame_statistics.csv",
+      "sha256": "e1e150ca06d21aa091fcf6a651aa51a9c72644fff80c55485ebcd80970bdd7e2"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/runs/tvox_ooc/runtime.json",
+      "sha256": "9997b04f3a329900d110a476682bb8a5494c93530ced0862bb66a34abbc61613"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/runs/tvox_ooc.guard.json",
+      "sha256": "28c3dad3f9cb3d1f0d8e8059fa1b88a02b3629e2d3aec2f389fa0028e0d61c20"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/runs/tvox_ref_ooc/runtime.json",
+      "sha256": "b6a8dc094ffc58633c90eade12fbdcc118dd7cc303e3a8e13c76c51e33d12366"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/runs/tvox_ref_ooc.guard.json",
+      "sha256": "defb649d7c5b53c103be0af1ef8114787b292cc142e4f1d12d7cdad2f4cc79f4"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/summary.md",
+      "sha256": "e8028bd02eccdae9426964b99eee9b197495c1f520faef0e3ad2e4056966adf1"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/gen_t32.guard.json",
+      "sha256": "e50e76e6d78660744f052dceb3ff52abea859c6cdae9e7d29f8e710dd39e358d"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/gen_t64.guard.json",
+      "sha256": "b2d2d007486a5dfaaaaf84af82fa5ca05acbd0b1e79efa22bc3bece210ab2a9a"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_x1n10_off/runtime.json",
+      "sha256": "2a0c582370ca3d0498e3327243aee1b933a8b8997ffcd9986bca4bb3898391c4"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_x1n10_off.guard.json",
+      "sha256": "372c8b9ea516e53be76549ad66170c23626755315cde5b76f8e4502f890579a1"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_x1n10_on/runtime.json",
+      "sha256": "b8e732f7dcbff6174222617ca2ac73fec49ef7b42aae1d154c5a5e562363fc5f"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_x1n10_on.guard.json",
+      "sha256": "055360e11b06d747433318e255268422acdea1d8ebfd5510601eb6990f6f8383"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_t32_off/runtime.json",
+      "sha256": "51b521c7c1c7a92c312b6367534f7d368ff06ec890f597c416b63bc5af72d9ce"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_t32_off.guard.json",
+      "sha256": "0c0c090bdc29d42a4353bc4720a957edd6278a80b543f5b6d728a3375ff23e07"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_t32_on/runtime.json",
+      "sha256": "6841093395fe5af2f6ad532a0388aa7dcf7978b89a5ab7b900f21a8a6c7efd9a"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_t32_on.guard.json",
+      "sha256": "8db30148eaf8fa8bfbb814f3a237eb0289fb9ddd8256f96aad5b44efd05ace2e"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_x1n6_off/runtime.json",
+      "sha256": "d17b7cb83b1748842bbe510ec984f001c650b92d272d8940b25bfded3c1192ea"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_x1n6_off.guard.json",
+      "sha256": "8daca117896fc8571ddb6f565c1cd4a304b3aed873537a2700fe2ed7ae6a752b"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_x1n6_on/runtime.json",
+      "sha256": "9a61b5e69f74194dbed177a423aa2900856027ce3370c2ac903b78957eb41a86"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_x1n6_on.guard.json",
+      "sha256": "b0093d41ef78df764834f1e5c3a6fd74591c38bf53a131a7ec5f9377525be88b"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_t64_off/runtime.json",
+      "sha256": "6e15be6b320a21909ee1ec3397fa0137095af5bdca946996e57af927257bd70a"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_t64_off.guard.json",
+      "sha256": "638764b37cfa79a35f74fc47ab977bf32627e81757a562fdad39600c6dc54f3b"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_t64_on/runtime.json",
+      "sha256": "8c395b9634d6f8d481c9d9909e20804791444501e214117c3811438e9c0a8aac"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/runs/trif_t64_on.guard.json",
+      "sha256": "c30640ac08c68b9d0acabca360477c80591224080af74fe723d7d8418c0a0ba2"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job6/summary.md",
+      "sha256": "a81c60f0749a74ff6f8d057e21ecd1cfb6f1cf9cc20809f55d5cf37618a1c5d7"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job6/bytes_ram_vs_ooc.txt",
+      "sha256": "28e0ae67970a24f12fa9595b40e3909371133b46a882c92fd103f058c1f6dfb3"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job6/zoom4_ram/runtime.json",
+      "sha256": "5e7aa72fd5ef0283f0b41ae22322667e89c89cf7c3c35d06b64e73179f4e5d82"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job6/zoom4_ram.guard.json",
+      "sha256": "a39b78d9a70e34fced8eeadcc56d9884f226d6ab98ee85931fe9bcf41356bba7"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job6/zoom4_ooc/runtime.json",
+      "sha256": "eff991f67d9cef8c778ccaaa2198385f86908bf81bdb48a9cd340848e4efdbb6"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job6/zoom4_ooc.guard.json",
+      "sha256": "7181feb06fc289ac438f48bc8726552cb0acea3853a83ae3e4b5306365c69c38"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/summary.md",
+      "sha256": "37eb16cd991a6f00205c410bc46f3984436ee5b9c886fa92b946963b1ca771c5"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/ladder.csv",
+      "sha256": "50d2b3e8a1941ed0350114a5f8877fc686905e52e2a9de6e476e7330e99e6704"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/fits.csv",
+      "sha256": "c69a9e09f038b73dd819fd80559e5b276533897cef55625757299ca3542bfb30"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/scaling_objects.png",
+      "sha256": "31371ed3179c935064cbcfd1f70641ddecda54b03d7ccee7b27a4e658deb0638"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/scaling_objects.pdf",
+      "sha256": "f31ff17f1bf31e332b52d8947a3a6cbb3b113f252fd9fac22816924531cae7ed"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_ctl1000k_r7/point.json",
+      "sha256": "149705f2a489ac9a5446fc91cac8fd3cf8a21e2c22b0655d3453526ad2e5297b"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_ctl1000k_r7/scores.json",
+      "sha256": "8048d1f63e7f2ee3991b3ed4ebd3f174d42608ea8e92a9f6c1cd6cf2be763675"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_ctl1000k_r7/gate.json",
+      "sha256": "cf7396280cdbde1343d45cc346e75d32be04b79a56ec84031d893df15bca95ec"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_ctl1000k_r7/pool.json",
+      "sha256": "8feb28528f9dadf5e5724a4824bfa795784f25c01e01267ec57733b34ab20ce6"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn1000k/point.json",
+      "sha256": "d1f20cc359b562e0c00953561d5b60b51ca5299db0b1f62e6f7c7749f85df36f"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn1000k/scores.json",
+      "sha256": "bb4049788d4258620cbe939e6d49dfab43dc814a56866ca1590b5d9baacde56c"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn1000k/gate.json",
+      "sha256": "a48182e2eda13b0f58ca9e8d0c9229c26874f4507b7e1544e1aaf5037c59ddfd"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn1000k/pool.json",
+      "sha256": "99e1856a67d342189870384fb2af51e93649ec1b5a7bb90bc072cabdbed4033b"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn100k/point.json",
+      "sha256": "525d3f4d6f22087a161b34dfb545981dc6932c265cb817f0d7cf87af5bf10a89"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn100k/scores.json",
+      "sha256": "98890d63a015f84e27e7d5023539c32f9afd093aea7622515a5bd2f15fa16b48"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn100k/gate.json",
+      "sha256": "a83b238ea688ba73da8a8eb4e254c75e32d56a6f2451ac452d1fa240db7bf408"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn100k/pool.json",
+      "sha256": "4906607d0b867ceaa446eec6fe23d87e5f6fdac537c2f91e3c5b3bfa836c70cb"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn250k/point.json",
+      "sha256": "03272bb83ef06ce34cd6ee01537a45b607a89b1d27802865a8682e46425c52f0"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn250k/scores.json",
+      "sha256": "46ad54ee06a0af1d8da831d468bab32d075fce82df87c8e4149db1ad37e6270d"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn250k/gate.json",
+      "sha256": "79a343a0c86aa04f674b85ef48176b892f5fa14a9952e3ec5de41a8606b6ae04"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn250k/pool.json",
+      "sha256": "a1bfdc26cdb233d611966550fa19d65882232238d3ac1635b9acbf12a5b36703"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn500k/point.json",
+      "sha256": "f8c4ca10c062da9c79e5f89ef833ce7ecb27fae11f46782d0c570ae0bc33b3c5"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn500k/scores.json",
+      "sha256": "8c3b42c197aaacf9c7f02a4fc6c8a5b29e566ccff9830e48198cfc7429feb0d4"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn500k/gate.json",
+      "sha256": "3bf793fc14ac43f2e564dfcf090c6c9cb7333a30b1d81f539eb501e5ae0c339e"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn500k/pool.json",
+      "sha256": "cc15b7b0c4bc1f464a098c15fa5a660b47113cbc0ef161e720e34dfce5919a7b"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn50k/point.json",
+      "sha256": "f976fa13bf94aa77d76e51436943be0eb54fe24dcd0ecf047b95d7b5a1c01679"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn50k/scores.json",
+      "sha256": "f15457a6a177dfa4e31dfd2ac3fd33061dde0f11cd91c1d7a814c7a2f3659c9d"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn50k/gate.json",
+      "sha256": "5a5535493a2614cb4754627bb54ebfc6f54a7bb6a36e6f507f688b75e936847a"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/bfs_syn50k/pool.json",
+      "sha256": "885b1ad5496daa134f3bdb8b7cc5166cfb664f1dda208707b4cc353a008165ce"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/hoct_syn50k/point.json",
+      "sha256": "da6804e54203a013946239063a40912c304966b83323339ea217fc920c1d26fe"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/hoct_syn50k/gate.json",
+      "sha256": "f7119f573c517ab09abc7ca62c48ae8e8bf5552b2292442bc94172b430ea6e9a"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/hoct_syn50k_nocap/point.json",
+      "sha256": "7fc1a1b13d203b8a4dd5376e18f9324be727fcbb3b17573899a94395318ee8a9"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/hoct_syn50k_nocap/gate.json",
+      "sha256": "a54624d965ffbad68f0433f32d3568d4e0e2955b30de192bb68afe07a013699c"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/CTC/ctl1000k_r7/synth.json",
+      "sha256": "67ddd754493625aae9e84930c55da6896e2bc6a9ad54f35dbe40e79665cb221d"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/CTC/syn1000k/synth.json",
+      "sha256": "0a84fb18aaa26c12de0529d7da2a69c9f6a06a96ae8d7d32c4643be2b20b720b"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/CTC/syn100k/synth.json",
+      "sha256": "4c09f6e2d61029c15fd75469f25d4f47de1d4f5f0a121661cce787f55ed7c5da"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/CTC/syn250k/synth.json",
+      "sha256": "3b92a7228acfa736053d4868758918e45f681fe38540491125c980411e86cdd8"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/CTC/syn500k/synth.json",
+      "sha256": "bcb0daa18ec6662c5715b9dc4f3cff855f8fc104bbd25470a39daeb21205cc61"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/CTC/syn50k/synth.json",
+      "sha256": "538feb94847a9ca93959c9b5b8d5cdd4d77116ad02b56fe4083dbeae054500ce"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job2/summary.md",
+      "sha256": "3afc56c029302f8c119ffe02ed365777e706d19becfd7cc650b225ca2e52052d"
+    },
+    {
+      "path": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job2/gpu_tests.out",
+      "sha256": "c65de8bc27c1a4074683c65adda41de5774e71f6d56ee4998dad3c756b1f7a17"
+    }
+  ],
+  "queue": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22",
+  "protocol": "Jobs 2, 5 and 6 ran BFS2 main 2f8bea617 (fix: tracked-mask lineage consistency, #842); jobs 3 and 4 ran dff9f7f9d (PR #847, BigTIFF label masks past 4 GiB), after a first attempt on 2f8bea617 failed while saving masks. All GPU runs used GPU 0 by UUID in the bfs2-trt11 environment under the queue's idle gate and host-memory guard (150 GiB tree RSS, 30 GiB MemAvailable floor).",
+  "memory": "rss_gib is ooc_run.py's or prof_run.py's own peak (ru_maxrss, GiB); tree_rss_gib is guard.py's whole-process-tree peak sampled at 0.2 s. gpu_peak_mib is whole-device memory.used from nvidia-smi at 200 ms. Job 5 memory columns follow runpoint's definitions (peak_ram_gb, gpu_device_gb, gpu_alloc_gb under the 90% allocator cap).",
+  "timing": "Job 4 and 6 wall_s exclude the separately timed CTC export (export_s). Job 3 wall_s is run_bfs seconds, which include app tracking and the CTC export. Job 5 wall_s is the harness wall time over 10 frames.",
+  "exclusions": "Job 5 superseded attempts (contaminated or misclassified) are listed in summary.md and excluded from ladder.csv fits; hoct_syn50k_nocap is a validation run outside the protocol. Job 4 attempt 1 (2f8bea617) failed on mask saving and is not represented."
+}

@@ -1,0 +1,19 @@
+name: liberali_organoid_draft
+title: Mouse organoid preprocessing and tracking comparison (final Figure 6)
+kind: frozen-scored-csv-and-artwork
+produced_by: 'Project_Liberali_Organoid figure_preprocessing_ablation/v9; BFS PR #848 fine-tuned 2 x 2 runs'
+source_path: 'D:\BFS2_Projects\Project_Liberali_Organoid'
+local_path: data/liberali_organoid_draft/
+related_figures: [figure_6]
+sha256: null
+notes: >-
+  Frozen scored tables of the final Figure 6; `bfs-figures figure-6` draws the 174 mm journal page from them
+  and rescores nothing. Receipt contains full file digests.
+  Raw and denoised z stacks segmented by the fine-tuned Cellpose-SAM model with BFS's mitotic mask
+  correction, tracked by BFS or HOCT, scored against the gold masks (goldmask_fix10), the gold divisions
+  (gold v7), the gold lineage built from them, and the reviewed T300 founders. No main panel scores
+  against the curated reference lineage; panel E draws its T1-T7 topology only as unscored context for
+  aligning the trees. The lineage itself remains in the supplementary tables.
+  Reproduction from the raw OME-Zarr: BFS reproducibility/fig6_liberali/.
+  The snapshot's own figure_6.pdf/svg is the analysis project's 180 x 320 mm rendering of the same tables,
+  kept as the reference they were frozen with; it is not the journal figure.

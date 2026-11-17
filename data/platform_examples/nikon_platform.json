@@ -1,0 +1,179 @@
+{
+  "scene": "3500008161_20251118_Nikon1_25.23_40.6_S0",
+  "timepoint": 1,
+  "z_index": 100,
+  "spacing_zyx_um": [
+    0.5,
+    0.161888442968421,
+    0.161888442968421
+  ],
+  "native_shape_zyx": [
+    305,
+    994,
+    916
+  ],
+  "selection": "Native S0 plane 100 (50 um) selected after inspecting planes 30, 50, 70, 100, 130 and 160 for legible nuclear/cell sections. All labels retained; no claim that selecting a plane repairs 3D masks.",
+  "classifier_replay": "Exact class and probability match with scikit-learn 1.9.0.",
+  "max_feature_volume_error_um3": 0.0004990924435333,
+  "archived_prediction_ids_absent_from_current_mask": [
+    12,
+    32,
+    35,
+    41,
+    56,
+    60,
+    69,
+    84,
+    85,
+    98,
+    117,
+    133,
+    135,
+    139,
+    188,
+    201,
+    227,
+    229,
+    238,
+    277,
+    313,
+    314
+  ],
+  "sources": [
+    {
+      "path": "/mnt/f/CAAX_FineTuning/classification/predictions.csv",
+      "sha256": "048e32da6f950b8477d842e5e9781b5da290d23b2d1f89458e7396c6f318c112",
+      "bytes": 753303
+    },
+    {
+      "path": "/mnt/f/CAAX_FineTuning/features/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_features.csv",
+      "sha256": "6964e2b20b85a62d93d88544a14c0f56bff43a94d23a502fdc9c8aeb01ae6453",
+      "bytes": 164495639
+    },
+    {
+      "path": "/mnt/f/CAAX_FineTuning/models/random_forest_classifier_20260814_084058.pkl",
+      "sha256": "2c5d054fb19ce50694ff3e244a5c6e971b8e22029da83a430bd6fec199afc034",
+      "bytes": 1308271
+    }
+  ],
+  "layers": {
+    "h2b": {
+      "asset": "nikon_h2b_volume.npz",
+      "asset_sha256": "3285c098a6fc125f50a0d776146d49d5267e697a1d39ef7d48a94348473f21e0",
+      "sources": [
+        {
+          "path": "/mnt/f/CAAX_FineTuning/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C1_T0001.tif",
+          "sha256": "c137ac89be404ffe55ae3983c0dacfbda2d366a79ee4bedb2ac459720bc20536",
+          "bytes": 205133453
+        }
+      ],
+      "camera": {
+        "elevation_deg": 30,
+        "azimuth_deg": -60,
+        "projection": "orthographic",
+        "vector_annotations": true,
+        "scale_bar_um": 20
+      },
+      "display_limits": [
+        0.0,
+        30260.0
+      ],
+      "transfer_function": {
+        "step_um": 1,
+        "aggregation": "maximum",
+        "density_per_um": 0.2,
+        "opacity_exponent": 2,
+        "colour_exponent": 0.5
+      },
+      "display_sampling": "Every second voxel in Z/Y/X; spatial scale adjusted by 2; no mask changes."
+    },
+    "caax": {
+      "asset": "nikon_caax_volume.npz",
+      "asset_sha256": "5c1458903e2addcf5ce8fd8b6d1463ddf3ed2936175d1c337f0cf23b921ab15f",
+      "sources": [
+        {
+          "path": "/mnt/f/CAAX_FineTuning/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C0_T0001.tif",
+          "sha256": "a1e649dfe877861df0c9c890caaa10d58261ccaef690e7ccd838e6ff93ac4044",
+          "bytes": 211825853
+        }
+      ],
+      "camera": {
+        "elevation_deg": 30,
+        "azimuth_deg": -60,
+        "projection": "orthographic",
+        "vector_annotations": true,
+        "scale_bar_um": 20
+      },
+      "display_limits": [
+        0.0,
+        29246.0
+      ],
+      "transfer_function": {
+        "step_um": 1,
+        "aggregation": "maximum",
+        "density_per_um": 0.2,
+        "opacity_exponent": 2,
+        "colour_exponent": 0.5
+      },
+      "display_sampling": "Every second voxel in Z/Y/X; spatial scale adjusted by 2; no mask changes."
+    },
+    "nuclei": {
+      "render_mode": "instance_surface_3d",
+      "surface_asset": "nikon_nuclei_3d.npz",
+      "surface_asset_sha256": "d77b0834d7bc9475e7f625c2e4468debaeeddcc1df41fb7de483d959dd3e75e3",
+      "volume_shape_zyx": [
+        305,
+        994,
+        916
+      ],
+      "instance_count": 310,
+      "foreground_voxels": 18265272,
+      "camera": {
+        "elevation_deg": 30,
+        "azimuth_deg": -60,
+        "projection": "orthographic",
+        "vector_annotations": true,
+        "scale_bar_um": 20
+      },
+      "surface_method": "Display-only marching cubes at 0.5 with step 2; native fallback for thin objects. Every positive label retained; source masks unchanged. Physical coordinates and zero-padded volume boundaries.",
+      "colour_mapping": "Deterministic hue = (label ID * golden-ratio conjugate) mod 1",
+      "sources": [
+        {
+          "path": "/mnt/f/CAAX_FineTuning/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C1_T0001_cp_masks.tif",
+          "sha256": "074e0903430345ba714067a931ac58ee451d8229a404d450110c906f7a91c938",
+          "bytes": 1407222
+        }
+      ]
+    },
+    "cells": {
+      "render_mode": "instance_surface_3d",
+      "surface_asset": "nikon_cells_3d.npz",
+      "surface_asset_sha256": "e8c92d86feb6f5720c0ba82f39229c952cae113123c1d1eb376c5e1538b317c9",
+      "volume_shape_zyx": [
+        305,
+        994,
+        916
+      ],
+      "instance_count": 332,
+      "foreground_voxels": 52692192,
+      "camera": {
+        "elevation_deg": 30,
+        "azimuth_deg": -60,
+        "projection": "orthographic",
+        "vector_annotations": true,
+        "scale_bar_um": 20
+      },
+      "surface_method": "Display-only marching cubes at 0.5 with step 2; native fallback for thin objects. Every positive label retained; source masks unchanged. Physical coordinates and zero-padded volume boundaries.",
+      "colour_mapping": "Deterministic hue = (label ID * golden-ratio conjugate) mod 1",
+      "sources": [
+        {
+          "path": "/mnt/f/CAAX_FineTuning/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C0_T0001_cp_masks.tif",
+          "sha256": "49be1e5f9ee85b897bcf95de234db551be44d7ce5a384be97b80563a89792fec",
+          "bytes": 2359254
+        }
+      ]
+    }
+  },
+  "xy_asset_sha256": "2c3c92e75a5cc7e0b0cd048eaaa0725a9d886bc90711c6bb75652601b1b293a7",
+  "role": "Fluorescence only; classification uses the separate S8 example."
+}

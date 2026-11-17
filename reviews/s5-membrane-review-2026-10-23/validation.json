@@ -1,0 +1,33 @@
+{
+  "cases": 24,
+  "working_annotation_status": {
+    "unreviewed": 21,
+    "located": 3
+  },
+  "original_human_annotations_unchanged_sha256": "96d0bf12ce31dca7b09a7c715fe89fef0dc2049e8f07beefb6e9aab378b5bad6",
+  "original_annotations_archived": 8,
+  "retained_completed_points": 3,
+  "power_counts": {
+    "H": 12,
+    "L": 12
+  },
+  "partition_counts": {
+    "calibration": 16,
+    "holdout": 8
+  },
+  "tests": {
+    "pytest": "376 passed; 64 existing skimage deprecation warnings",
+    "ruff": "passed",
+    "Windows_napari_0_9_1": "24-case manifest/checksum validation and disposable GUI smoke test passed; image swap preserved shared point"
+  },
+  "human_csv_used_for_smoke_test": false,
+  "new_inference": false,
+  "supplement_5_plots_changed": false,
+  "script_sha256": {
+    "expand_membrane_review.py": "1863b0969c93feee86c0a7783098d67154035449099fc51033f50061166ce99f",
+    "membrane_review_data.py": "46a2500a8dc6536e473810f24d0db6cefc69ec10c6888f9a4eeb631cb7a446cc",
+    "view_membrane_review.py": "0afde09f3f13a73ba2b1734e046c59d1a4d61888be247935dcf971783482fd80",
+    "build_membrane_review.py": "e9ed37cdcd66da3fc254fe507e5179e6f229d0418aebe522b7181fd9e7ffa7ee",
+    "refine_membrane_review.py": "f4ce43ca4ac154768947f71273e0caa842b49d55085192845c9654257043fc79"
+  }
+}

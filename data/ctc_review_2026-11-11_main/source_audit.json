@@ -1,0 +1,64 @@
+{
+  "bfs_code_commit": "1f79d49aa3301921c4e1a6a9ee975bec94a20df1",
+  "paired_sequences": 38,
+  "changed_sequences": [
+    "Fluo-N2DL-HeLa-2",
+    "Fluo-N3DH-CE-1",
+    "PhC-C2DL-PSC-1",
+    "PhC-C2DL-PSC-2"
+  ],
+  "limitation": "Public CTC training sequences used during development; not an official hidden-test ranking.",
+  "sources": [
+    {
+      "path": "/mnt/d/BFS_s7_main_20261111/bfs_ctc/scores_dev.csv",
+      "sha256": "6e2adc1bb5909bdb7bede31b935d6f130c125f54011b064da13f34a428857797"
+    },
+    {
+      "path": "/mnt/d/BFS_s7_main_20261111/bfs_ctc/scores_training.csv",
+      "sha256": "2599249858fd01d7320e4f40c0141f0ebdf47ce913bc7285c6cde92920d1435d"
+    },
+    {
+      "path": "/mnt/d/BFS_s7_main_20261111/bfs_ctc/scores_heldout.csv",
+      "sha256": "2be583da84f27c460688567725d49dae35d0482af82f04195c2ab16febf4a9af"
+    },
+    {
+      "path": "/mnt/d/BFS_s7_main_20261111/bfs_ctc/scores_tric.csv",
+      "sha256": "57ac81ab2023e4770804f8f20fdefa342853fdd204dc6c9ed054cdaf80339858"
+    },
+    {
+      "path": "data/ctc_review_2026-10-22_current/paired_scores.csv",
+      "sha256": "2ddaa6b1cf96dc7ff002d55766d1dd355125f83b52250295dad7139beed71118"
+    }
+  ],
+  "validation": {
+    "score_modes": {
+      "freshly_scored_changed_outputs": 4,
+      "reused_after_exact_result_and_GT_hash_verification": 34
+    },
+    "score_reuse_audit_sha256": "661e023317664abe5536e0933d838e3775da5e9ff765b2579f97257510ce6457",
+    "py_ctcmetrics_version": "1.3.3",
+    "bfs_commit": "1f79d49aa3301921c4e1a6a9ee975bec94a20df1",
+    "completed_sequences": 38,
+    "success": true,
+    "settings_match_previous": false,
+    "source": "/mnt/d/BFS_s7_main_20261111/bfs_ctc",
+    "previous": "/mnt/d/BFS_regen_inputs_20261111/supp7_validation_20261022/bfs_ctc",
+    "device": "CPU",
+    "segmentation_rerun": false,
+    "reused": "Existing ST/TRA detections, images and leave-one-dataset-out division models; archived HOCT scores retained.",
+    "harness_sha256": "e8d1c04799eb4c2664d57e1810d320d52419458667c80c8c0d3f5c858257550a",
+    "sequence_validation_sha256": "02688eab8f4b4744fc25fe7cfe43bd31f61bfbc901f47e16823c378e1c64efd4",
+    "source_scores": {
+      "scores_dev.csv": "6e2adc1bb5909bdb7bede31b935d6f130c125f54011b064da13f34a428857797",
+      "scores_heldout.csv": "2be583da84f27c460688567725d49dae35d0482af82f04195c2ab16febf4a9af",
+      "scores_training.csv": "2599249858fd01d7320e4f40c0141f0ebdf47ce913bc7285c6cde92920d1435d",
+      "scores_tric.csv": "57ac81ab2023e4770804f8f20fdefa342853fdd204dc6c9ed054cdaf80339858"
+    },
+    "checks": "38 valid py-ctcmetrics evaluations; the same 59-setting change in every sequence (settings_changes.json), otherwise identical settings excluding image folder and hash-equivalent model paths; identical input source/voxel scale and frame coverage.",
+    "settings_change": {
+      "accepted": true,
+      "settings": 59,
+      "settings_changes_sha256": "e78cea3fa4290bae2cebf5dca46617a9c56552f1cc4251df5733911d27433bbb"
+    }
+  }
+}

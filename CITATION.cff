@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: bfs2-paper-figures
+message: >-
+  Code and data that regenerate every display item of the BFS2 manuscript
+  "Denoising is all you need: BFS2 integrates 2D/3D segmentation, tracking,
+  feature extraction and classification of cells in one unified workflow".
+  If you use it, please cite both this repository and the paper it supports.
+type: software
+authors:
+  - family-names: Thirstrup
+    given-names: Derek
+repository-code: "https://github.com/AllenCell/bfs2-paper-figures"
+license: BSD-3-Clause
+version: 0.1.0

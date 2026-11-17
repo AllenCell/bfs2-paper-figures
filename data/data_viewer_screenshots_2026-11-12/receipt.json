@@ -1,0 +1,575 @@
+{
+ "figure": "supp_figure_12",
+ "date": "2026-11-12",
+ "route": "window capture: BFS2's Data Viewer (bfs2.ui.dashboard.launch) served on localhost and opened in headless Chromium driven by Playwright; no chart was exported or redrawn",
+ "bfs2_sha": "1f79d49aa3301921c4e1a6a9ee975bec94a20df1",
+ "bfs2_dirty": false,
+ "bfs_version": "2.41.0",
+ "bfs2_installed": false,
+ "bfs2_not_imported": "torch, cupy, tensorrt, napari and pywebview are not installed",
+ "browser": "Chromium 158.0.8127.18, headless, driven by Playwright",
+ "python": "3.13.8",
+ "packages": {
+  "dash": "4.5.0",
+  "dash-ag-grid": "35.3.0",
+  "dash-dynamic-grid-layout": "0.1.3",
+  "dash-iconify": "0.1.2",
+  "dash-mantine-components": "2.8.1",
+  "duckdb": "2.0.0",
+  "pandas": "3.1.1",
+  "plotly": "7.1.0",
+  "playwright": "1.65.1"
+ },
+ "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "theme": "light (the header's toggle); the charts keep the viewer's dark plot style",
+ "zoom": "100%; device pixel ratio 3, and 4 for panel B",
+ "commands": [
+  "uv run python scripts/build_data_viewer_project.py <project>",
+  "python scripts/capture_data_viewer.py --bfs <BFS checkout> --project <project> --out data/data_viewer_screenshots_2026-11-12 --date 2026-11-12",
+  "started by the capture script: PYTHONPATH=<BFS checkout> python -m bfs2.ui.dashboard.launch --project-root <project> --session-id figure-s12 --port 8062"
+ ],
+ "dataset": {
+  "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/candidate_tracking_data.json.gz",
+  "sha256_gz": "920d2ed8025da80c04dc84820c7a36f83f14b2316ecc34b35a5fc3ea0a5f3604",
+  "sha256_json": "912eaaa7b83c594b5188ace1e8248dd3165c22d25518b5965b940ff4f474781c",
+  "verified_against": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/comparison_receipt.json",
+  "parameters": "data/lattice_tracking_2026-10-06/acquisition_params.json"
+ },
+ "project": {
+  "scene": "stitched_with_metadata_S0",
+  "feature_columns": {
+   "gpu_voxels": "area",
+   "gpu_volume_um3_C1": "volume_um3",
+   "gpu_centroid_z_um": "centroid[0] * voxel_z_um",
+   "gpu_centroid_y_um": "centroid[1] * voxel_xy_um",
+   "gpu_centroid_x_um": "centroid[2] * voxel_xy_um"
+  },
+  "tracking_statistics_columns": [
+   "area",
+   "trajectory_x",
+   "trajectory_y",
+   "trajectory_z",
+   "distance_traveled",
+   "parent_object_number",
+   "parent_image_number"
+  ],
+  "counts": {
+   "objects": 38143,
+   "tracks": 374,
+   "timepoints": 200,
+   "first_timepoint": 100,
+   "last_timepoint": 299,
+   "two_daughter_divisions": 107,
+   "tracks_with_a_parent": 217,
+   "frame_interval_min": 5.0
+  },
+  "files": {
+   "configs/processing_parameters.csv": {
+    "sha256": "2cd0a9bf4183d7ecf57aebf02e4cef12de321d451ed496a9684177547c5c33a7",
+    "bytes": 221
+   },
+   "features/features.csv": {
+    "sha256": "b696749e3e83db6b74796f7da0f290a7e5b5ec7228bcc4b488e3b738dc41a89f",
+    "bytes": 3040680
+   },
+   "tracked/FixedOffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows_tracked/stitched_with_metadata_S0/object_id_to_track_id.csv": {
+    "sha256": "3dd14c7dd4ef61fa5e6e3c01a9c95e416c8e7d4492c44942c0946bdef55aab93",
+    "bytes": 1455651
+   },
+   "tracked/FixedOffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows_tracked/stitched_with_metadata_S0/tracking_data.json": {
+    "sha256": "912eaaa7b83c594b5188ace1e8248dd3165c22d25518b5965b940ff4f474781c",
+    "bytes": 23366662
+   },
+   "tracked/FixedOffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows_tracked/stitched_with_metadata_S0/tracking_statistics.csv": {
+    "sha256": "5534330849ed15c7c04223a8aaabe74d6018cc8969cae39bc6bcfaa549d375d7",
+    "bytes": 4880411
+   }
+  }
+ },
+ "napari": "not launched: the image volumes are not on this machine, so the paired napari window that selections filter is not shown",
+ "family": {
+  "clicked_track": 147,
+  "lineage_view": "Parent → daughters",
+  "tracks": [
+   11,
+   147,
+   472,
+   475
+  ],
+  "fit_box_hours": [
+   9.0,
+   23.5
+  ]
+ },
+ "on_screen": {
+  "A": {
+   "kpi": {
+    "Objects": "38,141",
+    "Tracks": "374",
+    "Timepoints": "200",
+    "Mean gpu_volume_um3_C1": "914.433",
+    "Median gpu_volume_um3_C1": "881.325"
+   },
+   "track_badge": "SHOWING 374 OF 374 TRACKS",
+   "chart_traces": 374,
+   "x_title": "Time (h)",
+   "y_title": "gpu_volume_um3_C1",
+   "quality_control": {
+    "outlier_factor": "2.5",
+    "outlier_direction": "above",
+    "qc_mode": "show_only",
+    "note": "the viewer's defaults; no quality-control setting was touched"
+   },
+   "rail": {
+    "type": "line",
+    "x": "timepoint",
+    "color_by": "track_id",
+    "max_tracks": "374"
+   }
+  },
+  "C": {
+   "tracks_field": [
+    11,
+    147,
+    472,
+    475
+   ],
+   "kpi": {
+    "Objects": "210",
+    "Tracks": "4",
+    "Timepoints": "200",
+    "Mean gpu_volume_um3_C1": "908.061",
+    "Median gpu_volume_um3_C1": "929.083"
+   },
+   "track_badge": "SHOWING 4 OF 374 TRACKS",
+   "chart_traces": [
+    "track_id 11",
+    "track_id 147",
+    "track_id 472",
+    "track_id 475"
+   ],
+   "x_title": "Time (h)"
+  },
+  "D": {
+   "tracks_field": [
+    11,
+    147,
+    472,
+    475
+   ],
+   "chart_traces": [
+    "track_id 11",
+    "track_id 147",
+    "track_id 472",
+    "track_id 475"
+   ],
+   "x_title": "Time (h)",
+   "fit_annotation": [
+    "<b>linear fit</b><br>R²=0.9492<br>y = 35.38 * x + 378.9  [slope: um^3/h]<br>slope=35.38 um^3/h<br>intercept=378.9"
+   ],
+   "fit_status": "Showing linear fit(s) in the plot — see the corner annotation for R², equation and units.",
+   "selected_points": 174,
+   "selected_tracks": [
+    147
+   ],
+   "selected_timepoints": [
+    108,
+    281
+   ]
+  },
+  "E": {
+   "rows": [
+    {
+     "scene_key": "S0",
+     "timepoint": "102",
+     "object_id": "34",
+     "track_id": "11",
+     "predicted_class": "",
+     "gpu_volume_um3_C1": "786.7352121608666"
+    },
+    {
+     "scene_key": "S0",
+     "timepoint": "103",
+     "object_id": "25",
+     "track_id": "11",
+     "predicted_class": "",
+     "gpu_volume_um3_C1": "739.3550392932299"
+    },
+    {
+     "scene_key": "S0",
+     "timepoint": "104",
+     "object_id": "38",
+     "track_id": "11",
+     "predicted_class": "",
+     "gpu_volume_um3_C1": "738.8917231406384"
+    },
+    {
+     "scene_key": "S0",
+     "timepoint": "105",
+     "object_id": "23",
+     "track_id": "147",
+     "predicted_class": "",
+     "gpu_volume_um3_C1": "381.4555039467017"
+    },
+    {
+     "scene_key": "S0",
+     "timepoint": "106",
+     "object_id": "27",
+     "track_id": "147",
+     "predicted_class": "",
+     "gpu_volume_um3_C1": "353.8272302158564"
+    },
+    {
+     "scene_key": "S0",
+     "timepoint": "107",
+     "object_id": "24",
+     "track_id": "147",
+     "predicted_class": "",
+     "gpu_volume_um3_C1": "443.5398683939498"
+    }
+   ],
+   "rows_total": "1 to 100 of 210",
+   "kpi": {
+    "Objects": "210",
+    "Tracks": "4",
+    "Timepoints": "200",
+    "Mean gpu_volume_um3_C1": "908.061",
+    "Median gpu_volume_um3_C1": "929.083"
+   }
+  },
+  "B": {
+   "tracks_field": [
+    11,
+    147,
+    472,
+    475
+   ],
+   "lineage_nodes": {
+    "nodes": 322,
+    "highlight_colour": "#f5a623",
+    "highlighted": [
+     11,
+     147,
+     472,
+     475
+    ]
+   }
+  }
+ },
+ "panels": {
+  "A1": {
+   "file": "A1.png",
+   "sha256": "743a791ec485125eb3ba0c3d866d4580de1a75d55a9f10f851f8dcb11069dac5",
+   "shows": "the rail's Chart section beside the main chart, every track plotted",
+   "frame": "A_overview.png",
+   "frame_sha256": "70fa773e0aa1046d4d7dab729e3baaf1622bde7acd8c52a06c626e9253d1b752",
+   "window_css_px": [
+    1204,
+    1290
+   ],
+   "box_css_px": [
+    0,
+    185,
+    767,
+    603
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2301,
+    1254
+   ],
+   "css_width_px": 767,
+   "font_css_px": 11,
+   "smallest_text": [
+    "Showing 374 of 374 tracks"
+   ],
+   "width_mm": 174.0,
+   "text_pt_placed": 7.07,
+   "ppi_placed": 336,
+   "redactions": [],
+   "actions": [
+    "opened the viewer in a 1700 x 1000 px window",
+    "header: switched the theme toggle to light",
+    "rail, X units (timepoint): chose Hours (interval 5 min, read from the project)",
+    "rail, Color by: chose track_id",
+    "rail, Rail width: chose Narrow",
+    "rail, Max tracks to plot: typed 374",
+    "window: resized to 1700 x 1290 px",
+    "grid: pressed Even split",
+    "window: resized to 1204 x 1290 px",
+    "rail: scrolled so the Chart section is beside the main chart"
+   ]
+  },
+  "A2": {
+   "file": "A2.png",
+   "sha256": "1bc9328f3020f86e36f1a9dce5ba32c04b414848701b27850f955bc6fd786afe",
+   "shows": "the KPI cards for the whole scene",
+   "frame": "A_overview.png",
+   "frame_sha256": "70fa773e0aa1046d4d7dab729e3baaf1622bde7acd8c52a06c626e9253d1b752",
+   "window_css_px": [
+    1204,
+    1290
+   ],
+   "box_css_px": [
+    346,
+    1053,
+    1188,
+    1185
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2526,
+    396
+   ],
+   "css_width_px": 842,
+   "font_css_px": 12,
+   "smallest_text": [
+    "Mean gpu_volume_um3_C1",
+    "Median gpu_volume_um3_C1",
+    "Objects",
+    "Timepoints",
+    "Tracks"
+   ],
+   "width_mm": 174.0,
+   "text_pt_placed": 7.03,
+   "ppi_placed": 369,
+   "redactions": [],
+   "actions": [
+    "opened the viewer in a 1700 x 1000 px window",
+    "header: switched the theme toggle to light",
+    "rail, X units (timepoint): chose Hours (interval 5 min, read from the project)",
+    "rail, Color by: chose track_id",
+    "rail, Rail width: chose Narrow",
+    "rail, Max tracks to plot: typed 374",
+    "window: resized to 1700 x 1290 px",
+    "grid: pressed Even split",
+    "window: resized to 1204 x 1290 px",
+    "rail: scrolled so the Chart section is beside the main chart"
+   ]
+  },
+  "B": {
+   "file": "B.png",
+   "sha256": "b91fe1a284c55b5a2f6d8a8bd0e29c69af3766eef9063a76ea4d2343888d51a0",
+   "shows": "the lineage panel after clicking the node of track 147",
+   "frame": "B_lineage.png",
+   "frame_sha256": "13f7ad619cd06d6361b601eb011d4949935936507f73185f8636cfee3ec368d0",
+   "window_css_px": [
+    1006,
+    1300
+   ],
+   "box_css_px": [
+    673,
+    219,
+    967,
+    609
+   ],
+   "device_pixel_ratio": 4,
+   "size_px": [
+    1176,
+    1560
+   ],
+   "css_width_px": 294,
+   "font_css_px": 9,
+   "smallest_text": [
+    "11",
+    "12",
+    "147",
+    "148",
+    "239",
+    "240"
+   ],
+   "width_mm": 81.0,
+   "text_pt_placed": 7.03,
+   "ppi_placed": 369,
+   "redactions": [],
+   "actions": [
+    "opened the viewer in a 1700 x 1000 px window",
+    "header: switched the theme toggle to light",
+    "rail, X units (timepoint): chose Hours (interval 5 min, read from the project)",
+    "rail, Color by: chose track_id",
+    "rail, Rail width: chose Narrow",
+    "lineage panel: clicked the node of track 147",
+    "window: resized to 1700 x 1300 px",
+    "grid: pressed Even split",
+    "window: resized to 1006 x 1300 px",
+    "lineage panel toolbar: pressed Zoom out once"
+   ]
+  },
+  "C": {
+   "file": "C.png",
+   "sha256": "061f7e32b276437def4e7ebfc2ef26790dedbb4c315999c8dda07db91f847cc2",
+   "shows": "the main chart after the lineage click: mother, cell and daughters",
+   "frame": "C_family.png",
+   "frame_sha256": "715f537b4a5b7a2f544b72ed63e93a37a9636830a2319f89a1ec8d75f9513a28",
+   "window_css_px": [
+    1204,
+    1400
+   ],
+   "box_css_px": [
+    369,
+    188,
+    762,
+    657
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    1179,
+    1407
+   ],
+   "css_width_px": 393,
+   "font_css_px": 11,
+   "smallest_text": [
+    "Showing 4 of 374 tracks"
+   ],
+   "width_mm": 88.5,
+   "text_pt_placed": 7.02,
+   "ppi_placed": 338,
+   "redactions": [],
+   "actions": [
+    "opened the viewer in a 1700 x 1000 px window",
+    "header: switched the theme toggle to light",
+    "rail, X units (timepoint): chose Hours (interval 5 min, read from the project)",
+    "rail, Color by: chose track_id",
+    "rail, Rail width: chose Narrow",
+    "rail, Max tracks to plot: typed 374",
+    "window: resized to 1700 x 1290 px",
+    "grid: pressed Even split",
+    "window: resized to 1204 x 1290 px",
+    "rail: scrolled so the Chart section is beside the main chart",
+    "window: resized to 1700 x 1000 px",
+    "lineage panel: clicked the node of track 147",
+    "window: resized to 1700 x 1400 px",
+    "grid: pressed Even split",
+    "window: resized to 1204 x 1400 px"
+   ]
+  },
+  "D": {
+   "file": "D.png",
+   "sha256": "e6ae5c8a9b2dd287413ed757ef4be7d565d81a4e4d50bc683dba57527b5dec21",
+   "shows": "the maximized main chart with the box selection and the linear fit",
+   "frame": "D_fit.png",
+   "frame_sha256": "5d0686526e075c477e1666c8e6c2b57e679ec60456cb8484b72f74a6bf6848ca",
+   "window_css_px": [
+    1182,
+    1120
+   ],
+   "box_css_px": [
+    369,
+    188,
+    1143,
+    789
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2322,
+    1803
+   ],
+   "css_width_px": 774,
+   "font_css_px": 11,
+   "smallest_text": [
+    "R²=0.9492",
+    "Showing 4 of 374 tracks",
+    "intercept=378.9",
+    "linear fit",
+    "slope=35.38 um^3/h",
+    "y = 35.38 * x + 378.9  [slope: um^3/h]"
+   ],
+   "width_mm": 174.0,
+   "text_pt_placed": 7.01,
+   "ppi_placed": 339,
+   "redactions": [],
+   "actions": [
+    "opened the viewer in a 1700 x 1000 px window",
+    "header: switched the theme toggle to light",
+    "rail, X units (timepoint): chose Hours (interval 5 min, read from the project)",
+    "rail, Color by: chose track_id",
+    "rail, Rail width: chose Narrow",
+    "rail, Max tracks to plot: typed 374",
+    "window: resized to 1700 x 1290 px",
+    "grid: pressed Even split",
+    "window: resized to 1204 x 1290 px",
+    "rail: scrolled so the Chart section is beside the main chart",
+    "window: resized to 1700 x 1000 px",
+    "lineage panel: clicked the node of track 147",
+    "window: resized to 1700 x 1400 px",
+    "grid: pressed Even split",
+    "window: resized to 1204 x 1400 px",
+    "window: resized to 1700 x 1120 px",
+    "rail, Type: chose line+markers",
+    "window: resized to 1182 x 1120 px",
+    "main chart: pressed its maximize button",
+    "main chart toolbar: chose Box Select",
+    "main chart: dragged a box from 9.0 h to 23.5 h",
+    "Regression fit: pressed Fit linear"
+   ]
+  },
+  "E": {
+   "file": "E.png",
+   "sha256": "1728da6051bdbf186ab3b849c11677bd1f73c134804129786094bf8d49bc2ad2",
+   "shows": "the table panel for the same tracks, at the rows where track 11 divides",
+   "frame": "E_table.png",
+   "frame_sha256": "c04a42153880af47a42b700312862e33182f7b76c92c266d4109008f2f5f8c11",
+   "window_css_px": [
+    1204,
+    1120
+   ],
+   "box_css_px": [
+    369,
+    160,
+    1165,
+    528
+   ],
+   "device_pixel_ratio": 3,
+   "size_px": [
+    2388,
+    1104
+   ],
+   "css_width_px": 796,
+   "font_css_px": 12,
+   "smallest_text": [
+    "Export CSV",
+    "Rows per page"
+   ],
+   "width_mm": 174.0,
+   "text_pt_placed": 7.44,
+   "ppi_placed": 349,
+   "redactions": [],
+   "actions": [
+    "opened the viewer in a 1700 x 1000 px window",
+    "header: switched the theme toggle to light",
+    "rail, X units (timepoint): chose Hours (interval 5 min, read from the project)",
+    "rail, Color by: chose track_id",
+    "rail, Rail width: chose Narrow",
+    "rail, Max tracks to plot: typed 374",
+    "window: resized to 1700 x 1290 px",
+    "grid: pressed Even split",
+    "window: resized to 1204 x 1290 px",
+    "rail: scrolled so the Chart section is beside the main chart",
+    "window: resized to 1700 x 1000 px",
+    "lineage panel: clicked the node of track 147",
+    "window: resized to 1700 x 1400 px",
+    "grid: pressed Even split",
+    "window: resized to 1204 x 1400 px",
+    "window: resized to 1700 x 1120 px",
+    "rail, Type: chose line+markers",
+    "window: resized to 1182 x 1120 px",
+    "main chart: pressed its maximize button",
+    "main chart toolbar: chose Box Select",
+    "main chart: dragged a box from 9.0 h to 23.5 h",
+    "Regression fit: pressed Fit linear",
+    "window: resized to 1700 x 1120 px",
+    "main chart: pressed its maximize button again to restore the grid",
+    "Add panel: chose table",
+    "window: resized to 1204 x 1120 px",
+    "table panel: pressed its maximize button",
+    "table: double-clicked each column edge to fit the column to its contents",
+    "table: dragged the edges of scene_key, predicted_class to narrow them",
+    "table: scrolled down 2 rows"
+   ]
+  }
+ },
+ "capture": {
+  "crops": "Rectangles cut from full frames at the device pixel ratio; no resampling, retouching or redaction. The header, which shows local folder paths, is outside every crop.",
+  "frames": "Full frames are scratch and are not kept. This script regenerates them. Reruns on this machine repeated the crops byte for byte, except that the lineage crop differed between some runs in the row of its view toggle (about 1,300 of 1.8 million pixels)."
+ }
+}

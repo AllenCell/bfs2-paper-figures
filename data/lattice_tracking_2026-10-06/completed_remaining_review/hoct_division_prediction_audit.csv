@@ -1,0 +1,158 @@
+case_id,prediction_parent,outcome,evidence
+"T141:parent8:children207,208",8,matched_confirmed_event,"T141:parent7:children186,187"
+"T192:parent9:children343,346",9,matched_confirmed_event,"T192:parent8:children291,294"
+"T192:parent10:children344,345",10,matched_confirmed_event,"T192:parent9:children292,296"
+"T105:parent11:children149,150",11,matched_confirmed_event,"T105:parent10:children147,148"
+"T148:parent12:children221,222",12,matched_confirmed_event,"T148:parent11:children195,196"
+"T224:parent13:children458,459",13,matched_confirmed_event,"T224:parent12:children388,389"
+"T245:parent14:children525,526",14,matched_confirmed_event,"T245:parent13:children433,435"
+"T130:parent16:children188,189",16,matched_confirmed_event,"T130:parent15:children171,172"
+"T298:parent19:children644,645",19,matched_confirmed_event,"T298:parent18:children502,505"
+"T194:parent20:children352,353",20,matched_confirmed_event,"T194:parent19:children301,308"
+"T171:parent23:children277,278",23,matched_confirmed_event,"T171:parent22:children243,245"
+"T187:parent24:children326,327",24,matched_confirmed_event,"T187:parent23:children276,277"
+"T104:parent25:children145,146",25,author_rejected_event,Completed HOCT author verdict
+"T175:parent26:children290,291",26,matched_confirmed_event,"T175:parent25:children252,253"
+"T285:parent27:children608,609",27,matched_confirmed_event,"T285:parent26:children479,482"
+"T104:parent30:children147,148",30,matched_confirmed_event,"T104:parent29:children144,146"
+"T227:parent32:children475,476",32,matched_confirmed_event,"T227:parent30:children397,398"
+"T225:parent33:children462,463",33,author_rejected_event,Completed HOCT author verdict
+"T138:parent34:children199,200",34,matched_confirmed_event,"T138:parent32:children178,179"
+"T199:parent36:children374,375",36,matched_confirmed_event,"T199:parent34:children317,321"
+"T286:parent37:children616,617",37,author_rejected_event,Completed HOCT author verdict
+"T206:parent41:children395,397",41,matched_confirmed_event,"T206:parent39:children337,339"
+"T200:parent42:children380,381",42,author_rejected_event,Completed HOCT author verdict
+"T166:parent43:children259,260",43,author_rejected_event,Completed HOCT author verdict
+"T127:parent46:children183,185",46,author_rejected_event,Completed HOCT author verdict
+"T143:parent48:children209,210",48,author_rejected_event,Completed HOCT author verdict
+"T182:parent49:children304,305",49,matched_confirmed_event,"T182:parent47:children263,264"
+"T139:parent50:children201,203",50,matched_confirmed_event,"T139:parent48:children180,185"
+"T113:parent51:children167,168",51,matched_confirmed_event,"T113:parent49:children161,163"
+"T167:parent52:children265,266",52,matched_confirmed_event,"T167:parent50:children229,231"
+"T148:parent54:children223,224",54,matched_confirmed_event,"T148:parent52:children197,199"
+"T218:parent56:children427,428",56,matched_reviewed_non_division,f3_T218_54_prophase
+"T111:parent58:children164,165",58,matched_confirmed_event,"T111:parent56:children159,160"
+"T157:parent59:children242,243",59,matched_confirmed_event,"T157:parent57:children208,209"
+"T225:parent64:children466,467",64,author_rejected_event,Completed HOCT author verdict
+"T283:parent65:children605,606",65,author_rejected_event,Completed HOCT author verdict
+"T143:parent66:children211,212",66,matched_confirmed_event,"T143:parent64:children189,190"
+"T157:parent67:children244,245",67,matched_confirmed_event,"T157:parent65:children210,212"
+"T194:parent68:children354,355",68,matched_confirmed_event,"T194:parent66:children302,303"
+"T236:parent69:children511,512",69,matched_confirmed_event,"T236:parent67:children425,426"
+"T289:parent70:children625,627",70,matched_confirmed_event,"T289:parent68:children489,493"
+"T182:parent73:children309,311",73,matched_confirmed_event,"T182:parent71:children266,268"
+"T143:parent74:children214,215",74,matched_confirmed_event,"T143:parent72:children191,192"
+"T168:parent75:children269,270",75,matched_confirmed_event,"T168:parent73:children232,233"
+"T196:parent77:children365,368",77,matched_confirmed_event,"T196:parent75:children311,313"
+"T213:parent78:children414,415",78,matched_confirmed_event,"T213:parent76:children353,354"
+"T102:parent79:children143,144",79,matched_confirmed_event,"T102:parent77:children141,142"
+"T107:parent80:children154,156",80,matched_confirmed_event,"T107:parent78:children151,153"
+"T119:parent84:children175,176",84,author_rejected_event,Completed HOCT author verdict
+"T189:parent85:children330,331",85,matched_confirmed_event,"T189:parent83:children281,284"
+"T109:parent86:children159,160",86,matched_confirmed_event,"T109:parent84:children155,156"
+"T280:parent87:children596,597",87,matched_confirmed_event,"T280:parent85:children473,475"
+"T233:parent88:children501,502",88,author_rejected_event,Completed HOCT author verdict
+"T182:parent90:children308,310",90,matched_confirmed_event,"T182:parent88:children265,269"
+"T165:parent94:children256,257",94,matched_confirmed_event,"T165:parent92:children224,225"
+"T194:parent95:children356,357",95,matched_reviewed_non_division,f3_T194_93_prophase
+"T254:parent96:children546,549",96,author_rejected_event,Completed HOCT author verdict
+"T125:parent98:children179,180",98,author_rejected_event,Completed HOCT author verdict
+"T196:parent99:children366,367",99,author_rejected_event,Completed HOCT author verdict
+"T188:parent101:children328,329",101,matched_confirmed_event,"T188:parent99:children278,279"
+"T169:parent102:children274,275",102,matched_confirmed_event,"T169:parent100:children238,239"
+"T164:parent103:children254,255",103,matched_confirmed_event,"T164:parent101:children222,223"
+"T222:parent104:children449,450",104,author_rejected_event,Completed HOCT author verdict
+"T186:parent105:children324,325",105,author_rejected_event,Completed HOCT author verdict
+"T194:parent107:children360,361",107,matched_confirmed_event,"T194:parent105:children306,309"
+"T285:parent108:children610,611",108,author_rejected_event,Completed HOCT author verdict
+"T166:parent109:children261,262",109,matched_confirmed_event,"T166:parent216:children227,228"
+"T120:parent110:children177,178",110,confirmed_event,Completed HOCT author verdict
+"T210:parent111:children407,408",111,author_rejected_event,Completed HOCT author verdict
+"T155:parent112:children238,239",112,author_rejected_event,Completed HOCT author verdict
+"T181:parent114:children302,303",114,author_rejected_event,Completed HOCT author verdict
+"T148:parent116:children225,226",116,matched_confirmed_event,"T148:parent114:children198,200"
+"T229:parent118:children491,492",118,author_rejected_event,Completed HOCT author verdict
+"T101:parent120:children141,142",120,matched_confirmed_event,"T101:parent124:children139,140"
+"T207:parent121:children399,400",121,matched_confirmed_event,"T207:parent119:children340,341"
+"T218:parent123:children429,430",123,matched_confirmed_event,"T218:parent121:children362,364"
+"T157:parent125:children246,247",125,matched_confirmed_event,"T157:parent130:children211,213"
+"T190:parent127:children338,339",127,author_rejected_event,Completed HOCT author verdict
+"T173:parent128:children287,288",128,matched_confirmed_event,"T173:parent126:children250,251"
+"T227:parent131:children480,481",131,author_rejected_event,Completed HOCT author verdict
+"T172:parent132:children284,285",132,author_rejected_event,Completed HOCT author verdict
+"T235:parent134:children508,509",134,matched_confirmed_event,"T235:parent132:children423,424"
+"T139:parent135:children205,206",135,author_rejected_event,Completed HOCT author verdict
+"T126:parent138:children181,182",138,author_rejected_event,Completed HOCT author verdict
+"T193:parent139:children350,351",139,matched_confirmed_event,"T193:parent135:children298,299"
+"T109:parent145:children157,158",145,matched_confirmed_event,"T109:parent145:children154,157"
+"T290:parent149:children630,631",149,matched_confirmed_event,"T290:parent147:children494,497"
+"T252:parent176:children541,542",176,author_rejected_event,Completed HOCT author verdict
+"T185:parent179:children317,318",179,author_rejected_event,Completed HOCT author verdict
+"T286:parent180:children618,620",180,matched_confirmed_event,"T286:parent138:children484,485"
+"T131:parent183:children190,191",183,matched_confirmed_event,"T131:parent44:children173,174"
+"T229:parent191:children485,486",191,author_rejected_event,Completed HOCT author verdict
+"T151:parent196:children231,232",196,author_rejected_event,Completed HOCT author verdict
+"T243:parent199:children523,524",199,author_rejected_event,Completed HOCT author verdict
+"T151:parent201:children229,230",201,author_rejected_event,Completed HOCT author verdict
+"T180:parent202:children300,301",202,author_rejected_event,Completed HOCT author verdict
+"T276:parent207:children578,579",207,author_rejected_event,Completed HOCT author verdict
+"T223:parent209:children452,453",209,author_rejected_event,Completed HOCT author verdict
+"T182:parent230:children306,307",230,author_rejected_event,Completed HOCT author verdict
+"T183:parent231:children314,315",231,author_rejected_event,Completed HOCT author verdict
+"T161:parent239:children250,251",239,matched_confirmed_event,"T161:parent207:children218,219"
+"T229:parent247:children489,490",247,matched_confirmed_event,"T229:parent123:children407,409"
+"T194:parent251:children362,363",251,author_rejected_event,Completed HOCT author verdict
+"T197:parent257:children370,371",257,author_rejected_event,Completed HOCT author verdict
+"T172:parent259:children281,283",259,matched_confirmed_event,"T172:parent6:children246,247"
+"T191:parent262:children341,342",262,author_rejected_event,Completed HOCT author verdict
+"T229:parent266:children487,488",266,author_rejected_event,Completed HOCT author verdict
+"T226:parent267:children473,474",267,matched_confirmed_event,"T226:parent131:children393,394"
+"T171:parent276:children279,280",276,matched_confirmed_event,"T170:parent120:children241,242"
+"T220:parent285:children437,438",285,author_rejected_event,Completed HOCT author verdict
+"T189:parent288:children332,333",288,author_rejected_event,Completed HOCT author verdict
+"T186:parent301:children322,323",301,author_rejected_event,Completed HOCT author verdict
+"T205:parent303:children393,394",303,author_rejected_event,Completed HOCT author verdict
+"T186:parent307:children320,321",307,author_rejected_event,Completed HOCT author verdict
+"T205:parent314:children390,391",314,author_rejected_event,Completed HOCT author verdict
+"T194:parent318:children358,359",318,author_rejected_event,Completed HOCT author verdict
+"T213:parent321:children412,413",321,author_rejected_event,Completed HOCT author verdict
+"T219:parent323:children431,436",323,author_rejected_event,Completed HOCT author verdict
+"T192:parent324:children347,348",324,matched_confirmed_event,"T192:parent103:children293,295"
+"T190:parent327:children334,337",327,author_rejected_event,Completed HOCT author verdict
+"T223:parent331:children455,456",331,matched_confirmed_event,"T223:parent129:children385,387"
+"T215:parent333:children420,421",333,author_rejected_event,Completed HOCT author verdict
+"T227:parent338:children478,479",338,matched_confirmed_event,"T227:parent125:children401,404"
+"T200:parent347:children382,383",347,author_rejected_event,Completed HOCT author verdict
+"T215:parent358:children418,419",358,author_rejected_event,Completed HOCT author verdict
+"T199:parent362:children377,378",362,author_rejected_event,Completed HOCT author verdict
+"T208:parent363:children403,404",363,author_rejected_event,Completed HOCT author verdict
+"T210:parent378:children406,409",378,matched_confirmed_event,"T210:parent136:children347,351"
+"T295:parent391:children638,639",391,author_rejected_event,Completed HOCT author verdict
+"T225:parent406:children468,470",406,matched_reviewed_non_division,rc_T225_371_bead
+"T245:parent407:children527,528",407,author_rejected_event,Completed HOCT author verdict
+"T278:parent408:children588,589",408,matched_reviewed_non_division,"T278:parent347:children468,469"
+"T240:parent415:children517,518",415,author_rejected_event,Completed HOCT author verdict
+"T222:parent419:children448,451",419,author_rejected_event,Completed HOCT author verdict
+"T225:parent431:children464,465",431,author_rejected_event,Completed HOCT author verdict
+"T246:parent437:children530,531",437,author_rejected_event,Completed HOCT author verdict
+"T277:parent448:children584,585",448,author_rejected_event,Completed HOCT author verdict
+"T232:parent451:children499,500",451,author_rejected_event,Completed HOCT author verdict
+"T228:parent453:children483,484",453,author_rejected_event,Completed HOCT author verdict
+"T234:parent465:children506,507",465,matched_reviewed_non_division,v4d_T233_301_bead
+"T232:parent467:children497,498",467,matched_confirmed_event,"T232:parent62:children416,417"
+"T251:parent478:children534,535",478,author_rejected_event,Completed HOCT author verdict
+"T298:parent483:children646,647",483,author_rejected_event,Completed HOCT author verdict
+"T290:parent485:children632,633",485,matched_confirmed_event,"T290:parent35:children495,496"
+"T291:parent490:children634,635",490,author_rejected_event,Completed HOCT author verdict
+"T270:parent491:children569,571",491,matched_reviewed_non_division,v4_T269_426_merge
+"T258:parent500:children555,556",500,matched_reviewed_non_division,rc_T257_bead
+"T237:parent501:children513,514",501,matched_confirmed_event,"T237:parent86:children427,429"
+"T252:parent524:children539,540",524,author_rejected_event,Completed HOCT author verdict
+"T253:parent527:children544,545",527,author_rejected_event,Completed HOCT author verdict
+"T257:parent541:children553,554",541,matched_confirmed_event,"T257:parent445:children450,451"
+"T260:parent547:children560,561",547,matched_confirmed_event,"T260:parent134:children454,455"
+"T276:parent569:children581,582",569,author_rejected_event,Completed HOCT author verdict
+"T280:parent582:children600,601",582,author_rejected_event,Completed HOCT author verdict
+"T289:parent584:children628,629",584,author_rejected_event,Completed HOCT author verdict
+"T285:parent588:children612,614",588,author_rejected_event,Completed HOCT author verdict
+"T299:parent639:children650,651",639,author_rejected_event,Completed HOCT author verdict

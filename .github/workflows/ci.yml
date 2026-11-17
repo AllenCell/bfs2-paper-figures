@@ -1,0 +1,105 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint and type-check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - run: uv sync
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+
+  test:
+    name: Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      # The journal requires Avenir or Arial. Liberation Sans is metrically
+      # identical to Arial and is what settings/style.py accepts as a
+      # substitute; without it matplotlib falls back to DejaVu and the typeface
+      # test correctly fails.
+      - name: Install a metric-compatible Arial
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-liberation
+
+      - run: uv sync --extra images
+      - run: uv run pytest -q
+
+  build-figures:
+    name: Build every figure from a clean checkout
+    runs-on: ubuntu-latest
+    # This is the job that earns its keep. Building from nothing but the
+    # lockfile is what catches a dependency that only worked because someone
+    # had installed it by hand; that has happened twice.
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - name: Install a metric-compatible Arial
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-liberation
+
+      - run: uv sync --extra images
+
+      # A runner has no Arial, so figures built here are set in Liberation Sans,
+      # which is metrically identical. This job checks that the figures build and
+      # lay out; the files that go to the journal are published from a machine
+      # with the real face.
+      - name: Build the main figures
+        run: |
+          for n in 1 2 3 4 5 6 7; do
+            uv run bfs-figures figure-$n
+          done
+
+      - name: Build the supplemental figures, abstract and tables
+        run: |
+          for n in 1 2 3 4 5 6 7 8 9 10 11 12 13 14; do
+            uv run bfs-figures supp-figure-$n
+          done
+          uv run bfs-figures graphical-abstract
+          uv run bfs-figures figure-3-montage
+          uv run bfs-figures figure-4-montage
+          uv run bfs-figures membrane-perimeter-review
+          uv run bfs-figures build-supp-tables
+
+      - name: Check figure layout
+        # Fails on any text that overlaps other text on a built page.
+        run: uv run bfs-figures check-figure-layout
+
+      - name: Check CRM export specifications
+        run: uv run bfs-figures check-figure-spec
+
+      - name: Regenerate the provenance table
+        run: uv run bfs-figures build-data-provenance
+
+      - name: Fail if the provenance table is stale
+        # It is generated from the manifests, so a drift here means someone
+        # edited the table by hand or changed a manifest without regenerating.
+        run: git diff --exit-code docs/data_provenance.md
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: figures
+          path: results/**/*.pdf
+          retention-days: 14

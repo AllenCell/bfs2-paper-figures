@@ -1,0 +1,9 @@
+case_id,stack,depth_band,cell_depth_um,local_raw_cnr,selection,raw_status,raw_confidence,raw_z_voxel,raw_y_voxel,raw_x_voxel,raw_z_um,raw_y_um,raw_x_um,raw_along_guide_um,raw_off_guide_um,raw_model_outline_seen,raw_updated_utc,restored_status,restored_confidence,restored_z_voxel,restored_y_voxel,restored_x_voxel,restored_z_um,restored_y_um,restored_x_um,restored_along_guide_um,restored_off_guide_um,restored_model_outline_seen,restored_updated_utc,notes
+MB01_F3-H-S00_ref68,F3-H-S00,shallow,26.61,7.358,"User-circled upper membrane arc, same XY plane as the screenshot",unreviewed,,,,,,,,,,,,unreviewed,,,,,,,,,,,,
+MB02_F3-L-S00_ref225,F3-L-S00,shallow,25.92,3.972,"Previously displayed ambiguous profile; selected intentionally, not randomly",unreviewed,,,,,,,,,,,,unreviewed,,,,,,,,,,,,
+MB03_F3-H-S00_ref105,F3-H-S00,middle,37.19,4.617,"Within 35-55 um depth, nearest CNR quantile 0.5; fixed right wall, no offset-based selection",unreviewed,,,,,,,,,,,,unreviewed,,,,,,,,,,,,
+MB04_F3-L-S00_ref284,F3-L-S00,middle,36.22,2.784,"Within 35-55 um depth, nearest CNR quantile 0.5; fixed right wall, no offset-based selection",unreviewed,,,,,,,,,,,,unreviewed,,,,,,,,,,,,
+MB05_F3-H-S00_ref198,F3-H-S00,deep,72.61,3.121,"Previously displayed ambiguous profile; selected intentionally, not randomly",unreviewed,,,,,,,,,,,,unreviewed,,,,,,,,,,,,
+MB06_F3-L-S00_ref536,F3-L-S00,deep,70.51,1.301,"Previously displayed ambiguous profile; selected intentionally, not randomly",unreviewed,,,,,,,,,,,,unreviewed,,,,,,,,,,,,
+MB07_F3-H-S00_ref58,F3-H-S00,shallow,22.46,5.504,"Within 10-30 um depth, nearest CNR quantile 0.1; fixed right wall, no offset-based selection",unreviewed,,,,,,,,,,,,unreviewed,,,,,,,,,,,,
+MB08_F3-L-S00_ref690,F3-L-S00,deep,72.15,2.747,"Within 70-90 um depth, nearest CNR quantile 0.9; fixed right wall, no offset-based selection",unreviewed,,,,,,,,,,,,unreviewed,,,,,,,,,,,,

@@ -1,0 +1,1604 @@
+{
+  "schema_version": 10,
+  "view": "Input images above fluorescence, label-free and structure segmentation outputs",
+  "examples": [
+    {
+      "xy_um": 0.161888442968421,
+      "scale_bar_um": 20,
+      "z_index": 30,
+      "z_um": 15.0,
+      "scene": "3500008161_20251118_Nikon1_25.23_40.6_S0",
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        305,
+        994,
+        916
+      ],
+      "selection": "Same native XY plane and field for the two-colour input and both masks",
+      "id": "fluorescence_channels",
+      "title": "H2B + CAAX",
+      "kind": "multichannel",
+      "asset": "fluorescence_channels.npz",
+      "channels": {
+        "h2b": 1,
+        "caax": 0
+      },
+      "colours": {
+        "h2b": "magenta",
+        "caax": "cyan"
+      },
+      "display_normalization": "Each full native plane: percentiles 1 and 99.5; additive RGB",
+      "sources": [
+        {
+          "path": "/mnt/f/CAAX_FineTuning/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C1_T0001.tif",
+          "sha256": "c137ac89be404ffe55ae3983c0dacfbda2d366a79ee4bedb2ac459720bc20536",
+          "bytes": 205133453
+        },
+        {
+          "path": "/mnt/f/CAAX_FineTuning/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C0_T0001.tif",
+          "sha256": "a1e649dfe877861df0c9c890caaa10d58261ccaef690e7ccd838e6ff93ac4044",
+          "bytes": 211825853
+        },
+        {
+          "path": "/mnt/f/CAAX_FineTuning/performance_reports/provenance_run/3500008161_20251118_Nikon1_25.23_40.6_S0/provenance_run_20260809_184915_ed95be99.json",
+          "sha256": "ccc519716ab9e62c5f0ec09db559a4d339b5ebbd412a30e7bef304afef5703ca",
+          "bytes": 35677
+        }
+      ],
+      "display_crop_yx": [
+        128,
+        853,
+        138,
+        820
+      ],
+      "display_crop_rule": "Union of all positive nuclei and cell mask pixels, plus 5% margin; identical crop within column; full native arrays retained",
+      "asset_sha256": "dfa3abc0c8c9540638eb2cd3ac2b81deae5ab9309cf72ed9141977d45c6f0ccf"
+    },
+    {
+      "xy_um": 0.161888442968421,
+      "scale_bar_um": 20,
+      "z_index": 30,
+      "z_um": 15.0,
+      "scene": "3500008161_20251118_Nikon1_25.23_40.6_S0",
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        305,
+        994,
+        916
+      ],
+      "selection": "Same native XY plane and field for the two-colour input and both masks",
+      "id": "nuclei",
+      "title": "Cellpose: nuclei",
+      "kind": "instance",
+      "asset": "nuclei.npz",
+      "model": "C:\\dev\\BFS2_2.30.1_3.13\\BFS\\models\\segmentation_models\\nuclei\\H2B_3D_compare_cpdino",
+      "run_id": "run_20260809_184915_ed95be99",
+      "processing": {
+        "cellprob": -3.0,
+        "anisotropy": 3.0885465993241605,
+        "downsample": 2,
+        "harmonization": "nuclei_by_cell",
+        "boundary_mode": "reassign"
+      },
+      "provenance_note": "Successful saved run and matching output timestamp; current hashes captured, historical output checksum unavailable.",
+      "sources": [
+        {
+          "path": "/mnt/f/CAAX_FineTuning/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C1_T0001.tif",
+          "sha256": "c137ac89be404ffe55ae3983c0dacfbda2d366a79ee4bedb2ac459720bc20536",
+          "bytes": 205133453
+        },
+        {
+          "path": "/mnt/f/CAAX_FineTuning/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C1_T0001_cp_masks.tif",
+          "sha256": "074e0903430345ba714067a931ac58ee451d8229a404d450110c906f7a91c938",
+          "bytes": 1407222
+        },
+        {
+          "path": "/mnt/f/CAAX_FineTuning/performance_reports/provenance_run/3500008161_20251118_Nikon1_25.23_40.6_S0/provenance_run_20260809_184915_ed95be99.json",
+          "sha256": "ccc519716ab9e62c5f0ec09db559a4d339b5ebbd412a30e7bef304afef5703ca",
+          "bytes": 35677
+        }
+      ],
+      "display_crop_yx": [
+        128,
+        853,
+        138,
+        820
+      ],
+      "display_crop_rule": "Union of all positive nuclei and cell mask pixels, plus 5% margin; identical crop within column; full native arrays retained",
+      "asset_sha256": "f7dff2d6ec739c823107ce90c258d252220d7ece78f3d021395e377810613f23"
+    },
+    {
+      "xy_um": 0.161888442968421,
+      "scale_bar_um": 20,
+      "z_index": 30,
+      "z_um": 15.0,
+      "scene": "3500008161_20251118_Nikon1_25.23_40.6_S0",
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        305,
+        994,
+        916
+      ],
+      "selection": "Same native XY plane and field for the two-colour input and both masks",
+      "id": "cells",
+      "title": "Cellpose: cells",
+      "kind": "instance",
+      "asset": "cells.npz",
+      "model": "Fine-tuned CPSAM, historical Figure 3 evaluation",
+      "sources": [
+        {
+          "path": "/mnt/f/CAAX_FineTuning/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_25.23_40.6_S0/3500008161_20251118_Nikon1_25.23_40.6_S0_C0_T0001.tif",
+          "sha256": "a1e649dfe877861df0c9c890caaa10d58261ccaef690e7ccd838e6ff93ac4044",
+          "bytes": 211825853
+        },
+        {
+          "path": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_high/preprocessed/model_cpsam/eval_masks/3500008161_20251118_Nikon1_25.23_40.6_S0_C0_T0001_cp_masks.tif",
+          "sha256": "81c9116b0bf4096c45ab44aae4a5f43151b22001824d959021bb0a939a3da56c",
+          "bytes": 3722800
+        },
+        {
+          "path": "data/figure3_colonies/metadata.json",
+          "sha256": "7e1e2f9890a1bf7596cd7663da089676d666bc2c6fe562d19b0d571acf9d770b",
+          "bytes": 5837
+        }
+      ],
+      "display_crop_yx": [
+        128,
+        853,
+        138,
+        820
+      ],
+      "display_crop_rule": "Union of all positive nuclei and cell mask pixels, plus 5% margin; identical crop within column; full native arrays retained",
+      "asset_sha256": "4bfb8fea66deba6836c97fb96c38db8fb6854483ee58f16824de38f16258b998"
+    },
+    {
+      "id": "label_free_brightfield",
+      "title": "Brightfield input",
+      "kind": "intensity",
+      "asset": "label_free_brightfield.npz",
+      "column": "label_free",
+      "xy_um": 0.161888442968421,
+      "scale_bar_um": 20,
+      "z_index": 98,
+      "z_um": 49.0,
+      "scene": "3500008816_20260624_B2_1_S0",
+      "channel": 3,
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        197,
+        810,
+        803
+      ],
+      "selection": "Same native midpoint plane and full saved XY field as virtual channels",
+      "sources": [
+        {
+          "path": "/mnt/f/bfs_3.14t_ProcessingTest/preprocessed/Raw_Crop/3500008816_20260624_B2_1_S0/3500008816_20260624_B2_1_S0_C3_T0001.tif",
+          "sha256": "575fca70ad2742587a2c566620dcb45025692f3461a2aed555badf75ceec39c1",
+          "bytes": 247120879
+        },
+        {
+          "path": "/mnt/f/bfs_3.14t_ProcessingTest/performance_reports/provenance_run/3500008816_20260624_B2_1_S0/provenance_run_20260828_070953_ec97a823.json",
+          "sha256": "587d6ef5e4fc08685a36e974fb3cfcbb42e667e44edda7d19e3834c17d39a43f",
+          "bytes": 37360
+        }
+      ],
+      "run_id": "run_20260828_070953_ec97a823",
+      "channel_name": "TL",
+      "provenance_note": "Saved raw transmitted-light channel identified by the recorded bf_channel_index; scene, timepoint, native shape, crop and z plane match virtual C4/C5. Current source hashes are recorded; no historical input checksum was saved.",
+      "asset_sha256": "e9ec66eeaac9dae1d14805d0dfd0aca588c7405ae9b8f44978b3e69ef08dcadd",
+      "display_crop_yx": [
+        27,
+        791,
+        25,
+        763
+      ],
+      "display_crop_rule": "Union of all positive nuclei and cell mask pixels, plus 5% margin; identical crop within column; full native arrays retained"
+    },
+    {
+      "id": "label_free_nuclei",
+      "title": "Nuclei",
+      "kind": "instance",
+      "asset": "label_free_nuclei.npz",
+      "column": "label_free",
+      "xy_um": 0.161888442968421,
+      "scale_bar_um": 20,
+      "z_index": 98,
+      "z_um": 49.0,
+      "scene": "3500008816_20260624_B2_1_S0",
+      "channel": 4,
+      "timepoint": 1,
+      "selection": "Middle native z plane and full saved XY field, shared by virtual nuclei/cells",
+      "model": "C:\\dev\\BFS2_2.31.2_3.14t\\BFS\\models\\segmentation_models\\nuclei\\H2B_3D_compare_cpdino",
+      "virtual_channel_model": "Nikon_40x_WI_l1grad_boundary",
+      "processing": {
+        "cellprob": 0.0,
+        "anisotropy": 3.0885465993241605,
+        "downsample": 2,
+        "flow_smooth_z": 2.0,
+        "flow_smooth_xy": 0.0,
+        "harmonization": "nuclei_by_cell",
+        "boundary_mode": "reassign",
+        "keep_unmatched": false
+      },
+      "sources": [
+        {
+          "path": "/mnt/f/bfs_3.14t_ProcessingTest/preprocessed/LabelFree_Crop/3500008816_20260624_B2_1_S0/3500008816_20260624_B2_1_S0_C4_T0001.tif",
+          "sha256": "57914aa8a51d79d78e18f4ce00527566fe1541b61eb740652cbe213ae0d857ba",
+          "bytes": 47454923
+        },
+        {
+          "path": "/mnt/f/bfs_3.14t_ProcessingTest/segmented/LabelFree_Crop_3d_flows/3500008816_20260624_B2_1_S0/3500008816_20260624_B2_1_S0_C4_T0001_cp_masks.tif",
+          "sha256": "080716b40355609bb41470350f049d8f1120ce03d88228b5938ef2fecbb1b1eb",
+          "bytes": 904552
+        },
+        {
+          "path": "/mnt/f/bfs_3.14t_ProcessingTest/performance_reports/provenance_run/3500008816_20260624_B2_1_S0/provenance_run_20260828_070953_ec97a823.json",
+          "sha256": "587d6ef5e4fc08685a36e974fb3cfcbb42e667e44edda7d19e3834c17d39a43f",
+          "bytes": 37360
+        }
+      ],
+      "run_id": "run_20260828_070953_ec97a823",
+      "provenance_note": "Saved paths, input overrides, shapes and file timestamps agree with the successful 2026-08-28 receipt. That historical receipt did not store output checksums; current source SHA-256 hashes are captured here.",
+      "asset_sha256": "527817a3a900cf8d4c6be67e6059c2758a5f38c72201a6fefb70dff44ace66c4",
+      "display_crop_yx": [
+        27,
+        791,
+        25,
+        763
+      ],
+      "display_crop_rule": "Union of all positive nuclei and cell mask pixels, plus 5% margin; identical crop within column; full native arrays retained"
+    },
+    {
+      "id": "label_free_cells",
+      "title": "Cells",
+      "kind": "instance",
+      "asset": "label_free_cells.npz",
+      "column": "label_free",
+      "xy_um": 0.161888442968421,
+      "scale_bar_um": 20,
+      "z_index": 98,
+      "z_um": 49.0,
+      "scene": "3500008816_20260624_B2_1_S0",
+      "channel": 5,
+      "timepoint": 1,
+      "selection": "Middle native z plane and full saved XY field, shared by virtual nuclei/cells",
+      "model": "cpdino",
+      "virtual_channel_model": "Nikon_40x_WI_l1grad_boundary",
+      "processing": {
+        "cellprob": 0.0,
+        "anisotropy": 3.0885465993241605,
+        "downsample": 2,
+        "flow_smooth_z": 2.0,
+        "flow_smooth_xy": 0.0,
+        "harmonization": "nuclei_by_cell",
+        "boundary_mode": "reassign",
+        "keep_unmatched": false
+      },
+      "sources": [
+        {
+          "path": "/mnt/f/bfs_3.14t_ProcessingTest/preprocessed/LabelFree_Crop/3500008816_20260624_B2_1_S0/3500008816_20260624_B2_1_S0_C5_T0001.tif",
+          "sha256": "fd68346a0aa2bfe1850fa54829d12172874503d24ab0cbcf9fdd6083c0005017",
+          "bytes": 70612885
+        },
+        {
+          "path": "/mnt/f/bfs_3.14t_ProcessingTest/segmented/LabelFree_Crop_3d_flows/3500008816_20260624_B2_1_S0/3500008816_20260624_B2_1_S0_C5_T0001_cp_masks.tif",
+          "sha256": "fcc1e6dadd3128dfd42cb84826c2718ddcf86acd9d943964407241236a49eb6c",
+          "bytes": 1541830
+        },
+        {
+          "path": "/mnt/f/bfs_3.14t_ProcessingTest/performance_reports/provenance_run/3500008816_20260624_B2_1_S0/provenance_run_20260828_070953_ec97a823.json",
+          "sha256": "587d6ef5e4fc08685a36e974fb3cfcbb42e667e44edda7d19e3834c17d39a43f",
+          "bytes": 37360
+        }
+      ],
+      "run_id": "run_20260828_070953_ec97a823",
+      "provenance_note": "Saved paths, input overrides, shapes and file timestamps agree with the successful 2026-08-28 receipt. That historical receipt did not store output checksums; current source SHA-256 hashes are captured here.",
+      "asset_sha256": "c98a2c13a5c16d03158803b4cd68154cb7729766bd9c2654d5e88680f6cbea6f",
+      "display_crop_yx": [
+        27,
+        791,
+        25,
+        763
+      ],
+      "display_crop_rule": "Union of all positive nuclei and cell mask pixels, plus 5% margin; identical crop within column; full native arrays retained"
+    },
+    {
+      "id": "tom20_denoised",
+      "title": "Denoised TOM20",
+      "kind": "intensity",
+      "asset": "tom20_denoised_volume.npz",
+      "render_mode": "intensity_volume_3d",
+      "volume_shape_zyx": [
+        71,
+        741,
+        701
+      ],
+      "xy_um": 0.1625,
+      "scale_bar_um": 10,
+      "scene": "3500008832_20260623_F7_10_S0",
+      "timepoint": 1,
+      "channel": 1,
+      "camera": {
+        "elevation_deg": 27,
+        "azimuth_deg": -54,
+        "projection": "orthographic"
+      },
+      "display_limits": [
+        0.0,
+        29507.0
+      ],
+      "transfer_function": {
+        "step_um": 0.3,
+        "density_per_um": 1.0,
+        "opacity_exponent": 2.0,
+        "colour_exponent": 0.5
+      },
+      "selection": "Full native denoised volume, matching both segmentation views",
+      "sources": [
+        {
+          "path": "/mnt/f/Tom20_str/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008832_20260623_F7_10_S0/3500008832_20260623_F7_10_S0_C1_T0001.tif",
+          "sha256": "9666cbf0acaa1b0edf2aeb9756ab42a42e5c18fd6dcdcdeff1208ca6397e169c",
+          "bytes": 11176207
+        },
+        {
+          "path": "/mnt/f/Tom20_str/segmented/structure_megaseg_denoised/3500008832_20260623_F7_10_S0/first_timepoint_receipt.json",
+          "sha256": "a793dbc39ed6c344c50b5837ecc489bf0e3aca3dcfccc92cbdeddc782bbe6855",
+          "bytes": 3210
+        }
+      ],
+      "asset_sha256": "d07497253ea6fdf76fd03fb235144ec4c9cc3b0600bf6f4d9a48e212fb19d0ac",
+      "overview": {
+        "source_crop_zyx": [
+          0,
+          71,
+          114,
+          626,
+          94,
+          606
+        ],
+        "volume_shape_zyx": [
+          71,
+          512,
+          512
+        ],
+        "camera": {
+          "elevation_deg": 30,
+          "azimuth_deg": -60,
+          "roll_deg": 12,
+          "projection": "orthographic",
+          "scale_bar_um": 10,
+          "scale_fontsize_pt": 28,
+          "roi_bounds_zyx": [
+            19,
+            49,
+            205,
+            279,
+            125,
+            199
+          ]
+        },
+        "selection": "Centered 512x512 XY overview, all native Z planes",
+        "boundary_note": "Labels intersecting the crop edge are clipped to the shown region",
+        "asset": "tom20_overview_volume.npz",
+        "asset_sha256": "2784f9e19612854b427ef9a15d18e0e984680a7d31017cbecef02b1de8899cd2",
+        "render_mode": "intensity_volume_3d",
+        "anchor_label_id": 387,
+        "physical_size_zyx_um": [
+          21.3,
+          83.2,
+          83.2
+        ]
+      },
+      "detail": {
+        "source_crop_zyx": [
+          19,
+          49,
+          319,
+          393,
+          219,
+          293
+        ],
+        "volume_shape_zyx": [
+          30,
+          74,
+          74
+        ],
+        "camera": {
+          "elevation_deg": 30,
+          "azimuth_deg": -60,
+          "roll_deg": 12,
+          "projection": "orthographic",
+          "scale_bar_um": 2,
+          "scale_fontsize_pt": 64,
+          "scale_bar_start_xyz_um": [
+            1,
+            -1,
+            -0.5
+          ],
+          "scale_text_offset_xyz_um": [
+            0,
+            -0.6,
+            -0.9
+          ]
+        },
+        "selection": "30x74x74 native ROI at the instance bounding-box center nearest fixed 50% Z, 50% Y, 35% X location; all labels in the region retained",
+        "boundary_note": "Labels intersecting the crop edge are clipped to the shown region",
+        "asset": "tom20_detail_volume.npz",
+        "asset_sha256": "afe33c8c4b66eee71eb7311bebceafcdb8cffe3b1c4701a680be86a715a3dd52",
+        "render_mode": "intensity_volume_3d",
+        "anchor_label_id": 387,
+        "physical_size_zyx_um": [
+          9.0,
+          12.025,
+          12.025
+        ]
+      }
+    },
+    {
+      "id": "megaseg",
+      "title": "MegaSeg: 3D semantic",
+      "kind": "semantic",
+      "asset": "megaseg.npz",
+      "xy_um": 0.1625,
+      "scale_bar_um": 10,
+      "z_index": 35,
+      "z_um": 10.5,
+      "crop_yx": [
+        114,
+        626,
+        94,
+        606
+      ],
+      "scene": "3500008832_20260623_F7_10_S0",
+      "timepoint": 1,
+      "channel": 1,
+      "display_limits": [
+        0.0,
+        40749.560000000056
+      ],
+      "selection": "Full native volume for 3D rendering; z_index and crop_yx describe the retained native XY companion asset",
+      "model": "BFS MegaSeg DynUNet, epoch 750, sigmoid > 0.5",
+      "sources": [
+        {
+          "path": "/mnt/f/Tom20_str/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008832_20260623_F7_10_S0/3500008832_20260623_F7_10_S0_C1_T0001.tif",
+          "sha256": "9666cbf0acaa1b0edf2aeb9756ab42a42e5c18fd6dcdcdeff1208ca6397e169c",
+          "bytes": 11176207
+        },
+        {
+          "path": "/mnt/f/Tom20_str/segmented/structure_megaseg_denoised/3500008832_20260623_F7_10_S0/3500008832_20260623_F7_10_S0_C1_T0001_megaseg_masks.tif",
+          "sha256": "c664537552f68ce251c049e80dfafd49315f53a22a6a837f25fef51ba7578839",
+          "bytes": 524490
+        },
+        {
+          "path": "/mnt/f/Tom20_str/segmented/structure_megaseg_denoised/3500008832_20260623_F7_10_S0/first_timepoint_receipt.json",
+          "sha256": "a793dbc39ed6c344c50b5837ecc489bf0e3aca3dcfccc92cbdeddc782bbe6855",
+          "bytes": 3210
+        }
+      ],
+      "inference_provenance": {
+        "status": "complete",
+        "started_utc": "2026-09-22T23:43:50.859389+00:00",
+        "scope": "scene 0, C1 TOM20, exported T0001 only, native resolution",
+        "input": {
+          "path": "F:\\Tom20_str\\preprocessed\\BROffsetCorrected_AttenuationCorrected_Denoised_Crop\\3500008832_20260623_F7_10_S0\\3500008832_20260623_F7_10_S0_C1_T0001.tif",
+          "sha256": "9666cbf0acaa1b0edf2aeb9756ab42a42e5c18fd6dcdcdeff1208ca6397e169c",
+          "bytes": 11176207
+        },
+        "nellie_reference": {
+          "path": "F:\\Tom20_str\\preprocessed\\BROffsetCorrected_AttenuationCorrected_Denoised_Crop\\3500008832_20260623_F7_10_S0\\nellie_output\\nellie_necessities\\3500008832_20260623_F7_10_S0_C1_T0001-ZYX-Z0p3_Y0p16_X0p16-ch0-im_instance_label.ome.tif",
+          "sha256": "32175bf8f586ca6290ab01f55d679a29013216b69f26c9b3ce7276568f846356",
+          "bytes": 147541683
+        },
+        "checkpoint": {
+          "path": "C:\\dev\\megaseg_checkpoint\\last.ckpt",
+          "sha256": "bd9ebc62f8f06535e54c955cb68174e17b78d1995b5e043cda440945b7a4aef3",
+          "bytes": 200170341
+        },
+        "source_config": {
+          "path": "F:\\Tom20_str\\configs\\processing_parameters.csv",
+          "sha256": "67506af79b863a0533c30996d1462685bb33252dc34f64c63fc6f13a319f1613",
+          "bytes": 65550
+        },
+        "source_code": {
+          "path": "C:\\dev\\BFS2_2.34.0_3.13\\BFS\\.venv\\Lib\\site-packages\\bfs2\\segmentation\\megaseg_prediction.py",
+          "sha256": "b71fe6e27ecbed3d1c5f94bb9a34d4a8eeb704dc4b10a70e97db752951aaf498",
+          "bytes": 20595
+        },
+        "runner": {
+          "path": "C:\\Users\\derekt\\Documents\\GitHub\\bfs-paper-figures\\scripts\\run_tom20_megaseg.py",
+          "sha256": "800ed2ad713b01ea4822dfbb2ed996ace8773f1911cd00e6202cf10df42027ba",
+          "bytes": 6702
+        },
+        "settings": {
+          "threshold": 0.5,
+          "overlap": 0.25,
+          "sw_batch_size": 1,
+          "use_amp": true
+        },
+        "device": "cuda:1",
+        "engine": "BFS MegaSeg, PyTorch DynUNet GPU sliding-window inference",
+        "spacing_zyx_um": [
+          0.3,
+          0.1625,
+          0.1625
+        ],
+        "nellie_spacing_note": "Selected 0.16 um XY Nellie run; project calibration is 0.1625 um. Earlier 1.0 um run is not used.",
+        "runtime": {
+          "python": "3.13.13 (main, May 10 2026, 19:31:06) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "C:\\dev\\BFS2_2.34.0_3.13\\BFS\\.venv\\Scripts\\python.exe",
+          "bfs2": "2.34.0",
+          "torch": "2.12.1+cu132",
+          "platform": "Windows-11-10.0.22631-SP0",
+          "gpu": "NVIDIA RTX PRO 5000 Blackwell"
+        },
+        "completed_utc": "2026-09-22T23:44:05.179593+00:00",
+        "seconds": 14.092244900064543,
+        "shape_zyx": [
+          71,
+          741,
+          701
+        ],
+        "foreground_voxels": 970853,
+        "foreground_fraction": 0.026324425517995225,
+        "inference_args": {
+          "sw_batch_size": 1,
+          "roi_size": [
+            32,
+            128,
+            128
+          ],
+          "overlap": 0.25,
+          "mode": "gaussian",
+          "progress": false
+        },
+        "output": {
+          "path": "F:\\Tom20_str\\segmented\\structure_megaseg_denoised\\3500008832_20260623_F7_10_S0\\3500008832_20260623_F7_10_S0_C1_T0001_megaseg_masks.tif",
+          "sha256": "c664537552f68ce251c049e80dfafd49315f53a22a6a837f25fef51ba7578839",
+          "bytes": 524490
+        },
+        "compression": "zstd lossless; array equality verified",
+        "nellie_unchanged": true
+      },
+      "render_mode": "semantic_surface_3d",
+      "surface_asset": "megaseg_3d.npz",
+      "surface_asset_sha256": "cf049f8f720b3679c01fb8f55cda2913e7b83dd62a6661a2c7c3cda81104b11f",
+      "volume_shape_zyx": [
+        71,
+        741,
+        701
+      ],
+      "foreground_voxels": 970853,
+      "camera": {
+        "elevation_deg": 27,
+        "azimuth_deg": -54,
+        "projection": "orthographic"
+      },
+      "surface_method": "Per-label marching cubes at 0.5; native voxel grid; no smoothing, decimation, downsampling or removal of labels. Zero padding closes surfaces at saved-volume boundaries. Coordinates use physical voxel sizes.",
+      "colour_mapping": "Single gold foreground class",
+      "foreground_class_count": 1,
+      "asset_sha256": "587009df926e204c9024f66a96ce803614202a7dfb0feb0d01a192fe35b07f82",
+      "overview": {
+        "render_mode": "semantic_surface_3d",
+        "surface_asset": "megaseg_overview_3d.npz",
+        "surface_asset_sha256": "8c16e4e00c1a8694d4539f94598626608993135c628ad30c82d2cb47ec13c3a7",
+        "volume_shape_zyx": [
+          71,
+          512,
+          512
+        ],
+        "foreground_voxels": 949836,
+        "camera": {
+          "elevation_deg": 30,
+          "azimuth_deg": -60,
+          "roll_deg": 12,
+          "projection": "orthographic",
+          "scale_bar_um": 10,
+          "scale_fontsize_pt": 28,
+          "roi_bounds_zyx": [
+            19,
+            49,
+            205,
+            279,
+            125,
+            199
+          ]
+        },
+        "surface_method": "Per-label marching cubes at 0.5; native voxel grid; no smoothing, decimation, downsampling or removal of labels. Zero padding closes surfaces at saved-volume boundaries. Coordinates use physical voxel sizes.",
+        "colour_mapping": "Deterministic hue = (label ID * golden-ratio conjugate) mod 1",
+        "source_crop_zyx": [
+          0,
+          71,
+          114,
+          626,
+          94,
+          606
+        ],
+        "selection": "Centered 512x512 XY overview, all native Z planes",
+        "boundary_note": "Labels intersecting the crop edge are clipped to the shown region",
+        "foreground_class_count": 1,
+        "anchor_label_id": 387,
+        "physical_size_zyx_um": [
+          21.3,
+          83.2,
+          83.2
+        ]
+      },
+      "detail": {
+        "render_mode": "semantic_surface_3d",
+        "surface_asset": "megaseg_detail_3d.npz",
+        "surface_asset_sha256": "a362115a8d13ee48b0396eacbf70773e0b2e51f4d467602701c0cb5d2bf0492c",
+        "volume_shape_zyx": [
+          30,
+          74,
+          74
+        ],
+        "foreground_voxels": 14584,
+        "camera": {
+          "elevation_deg": 30,
+          "azimuth_deg": -60,
+          "roll_deg": 12,
+          "projection": "orthographic",
+          "scale_bar_um": 2,
+          "scale_fontsize_pt": 64,
+          "scale_bar_start_xyz_um": [
+            1,
+            -1,
+            -0.5
+          ],
+          "scale_text_offset_xyz_um": [
+            0,
+            -0.6,
+            -0.9
+          ]
+        },
+        "surface_method": "Per-label marching cubes at 0.5; native voxel grid; no smoothing, decimation, downsampling or removal of labels. Zero padding closes surfaces at saved-volume boundaries. Coordinates use physical voxel sizes.",
+        "colour_mapping": "Deterministic hue = (label ID * golden-ratio conjugate) mod 1",
+        "source_crop_zyx": [
+          19,
+          49,
+          319,
+          393,
+          219,
+          293
+        ],
+        "selection": "30x74x74 native ROI at the instance bounding-box center nearest fixed 50% Z, 50% Y, 35% X location; all labels in the region retained",
+        "boundary_note": "Labels intersecting the crop edge are clipped to the shown region",
+        "foreground_class_count": 1,
+        "anchor_label_id": 387,
+        "physical_size_zyx_um": [
+          9.0,
+          12.025,
+          12.025
+        ]
+      }
+    },
+    {
+      "id": "nellie",
+      "title": "Nellie: 3D instances",
+      "kind": "instance",
+      "asset": "nellie.npz",
+      "xy_um": 0.1625,
+      "scale_bar_um": 10,
+      "z_index": 35,
+      "z_um": 10.5,
+      "crop_yx": [
+        114,
+        626,
+        94,
+        606
+      ],
+      "scene": "3500008832_20260623_F7_10_S0",
+      "timepoint": 1,
+      "channel": 1,
+      "display_limits": [
+        0.0,
+        40749.560000000056
+      ],
+      "selection": "Full native volume for 3D rendering; z_index and crop_yx describe the retained native XY companion asset",
+      "model": "Nellie mitochondria instance labels; 0.16 um XY/0.3 um Z run",
+      "sources": [
+        {
+          "path": "/mnt/f/Tom20_str/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008832_20260623_F7_10_S0/3500008832_20260623_F7_10_S0_C1_T0001.tif",
+          "sha256": "9666cbf0acaa1b0edf2aeb9756ab42a42e5c18fd6dcdcdeff1208ca6397e169c",
+          "bytes": 11176207
+        },
+        {
+          "path": "/mnt/f/Tom20_str/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008832_20260623_F7_10_S0/nellie_output/nellie_necessities/3500008832_20260623_F7_10_S0_C1_T0001-ZYX-Z0p3_Y0p16_X0p16-ch0-im_instance_label.ome.tif",
+          "sha256": "32175bf8f586ca6290ab01f55d679a29013216b69f26c9b3ce7276568f846356",
+          "bytes": 147541683
+        },
+        {
+          "path": "/mnt/f/Tom20_str/segmented/structure_megaseg_denoised/3500008832_20260623_F7_10_S0/first_timepoint_receipt.json",
+          "sha256": "a793dbc39ed6c344c50b5837ecc489bf0e3aca3dcfccc92cbdeddc782bbe6855",
+          "bytes": 3210
+        }
+      ],
+      "inference_provenance": {
+        "status": "complete",
+        "started_utc": "2026-09-22T23:43:50.859389+00:00",
+        "scope": "scene 0, C1 TOM20, exported T0001 only, native resolution",
+        "input": {
+          "path": "F:\\Tom20_str\\preprocessed\\BROffsetCorrected_AttenuationCorrected_Denoised_Crop\\3500008832_20260623_F7_10_S0\\3500008832_20260623_F7_10_S0_C1_T0001.tif",
+          "sha256": "9666cbf0acaa1b0edf2aeb9756ab42a42e5c18fd6dcdcdeff1208ca6397e169c",
+          "bytes": 11176207
+        },
+        "nellie_reference": {
+          "path": "F:\\Tom20_str\\preprocessed\\BROffsetCorrected_AttenuationCorrected_Denoised_Crop\\3500008832_20260623_F7_10_S0\\nellie_output\\nellie_necessities\\3500008832_20260623_F7_10_S0_C1_T0001-ZYX-Z0p3_Y0p16_X0p16-ch0-im_instance_label.ome.tif",
+          "sha256": "32175bf8f586ca6290ab01f55d679a29013216b69f26c9b3ce7276568f846356",
+          "bytes": 147541683
+        },
+        "checkpoint": {
+          "path": "C:\\dev\\megaseg_checkpoint\\last.ckpt",
+          "sha256": "bd9ebc62f8f06535e54c955cb68174e17b78d1995b5e043cda440945b7a4aef3",
+          "bytes": 200170341
+        },
+        "source_config": {
+          "path": "F:\\Tom20_str\\configs\\processing_parameters.csv",
+          "sha256": "67506af79b863a0533c30996d1462685bb33252dc34f64c63fc6f13a319f1613",
+          "bytes": 65550
+        },
+        "source_code": {
+          "path": "C:\\dev\\BFS2_2.34.0_3.13\\BFS\\.venv\\Lib\\site-packages\\bfs2\\segmentation\\megaseg_prediction.py",
+          "sha256": "b71fe6e27ecbed3d1c5f94bb9a34d4a8eeb704dc4b10a70e97db752951aaf498",
+          "bytes": 20595
+        },
+        "runner": {
+          "path": "C:\\Users\\derekt\\Documents\\GitHub\\bfs-paper-figures\\scripts\\run_tom20_megaseg.py",
+          "sha256": "800ed2ad713b01ea4822dfbb2ed996ace8773f1911cd00e6202cf10df42027ba",
+          "bytes": 6702
+        },
+        "settings": {
+          "threshold": 0.5,
+          "overlap": 0.25,
+          "sw_batch_size": 1,
+          "use_amp": true
+        },
+        "device": "cuda:1",
+        "engine": "BFS MegaSeg, PyTorch DynUNet GPU sliding-window inference",
+        "spacing_zyx_um": [
+          0.3,
+          0.1625,
+          0.1625
+        ],
+        "nellie_spacing_note": "Selected 0.16 um XY Nellie run; project calibration is 0.1625 um. Earlier 1.0 um run is not used.",
+        "runtime": {
+          "python": "3.13.13 (main, May 10 2026, 19:31:06) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "C:\\dev\\BFS2_2.34.0_3.13\\BFS\\.venv\\Scripts\\python.exe",
+          "bfs2": "2.34.0",
+          "torch": "2.12.1+cu132",
+          "platform": "Windows-11-10.0.22631-SP0",
+          "gpu": "NVIDIA RTX PRO 5000 Blackwell"
+        },
+        "completed_utc": "2026-09-22T23:44:05.179593+00:00",
+        "seconds": 14.092244900064543,
+        "shape_zyx": [
+          71,
+          741,
+          701
+        ],
+        "foreground_voxels": 970853,
+        "foreground_fraction": 0.026324425517995225,
+        "inference_args": {
+          "sw_batch_size": 1,
+          "roi_size": [
+            32,
+            128,
+            128
+          ],
+          "overlap": 0.25,
+          "mode": "gaussian",
+          "progress": false
+        },
+        "output": {
+          "path": "F:\\Tom20_str\\segmented\\structure_megaseg_denoised\\3500008832_20260623_F7_10_S0\\3500008832_20260623_F7_10_S0_C1_T0001_megaseg_masks.tif",
+          "sha256": "c664537552f68ce251c049e80dfafd49315f53a22a6a837f25fef51ba7578839",
+          "bytes": 524490
+        },
+        "compression": "zstd lossless; array equality verified",
+        "nellie_unchanged": true
+      },
+      "render_mode": "instance_surface_3d",
+      "surface_asset": "nellie_3d.npz",
+      "surface_asset_sha256": "f88ed1701ecaf053c7372879810565eb1372b803eb9915eb1b9e5b99289e8283",
+      "volume_shape_zyx": [
+        71,
+        741,
+        701
+      ],
+      "instance_count": 1925,
+      "foreground_voxels": 379496,
+      "camera": {
+        "elevation_deg": 27,
+        "azimuth_deg": -54,
+        "projection": "orthographic"
+      },
+      "surface_method": "Per-label marching cubes at 0.5; native voxel grid; no smoothing, decimation, downsampling or removal of labels. Zero padding closes surfaces at saved-volume boundaries. Coordinates use physical voxel sizes.",
+      "colour_mapping": "Deterministic hue = (label ID * golden-ratio conjugate) mod 1",
+      "asset_sha256": "336810b32d5510878213ad56d8aa9cf4252ee696af594ba2df1a7d1083c45192",
+      "overview": {
+        "render_mode": "instance_surface_3d",
+        "surface_asset": "nellie_overview_3d.npz",
+        "surface_asset_sha256": "960ece43501b67be3b49c9a0385c8e5b83299712aba7c3f57e2517e203dbc404",
+        "volume_shape_zyx": [
+          71,
+          512,
+          512
+        ],
+        "instance_count": 1863,
+        "foreground_voxels": 371311,
+        "camera": {
+          "elevation_deg": 30,
+          "azimuth_deg": -60,
+          "roll_deg": 12,
+          "projection": "orthographic",
+          "scale_bar_um": 10,
+          "scale_fontsize_pt": 28,
+          "roi_bounds_zyx": [
+            19,
+            49,
+            205,
+            279,
+            125,
+            199
+          ]
+        },
+        "surface_method": "Per-label marching cubes at 0.5; native voxel grid; no smoothing, decimation, downsampling or removal of labels. Zero padding closes surfaces at saved-volume boundaries. Coordinates use physical voxel sizes.",
+        "colour_mapping": "Deterministic hue = (label ID * golden-ratio conjugate) mod 1",
+        "source_crop_zyx": [
+          0,
+          71,
+          114,
+          626,
+          94,
+          606
+        ],
+        "selection": "Centered 512x512 XY overview, all native Z planes",
+        "boundary_note": "Labels intersecting the crop edge are clipped to the shown region",
+        "anchor_label_id": 387,
+        "physical_size_zyx_um": [
+          21.3,
+          83.2,
+          83.2
+        ]
+      },
+      "detail": {
+        "render_mode": "instance_surface_3d",
+        "surface_asset": "nellie_detail_3d.npz",
+        "surface_asset_sha256": "124815173c2bb0e2265954821adb1afaff653181c8592864ff8e339550f0a1fc",
+        "volume_shape_zyx": [
+          30,
+          74,
+          74
+        ],
+        "instance_count": 37,
+        "foreground_voxels": 6076,
+        "camera": {
+          "elevation_deg": 30,
+          "azimuth_deg": -60,
+          "roll_deg": 12,
+          "projection": "orthographic",
+          "scale_bar_um": 2,
+          "scale_fontsize_pt": 64,
+          "scale_bar_start_xyz_um": [
+            1,
+            -1,
+            -0.5
+          ],
+          "scale_text_offset_xyz_um": [
+            0,
+            -0.6,
+            -0.9
+          ]
+        },
+        "surface_method": "Per-label marching cubes at 0.5; native voxel grid; no smoothing, decimation, downsampling or removal of labels. Zero padding closes surfaces at saved-volume boundaries. Coordinates use physical voxel sizes.",
+        "colour_mapping": "Deterministic hue = (label ID * golden-ratio conjugate) mod 1",
+        "source_crop_zyx": [
+          19,
+          49,
+          319,
+          393,
+          219,
+          293
+        ],
+        "selection": "30x74x74 native ROI at the instance bounding-box center nearest fixed 50% Z, 50% Y, 35% X location; all labels in the region retained",
+        "boundary_note": "Labels intersecting the crop edge are clipped to the shown region",
+        "anchor_label_id": 387,
+        "physical_size_zyx_um": [
+          9.0,
+          12.025,
+          12.025
+        ]
+      }
+    },
+    {
+      "id": "restoration_raw",
+      "key": "raw",
+      "title": "Raw input",
+      "kind": "intensity",
+      "asset": "restoration_raw_volume.npz",
+      "asset_sha256": "667ba0c37d3ed583975c5c38f171f076907cfd11d02f51057c1a1b213777eaca",
+      "render_mode": "oblique_maximum_intensity_3d",
+      "scene": "3500008568_20260501_25_5_S21",
+      "channel": 1,
+      "channel_name": "H2B",
+      "wavelength_nm": 640,
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        111,
+        404,
+        459
+      ],
+      "scale_bar_um": 20,
+      "sampling": "Common 2x native point sampling in Z/Y/X; no averaging or smoothing",
+      "selection": "Approved complete S21 field, first timepoint; co-acquired H2B/CAAX",
+      "photobleaching": "Not demonstrated: single-timepoint acquisition",
+      "sources": [
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/Raw_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+          "sha256": "85c9f2eb088068743809046a7f0144151325ad66e3dc5c7dc2e230c0d0f035d2",
+          "bytes": 137885185
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/SensorQC/br_20260428_BR_projection_640_S21.tif",
+          "sha256": "7972e597af17910dc139bfcc52cb4f1236aa0eff6de1d202d868fbd1a4d27c1d",
+          "bytes": 1480294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+          "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d",
+          "bytes": 294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_time_gains.csv",
+          "sha256": "6758ddc950db68e008e4692b78e471d33a4c1aa82cf559c8b79bcc2f41e5dd2d",
+          "bytes": 103138
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/configs/processing_parameters.csv",
+          "sha256": "8c8c0f2eea2535e62b9e762a96ecc5e584bbc2053a030c0eb9aa3199780f493a",
+          "bytes": 48061
+        }
+      ],
+      "display_rule": "Approved channel/stage-specific window and gamma; fixed over depth",
+      "native_shape_zyx": [
+        221,
+        807,
+        917
+      ],
+      "native_spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "display_stride_zyx": [
+        2,
+        2,
+        2
+      ],
+      "camera": {
+        "elevation_deg": 8,
+        "azimuth_deg": -65,
+        "roll_deg": 0,
+        "projection": "orthographic",
+        "scale_bar_um": 20,
+        "scale_fontsize_pt": 34,
+        "show_frame": true
+      },
+      "display_limits": [
+        90.0,
+        180.0
+      ],
+      "transfer_function": {
+        "aggregation": "maximum",
+        "step_um": 0.325,
+        "interpolation_order": 0
+      },
+      "display_gamma": 0.5,
+      "irradiance_mW_cm2": 224
+    },
+    {
+      "id": "restoration_blackref",
+      "key": "blackref",
+      "title": "Black-reference\nsubtraction",
+      "kind": "intensity",
+      "asset": "restoration_blackref_volume.npz",
+      "asset_sha256": "df44d5337d1a218c3e70247c1cb62467809b072c2f5bade1fed718e02b485290",
+      "render_mode": "oblique_maximum_intensity_3d",
+      "scene": "3500008568_20260501_25_5_S21",
+      "channel": 1,
+      "channel_name": "H2B",
+      "wavelength_nm": 640,
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        111,
+        404,
+        459
+      ],
+      "scale_bar_um": 20,
+      "sampling": "Common 2x native point sampling in Z/Y/X; no averaging or smoothing",
+      "selection": "Approved complete S21 field, first timepoint; co-acquired H2B/CAAX",
+      "photobleaching": "Not demonstrated: single-timepoint acquisition",
+      "sources": [
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+          "sha256": "709de0efc527173370b2c54361f96a5c9eaedc9475204183b8d2e481537e5325",
+          "bytes": 118303237
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/SensorQC/br_20260428_BR_projection_640_S21.tif",
+          "sha256": "7972e597af17910dc139bfcc52cb4f1236aa0eff6de1d202d868fbd1a4d27c1d",
+          "bytes": 1480294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+          "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d",
+          "bytes": 294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_time_gains.csv",
+          "sha256": "6758ddc950db68e008e4692b78e471d33a4c1aa82cf559c8b79bcc2f41e5dd2d",
+          "bytes": 103138
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/configs/processing_parameters.csv",
+          "sha256": "8c8c0f2eea2535e62b9e762a96ecc5e584bbc2053a030c0eb9aa3199780f493a",
+          "bytes": 48061
+        }
+      ],
+      "display_rule": "Approved channel/stage-specific window and gamma; fixed over depth",
+      "native_shape_zyx": [
+        221,
+        807,
+        917
+      ],
+      "native_spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "display_stride_zyx": [
+        2,
+        2,
+        2
+      ],
+      "camera": {
+        "elevation_deg": 8,
+        "azimuth_deg": -65,
+        "roll_deg": 0,
+        "projection": "orthographic",
+        "scale_bar_um": 20,
+        "scale_fontsize_pt": 34,
+        "show_frame": true
+      },
+      "display_limits": [
+        18.0,
+        80.0
+      ],
+      "transfer_function": {
+        "aggregation": "maximum",
+        "step_um": 0.325,
+        "interpolation_order": 0
+      },
+      "display_gamma": 1.5,
+      "irradiance_mW_cm2": 224
+    },
+    {
+      "id": "restoration_depth",
+      "key": "depth",
+      "title": "Z-attenuation\ncorrection",
+      "kind": "intensity",
+      "asset": "restoration_depth_volume.npz",
+      "asset_sha256": "52ab8297e1bfa16753dc121df7be6cb621f0c6ab8b80c9978ff45e2602016fef",
+      "render_mode": "oblique_maximum_intensity_3d",
+      "scene": "3500008568_20260501_25_5_S21",
+      "channel": 1,
+      "channel_name": "H2B",
+      "wavelength_nm": 640,
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        111,
+        404,
+        459
+      ],
+      "scale_bar_um": 20,
+      "sampling": "Common 2x native point sampling in Z/Y/X; no averaging or smoothing",
+      "selection": "Approved complete S21 field, first timepoint; co-acquired H2B/CAAX",
+      "photobleaching": "Not demonstrated: single-timepoint acquisition",
+      "sources": [
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+          "sha256": "214fe8131569501978351cf1d5572b97cb65cf4ebc73c1d76c3bec67e1814eaa",
+          "bytes": 118373283
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/SensorQC/br_20260428_BR_projection_640_S21.tif",
+          "sha256": "7972e597af17910dc139bfcc52cb4f1236aa0eff6de1d202d868fbd1a4d27c1d",
+          "bytes": 1480294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+          "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d",
+          "bytes": 294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_time_gains.csv",
+          "sha256": "6758ddc950db68e008e4692b78e471d33a4c1aa82cf559c8b79bcc2f41e5dd2d",
+          "bytes": 103138
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/configs/processing_parameters.csv",
+          "sha256": "8c8c0f2eea2535e62b9e762a96ecc5e584bbc2053a030c0eb9aa3199780f493a",
+          "bytes": 48061
+        }
+      ],
+      "display_rule": "Approved channel/stage-specific window and gamma; fixed over depth",
+      "native_shape_zyx": [
+        221,
+        807,
+        917
+      ],
+      "native_spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "display_stride_zyx": [
+        2,
+        2,
+        2
+      ],
+      "camera": {
+        "elevation_deg": 8,
+        "azimuth_deg": -65,
+        "roll_deg": 0,
+        "projection": "orthographic",
+        "scale_bar_um": 20,
+        "scale_fontsize_pt": 34,
+        "show_frame": true
+      },
+      "display_limits": [
+        18.0,
+        80.0
+      ],
+      "transfer_function": {
+        "aggregation": "maximum",
+        "step_um": 0.325,
+        "interpolation_order": 0
+      },
+      "display_gamma": 1.5,
+      "irradiance_mW_cm2": 224
+    },
+    {
+      "id": "restoration_denoised",
+      "key": "denoised",
+      "title": "Denoising",
+      "kind": "intensity",
+      "asset": "restoration_denoised_volume.npz",
+      "asset_sha256": "29e870403ffcac27246fd0966eab275d3758868050c85ba93954aa9e075414cf",
+      "render_mode": "oblique_maximum_intensity_3d",
+      "scene": "3500008568_20260501_25_5_S21",
+      "channel": 1,
+      "channel_name": "H2B",
+      "wavelength_nm": 640,
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        111,
+        404,
+        459
+      ],
+      "scale_bar_um": 20,
+      "sampling": "Common 2x native point sampling in Z/Y/X; no averaging or smoothing",
+      "selection": "Approved complete S21 field, first timepoint; co-acquired H2B/CAAX",
+      "photobleaching": "Not demonstrated: single-timepoint acquisition",
+      "sources": [
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+          "sha256": "0087138b2a88103b2ec01881347264084b4d52c7e149def92471c08597863c86",
+          "bytes": 264576067
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/SensorQC/br_20260428_BR_projection_640_S21.tif",
+          "sha256": "7972e597af17910dc139bfcc52cb4f1236aa0eff6de1d202d868fbd1a4d27c1d",
+          "bytes": 1480294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+          "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d",
+          "bytes": 294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_time_gains.csv",
+          "sha256": "6758ddc950db68e008e4692b78e471d33a4c1aa82cf559c8b79bcc2f41e5dd2d",
+          "bytes": 103138
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/configs/processing_parameters.csv",
+          "sha256": "8c8c0f2eea2535e62b9e762a96ecc5e584bbc2053a030c0eb9aa3199780f493a",
+          "bytes": 48061
+        }
+      ],
+      "display_rule": "Approved channel/stage-specific window and gamma; fixed over depth",
+      "native_shape_zyx": [
+        221,
+        807,
+        917
+      ],
+      "native_spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "display_stride_zyx": [
+        2,
+        2,
+        2
+      ],
+      "camera": {
+        "elevation_deg": 8,
+        "azimuth_deg": -65,
+        "roll_deg": 0,
+        "projection": "orthographic",
+        "scale_bar_um": 20,
+        "scale_fontsize_pt": 34,
+        "show_frame": true
+      },
+      "display_limits": [
+        0,
+        60089.0
+      ],
+      "transfer_function": {
+        "aggregation": "maximum",
+        "step_um": 0.325,
+        "interpolation_order": 0
+      },
+      "display_gamma": 1.0,
+      "irradiance_mW_cm2": 224
+    },
+    {
+      "id": "restoration_caax_raw",
+      "key": "raw",
+      "title": "Raw input",
+      "kind": "intensity",
+      "asset": "restoration_caax_raw_volume.npz",
+      "asset_sha256": "5a3db34f8e57e9b0e27c6c07ac91fd5f49796909c5b24c5fba9b091e76d2349e",
+      "render_mode": "oblique_maximum_intensity_3d",
+      "scene": "3500008568_20260501_25_5_S21",
+      "channel": 0,
+      "channel_name": "CAAX",
+      "wavelength_nm": 488,
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        111,
+        404,
+        459
+      ],
+      "scale_bar_um": 20,
+      "sampling": "Common 2x native point sampling in Z/Y/X; no averaging or smoothing",
+      "selection": "Approved complete S21 field, first timepoint; co-acquired H2B/CAAX",
+      "photobleaching": "Not demonstrated: single-timepoint acquisition",
+      "sources": [
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/Raw_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C0_T0001.tif",
+          "sha256": "b1140fd8302d7b27b2d42861feb22417c7fbabc68cf606a1991327bcf0e0b2f0",
+          "bytes": 166244195
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/SensorQC/br_20260428_BR_projection_488_S21.tif",
+          "sha256": "299beecb7c3d5cf60c0f60abb233b28c3267be567c59381e20d7ea4c822a8b89",
+          "bytes": 1480294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+          "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d",
+          "bytes": 294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_time_gains.csv",
+          "sha256": "6758ddc950db68e008e4692b78e471d33a4c1aa82cf559c8b79bcc2f41e5dd2d",
+          "bytes": 103138
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/configs/processing_parameters.csv",
+          "sha256": "8c8c0f2eea2535e62b9e762a96ecc5e584bbc2053a030c0eb9aa3199780f493a",
+          "bytes": 48061
+        }
+      ],
+      "display_rule": "Approved channel/stage-specific window and gamma; fixed over depth",
+      "native_shape_zyx": [
+        221,
+        807,
+        917
+      ],
+      "native_spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "display_stride_zyx": [
+        2,
+        2,
+        2
+      ],
+      "camera": {
+        "elevation_deg": 8,
+        "azimuth_deg": -65,
+        "roll_deg": 0,
+        "projection": "orthographic",
+        "scale_bar_um": 20,
+        "scale_fontsize_pt": 34,
+        "show_frame": true
+      },
+      "display_limits": [
+        90.0,
+        716.0
+      ],
+      "transfer_function": {
+        "aggregation": "maximum",
+        "step_um": 0.325,
+        "interpolation_order": 0
+      },
+      "display_gamma": 0.5
+    },
+    {
+      "id": "restoration_caax_blackref",
+      "key": "blackref",
+      "title": "Black-reference\nsubtraction",
+      "kind": "intensity",
+      "asset": "restoration_caax_blackref_volume.npz",
+      "asset_sha256": "3b36cc4e8c6b9b96ddf2e6e5ba451cfdcd677cf0a1fe2b402463c250b09fc23c",
+      "render_mode": "oblique_maximum_intensity_3d",
+      "scene": "3500008568_20260501_25_5_S21",
+      "channel": 0,
+      "channel_name": "CAAX",
+      "wavelength_nm": 488,
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        111,
+        404,
+        459
+      ],
+      "scale_bar_um": 20,
+      "sampling": "Common 2x native point sampling in Z/Y/X; no averaging or smoothing",
+      "selection": "Approved complete S21 field, first timepoint; co-acquired H2B/CAAX",
+      "photobleaching": "Not demonstrated: single-timepoint acquisition",
+      "sources": [
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C0_T0001.tif",
+          "sha256": "d2eaac9e3f793c60b7ae8cf79f7bd433fe4f35593f869032457f2afd499d92d2",
+          "bytes": 154360366
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/SensorQC/br_20260428_BR_projection_488_S21.tif",
+          "sha256": "299beecb7c3d5cf60c0f60abb233b28c3267be567c59381e20d7ea4c822a8b89",
+          "bytes": 1480294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+          "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d",
+          "bytes": 294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_time_gains.csv",
+          "sha256": "6758ddc950db68e008e4692b78e471d33a4c1aa82cf559c8b79bcc2f41e5dd2d",
+          "bytes": 103138
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/configs/processing_parameters.csv",
+          "sha256": "8c8c0f2eea2535e62b9e762a96ecc5e584bbc2053a030c0eb9aa3199780f493a",
+          "bytes": 48061
+        }
+      ],
+      "display_rule": "Approved channel/stage-specific window and gamma; fixed over depth",
+      "native_shape_zyx": [
+        221,
+        807,
+        917
+      ],
+      "native_spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "display_stride_zyx": [
+        2,
+        2,
+        2
+      ],
+      "camera": {
+        "elevation_deg": 8,
+        "azimuth_deg": -65,
+        "roll_deg": 0,
+        "projection": "orthographic",
+        "scale_bar_um": 20,
+        "scale_fontsize_pt": 34,
+        "show_frame": true
+      },
+      "display_limits": [
+        16.0,
+        616.0
+      ],
+      "transfer_function": {
+        "aggregation": "maximum",
+        "step_um": 0.325,
+        "interpolation_order": 0
+      },
+      "display_gamma": 1.5
+    },
+    {
+      "id": "restoration_caax_depth",
+      "key": "depth",
+      "title": "Z-attenuation\ncorrection",
+      "kind": "intensity",
+      "asset": "restoration_caax_depth_volume.npz",
+      "asset_sha256": "d1a1e07b221a90f87797c66baa98d68e7280342b854adc66399570fd5f3c83ec",
+      "render_mode": "oblique_maximum_intensity_3d",
+      "scene": "3500008568_20260501_25_5_S21",
+      "channel": 0,
+      "channel_name": "CAAX",
+      "wavelength_nm": 488,
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        111,
+        404,
+        459
+      ],
+      "scale_bar_um": 20,
+      "sampling": "Common 2x native point sampling in Z/Y/X; no averaging or smoothing",
+      "selection": "Approved complete S21 field, first timepoint; co-acquired H2B/CAAX",
+      "photobleaching": "Not demonstrated: single-timepoint acquisition",
+      "sources": [
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C0_T0001.tif",
+          "sha256": "e140f22aa4dd4beb385e4c2df3c423ce6754eaecad818d65c46d05fddd853bc9",
+          "bytes": 154840427
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/SensorQC/br_20260428_BR_projection_488_S21.tif",
+          "sha256": "299beecb7c3d5cf60c0f60abb233b28c3267be567c59381e20d7ea4c822a8b89",
+          "bytes": 1480294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+          "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d",
+          "bytes": 294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_time_gains.csv",
+          "sha256": "6758ddc950db68e008e4692b78e471d33a4c1aa82cf559c8b79bcc2f41e5dd2d",
+          "bytes": 103138
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/configs/processing_parameters.csv",
+          "sha256": "8c8c0f2eea2535e62b9e762a96ecc5e584bbc2053a030c0eb9aa3199780f493a",
+          "bytes": 48061
+        }
+      ],
+      "display_rule": "Approved channel/stage-specific window and gamma; fixed over depth",
+      "native_shape_zyx": [
+        221,
+        807,
+        917
+      ],
+      "native_spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "display_stride_zyx": [
+        2,
+        2,
+        2
+      ],
+      "camera": {
+        "elevation_deg": 8,
+        "azimuth_deg": -65,
+        "roll_deg": 0,
+        "projection": "orthographic",
+        "scale_bar_um": 20,
+        "scale_fontsize_pt": 34,
+        "show_frame": true
+      },
+      "display_limits": [
+        16.0,
+        616.0
+      ],
+      "transfer_function": {
+        "aggregation": "maximum",
+        "step_um": 0.325,
+        "interpolation_order": 0
+      },
+      "display_gamma": 1.5
+    },
+    {
+      "id": "restoration_caax_denoised",
+      "key": "denoised",
+      "title": "Denoising",
+      "kind": "intensity",
+      "asset": "restoration_caax_denoised_volume.npz",
+      "asset_sha256": "b0bbc86e76d75b6f17c0914821e478cc10d70ff2cf63d33a2f34218ba5498ef8",
+      "render_mode": "oblique_maximum_intensity_3d",
+      "scene": "3500008568_20260501_25_5_S21",
+      "channel": 0,
+      "channel_name": "CAAX",
+      "wavelength_nm": 488,
+      "timepoint": 1,
+      "volume_shape_zyx": [
+        111,
+        404,
+        459
+      ],
+      "scale_bar_um": 20,
+      "sampling": "Common 2x native point sampling in Z/Y/X; no averaging or smoothing",
+      "selection": "Approved complete S21 field, first timepoint; co-acquired H2B/CAAX",
+      "photobleaching": "Not demonstrated: single-timepoint acquisition",
+      "sources": [
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C0_T0001.tif",
+          "sha256": "702aa2bd26ba53ac62477ca93b57632b356edf7be4c63b932e3a7f1182b02fa2",
+          "bytes": 277415155
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/SensorQC/br_20260428_BR_projection_488_S21.tif",
+          "sha256": "299beecb7c3d5cf60c0f60abb233b28c3267be567c59381e20d7ea4c822a8b89",
+          "bytes": 1480294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+          "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d",
+          "bytes": 294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_time_gains.csv",
+          "sha256": "6758ddc950db68e008e4692b78e471d33a4c1aa82cf559c8b79bcc2f41e5dd2d",
+          "bytes": 103138
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/configs/processing_parameters.csv",
+          "sha256": "8c8c0f2eea2535e62b9e762a96ecc5e584bbc2053a030c0eb9aa3199780f493a",
+          "bytes": 48061
+        }
+      ],
+      "display_rule": "Approved channel/stage-specific window and gamma; fixed over depth",
+      "native_shape_zyx": [
+        221,
+        807,
+        917
+      ],
+      "native_spacing_zyx_um": [
+        0.5,
+        0.1625,
+        0.1625
+      ],
+      "display_stride_zyx": [
+        2,
+        2,
+        2
+      ],
+      "camera": {
+        "elevation_deg": 8,
+        "azimuth_deg": -65,
+        "roll_deg": 0,
+        "projection": "orthographic",
+        "scale_bar_um": 20,
+        "scale_fontsize_pt": 34,
+        "show_frame": true
+      },
+      "display_limits": [
+        0,
+        35660.66049999744
+      ],
+      "transfer_function": {
+        "aggregation": "maximum",
+        "step_um": 0.325,
+        "interpolation_order": 0
+      },
+      "display_gamma": 1.0
+    }
+  ],
+  "pending": [],
+  "restoration_recipe": {
+    "path": "reviews/figure1-dual-channel/2026-09-23/provenance.json",
+    "sha256": "b700db30211fc02d792b626bef94ccc79d3ecbae9dbe4d6b71ce94fff94316e8",
+    "bytes": 21991
+  }
+}

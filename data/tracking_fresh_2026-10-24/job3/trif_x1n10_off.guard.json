@@ -1,0 +1,27 @@
+{
+ "label": "trif_x1n10_off",
+ "cmd": [
+  "/home/derekt/miniforge3/envs/bfs2-trt11/bin/python",
+  "-",
+  "prof_run.py"
+ ],
+ "cwd": "/home/derekt/bfs_wt/scaling3_fix847",
+ "started": "2026-10-24 08:58:37",
+ "gpu_uuid": "GPU-f59eb010-73da-4b37-4fbf-a89519cd3b92",
+ "rss_limit_gib": 150.0,
+ "avail_floor_gib": 30.0,
+ "time_cap_h": 12.0,
+ "returncode": 0,
+ "seconds": 167.2,
+ "peak_tree_rss_gb": 2.11,
+ "min_avail_gb": 196.5,
+ "gpu_idle_mib": 62.0,
+ "gpu_peak_mib": 825.0,
+ "gpu_util_max": 86.0,
+ "gpu_util_mean_when_busy": 26.4,
+ "gpu_samples": 838,
+ "killed": null,
+ "status": "ok",
+ "ended": "2026-10-24 09:01:24",
+ "gpu_peak_minus_idle_gb": 0.75
+}

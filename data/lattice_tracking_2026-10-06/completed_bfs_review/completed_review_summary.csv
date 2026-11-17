@@ -1,0 +1,2 @@
+tracker,reviewed_rows,newly_reviewed_divisions,predicted_divisions,confirmed_real_divisions,false_divisions,division_precision,later_parentless_starts,excluded_bead_ids,excluded_debris_ids,retained_parentless_fragment_ids,final_review_filtered_cells,review_filtered_track_ids,confirmed_division_cell_budget,confirmed_division_track_id_budget,scope,hoct_new_review
+BFS,76,58,106,105,1,0.9905660377358491,18,11,5,2,233,351,236,341,Precision of all predicted binary divisions; recall and whole-movie F1 not established,Incomplete; existing bead-filtered output retained

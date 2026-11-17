@@ -1,0 +1,36 @@
+{
+  "parameters": {
+    "base": {
+      "search_um": 4.0,
+      "step_um": 0.05,
+      "smooth_um": 0.1625,
+      "lateral_context_um": 0.8,
+      "axial_context_um": 0.5,
+      "min_prominence_fraction": 0.25,
+      "match_radius_um": 0.65,
+      "min_support": 0.75,
+      "max_residual_um": 0.2,
+      "max_width_um": 1.2,
+      "min_competitor_ratio": 2.0,
+      "min_raw_snr": 3.0
+    },
+    "refinement": {
+      "inner_context_fraction": 0.5,
+      "max_shift_lateral_pixels": 1.0
+    },
+    "width_rule": "Report width; require location stability instead of a width cutoff",
+    "raw_evidence": "Unchanged minimum raw support of 3; not the intrinsic CNR metric"
+  },
+  "annotation_sha256": "2473b196d1e472ec3d74c8c1369aa2584d2fe7355449721e4b4124ee7030cf75",
+  "manifest_sha256": "584eb8fde5446cc2c6091f6198ba0f7090a7dbc541c39e9a624365a3fa46274e",
+  "code_sha256": {
+    "scripts/validate_perimeter_annotations.py": "e4bb618409f8e9384515592646f257d602cd307b6ef63a5e6676de35c0d9afac",
+    "src/bfs_figures/library/spatial_membrane.py": "e9aad782a06a26e010576a0732ad0fb9e67346a60bb2038b60d863f3a0577523",
+    "src/bfs_figures/library/spatial_membrane_refined.py": "7f08d6af9a2eba9f52f72a572b30e50682bd76f1c1aac7d63dbd94c6dd981539",
+    "scripts/membrane_review_data.py": "9054b5aeea0b8c3a7e1a011779f0a3b26b2715531da06f7c2b5f4831ed6ede3d"
+  },
+  "source_root": "/mnt/f/BFS_membrane_perimeter_review_20261023",
+  "role": "Frozen new-edge check on previously inspected development cells",
+  "geometry": "Pre-annotation reference anchors and rays; no human coordinates in locator",
+  "uncertainty": "Spatial scatter is not a calibrated confidence interval"
+}

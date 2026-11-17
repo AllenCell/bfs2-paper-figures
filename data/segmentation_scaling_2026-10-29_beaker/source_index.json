@@ -1,0 +1,237 @@
+{
+  "snapshot_date": "2026-10-29",
+  "previous_snapshot": "segmentation_scaling_2026-10-08_windows",
+  "scope": "Completed 1060.56677376 Gvox Beaker H200 OOC point; prior snapshots unchanged",
+  "runs": [
+    {
+      "arm": "beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi",
+      "point": "lat_T0200_xy1536",
+      "series": "s1_ds2",
+      "variant": "OOC_noroi",
+      "platform": "linux_beaker",
+      "files": {
+        "result.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/result.json",
+        "monitor.tsv": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/monitor.tsv",
+        "run.log": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/run.log",
+        "beaker_workload.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/beaker_workload.json",
+        "beaker_job.log": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/beaker_job.log",
+        "metadata.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/metadata.json",
+        "input_volume.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/input_volume.json",
+        "job/tvox_seg_job.py": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/job/tvox_seg_job.py",
+        "job/spec.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/job/spec.json",
+        "job/params.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/job/params.json"
+      },
+      "output_mask": {
+        "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/masks/nuclei_cp_masks.tif",
+        "shape": [
+          702,
+          31040,
+          48672
+        ],
+        "dtype": "uint32",
+        "pages": 702,
+        "compression": "ZSTD",
+        "bigtiff": true,
+        "bytes": 5732074896,
+        "sha256": "89aa1ef26b953e71a86f4a65bdd001d5db8b2a39f2df51c3e297d5ab6f375c6f"
+      },
+      "log_completion": {
+        "segmentation_seconds": 159518.6,
+        "n_nuclei": 300945,
+        "scratch_gib": 2716.3,
+        "ram_budget_gib": 16.0
+      },
+      "count_method": "compact nuclear label count from completed receipt",
+      "validation": "Saved mask shape/dtype/BigTIFF and full file hash verified; input-volume metadata independently checked; receipt count matches the run log"
+    }
+  ],
+  "files": [
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/result.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/result.json",
+      "sha256": "f18a7ec399baed20e769c3f1b32c30289ca04c0cdd9c40ad6014f94dd86885aa",
+      "bytes": 2136
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/monitor.tsv",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/monitor.tsv",
+      "sha256": "a471033cb9f0a2f46bbe2a346ba67c8881e57b0e4f7a9f8ba5f843d6eed303c2",
+      "bytes": 2731533
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/run.log",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/run.log",
+      "sha256": "db097e05277a6f8fc4461abdf8cff1dce43c4ce0d5a6dd09997211a747e6c74d",
+      "bytes": 5045
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/beaker_workload.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/beaker_workload.json",
+      "sha256": "a0715c640d68dff9bb43d18b374263d3554788607f2c312d42cfae27fc8f820c",
+      "bytes": 5782
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/beaker_job.log",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/beaker_job.log",
+      "sha256": "f2e2201890f0009757a8b649d20da2c9ee83b23a3b7589cd8eb9aecfa755a946",
+      "bytes": 7502
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/metadata.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/volumes/PreprocessCrops/lat_T0200_xy1536_nuclei_3d_flows_masks_metadata.json",
+      "sha256": "8095381e422f5bdee6ad1804d1a9b5eb2b098cf80e16068725e94979cd31f985",
+      "bytes": 93
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/input_volume.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/volumes/lat_T0200_xy1536.json",
+      "sha256": "ae4cfd1a677ee5766b54368a1377f4fe253d930070f13d066d8ae1a11453f037",
+      "bytes": 877
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/job/tvox_seg_job.py",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/code/tvox_seg_job.py",
+      "sha256": "929352040a1eed1b278089c2da1b3d276c58a3bad8d94df7cdf4e3069f4c1549",
+      "bytes": 11764
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/job/spec.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/spec_h200_noroi.json",
+      "sha256": "1e6f508414ab9820cce6ecf3127ea9d8dd953b306c86de63da43f41befcf6ad0",
+      "bytes": 704
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi/job/params.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/code/params_noroi.json",
+      "sha256": "9b4ac217fbe55dd5053b4d91e1cfcdce68a5fd2bc91accaf8e2f77780833a09e",
+      "bytes": 26124
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/analysis/copy_compare.py",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/analysis/copy_compare.py",
+      "sha256": "55e59f41724db721e97b97df40aee2b557dce6ec8b8f7a5bf568cecfdbe89e5a",
+      "bytes": 6307
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/analysis/compare.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/analysis/compare.json",
+      "sha256": "ef434bed1dddbba201ebba098c7ae8219381efd349dc48e4145dbd1d45a07ee0",
+      "bytes": 1019
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/analysis/compare_z350.png",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/analysis/compare_z350.png",
+      "sha256": "f4d4e4e4befb09618705930cdaa88a33d26263d9649471c801867328c1eebfce",
+      "bytes": 762097
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/result.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/result.json",
+      "sha256": "8f825a2360da6e89ff89e335bf94cb9cf9dc6012e73666a2200bacb0e487914b",
+      "bytes": 3667
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/run.log",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/run.log",
+      "sha256": "8ec876c2f6861774ed2fd212b6a64ed2493a3703f42e3e25cd852f1ff6577307",
+      "bytes": 9444
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/monitor.tsv",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/monitor.tsv",
+      "sha256": "953324ebe7e4e972f5b9db527312d0c41c7d2f443f5d1edb2134a84d0ba844f6",
+      "bytes": 2286241
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/beaker_workload.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/beaker_workload.json",
+      "sha256": "938419eaf997da67a6d92470d8078d60acc06883fbad818bbfb83d11697043c3",
+      "bytes": 5683
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/beaker_job.log",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/beaker_job.log",
+      "sha256": "31cc20bdf0f7f10c9f61fa27de8402fa8e1c93196cf162daca7ed6388fe210ee",
+      "bytes": 18789
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/metadata.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/runs/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/volumes/PreprocessCrops/lat_T0200_xy1536_nuclei_3d_flows_masks_metadata.json",
+      "sha256": "1231002c3340ca40e3f2973cf0cab7794992e034a95ef44fa64c923e3b9f7f73",
+      "bytes": 147
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/job/tvox_seg_job.py",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/code/tvox_seg_job_f822c1b27.py",
+      "sha256": "865df63be9ec9303d96752351f9c4bf7f766faaf598512afdc988ac961719e68",
+      "bytes": 11062
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/job/spec.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/spec_h200.json",
+      "sha256": "7c32c31368fbe7e5534f5834e6dbe51c05297108749cd8dd678dabeee41c39a6",
+      "bytes": 686
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-29_beaker/raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/job/params.json",
+      "source": "/mnt/d/BFS_tracking_figure/segscale/beaker_tvox_seg/code/params.json",
+      "sha256": "9a6d6499b4ddea1da0222cad509283cc3fc65d716a55ffed6215a527cf3fc34d",
+      "bytes": 26123
+    }
+  ],
+  "analysis": {
+    "copy_comparison": {
+      "files": {
+        "copy_compare.py": "analysis/copy_compare.py",
+        "compare.json": "analysis/compare.json",
+        "compare_z350.png": "analysis/compare_z350.png"
+      },
+      "purpose": "one interior tiled copy of this ROI-off mask against the same copy of the ROI-on 353.5 Gvox Windows mask",
+      "roi_on_mask_sha256": "1bf5a97c0f8f88a2bfa052e2bfa9c7161dda724c3e86dcee9a6bb82ff50bc345",
+      "stretch_p1_p90": {
+        "roi_on_tissue_mask": [
+          0.0,
+          6752.0
+        ],
+        "roi_off_whole_volume": [
+          0.0,
+          2067.0
+        ]
+      },
+      "stretch_source": "ROI on: stretch_nuclei in the Windows 353.5 Gvox receipt; ROI off: exact_percentiles of the 2x-downsampled source frame (the volume is its translation copies)"
+    }
+  },
+  "controls": [
+    {
+      "arm": "beaker_h200__s1_ds2__lat_T0200_xy1536__OOC",
+      "role": "same-node ROI-on control: segmentation completed, mask save failed (classic TIFF past 4 GiB, fixed in BFS2 #850); no mask exists",
+      "code_sha": "f822c1b27",
+      "segmentation_code_differs_from_point_by": "mask saving only (BFS2 #850, #851)",
+      "files": {
+        "result.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/result.json",
+        "run.log": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/run.log",
+        "monitor.tsv": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/monitor.tsv",
+        "beaker_workload.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/beaker_workload.json",
+        "beaker_job.log": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/beaker_job.log",
+        "metadata.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/metadata.json",
+        "job/tvox_seg_job.py": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/job/tvox_seg_job.py",
+        "job/spec.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/job/spec.json",
+        "job/params.json": "raw/beaker/beaker_h200__s1_ds2__lat_T0200_xy1536__OOC/job/params.json"
+      },
+      "log_completion": {
+        "segmentation_seconds": 133936.0,
+        "n_nuclei": 309175,
+        "scratch_gib": 2706.0,
+        "ram_budget_gib": 16.0
+      },
+      "roi": [
+        0,
+        351,
+        23,
+        15501,
+        25,
+        24326
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+name: caax_eval
+title: CAAX membrane, three backbones, raw versus preprocessed at two laser powers
+  8x apart
+kind: tidy-csv
+produced_by: python scripts/eval_models.py --models 'cpsam=...\CAAX_cell_3D_compare_cpsam,cpsam_v2=...\model_cpsam_v2\...,cpdino-vitb=...\model_cpdino-vitb\...'
+  --conditions 'raw=<PROJECT>\preprocessed\Raw_Crop,preprocessed=<PROJECT>\preprocessed\BROffsetCorrected_AttenuationCorrected_Denoised_Crop'
+  --masks-dir '<GT>' --channel 0 --mask-suffix _C0_T0001_cp_masks.tif --compartment
+  cell --nuclei-suffix _C1_T0001.tif --cell-suffix _C0_T0001.tif --anisotropy 1 --eval-batch-size
+  64 --min-pred-size 2000 --eval-min-bin-n 30 --cnr-bin-width 0.5 --eval-gpu-devices
+  0,1 --eval-max-volumes 0 --intrinsic-cnr-from raw
+source_path: F:\CAAX_FineTuning\training\training\CAAX_figures_cpdinoGT
+primary_data:
+  high_power: F:\CAAX_FineTuning\preprocessed\{Raw_Crop,BROffsetCorrected_AttenuationCorrected_Denoised_Crop}
+  low_power: F:\Project_3.13_single tp_3.15%_488_40.7%_640\preprocessed\{Raw_Crop,BROffsetCorrected_AttenuationCorrected_Denoised_Crop}
+  reference_masks: F:\CAAX_FineTuning\training\training\CAAX_gt_cpdino_{high,low}
+  eval_outputs: F:\CAAX_FineTuning\training\training\CAAX_eval_cpdinoGT_{high,low}
+local_path: data/caax/
+sha256: null
+s3uri: null
+n_stacks: 25
+n_objects_high: 9081
+n_objects_low: 16210
+related_figures:
+- figure_3
+- figure_4
+- historical_supp_figure_3
+- historical_supp_figure_5
+files:
+  ap_vs_iou_all_conditions.csv: AP(tau) for every model x condition x power.
+  zcentroid_accuracy_{high,low,all_conditions}.csv: Detection accuracy against object
+    depth.
+  zcentroid_mean_iou_{high,low,all_conditions}.csv: Mean best-overlap IoU across all
+    reference objects, including misses.
+  intrinsic_cnr_accuracy_depth_matched.csv: Archived global-background CNR, stratified
+    by depth; superseded in Figures 3D and S5B by local CNR.
+  intrinsic_cnr_accuracy_{high,low}.csv: Accuracy against CNR within one laser power.
+    Confounded across powers.
+  object_loss_{,paired_}vs_zcentroid.csv: Fraction of reference objects not detected,
+    against depth.
+  rel_volume_vs_zcentroid.csv: Predicted volume as a percentage of the matched reference
+    object's volume.
+  rel_intensity_vs_zcentroid.csv: Mean object intensity against depth, normalised
+    per stack.
+  radial_attenuation.csv: Intensity against normalised radial position at matched
+    depth.
+  intensity_histograms.csv: Per-object membrane intensity (99th percentile of in-mask
+    voxels) by depth slab.
+  local_cnr_accuracy_depth_matched.csv: Local raw-image CNR with 444 independently
+    verified rows; Figure 3D now retains all power/model/condition groups in eight
+    power-by-depth facets. Figure S5B pools across powers/models as a diagnostic.
+notes: 'The reference standard is a fine-tuned cpdino model, which is therefore EXCLUDED
+  from --models — scoring a model against itself measures nothing. An earlier reference
+  (a year-old fine-tuned model) produced physically implausible results and was replaced;
+  replacing it tripled the measured preprocessing benefit, +0.035 -> +0.103 AP. --min-pred-size
+  2000 must match the project''s seg_cell_min_size, because the reference masks were
+  filtered with it. Measure intensity on BROffsetCorrected_Crop, never on the denoised
+  volume: the uint16 recast clips the brightest objects and denoising is nonlinear.
+  Workstation reconciliation (2026-09-18): current per-object exports contain 9,081
+  high-power and 16,210 low-power reference objects, identical across the six cells
+  in each arm. Every plotted mean-IoU bin reproduces from all reference rows, not
+  a detected-only subset. See data/workstation_audit/caax_metric_checks.json. Local
+  CNR signal is whole-cell mask mean, not an edge-restricted membrane intensity. Figure
+  S5A retains global background CNR as a separately labelled diagnostic.'

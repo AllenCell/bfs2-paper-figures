@@ -1,0 +1,49 @@
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Dated scratch builds. The assembled figures are promoted into figures/ by
+# `bfs-figures publish-figures`, which is committed.
+results/
+outputs/
+
+# Committed tidy data is small and explicit; nothing else from F: belongs here.
+data/**/*.tif
+data/**/*.tiff
+data/**/*.zarr/
+data/**/*.npy
+# capture_data_viewer.py's swap folders, left only if a run is killed mid-publish
+data/.*.incoming/
+data/.*.previous/
+
+.DS_Store
+
+# uv writes the environment here; the lockfile is what we commit.
+.venv/
+
+# Local, immutable collaborator ZIPs; paired manifests are committed.
+review-packages/
+
+# Figure 4 diagnostic review intermediates; final PDF/PNG choices are explicitly promoted.
+reviews/figure4-contours/*/panels/
+reviews/figure4-contours/*/main_option/
+reviews/figure4-contours/*/*.pdf
+reviews/figure4-contours/*/*.png
+reviews/figure4-contours/*/*.ai
+reviews/figure4-contours/*/*.svg
+reviews/figure4-contours/*/provenance.json
+
+# Napari working annotation CSVs and backups belong to the author, not regeneration.
+/reviews/lattice-annotations-2026-10-06/user_annotations/
+
+/reviews/hoct-link-review-2026-10-09/user_annotations/
+
+/reviews/lattice-terminal-review-2026-10-09/user_annotations/
+
+/reviews/lattice-remaining-review-2026-10-09/user_annotations/
+
+# Worktrees and caches of scripts/rebuild_from_run.py.
+/regen/_work/

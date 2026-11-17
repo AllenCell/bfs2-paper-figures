@@ -1,0 +1,7 @@
+{
+  "selected_method": "dominant_intensity_shared_guide",
+  "calibration_csv_sha256": "917e53c3e38114c8456f77c0b3fc00ec58978bf5255d8914cb2cbd9acd65fab5",
+  "plan_sha256": "cb2deac951c5164a828b6213527e81b0cb677641411c364cdd69480ba4c84214",
+  "script_sha256": "5cc0944f58a8ea3fb21754ceeafe0aca019f9e15ca3b0f80a648d2440f789fc0",
+  "note": "Selected before held-out error inspection. No subsequent parameter tuning permitted."
+}

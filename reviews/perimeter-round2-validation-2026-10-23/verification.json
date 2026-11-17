@@ -1,0 +1,29 @@
+{
+  "original_supplement5_unchanged_sha256": "e925d0dd2d523cf63784196087a9539923bcf6b12bcd760adb0bb37d30e560d4",
+  "all_active_guides": 1371,
+  "all_current_located": 1234,
+  "new_marked_cells": 28,
+  "new_located": 664,
+  "new_note_count": 0,
+  "new_unreviewed": 104,
+  "new_accepted_marked": 112,
+  "all_accepted_errors_over_1um": 9,
+  "annotation_csv_byte_sha256": "b9cf5df1abfce2ac5a5133e45e7ab7ae8afc6a5ec26f7842ca6248288e2d5261",
+  "manifest_sha256": "ba867bff10c89fd76a5318cff6acb157e2b93d59aa5954cf7d96580c88702e7f",
+  "report_code_sha256": "d5e4f4701a5d79d9d13293410b1aa6358a2b1d8f1100458fda0f9f8199223a23",
+  "report_outputs_sha256": {
+    "validation_examples_2.png": "0126aaeff0cc4cb38a14706ae86212f1835a93da2636399739ea421b2ad7f976",
+    "validation_summary.png": "f1742daab9d2c395be19ad1e7db6b161eac839910eb8188df65b659dda4de321",
+    "validation_examples_3.png": "d520b1cfae63e4907da96115abbadd37d4e7559b85dd27fc5d75980214092221",
+    "example_selection.json": "f2c1d3ec4df4c34ee87f80c2fae150baf29f229e932cd818fa84f3dbf2bf781f",
+    "boundary_metric_validation_round2.pdf": "228a049acd71a5b71a0b24c5ca1f7a929737f3ef878331f072de2ab0f16cde8c",
+    "validation_examples_1.png": "aa7b301a5e5327ff5ec3386e735be69422580d5fbe7a16fc3c1f9fcc75b7217c"
+  },
+  "verification": {
+    "targeted_tests": "20 passed",
+    "ruff": "passed",
+    "annotation_coordinate_consistency": "all 664 located points passed",
+    "frozen_candidate_unchanged": true,
+    "six_diagnostic_images": "visually inspected in three report pages"
+  }
+}

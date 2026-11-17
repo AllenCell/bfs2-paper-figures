@@ -1,0 +1,123 @@
+{
+  "asset": "tiles.npz",
+  "asset_sha256": "195804179dba99ac37e3b692720f54dc898ea7ed39000ee86f43e7cfb129551b",
+  "sources": {
+    "labelfree_tom20_16x9.mp4": "6004a9c78b6f9103584325974192db6b2e6a85530ec899920482a44247e9e715",
+    "lattice_tracks_1x1_still.png": "94c93a5ea4f723d6f2504310c370b9ab30dc4e0b9dd18ee97d5e647a6aa82304",
+    "ref_lumenoid_S21_16x9.mp4": "762916f6787f0352f5f43f5f86cfcccc5a10f732126568710bfdcb9b31ab10fa",
+    "rotation_S21_still.png": "60cdbfb60fb6aefd1d8c9ca49d7ed8b3b31daf182840633065850fc7a821e9c7"
+  },
+  "tiles": {
+    "spinning_membrane": {
+      "source": "ref_lumenoid_S21_16x9.mp4",
+      "frame_time_s": 1.4,
+      "crop_x0_y0_x1_y1": [
+        143,
+        326,
+        840,
+        850
+      ],
+      "source_px_per_20um": 85
+    },
+    "spinning_nuclei": {
+      "source": "ref_lumenoid_S21_16x9.mp4",
+      "frame_time_s": 1.4,
+      "crop_x0_y0_x1_y1": [
+        1103,
+        326,
+        1800,
+        850
+      ],
+      "source_px_per_20um": 85
+    },
+    "spinning_cell_masks": {
+      "source": "ref_lumenoid_S21_16x9.mp4",
+      "frame_time_s": 7.42,
+      "crop_x0_y0_x1_y1": [
+        167,
+        250,
+        832,
+        750
+      ],
+      "source_px_per_20um": 85
+    },
+    "spinning_nuclear_masks": {
+      "source": "ref_lumenoid_S21_16x9.mp4",
+      "frame_time_s": 10.55,
+      "crop_x0_y0_x1_y1": [
+        1063,
+        288,
+        1766,
+        816
+      ],
+      "source_px_per_20um": 85
+    },
+    "lowlight_raw": {
+      "source": "rotation_S21_still.png",
+      "frame_time_s": null,
+      "crop_x0_y0_x1_y1": [
+        82,
+        326,
+        881,
+        926
+      ],
+      "source_px_per_20um": 101
+    },
+    "lowlight_restored": {
+      "source": "rotation_S21_still.png",
+      "frame_time_s": null,
+      "crop_x0_y0_x1_y1": [
+        1086,
+        342,
+        1843,
+        910
+      ],
+      "source_px_per_20um": 101
+    },
+    "tracked": {
+      "source": "lattice_tracks_1x1_still.png",
+      "frame_time_s": null,
+      "crop_x0_y0_x1_y1": [
+        607,
+        558,
+        1364,
+        1126
+      ],
+      "source_px_per_20um": 105
+    },
+    "labelfree_brightfield": {
+      "source": "labelfree_tom20_16x9.mp4",
+      "frame_time_s": 1.5,
+      "crop_x0_y0_x1_y1": [
+        533,
+        261,
+        1384,
+        901
+      ],
+      "source_px_per_20um": 121
+    },
+    "labelfree_virtual": {
+      "source": "labelfree_tom20_16x9.mp4",
+      "frame_time_s": 5.5,
+      "crop_x0_y0_x1_y1": [
+        607,
+        318,
+        1288,
+        830
+      ],
+      "source_px_per_20um": 121
+    },
+    "labelfree_masks": {
+      "source": "labelfree_tom20_16x9.mp4",
+      "frame_time_s": 15.0,
+      "crop_x0_y0_x1_y1": [
+        643,
+        320,
+        1260,
+        784
+      ],
+      "source_px_per_20um": 121
+    }
+  },
+  "note": "Source pixels copied without resampling or display adjustment. Scale-bar lengths are those drawn by each source render."
+}

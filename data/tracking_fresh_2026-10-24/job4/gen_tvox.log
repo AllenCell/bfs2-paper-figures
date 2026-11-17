@@ -1,0 +1,5 @@
+[guard] gen_tvox: pid 2212522 started 2026-10-24 00:25:02: /home/derekt/miniforge3/envs/bfs2-trt11/bin/python /mnt/d/BFS_tracking_figure/work/fresh_queue/lib/tile_series.py /home/derekt/ooctrack_dev/synth/tile_r6/01_ST/SEG /mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/tvox --tiles 33 10 10 --pad 2 16 16 --zoom 3 --frames 3
+{"t": 0, "objects_tile": 300, "objects_big": 990000, "gvox_big": 1001.1190464, "fg_fraction": 0.10460520132603482, "bytes_big": 8513948708, "write_s": 2276.5}
+{"t": 1, "objects_tile": 304, "objects_big": 1003200, "gvox_big": 1001.1190464, "fg_fraction": 0.10451086089735191, "bytes_big": 8538897140, "write_s": 2290.2}
+{"t": 2, "objects_tile": 304, "objects_big": 1003200, "gvox_big": 1001.1190464, "fg_fraction": 0.10497072598697889, "bytes_big": 8544938180, "write_s": 2293.3}
+[guard] DONE gen_tvox: ok; 6860.5 s, peak tree RSS 1.99 GiB, GPU peak None MiB (idle None), min avail 196.0 GiB

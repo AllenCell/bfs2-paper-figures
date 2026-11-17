@@ -1,0 +1,23 @@
+{
+  "new_note_count": 0,
+  "prior_notes": [
+    {
+      "source": "reviews/perimeter-validation-2026-10-23/ANNOTATE_PERIMETERS.csv",
+      "case_id": "MB15_F3-H-S07_ref336_A180",
+      "status": "located",
+      "note": "mask fragmented",
+      "metric_accepted": true,
+      "metric_error_um": 0.2035690000000149,
+      "action": "Retained in locator validation. Native fragment audit remains separate from boundary-only human plot; no deletion from validation."
+    },
+    {
+      "source": "reviews/s5-membrane-validation-2026-10-23/ANNOTATE_MEMBRANES.csv",
+      "case_id": "MB11_F3-H-S13_ref110",
+      "status": "ambiguous",
+      "note": "pick a different boundary location this is literally the worst place compared to the other edges",
+      "metric_accepted": false,
+      "metric_error_um": null,
+      "action": "Retained as ambiguous, not a located truth point. Locator withheld it. Previously staged perimeter rays supply additional edges without overwriting this note."
+    }
+  ]
+}

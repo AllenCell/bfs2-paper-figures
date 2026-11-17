@@ -1,0 +1,19 @@
+{
+  "cases": 34,
+  "counts": {
+    "BFS / apoptosis": 6,
+    "HOCT / hoct_links": 28
+  },
+  "sources": [
+    {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/lattice-terminal-review-2026-10-09/ANNOTATE_BFS_TERMINAL_TRACKS_PRIORITIZED.csv",
+      "sha256": "a9262293ebbac5bf198d05eb37be77a7f07bab34cf92acafeb109de3785ca8e5"
+    },
+    {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/hoct-link-review-2026-10-09/ANNOTATE_HOCT_LINK_OUTCOMES.csv",
+      "sha256": "1752bc77b5e3aa0bf41eab589349b40dea8be153facfb894f3723f9fe4562b42"
+    }
+  ],
+  "template_sha256": "14eb8ae6ed132ec3fc40973ee7891a0ae3b5e1b661026b33f912630c52e2bded",
+  "figure_scores_changed": false
+}

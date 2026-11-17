@@ -1,0 +1,7 @@
+sample,expected_frames,output_frames,returncode,source_output_dir
+denoise_1_20,20,20,0,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/figure_preprocessing_ablation/v1/timing/denoise_1_20
+denoise_581_600,20,20,0,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/figure_preprocessing_ablation/v1/timing/denoise_581_600
+seg_dn_1_20,20,20,0,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/figure_preprocessing_ablation/v1/timing/seg_dn_1_20
+seg_dn_581_600,20,20,0,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/figure_preprocessing_ablation/v1/timing/seg_dn_581_600
+seg_raw_1_20,20,20,0,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/figure_preprocessing_ablation/v1/timing/seg_raw_1_20
+seg_raw_581_600,20,20,0,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/figure_preprocessing_ablation/v1/timing/seg_raw_581_600

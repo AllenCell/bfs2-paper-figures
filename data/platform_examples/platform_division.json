@@ -1,0 +1,97 @@
+{
+  "parent": 11,
+  "children": [
+    147,
+    148
+  ],
+  "rows": [
+    {
+      "track_id": 11,
+      "timepoint": 104,
+      "z_index": 103,
+      "crop_yx": [
+        299,
+        555,
+        319,
+        575
+      ],
+      "sources": [
+        {
+          "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/preprocessed/FixedOffsetCorrected_AttenuationCorrected_Denoised_Crop/stitched_with_metadata_S0/stitched_with_metadata_S0_C1_T0104.tif",
+          "sha256": "ea3e41d7b23c04d3db46d38d07a28cbdf61d8f5461c69a1c2355556174399060",
+          "bytes": 242297902
+        },
+        {
+          "path": "/mnt/d/BFS_tracking_figure/exp/rerun_rejoin_lineage_fix_20261022_v2/tracked/stitched_with_metadata_S0/stitched_with_metadata_S0_C1_T0104_tracked.tif",
+          "sha256": "019023e01144925f7a212fc6849e80e37f9f9d433676c939c19ec2834d952c3f",
+          "bytes": 3232240
+        }
+      ]
+    },
+    {
+      "track_id": 147,
+      "timepoint": 105,
+      "z_index": 94,
+      "crop_yx": [
+        299,
+        555,
+        319,
+        575
+      ],
+      "sources": [
+        {
+          "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/preprocessed/FixedOffsetCorrected_AttenuationCorrected_Denoised_Crop/stitched_with_metadata_S0/stitched_with_metadata_S0_C1_T0105.tif",
+          "sha256": "7bd2807045a2100cc78639bee9c83597a21543d2b1b3d8392e2f268e74fc7a89",
+          "bytes": 244499081
+        },
+        {
+          "path": "/mnt/d/BFS_tracking_figure/exp/rerun_rejoin_lineage_fix_20261022_v2/tracked/stitched_with_metadata_S0/stitched_with_metadata_S0_C1_T0105_tracked.tif",
+          "sha256": "6f67e291eb193c2f7cdf1443e425c119c1c0291061d1445b049b69c5f7a5a5ce",
+          "bytes": 3233616
+        }
+      ]
+    },
+    {
+      "track_id": 148,
+      "timepoint": 105,
+      "z_index": 103,
+      "crop_yx": [
+        299,
+        555,
+        319,
+        575
+      ],
+      "sources": [
+        {
+          "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/preprocessed/FixedOffsetCorrected_AttenuationCorrected_Denoised_Crop/stitched_with_metadata_S0/stitched_with_metadata_S0_C1_T0105.tif",
+          "sha256": "7bd2807045a2100cc78639bee9c83597a21543d2b1b3d8392e2f268e74fc7a89",
+          "bytes": 244499081
+        },
+        {
+          "path": "/mnt/d/BFS_tracking_figure/exp/rerun_rejoin_lineage_fix_20261022_v2/tracked/stitched_with_metadata_S0/stitched_with_metadata_S0_C1_T0105_tracked.tif",
+          "sha256": "6f67e291eb193c2f7cdf1443e425c119c1c0291061d1445b049b69c5f7a5a5ce",
+          "bytes": 3233616
+        }
+      ]
+    }
+  ],
+  "xy_um": 0.14499219272808386,
+  "selection": "Earliest binary division after reviewed exclusions, with at least five observations in parent and each daughter; illustrative output, not an independent validation.",
+  "sources": [
+    {
+      "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/candidate_tracking_data.json.gz",
+      "sha256": "166c8b40a1ace5c557cbdb33553f4657ae0abb243f2c626842747865bab6d17a",
+      "bytes": 3779308
+    },
+    {
+      "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/exclusion_transfer.csv",
+      "sha256": "dc5ded7692da7ed25782e70f3676ae1908cf180f37c886b8f58d7969113655d5",
+      "bytes": 90394
+    },
+    {
+      "path": "data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/resolved_request.json",
+      "sha256": "bb5736db33dec31f18d82bff039e3b0645f060cfda40e216dc7ac4ff09ee9736",
+      "bytes": 4302
+    }
+  ]
+}

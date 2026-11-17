@@ -1,0 +1,139 @@
+{
+  "figure": 3,
+  "score_table": "data/figure3_reference_options_2026-09-23/matched_cpdino/stack_scores.csv",
+  "score_table_sha256": "80877f7196492d22c4a98e4c439df9030975926131318cd52d1f428846a6b029",
+  "models": {
+    "cpsam_v2": {
+      "high": {
+        "asset": "cpsam_v2_high_sections.npz",
+        "asset_sha256": "ee1bdfccf84d6f3439c42f2778a1cd5c82a1942ddf2505a834b69f44ddc40741",
+        "scene": "F3-H-S00",
+        "sources": {
+          "raw_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-H-S00__cpsam_v2__raw/cell.tif",
+            "sha256": "d5cb97550613c6ab296627b0171edc888845555a0eec7c7308c7e12fce3ed669",
+            "model": "cpsam_v2",
+            "input": "raw",
+            "cellprob": -6
+          },
+          "restored_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-H-S00__cpsam_v2__restored/cell.tif",
+            "sha256": "d59383baa74a27bc4d241d005989ed83fb8d5caed00c610cbe8cc7bc981ab733",
+            "model": "cpsam_v2",
+            "input": "restored",
+            "cellprob": -6
+          }
+        }
+      },
+      "low": {
+        "asset": "cpsam_v2_low_sections.npz",
+        "asset_sha256": "b341465c0dfdf230816d29b25fc3c97776d2d587e01b10949492ee2342b47209",
+        "scene": "F3-L-S00",
+        "sources": {
+          "raw_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S00__cpsam_v2__raw/cell.tif",
+            "sha256": "d506fdeddc4b59b237d066ff8f1db927c330cec6e529d7d4f1b39c6b4d113c52",
+            "model": "cpsam_v2",
+            "input": "raw",
+            "cellprob": -6
+          },
+          "restored_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S00__cpsam_v2__restored/cell.tif",
+            "sha256": "174453042a4845242994299f770a601ecb9b4f10b36a62355501edcb8f3ff6db",
+            "model": "cpsam_v2",
+            "input": "restored",
+            "cellprob": -6
+          }
+        }
+      }
+    },
+    "cpdino": {
+      "high": {
+        "asset": "cpdino_high_sections.npz",
+        "asset_sha256": "0c4321fe164ded7464583cf9216e1db623dfe2bb50e0e0c1aa675f9251cd214d",
+        "scene": "F3-H-S00",
+        "sources": {
+          "raw_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-H-S00__cpdino__raw/cell.tif",
+            "sha256": "2738cca16d96a21ebd539671ae53ef5b84384a7d03e644144ae3809e46c279bd",
+            "model": "cpdino",
+            "input": "raw",
+            "cellprob": -6
+          },
+          "restored_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-H-S00__cpdino__restored/cell.tif",
+            "sha256": "813c381ffd2e4494b3470cb5593f2aa4041387496b31e46d22bb36f00bc99c1e",
+            "model": "cpdino",
+            "input": "restored",
+            "cellprob": -6
+          }
+        }
+      },
+      "low": {
+        "asset": "cpdino_low_sections.npz",
+        "asset_sha256": "90d6380bedd8ea2984f161ea52c358bb26818b4a927a6d0365008fcd1b7204ee",
+        "scene": "F3-L-S00",
+        "sources": {
+          "raw_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S00__cpdino__raw/cell.tif",
+            "sha256": "4a5ca004760212aa66e18036d5ac632c6c7fe92bf79dfb15761fc8294ed123a5",
+            "model": "cpdino",
+            "input": "raw",
+            "cellprob": -6
+          },
+          "restored_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S00__cpdino__restored/cell.tif",
+            "sha256": "bd8b8bd1a06287c84b973fb38b301079b8642b454c0933ddccf24fb0e5d274f3",
+            "model": "cpdino",
+            "input": "restored",
+            "cellprob": -6
+          }
+        }
+      }
+    },
+    "cpdino-vitb": {
+      "high": {
+        "asset": "cpdino-vitb_high_sections.npz",
+        "asset_sha256": "0148e554b913243a873c5d39f9185ef3fc9dea541ba03f233e5cc2c79a24ead4",
+        "scene": "F3-H-S00",
+        "sources": {
+          "raw_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-H-S00__cpdino-vitb__raw/cell.tif",
+            "sha256": "877940bdb3784906a3c77f7f73db3a421dc445d5fc5de867521312a146611cab",
+            "model": "cpdino-vitb",
+            "input": "raw",
+            "cellprob": -6
+          },
+          "restored_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-H-S00__cpdino-vitb__restored/cell.tif",
+            "sha256": "24f3a468d31a49bdaa754943f4a8a1b2160943498d7178b96dc235493480bc03",
+            "model": "cpdino-vitb",
+            "input": "restored",
+            "cellprob": -6
+          }
+        }
+      },
+      "low": {
+        "asset": "cpdino-vitb_low_sections.npz",
+        "asset_sha256": "1f2feb6d11207c1ec40b09b808530a9bd03883b5ba90b735d18e773ebf4a3450",
+        "scene": "F3-L-S00",
+        "sources": {
+          "raw_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S00__cpdino-vitb__raw/cell.tif",
+            "sha256": "eaaa4b3caf3016ba6d06df76964be31c540da7590a9f3e7c5d59acf47e6047d7",
+            "model": "cpdino-vitb",
+            "input": "raw",
+            "cellprob": -6
+          },
+          "restored_pred": {
+            "path": "/mnt/d/BFS_repro_main_20261027/republish_v5/fig3/F3-L-S00__cpdino-vitb__restored/cell.tif",
+            "sha256": "cf95d6e4c9c6a79065ba5eb0743c493e7e94b7db43394e2e2c257f32eefa1bdd",
+            "model": "cpdino-vitb",
+            "input": "restored",
+            "cellprob": -6
+          }
+        }
+      }
+    }
+  }
+}

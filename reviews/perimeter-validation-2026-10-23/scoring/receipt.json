@@ -1,0 +1,18 @@
+{
+  "annotation_sha256": "2473b196d1e472ec3d74c8c1369aa2584d2fe7355449721e4b4124ee7030cf75",
+  "manifest_sha256": "584eb8fde5446cc2c6091f6198ba0f7090a7dbc541c39e9a624365a3fa46274e",
+  "implementation_sha256": {
+    "perimeter_review.py": "b4f5336b09be136c4c2ebf6c19974b90c3c6dddcce5101739f060ab1d262ec97",
+    "score_perimeter_review.py": "6341df200b95062e88350e6263d82c03f9183607b9f93adb1e2d0c5564405a95"
+  },
+  "case_count": 576,
+  "model_rows": 2304,
+  "status_counts": {
+    "located": 550,
+    "ambiguous": 2,
+    "no_visible_boundary": 1,
+    "unreviewed": 23
+  },
+  "meaning": "Radial offsets are not normal surface distances. Development review.",
+  "inference": "Cluster comparisons by cell and stack. Guides are not independent cells."
+}

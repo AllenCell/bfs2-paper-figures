@@ -1,0 +1,25 @@
+plane_id,stack,depth_band,centroid_z_um,target_z_um,plane_change,prior_plane_z_voxel,target_plane_z_voxel,guides,multiple_exit_guides
+MB01R_F3-H-S00_ref68,F3-H-S00,shallow,26.61,28.5,unchanged,57,57.0,24,1
+MB03R_F3-H-S00_ref105,F3-H-S00,middle,37.19,37.5,unchanged,75,75.0,24,0
+MB05R_F3-H-S00_ref198,F3-H-S00,deep,72.61,81.5,unchanged,163,163.0,24,0
+MB06R_F3-L-S00_ref549,F3-L-S00,deep,76.16,76.0,unchanged,152,152.0,24,1
+MB08R_F3-L-S00_ref690,F3-L-S00,deep,72.15,75.5,reference absent in prior plane,174,151.0,24,0
+MB09_F3-H-S00_ref289,F3-H-S00,deepest,92.87,94.5,unchanged,189,189.0,24,0
+MB10_F3-L-S00_ref643,F3-L-S00,deepest,91.56,92.5,unchanged,185,185.0,24,0
+MB11_F3-H-S13_ref110,F3-H-S13,shallow,22.46,23.0,unchanged,46,46.0,24,0
+MB12_F3-H-S13_ref156,F3-H-S13,middle,31.78,31.5,unchanged,63,63.0,24,0
+MB13_F3-H-S13_ref389,F3-H-S13,deep,81.73,81.5,unchanged,163,163.0,24,1
+MB14_F3-H-S13_ref472,F3-H-S13,deepest,95.12,95.5,unchanged,191,191.0,24,0
+MB15_F3-H-S07_ref336,F3-H-S07,middle,35.02,30.0,reference absent in prior plane,46,60.0,24,1
+MB16_F3-H-S07_ref215,F3-H-S07,deep,69.43,69.0,unchanged,138,138.0,24,1
+MB17_F3-H-S07_ref305,F3-H-S07,deepest,90.5,90.5,unchanged,181,181.0,24,0
+MB18_F3-L-S12_ref230,F3-L-S12,shallow,17.86,18.0,unchanged,36,36.0,24,0
+MB19_F3-L-S12_ref426,F3-L-S12,middle,35.18,35.0,unchanged,70,70.0,24,0
+MB20_F3-L-S12_ref842,F3-L-S12,deep,85.35,87.5,unchanged,175,175.0,24,1
+MB21_F3-L-S12_ref837,F3-L-S12,deepest,91.35,92.0,unchanged,184,184.0,24,0
+MB22_F3-L-S08_ref89,F3-L-S08,shallow,17.35,16.0,unchanged,32,32.0,24,0
+MB23_F3-L-S08_ref1008,F3-L-S08,middle,43.25,43.5,unchanged,87,87.0,24,1
+MB24_F3-L-S08_ref804,F3-L-S08,deepest,103.1,103.5,unchanged,207,207.0,24,1
+MB02_F3-L-S00_ref225,F3-L-S00,shallow,25.92,27.0,unchanged,54,54.0,24,0
+MB04_F3-L-S00_ref284,F3-L-S00,middle,36.22,36.5,unchanged,73,73.0,24,2
+MB07_F3-H-S00_ref58,F3-H-S00,shallow,22.46,23.0,unchanged,46,46.0,24,1

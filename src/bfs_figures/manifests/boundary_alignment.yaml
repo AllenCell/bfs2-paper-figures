@@ -1,0 +1,52 @@
+name: boundary_alignment
+title: Reference-free boundary validation (gradient alignment and normal offset) on the matched Figure 2/3 subset
+kind: tidy-csv
+produced_by: '`bfs-figures boundary-alignment` (4 stacks per irradiance and channel; 8 predictions per stack)'
+source_path: 'F:\seg_boundary_alignment_score\{matched_benchmark_results (all masks, restored image), matched_benchmark_results_raw_image (raw masks, raw image), matched_benchmark_results_preharmonization (CAAX cell_before_harmonization, restored image)}\<stack>\<model>_<input>{,_normal_offset}.csv'
+local_path: data/boundary_alignment_2026-09-28/
+sha256: null
+s3uri: null
+n_stacks: 16
+definition: >-
+  Alignment score = mean gradient on an object's boundary voxels / mean gradient in the
+  field of view's dilated-mask region, scored on each mask's own input image (own_input) and
+  on the stack's restored image (restored_image). Normal offset = distance along the outward
+  surface normal from the mask surface (0.5 crossing) to the NEAREST significant edge (local
+  gradient maximum >= 3 SD of per-z gradient noise above the profile minimum) within +/-1.5 um;
+  surface with no such edge is counted, not scored. Gradient = Sobel (H2B) or Meijering sigma 1-3
+  (CAAX). Raw and restored are compared on reference objects both inputs detected (paired).
+  sa_v_ratio = surface area on the smoothed mask surface (marching cubes at 0.5 on the mask
+  blurred by 1 voxel) / area of the ellipsoid with the object's second-moment semi-axes scaled to
+  its volume (Thomsen p=1.6075): 1 for a smooth ellipsoid of any proportions; objects touching the
+  stack edge have none. From `bfs-figures boundary-alignment-shape` (figure{2,3}_shape.csv.gz with
+  the full tables).
+  PSF FWHM from a Nikon Plan Apo 40x/1.25 NA water objective: 0.51 lambda/NA lateral, 2 n lambda/NA^2
+  axial, lambda 0.70 um (H2B) and 0.51 um (CAAX).
+related_figures: [historical_supp_figure_7, historical_supp_figure_8]
+files:
+  figure2/curves.csv: 'Binned medians and interquartile ranges per scoring, power, model, condition and metric (paired objects); Figure 2C/2D x axes and bins, n >= 30.'
+  figure2/summary.csv: 'Pooled medians per power, model and condition, with reference and scored counts.'
+  figure2/reference_objects.csv.gz: 'One row per retained reference nucleus with its best prediction''s metrics.'
+  figure2/provenance.json: 'Stacks included, reference table, gradient and binning parameters.'
+  figure3/curves.csv: 'As figure2, cells (Figure 3C/3D axes).'
+  figure3/summary.csv: 'As figure2, cells.'
+  figure3/reference_objects.csv.gz: 'As figure2, cells.'
+  figure3/provenance.json: 'As figure2, cells.'
+notes: >-
+  Per-object metrics come from boundary_alignment_metric.py (F:\seg_boundary_alignment_score\optimized),
+  run by run_matched_benchmark.py with --gpu --dtype float32. The optimized script reproduces the
+  previous version's per-object CSV to ~1e-15 relative; float32 changes alignment scores by at most
+  1.5e-7 relative. On synthetic blurred spheres (0.5 / 0.1625 um voxels) the normal offset recovers
+  imposed errors of +/-0.25 and +/-0.5 um to within 0.05 um and reads 0.08 um on a perfect mask.
+  Pre-harmonisation CAAX masks are matched to the reference cells by overlap (figure3_preharmonization_
+  best_matches.csv with the full tables): harmonisation relabels cells, so the harmonised ids do not apply.
+  Reference objects keep the z-centroid and local raw-image CNR of the Figure 2/3 tables; references
+  with no overlapping prediction carry no boundary metrics.
+  On voxelised ellipsoids at these spacings (sphere, oblate, prolate, triaxial) sa_v_ratio reads
+  1.004-1.017, and 1.035 / 1.145 with the boundary roughened by 5% / 15%. The metric script's own
+  sa_volume_ratio is measured on the voxel staircase (area over-stated by about half) and is not used.
+  The no_iou_ceiling column (1 - (A/V) mean|offset|) is kept as a diagnostic only and is NOT plotted:
+  it is not a bound on the Figure 2/3 IoUs. Those compare masks with a reference mask, so an offset
+  shared by every model (the signed offsets show one) cancels there but counts fully here, and the
+  estimator's own floor (0.08 um on a perfect synthetic mask; ~0.25 um axially from the 0.5 um z-step)
+  lowers it further. On a perfect synthetic mask it reads 0.92, not 1.

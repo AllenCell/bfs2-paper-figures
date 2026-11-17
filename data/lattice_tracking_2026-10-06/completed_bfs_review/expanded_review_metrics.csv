@@ -1,0 +1,3 @@
+tracker,true_positive_checks,false_negative_checks,false_positive_checks,true_negative_checks,reviewed_positive_checks,reviewed_negative_checks,precision,recall,f1,scope
+BFS,105,0,1,13,105,14,0.9905660377358491,1.0,0.995260663507109,105 BFS-selected human-confirmed unique events and 14 reviewed negative windows; not exhaustive or held-out whole-movie F1; HOCT prediction review incomplete
+HOCT,74,31,7,7,105,14,0.9135802469135802,0.7047619047619048,0.7956989247311828,105 BFS-selected human-confirmed unique events and 14 reviewed negative windows; not exhaustive or held-out whole-movie F1; HOCT prediction review incomplete

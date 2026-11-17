@@ -1,0 +1,107 @@
+case_id,confirmed_real_division,evidence,annotation_class
+"T222:parent5:children376,380",True,completed BFS human review,real_division
+"T172:parent6:children246,247",True,already_scored_curated_event,real_division
+"T141:parent7:children186,187",True,completed BFS human review,real_division
+"T192:parent8:children291,294",True,completed BFS human review,real_division
+"T192:parent9:children292,296",True,completed BFS human review,real_division
+"T105:parent10:children147,148",True,completed BFS human review,real_division
+"T148:parent11:children195,196",True,already_scored_curated_event,real_division
+"T224:parent12:children388,389",True,already_scored_curated_event,real_division
+"T245:parent13:children433,435",True,completed BFS human review,real_division
+"T130:parent15:children171,172",True,completed BFS human review,real_division
+"T190:parent16:children285,288",True,already_scored_curated_event,real_division
+"T298:parent18:children502,505",True,already_scored_curated_event,real_division
+"T194:parent19:children301,308",True,completed BFS human review,real_division
+"T202:parent21:children328,330",True,already_scored_curated_event,real_division
+"T171:parent22:children243,245",True,completed BFS human review,real_division
+"T187:parent23:children276,277",True,completed BFS human review,real_division
+"T175:parent25:children252,253",True,completed BFS human review,real_division
+"T285:parent26:children479,482",True,already_scored_curated_event,real_division
+"T104:parent29:children144,146",True,completed BFS human review,real_division
+"T227:parent30:children397,398",True,already_scored_curated_event,real_division
+"T229:parent31:children405,411",True,completed BFS human review,real_division
+"T138:parent32:children178,179",True,completed BFS human review,real_division
+"T199:parent34:children317,321",True,already_scored_curated_event,real_division
+"T290:parent35:children495,496",True,already_scored_curated_event,real_division
+"T198:parent37:children315,316",True,already_scored_curated_event,real_division
+"T276:parent38:children463,464",True,already_scored_curated_event,real_division
+"T206:parent39:children337,339",True,already_scored_curated_event,real_division
+"T169:parent41:children237,240",True,already_scored_curated_event,real_division
+"T131:parent44:children173,174",True,already_scored_curated_event,real_division
+"T223:parent45:children382,384",True,already_scored_curated_event,real_division
+"T221:parent46:children373,374",True,completed BFS human review,real_division
+"T182:parent47:children263,264",True,already_scored_curated_event,real_division
+"T139:parent48:children180,185",True,already_scored_curated_event,real_division
+"T113:parent49:children161,163",True,completed BFS human review,real_division
+"T167:parent50:children229,231",True,already_scored_curated_event,real_division
+"T193:parent51:children297,300",True,already_scored_curated_event,real_division
+"T148:parent52:children197,199",True,completed BFS human review,real_division
+"T172:parent53:children248,249",True,completed BFS human review,real_division
+"T221:parent54:children372,375",True,completed BFS human review,real_division
+"T111:parent56:children159,160",True,already_scored_curated_event,real_division
+"T157:parent57:children208,209",True,already_scored_curated_event,real_division
+"T229:parent61:children406,410",True,already_scored_curated_event,real_division
+"T232:parent62:children416,417",True,already_scored_curated_event,real_division
+"T289:parent63:children491,492",True,already_scored_curated_event,real_division
+"T143:parent64:children189,190",True,already_scored_curated_event,real_division
+"T157:parent65:children210,212",True,completed BFS human review,real_division
+"T194:parent66:children302,303",True,already_scored_curated_event,real_division
+"T236:parent67:children425,426",True,already_scored_curated_event,real_division
+"T289:parent68:children489,493",True,completed BFS human review,real_division
+"T182:parent71:children266,268",True,already_scored_curated_event,real_division
+"T143:parent72:children191,192",True,completed BFS human review,real_division
+"T168:parent73:children232,233",True,already_scored_curated_event,real_division
+"T247:parent74:children438,439",True,completed BFS human review,real_division
+"T196:parent75:children311,313",True,completed BFS human review,real_division
+"T213:parent76:children353,354",True,completed BFS human review,real_division
+"T102:parent77:children141,142",True,already_scored_curated_event,real_division
+"T107:parent78:children151,153",True,completed BFS human review,real_division
+"T209:parent81:children345,346",True,completed BFS human review,real_division
+"T189:parent83:children281,284",True,completed BFS human review,real_division
+"T109:parent84:children155,156",True,completed BFS human review,real_division
+"T280:parent85:children473,475",True,completed BFS human review,real_division
+"T237:parent86:children427,429",True,completed BFS human review,real_division
+"T182:parent88:children265,269",True,already_annotated_reference_event,real_division
+"T162:parent89:children220,221",True,completed BFS human review,real_division
+"T165:parent92:children224,225",True,completed BFS human review,real_division
+"T200:parent93:children323,324",True,already_scored_curated_event,real_division
+"T190:parent94:children286,287",True,completed BFS human review,real_division
+"T146:parent95:children193,194",True,completed BFS human review,real_division
+"T237:parent96:children428,508",True,already_scored_curated_event,real_division
+"T199:parent97:children318,319",True,already_scored_curated_event,real_division
+"T188:parent99:children278,279",True,completed BFS human review,real_division
+"T169:parent100:children238,239",True,completed BFS human review,real_division
+"T164:parent101:children222,223",True,completed BFS human review,real_division
+"T192:parent103:children293,295",True,completed BFS human review,real_division
+"T194:parent105:children306,309",True,completed BFS human review,real_division
+"T189:parent111:children282,283",True,completed BFS human review,real_division
+"T184:parent112:children271,272",True,completed BFS human review,real_division
+"T148:parent114:children198,200",True,completed BFS human review,real_division
+"T285:parent116:children481,483",True,completed BFS human review,real_division
+"T205:parent117:children334,335",True,already_scored_curated_event,real_division
+"T207:parent119:children340,341",True,already_scored_curated_event,real_division
+"T170:parent120:children241,242",True,completed BFS human review,real_division
+"T218:parent121:children362,364",True,completed BFS human review,real_division
+"T229:parent123:children407,409",True,completed BFS human review,real_division
+"T101:parent124:children139,140",True,already_scored_curated_event,real_division
+"T227:parent125:children401,404",True,completed BFS human review,real_division
+"T173:parent126:children250,251",True,completed BFS human review,real_division
+"T149:parent127:children201,202",True,already_scored_curated_event,real_division
+"T223:parent129:children385,387",True,completed BFS human review,real_division
+"T157:parent130:children211,213",True,completed BFS human review,real_division
+"T226:parent131:children393,394",True,already_scored_curated_event,real_division
+"T235:parent132:children423,424",True,completed BFS human review,real_division
+"T219:parent133:children365,367",True,completed BFS human review,real_division
+"T260:parent134:children454,455",True,completed BFS human review,real_division
+"T193:parent135:children298,299",True,already_scored_curated_event,real_division
+"T210:parent136:children347,351",True,completed BFS human review,real_division
+"T200:parent137:children325,506",True,already_scored_curated_event,real_division
+"T286:parent138:children484,485",True,already_scored_curated_event,real_division
+"T109:parent145:children154,157",True,already_scored_curated_event,real_division
+"T290:parent147:children494,497",True,already_scored_curated_event,real_division
+"T161:parent207:children218,219",True,already_scored_curated_event,real_division
+"T166:parent216:children227,228",True,already_scored_curated_event,real_division
+"T176:parent244:children257,258",True,completed BFS human review,real_division
+"T278:parent347:children468,469",False,completed BFS human review,segmentation_fragment
+"T227:parent381:children400,402",True,already_scored_curated_event,real_division
+"T257:parent445:children450,451",True,completed BFS human review,real_division

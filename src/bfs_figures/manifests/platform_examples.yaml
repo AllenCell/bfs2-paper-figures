@@ -1,0 +1,96 @@
+name: platform_examples
+title: Measured restoration volumes and matched segmentation examples for Figure 1B/C
+kind: native-sections-and-matched-3d-volumes
+status: COMPLETE
+related_figures: [figure_1, supp_figure_13]
+source_path: 'F:\CAAX_FineTuning; F:\Tom20_str; F:\bfs_3.14t_ProcessingTest; F:\single_tp_3500008568_20260501_25_5'
+local_path: data/platform_examples/
+produced_by: >-
+  python scripts/run_tom20_megaseg.py --device cuda:1 (Windows BFS Python, T0001 only);
+  python scripts/stage_figure1_examples.py; bfs-figures figure-1
+s3uri: null
+files:
+  nikon_platform_xy.npz: Current Figure 1 fluorescence, S0 plane 100 (50 um); complete native sections with all labels.
+  nikon_platform.json: Fluorescence source hashes, unchanged volume geometry and updated native-plane selection.
+  nikon_classifier_xy.npz: Current S8 plane 76 (38 um), paired restored H2B and nuclear masks.
+  nikon_classifier_h2b_volume.npz: Complete S8 H2B volume with every second voxel sampled for display.
+  nikon_classifier_nuclei_3d.npz: S8 nuclear surfaces retaining every native label, display-only marching-cubes step 2.
+  nikon_classifier_phenotypes.csv: Saved S8 Nikon classifier predictions, verified by checkpoint replay.
+  nikon_classifier.json: Source and checkpoint hashes, geometry and illustrative selection criteria.
+  fluorescence_channels.npz: Paired restored H2B C1 and CAAX C0, scene 0 T0001 z=30, for additive magenta/cyan display.
+  nuclei.npz: Same-field H2B plane and saved fine-tuned cpdino nuclear labels from the successful August 9 run.
+  cells.npz: Same-field CAAX plane and saved fine-tuned CPSAM labels, Figure 3 high S0, z=15 um.
+  megaseg.npz: TOM20 denoised C1 image and semantic mask, scene 0 T0001, native z=35.
+  nellie.npz: The identical TOM20 image crop and existing Nellie mitochondrial-instance labels.
+  nellie_3d.npz: Full native-volume label surfaces in physical coordinates with original label IDs.
+  megaseg_3d.npz: Complete native MegaSeg foreground surfaces in the shared TOM20 physical frame.
+  tom20_denoised_volume.npz: Lossless complete denoised TOM20 input for continuous grayscale volume rendering.
+  label_free_brightfield.npz: Native raw transmitted-light C3 plane at z=98, matching label-free C4/C5.
+  label_free_nuclei.npz: Label-free nuclei channel C4 and saved native nuclear mask plane, scene 0 T0001 z=98.
+  label_free_cells.npz: Label-free cell channel C5 and saved native cell mask plane, same field and z plane.
+  restoration_raw_volume.npz: Low-power H2B S21 raw from Figure 2F, native point sampling 2x in Z/Y/X for volume display.
+  restoration_blackref_volume.npz: The same stack after saved black-reference subtraction, same display sampling.
+  restoration_depth_volume.npz: The same stack after saved attenuation correction, same display sampling.
+  restoration_denoised_volume.npz: The same stack after saved denoising, same display sampling.
+  tom20_overview_volume.npz: Lossless native 71x512x512 TOM20 overview with complete Z extent.
+  tom20_detail_volume.npz: Matching 30x74x74 TOM20 inset selected spatially around original ID 387.
+  megaseg_overview_3d.npz: Native semantic surfaces in the common overview crop.
+  megaseg_detail_3d.npz: Matching native semantic surfaces in the zoom inset.
+  nellie_overview_3d.npz: Common overview with 1863 original IDs; crop-edge objects are clipped.
+  nellie_detail_3d.npz: Common inset with 37 original IDs and the same ID colours as the overview.
+  restoration_caax_raw_volume.npz: Co-acquired CAAX C0 raw S21 volume, same 2x native point sampling.
+  restoration_caax_blackref_volume.npz: The same CAAX volume after saved black-reference subtraction.
+  restoration_caax_depth_volume.npz: The same CAAX volume after saved axial attenuation correction.
+  restoration_caax_denoised_volume.npz: The same CAAX volume after saved denoising.
+  metadata.json: Source hashes, section coordinates, full-volume geometry, camera settings and run receipts.
+notes: >-
+  Panel B uses the complete co-acquired S21 H2B C1 and CAAX C0 volumes, T0001,
+  in two rows of four 28x28 mm views. H2B is the low-power Figure 2F example.
+  Saved stages are raw, black-reference subtraction, axial gain and denoising.
+  Common 2x point sampling in Z/Y/X does not average or smooth measured voxels.
+  Camera elevation/azimuth/roll is 8/-65/0 degrees, with orthographic maximum
+  projection and nearest-neighbour ray sampling every 0.325 um. Raw windows
+  are H2B 90-180 and CAAX 90-716 with gamma 0.5. Black-reference and axial-gain
+  views share per-channel windows 18-80 and 16-616 with gamma 1.5. Denoised
+  windows are 0-60089 and 0-35660.6605 with gamma 1. Display mapping is constant
+  over depth and does not support cross-stage/channel brightness comparisons.
+  No noise is added. Raw/restored H2B source hashes match Figure 2; wireframes
+  mark saved fields, and X scale bars are 20 um. This single timepoint does not
+  demonstrate photobleaching compensation. Panel C uses 40x40 mm square tiles,
+  3 mm row gaps and closer headings, retaining native physical proportions.
+  Historical fluorescence uses paired H2B/CAAX input channels and nuclear/cell masks from the
+  same scene, timepoint and native z plane. The nuclear mask is the saved fine-tuned
+  cpdino output (CP -3, nuclei-by-cell repair), while cells use the historical
+  fine-tuned CPSAM evaluation. The nuclear repair predates the cell evaluation.
+  Inputs and outputs share a display crop enclosing all positive mask pixels plus
+  5% padding; no labels are removed. Label-free C3/C4/C5 also share one crop.
+  Brightfield C3 is shown above label-free nuclei/cells. C4/C5 and masks come from
+  the completed 2026-08-28 run in bfs_3.14t_ProcessingTest, with current file hashes
+  and the historical receipt retained. Both label-free channels use the same native
+  midpoint section; this is a workflow example, not paired modality validation.
+  The right TOM20 column uses matched 71x512x512 overviews and 30x74x74 detail
+  insets from the same native 71x741x701 volume for denoised grayscale, single-class
+  MegaSeg and Nellie instance surfaces. Overview and detail contain 1863 and 37
+  original Nellie IDs, respectively; cropped objects are clipped at view edges.
+  The inset is selected spatially around ID 387, the label bounding-box centre
+  nearest normalized Z/Y/X coordinates (0.5,0.5,0.35); a cyan box marks the region.
+  Full assets retain all 1925 labels. Views share 30/-60/12 degree camera
+  elevation/azimuth/roll, physical proportions and 10 um overview/2 um inset
+  X-direction scale references. Original ID colours agree between views. The denoised signal uses emission/absorption
+  rendering with a recorded transfer function and no threshold-mask substitution.
+  Surfaces use native binary grids without smoothing, decimation or label filtering.
+  Existing Nellie labels are unchanged. MegaSeg ran once with BFS, epoch 750,
+  threshold 0.5, overlap 25%, batch 1 and GPU 1; the output is ZSTD lossless.
+  Voxel spacing is 0.1625 um XY/0.3 um Z; the selected Nellie run metadata
+  stores the XY value truncated to 0.16 um. Native XY companions are retained.
+  Portable render assets do not replace the original acquisitions and masks.
+
+current_figure_1_c: >-
+  scripts/refresh_platform_examples.py stages current fluorescence S0 at native z=100
+  (50 um), and a separate classifier scene S8 at native z=76 (38 um). All source
+  masks remain unchanged and every visible label is retained. S8 illustrates large
+  prophase, metaphase and telophase predictions; it is not a class-frequency sample.
+  Saved class IDs and probabilities exactly replay from the archived Nikon checkpoint
+  with scikit-learn 1.9.0. Full 3D views retain their native extent. The current Figure 5
+  tracking forest highlights the complete family of parent 11; a separate time-window
+  view enlarges division 11 to 147/148 at T104/T105, matching the three native-plane crops.

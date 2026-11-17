@@ -1,0 +1,31 @@
+name: current_related_supplements
+title: Current sequential supplements and Figure 1 phenotype example
+status: STAGED
+source_path: Frozen figure tables; boundary v2 source checkout 4011961; archived classification/tracking
+  outputs
+local_paths:
+- data/boundary_alignment_2026-10-15
+- data/platform_examples
+- data/related_supplements
+- data/figure2_reference_options_2026-09-23/matched_cpdino
+- data/figure3_reference_options_2026-09-23/matched_cpdino
+- data/figure4_ablation_2026-09-23
+related_figures:
+- figure_1
+- supp_figure_1
+- supp_figure_2
+- supp_figure_3
+- supp_figure_4
+- supp_figure_5
+- supp_figure_6
+- supp_figure_7
+- supp_figure_8
+- supp_figure_9
+- supp_figure_10
+produced_by: bfs-figures supp-figure-N; scripts/extract_figure1_phenotypes.py
+notes: S8/S9 use hash-verified scaling receipts; Figure 6 is a frozen snapshot. Current
+  figures must not use historical numbering. S5 panels A-E are automated ridge-placement measurements on all saved masks, not validated against human-marked edges; panels F and G are the human-marked comparison.
+  The S3 (figure2) and S5 (figure3) boundary tables were recomputed on 2026-10-30 from the masks regenerated on BFS
+  main defadd9e6 (D:/BFS_repro_main_20261027/republish_v5/s3s5, same metric script, manifests repointed, reduce.py);
+  the 15 renumbered S5 debris labels are remapped in excluded_objects.csv. The S5 human perimeter comparison (page 3)
+  was rescored on the same regenerated masks on 2026-10-30 (reviews/perimeter-rescore-defadd9e6-2026-10-30).

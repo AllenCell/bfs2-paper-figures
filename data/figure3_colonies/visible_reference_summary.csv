@@ -1,0 +1,17 @@
+power,condition,z_um,depth_band_um,n_visible,n_detected,n_missed
+high,preprocessed,15,0-30,89,83,6
+high,preprocessed,45,30-60,87,80,7
+high,preprocessed,75,60-90,101,92,9
+high,preprocessed,95,90-130,60,57,3
+high,raw,15,0-30,89,83,6
+high,raw,45,30-60,87,78,9
+high,raw,75,60-90,101,85,16
+high,raw,95,90-130,60,53,7
+low,preprocessed,15,0-30,172,156,16
+low,preprocessed,45,30-60,126,107,19
+low,preprocessed,75,60-90,184,158,26
+low,preprocessed,95,90-130,68,65,3
+low,raw,15,0-30,172,151,21
+low,raw,45,30-60,126,91,35
+low,raw,75,60-90,184,75,109
+low,raw,95,90-130,68,44,24

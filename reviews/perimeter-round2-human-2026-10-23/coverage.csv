@@ -1,0 +1,13 @@
+model,input,strict_mask_status,edges
+cpdino,raw,measured,645
+cpdino,raw,multiple_exits,19
+cpdino,raw,not_located,104
+cpdino,restored,measured,643
+cpdino,restored,multiple_exits,21
+cpdino,restored,not_located,104
+cpsam,raw,measured,643
+cpsam,raw,multiple_exits,21
+cpsam,raw,not_located,104
+cpsam,restored,measured,648
+cpsam,restored,multiple_exits,16
+cpsam,restored,not_located,104

@@ -1,0 +1,33 @@
+{
+  "cases": 28,
+  "sources": {
+    "audit": {
+      "path": "results/2026-10-09/figure_5/hoct_division_prediction_audit.csv",
+      "sha256": "2fc51c9f853d9f67081af913e40b7e81cf6e01d5b13f60baa9564b0bdf7c7734"
+    },
+    "tracking": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/hoct_tracking_data.json.gz",
+      "sha256": "6fb8ea66a9ed99a5be1ae31ac53a95a4ce815f650ee087b3e2e4bb870291d11c"
+    },
+    "shared": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/lattice-annotations-2026-10-06/shared_bfs_annotations.csv",
+      "sha256": "055844ac533d2e21c2b28d8c66d038fd9276f157e786d3e4db7abbc36f59d325"
+    },
+    "prior": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/lattice-annotations-2026-10-06/prior_annotation_matches.csv",
+      "sha256": "feeebb8cb4d00625abd327d092ff9e4f167baeb0ebebd17bacdc13c228347d5c"
+    },
+    "deduplication": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/completed_hoct_review/deduplication.csv",
+      "sha256": "3df801e831015eaf83de7e07be6a8c9ead586df5b98d5278eae98e0516ae3744"
+    },
+    "curated": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/reviewed_case_details.csv",
+      "sha256": "cab7d215848eacc50e32c67441721511117921d2d675a3dcefae0fd817d09fac"
+    }
+  },
+  "queue_sha256": "1752bc77b5e3aa0bf41eab589349b40dea8be153facfb894f3723f9fe4562b42",
+  "purpose": "Review current HOCT mother/daughter links; prior object reviews are context.",
+  "verdicts_transferred": 0,
+  "figure_scores_changed": false
+}

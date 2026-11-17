@@ -1,0 +1,5 @@
+method,partition,located_sites,resolved_site_equivalents,coverage,median_site_error_um,mean_site_error_um,max_error_um,fraction_sites_within_0_5_um,unresolved_sites,unresolved_output_fraction
+nearest_ridge_legacy,holdout,4,3.75,0.9375,0.0625573259739997,0.29580050311199624,1.0270314124999886,0.75,4,0.25
+strongest_ridge_mask_window,holdout,4,3.75,0.9375,0.0625573259739997,0.29580050311199624,1.0270314124999886,0.75,4,0.25
+dominant_ridge_shared_guide,holdout,4,4.0,1.0,0.0625573259739997,0.29580050311199624,1.0270314124999886,0.75,4,0.5
+dominant_intensity_shared_guide,holdout,4,4.0,1.0,0.07913371774999735,0.2093489208879954,0.6770314124999885,0.75,4,0.25

@@ -1,0 +1,52 @@
+# Frozen evidence must retain its original bytes, including CRLF.
+/data/performance_scaling_2026-10-05/** -text
+/data/workstation_audit/tracking_review_2026-09-29/** -text
+
+/data/segmentation_scaling_2026-10-06_windows/** -text
+
+/data/segmentation_scaling_2026-10-06_corrected/** -text
+
+/data/lattice_tracking_2026-10-06/** -text whitespace=cr-at-eol
+
+/data/tracking_fresh_2026-10-24/** -text
+
+# Preserve annotation evidence and the hash-verified review snapshot.
+/reviews/lattice-annotations-2026-10-06/** -text whitespace=cr-at-eol
+
+/scripts/launch_*_lattice_annotations.cmd text eol=crlf
+
+/data/segmentation_scaling_2026-10-08_windows/** -text whitespace=cr-at-eol
+
+# Preserve frozen organoid evidence checksums across platforms.
+data/liberali_organoid_draft/** -text
+
+# Preserve human membrane annotations byte-for-byte for provenance checks.
+/reviews/s5-membrane-review-2026-10-23/round1_archive/ANNOTATE_MEMBRANES.csv -text whitespace=cr-at-eol
+
+# Preserve the completed human boundary review snapshot.
+/reviews/s5-membrane-validation-2026-10-23/ANNOTATE_MEMBRANES.csv -text whitespace=cr-at-eol
+/reviews/s5-membrane-validation-2026-10-23/ORIGINAL_SHARED_BOUNDARIES.csv -text whitespace=cr-at-eol
+
+# Keep completed perimeter annotations and scoring receipts identical on Windows/WSL.
+/reviews/perimeter-validation-2026-10-23/** -text whitespace=cr-at-eol
+
+# Preserve experimental validation tables and receipts byte-for-byte.
+/reviews/connected-membrane-2026-10-23/** -text whitespace=cr-at-eol
+
+# Freeze the new review package and its initial sheet byte-for-byte.
+/reviews/perimeter-round2-2026-10-23/** -text whitespace=cr-at-eol
+
+# Preserve completed round-two annotations and validation evidence exactly.
+/reviews/perimeter-round2-validation-2026-10-23/** -text whitespace=cr-at-eol
+
+# Recorded assistant session: screenshots, receipt and video exactly as captured.
+/data/assistant_screenshots_2026-10-27/** -text
+
+# Completed Beaker H200 teravoxel segmentation point, frozen byte-for-byte.
+/data/segmentation_scaling_2026-10-29_beaker/** -text
+
+# Preserve exact archived benchmark receipts and their recorded hashes.
+data/performance/october_2026/** -text
+
+# Figure 7 annotation inputs (human labels the classifier stager reads), byte-for-byte.
+/data/mitotic_annotations_8816_2026-11-10/** -text whitespace=cr-at-eol

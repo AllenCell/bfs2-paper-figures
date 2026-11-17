@@ -1,0 +1,163 @@
+{
+ "arm": "hoct_syn50k_nocap",
+ "tracker": "hoct",
+ "series": "syn_nocap",
+ "point": "syn50k",
+ "dataset": "syn50k",
+ "sequence": "01",
+ "detections": "st",
+ "frames": 10,
+ "voxels_per_frame": 213813760.0,
+ "mvoxel_per_frame": 213.81,
+ "total_gvoxel": 2.138,
+ "code_sha": "2f8bea617d60d9cad425818932c9198cdb52d9f1",
+ "harness_sha256": "e8d1c04799eb4c26",
+ "wt": "/home/derekt/bfs_wt/scaling3_main",
+ "gpu_uuid": "GPU-f59eb010-73da-4b37-4fbf-a89519cd3b92",
+ "cap": null,
+ "cmd": [
+  "/home/derekt/miniforge3/envs/bfs2-trt11/bin/python",
+  "scripts/benchmark_ctc_tracking.py",
+  "run",
+  "--ctc-root",
+  "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/CTC",
+  "--out",
+  "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/runs/hoct_syn50k_nocap",
+  "--datasets",
+  "syn50k",
+  "--sequences",
+  "01",
+  "--detections",
+  "st",
+  "--scale",
+  "1.0",
+  "0.41",
+  "0.41",
+  "--overwrite",
+  "--methods",
+  "hoct",
+  "--hoct-cmd",
+  "/home/derekt/miniforge3/envs/hoct/bin/python /mnt/f/BFS_tracking_figure/tools/hoct_cuda_first.py"
+ ],
+ "started": "2026-10-24 08:40:01",
+ "returncode": 1,
+ "harness_seconds": null,
+ "process_wall_s": 1049.0,
+ "wall_s": 1049.0,
+ "peak_ram_gb": 5.96,
+ "harness_peak_ram_gb": null,
+ "min_avail_gb": 192.7,
+ "gpu_device_peak_gb": 47.29,
+ "gpu_idle_gb": 0.44,
+ "gpu_device_peak_minus_idle_gb": 46.85,
+ "gpu_alloc_peak_gb": 60.584,
+ "gpu_reserved_peak_gb": 172.518,
+ "pool": null,
+ "hoct_gpu_peak": {
+  "allocated_gb": 60.584,
+  "reserved_gb": 172.518
+ },
+ "cpu_seconds": null,
+ "killed": null,
+ "status": "GPU limit (device): torch OutOfMemoryError [no cap: validation]",
+ "contaminated": true,
+ "contamination": [
+  "t=3.0 min Windows shared GPU memory +25.2 GB over gate baseline beyond the tracker's own 0.0 GB page-locked memory (WDDM spill)",
+  "t=3.0 min device 47.3 GB - idle 0.4 - own 0.0 = 46.8 GB unaccounted (2 checks)"
+ ],
+ "gpu_clean_verified": "NO: gate 2026-10-24 08:39:58 tgt<= 450 MiB/0% over 60.6 s, other<= 1569 MiB, load 0.6; in-run: CONTAMINATED: t=3.0 min Windows shared GPU memory +25.2 GB over gate baseline beyond the tracker's own 0.0 GB page-locked memory (WDDM spill) / t=3.0 min device 47.3 GB - idle 0.4 - own 0.0 = 46.8 GB unaccounted (2 checks); gate disk D: 0.0 MB/s mean/30 s; in-run foreign I/O >= 50 MB/s: 0 samples; unaccounted max 46.8 GB; shared-mem spill max 125.3 GB (shared +125.3 GB, own pinned 0.0 GB)",
+ "load1_max": 2.35,
+ "other_gpu_max_gb": 1.55,
+ "windows_free_min_gb": 62.7,
+ "shared_spill_max_gb": 125.34,
+ "shared_increase_max_gb": 125.34,
+ "own_pinned_max_gb": 0.0,
+ "notes": [
+  "shared-memory note t=3.0 min: shared +25.2 GB, own page-locked <= 0.0 GB, device 47.3 of 47.8 GB"
+ ],
+ "gate_disk": {
+  "d_read_mean_mbs": 0.0,
+  "d_write_mean_mbs": 0.0,
+  "f_total_mean_mbs": 0.0,
+  "c_total_mean_mbs": 1.0,
+  "win_cpu_mean_mbs": 0.3,
+  "d_read_max_mbs": 0.0,
+  "d_write_max_mbs": 0.1,
+  "f_total_max_mbs": 0.0,
+  "c_total_max_mbs": 8.4,
+  "win_cpu_max_mbs": 1.2,
+  "d_total_mean_mbs": 0.0,
+  "d_total_max_mbs": 0.1,
+  "samples": 30,
+  "wsl_io_hogs": []
+ },
+ "foreign_io_samples": [],
+ "gate": {
+  "event": "GATE_OPEN",
+  "label": "hoct_syn50k_nocap",
+  "time": "2026-10-24 08:39:58",
+  "waited_s": 61,
+  "samples": 7,
+  "window_s": 60.6,
+  "target_uuid": "GPU-f59eb010-73da-4b37-4fbf-a89519cd3b92",
+  "target_mem_max_mib": 450.0,
+  "target_util_max": 0.0,
+  "all_gpus_last": [
+   {
+    "index": "0",
+    "uuid": "GPU-f59eb010-73da-4b37-4fbf-a89519cd3b92",
+    "mem_mib": 450.0,
+    "util": 0.0
+   },
+   {
+    "index": "1",
+    "uuid": "GPU-3f190142-b569-f3f6-3d56-95c91d7642f1",
+    "mem_mib": 1569.0,
+    "util": 0.0
+   }
+  ],
+  "other_gpu_mem_max_mib": 1569.0,
+  "load": [
+   0.6,
+   2.92,
+   3.43
+  ],
+  "foreign": {
+   "pattern": [],
+   "libcuda": [],
+   "cvd_target": []
+  },
+  "compute_apps": "",
+  "disk": {
+   "d_read_mean_mbs": 0.0,
+   "d_write_mean_mbs": 0.0,
+   "f_total_mean_mbs": 0.0,
+   "c_total_mean_mbs": 1.0,
+   "win_cpu_mean_mbs": 0.3,
+   "d_read_max_mbs": 0.0,
+   "d_write_max_mbs": 0.1,
+   "f_total_max_mbs": 0.0,
+   "c_total_max_mbs": 8.4,
+   "win_cpu_max_mbs": 1.2,
+   "d_total_mean_mbs": 0.0,
+   "d_total_max_mbs": 0.1,
+   "samples": 30,
+   "wsl_io_hogs": []
+  },
+  "windows": {
+   "shared": {
+    "luid_0x00000000_0x0001f50a_phys_0": 18968576,
+    "luid_0x00000000_0x00020691_phys_0": 8192,
+    "luid_0x00000000_0x000206c1_phys_0": 16310272
+   },
+   "dedicated": {
+    "luid_0x00000000_0x0001f50a_phys_0": 1657925632,
+    "luid_0x00000000_0x00020691_phys_0": 0,
+    "luid_0x00000000_0x000206c1_phys_0": 480710656
+   },
+   "win_free_gb": 190.3
+  }
+ },
+ "status_as_run": "crash (rc=1):     raise CalledProcessError(retcode, process.args, |                              output=stdout, stderr=stderr) | subprocess.CalledProcessError: Command '['/home/derekt/miniforge3/envs/hoct/bin/python', '/mnt/f/BFS_tracking_figure/tools/hoct_cuda_first.py', 'track', '/mnt/d/BFS_tracking_figure/fres [no cap: validation]",
+ "status_note": "reclassified 2026-10-24: run.log line 120 'RuntimeError: CUDA error: out of memory' (TorchScript); runpoint_m.py did not match that wording and is now fixed. Uncapped, HOCT allocated 60.584 GB (reserved 172.518 GB) on the 47.8 GB card by spilling 125 GB into WDDM shared memory, then failed."
+}

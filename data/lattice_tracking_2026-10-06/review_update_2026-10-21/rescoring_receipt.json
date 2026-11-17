@@ -1,0 +1,21 @@
+{
+  "inputs_and_outputs_sha256": {
+    "comparison_accounting.csv": "e99d4ead257e75f7fce00c65091a8a9ef316b2d93fec4f3ab20b82c337f54ed4",
+    "comparison_census.csv": "7acf811796560d22abc196096e3951615370fa835ec2270f17b4c7f49fd18a41",
+    "comparison_event_matches.csv": "42fe6f12497f65eddc288e6c921cdf3ab53a3c74c24fc4968e34a4597d3507e6",
+    "comparison_exclusions.csv": "33e4e41dcf85709df7a1deab717b7441b6a0fa015d63ac6414ef33189708c68d",
+    "comparison_metrics.csv": "76dbbd81bedb887357e4c7ce65a63a3722e8c257c9ecbd1df9be2cd98ad4e848",
+    "comparison_population_balance.csv": "d33d1eac89709eadcaba65c793fe82802fd3de56223a54724f913c8dfcd42c1a",
+    "corrected_reference_windows.csv": "3afbd2f89516e410c7ff111f20cf30e72b809ae8f5831276953b0f40bf197659",
+    "corrected_daughter_link_audit.csv": "cd0c6db867bcdf8f1a1d6f9e37d7bc2f7ad349445632140095b092000e744a80",
+    "annotations.csv": "33b224adaeb7b7097cb9b99e96437031dee6c4574ca241a1b905faa88984c041",
+    "rerun_tracking_data.json.gz": "07c627507511aa39fb9c82bf8489fa2442c9dabcf55883ff4d021053b21cec9c"
+  },
+  "command": "bfs-figures figure-5",
+  "matching": "8 um and three acquisition frames; corrected T211 event uses T210-T212",
+  "prediction_graphs_repaired": false,
+  "exact_daughter_label_discrepancy_resolved": true,
+  "event_and_exclusion_scores_recomputed": true,
+  "curated_lineage_repaired": false,
+  "resolution": "Full T210 TIFF contains349; T211353 overlaps prior349 and353; quality filtering does not retroactively prune TIFF labels."
+}

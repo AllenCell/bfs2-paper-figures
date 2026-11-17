@@ -1,0 +1,27 @@
+{
+ "label": "zoom4_ram",
+ "cmd": [
+  "/home/derekt/miniforge3/envs/bfs2-trt11/bin/python",
+  "-",
+  "ooc_run.py"
+ ],
+ "cwd": "/home/derekt/bfs_wt/scaling3_main",
+ "started": "2026-10-23 04:19:27",
+ "gpu_uuid": "GPU-f59eb010-73da-4b37-4fbf-a89519cd3b92",
+ "rss_limit_gib": 150.0,
+ "avail_floor_gib": 30.0,
+ "time_cap_h": 4.0,
+ "returncode": 0,
+ "seconds": 642.4,
+ "peak_tree_rss_gb": 47.85,
+ "min_avail_gb": 142.4,
+ "gpu_idle_mib": 118.0,
+ "gpu_peak_mib": 118.0,
+ "gpu_util_max": 0.0,
+ "gpu_util_mean_when_busy": 0.0,
+ "gpu_samples": 3197,
+ "killed": null,
+ "status": "ok",
+ "ended": "2026-10-23 04:30:10",
+ "gpu_peak_minus_idle_gb": 0.0
+}

@@ -1,0 +1,13 @@
+check,item,value
+run_success,bfs_dn,1
+mask_frames,bfs_dn,600
+input_provenance,bfs_dn,600
+run_success,bfs_raw,1
+mask_frames,bfs_raw,600
+input_provenance,bfs_raw,600
+run_success,hoct_dn,1
+mask_frames,hoct_dn,600
+input_provenance,hoct_dn,600
+run_success,hoct_raw,1
+mask_frames,hoct_raw,600
+input_provenance,hoct_raw,600

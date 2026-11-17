@@ -1,0 +1,25 @@
+{
+  "plane_id": "MB15_F3-H-S07_ref336",
+  "human_note": "mask fragmented",
+  "reference_equals_cpdino_restored": true,
+  "selected_label": 336,
+  "native_xy_plane": 60,
+  "plane_depth_um": 30,
+  "reference_centroid_depth_um": 35.02,
+  "selected_label_3d_components": 1,
+  "selected_label_voxels": 27728,
+  "comparison_cpsam_label": 62,
+  "comparison_cpsam_voxels": 181624,
+  "cpdino_labels_within_cpsam_cell": [
+    {
+      "label": 62,
+      "voxels": 151272
+    },
+    {
+      "label": 336,
+      "voxels": 27608
+    }
+  ],
+  "interpretation": "The human-marked anatomical cell is partitioned between cpdino labels 336 and 62. The selected label is one connected fragment, not the full cell. Not a projection artifact or swapped model file. No masks or human points changed.",
+  "handling": "Retain all paired/cell/CNR full-data tables. Conditional boundary view excludes the entire human-flagged cell for both models/inputs and reports fragmentation separately; not an unbiased segmentation-quality score."
+}

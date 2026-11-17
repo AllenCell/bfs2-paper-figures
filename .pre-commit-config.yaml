@@ -1,0 +1,21 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-added-large-files
+        # Keeps a primary-data volume from being added by accident. The largest
+        # committed files are published figure SVGs (up to ~47 MB) and the lossless
+        # Figure 1B/C display volumes (up to ~35 MB); acquisitions stay external.
+        args: [--maxkb=50000]
+      - id: check-yaml
+      - id: check-toml
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: mixed-line-ending
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.14.0
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format

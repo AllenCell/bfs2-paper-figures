@@ -1,0 +1,4 @@
+tracker,initial_cells,predicted_divisions,later_starts_without_parent,ends_without_children,final_cells,track_ids,object_frame_observations
+BFS original,131,106,2,6,233,351,36982
+BFS rerun,131,106,4,8,233,353,36989
+HOCT,131,157,32,86,234,477,37057

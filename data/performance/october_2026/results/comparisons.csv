@@ -1,0 +1,25 @@
+kind,compartment,a,b,file_sha256_identical,array_identical,n_a,n_b,acc_iou0.5,tp_0_5,precision_0_5,recall_0_5,f1_0_5,mean_matched_iou,acc_iou0.75,acc_iou0.9,fg_dice,fg_status_differs_frac,label_voxels_differ
+determinism,nuclei,run1/A_cp_default,run2/A_cp_default,True,True,193,193,1.0,193,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism,cell,run1/A_cp_default,run2/A_cp_default,True,True,238,238,1.0,238,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism,nuclei,run1/E_roi_ds2,run2/E_roi_ds2,True,True,181,181,1.0,181,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism,cell,run1/E_roi_ds2,run2/E_roi_ds2,True,True,198,198,1.0,198,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism,nuclei,run1/F_trt_roi_ds2,run2/F_trt_roi_ds2,True,True,181,181,1.0,181,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism,cell,run1/F_trt_roi_ds2,run2/F_trt_roi_ds2,True,True,198,198,1.0,198,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism,nuclei,run1/G_trt_only,run2/G_trt_only,True,True,192,192,1.0,192,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism,cell,run1/G_trt_only,run2/G_trt_only,True,True,240,240,1.0,240,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism (engine build run vs cached engine),nuclei,warmup/G_trt_only,run1/G_trt_only,True,True,192,192,1.0,192,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism (engine build run vs cached engine),cell,warmup/G_trt_only,run1/G_trt_only,True,True,240,240,1.0,240,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism (engine build run vs cached engine),nuclei,warmup/F_trt_roi_ds2,run1/F_trt_roi_ds2,True,True,181,181,1.0,181,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+determinism (engine build run vs cached engine),cell,warmup/F_trt_roi_ds2,run1/F_trt_roi_ds2,True,True,198,198,1.0,198,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0
+"backend: TensorRT fp16 vs PyTorch fp32, full res",nuclei,run1/A_cp_default,run1/G_trt_only,False,False,193,192,0.9948,192,1.0,0.9948,0.9974,0.9991,0.9948,0.9948,0.999793,4.847242406058436e-05,13048666
+"backend: TensorRT fp16 vs PyTorch fp32, full res",cell,run1/A_cp_default,run1/G_trt_only,False,False,238,240,0.9917,238,0.9917,1.0,0.9958,0.9918,0.9834,0.951,0.99912,0.00048451352486769586,30717865
+"backend: TensorRT fp16 vs PyTorch fp32, ROI + ds2",nuclei,run1/E_roi_ds2,run1/F_trt_roi_ds2,False,False,181,181,1.0,181,1.0,1.0,1.0,0.9995,1.0,1.0,0.999876,2.3444076940588542e-05,823664
+"backend: TensorRT fp16 vs PyTorch fp32, ROI + ds2",cell,run1/E_roi_ds2,run1/F_trt_roi_ds2,False,False,198,198,1.0,198,1.0,1.0,1.0,0.9992,1.0,1.0,0.999771,0.00011806324765553377,2322164
+precision: PyTorch bf16 vs fp32,nuclei,run1/A_cp_default,run1/B_bf16,False,False,193,193,0.9897,192,0.9948,0.9948,0.9948,0.9975,0.9897,0.9795,0.999576,9.946563269234387e-05,3451659
+precision: PyTorch bf16 vs fp32,cell,run1/A_cp_default,run1/B_bf16,False,False,238,237,0.9874,236,0.9958,0.9916,0.9937,0.9926,0.9874,0.9467,0.999339,0.0003640621655131541,7861573
+settings (context): ROI crop vs none,nuclei,run1/A_cp_default,run1/C_roi,False,False,193,188,0.8406,174,0.9255,0.9016,0.9134,0.8044,0.6076,0.0026,0.889954,0.023265678753243365,14516801
+settings (context): ROI crop vs none,cell,run1/A_cp_default,run1/C_roi,False,False,238,235,0.7519,203,0.8638,0.8529,0.8584,0.8324,0.5559,0.0874,0.949692,0.02748513654106682,35477632
+settings (context): 2x downsample vs none,nuclei,run1/A_cp_default,run1/D_ds2,False,False,193,186,0.9141,181,0.9731,0.9378,0.9551,0.9044,0.8762,0.6336,0.964407,0.008327610840185302,15438842
+settings (context): 2x downsample vs none,cell,run1/A_cp_default,run1/D_ds2,False,False,238,199,0.7984,194,0.9749,0.8151,0.8879,0.7962,0.5496,0.0069,0.935161,0.035333993419893794,37007403
+settings (context): ROI + 2x downsample vs none,nuclei,run1/A_cp_default,run1/E_roi_ds2,False,False,193,181,0.8794,175,0.9669,0.9067,0.9358,0.7943,0.6476,0.0,0.889698,0.023327832091710358,14977446
+settings (context): ROI + 2x downsample vs none,cell,run1/A_cp_default,run1/E_roi_ds2,False,False,238,198,0.744,186,0.9394,0.7815,0.8532,0.768,0.4065,0.0,0.914768,0.04543559664668535,36881998

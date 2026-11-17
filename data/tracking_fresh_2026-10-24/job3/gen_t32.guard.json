@@ -1,0 +1,33 @@
+{
+ "label": "gen_t32",
+ "cmd": [
+  "/home/derekt/miniforge3/envs/bfs2-trt11/bin/python",
+  "/mnt/d/BFS_tracking_figure/work/fresh_queue/lib/make_trif_ladder_stream.py",
+  "t32",
+  "--dst-root",
+  "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job3/TRIF_big",
+  "--frames",
+  "0-9",
+  "--procs",
+  "16"
+ ],
+ "cwd": "/mnt/d/BFS_tracking_figure/work/fresh_queue",
+ "started": "2026-10-24 09:06:14",
+ "gpu_uuid": null,
+ "rss_limit_gib": 0.0,
+ "avail_floor_gib": 30.0,
+ "time_cap_h": 12.0,
+ "returncode": 0,
+ "seconds": 4390.5,
+ "peak_tree_rss_gb": 289.7,
+ "min_avail_gb": 173.7,
+ "gpu_idle_mib": null,
+ "gpu_peak_mib": null,
+ "gpu_util_max": null,
+ "gpu_util_mean_when_busy": 0.0,
+ "gpu_samples": 0,
+ "killed": null,
+ "status": "ok",
+ "ended": "2026-10-24 10:19:25",
+ "gpu_peak_minus_idle_gb": null
+}

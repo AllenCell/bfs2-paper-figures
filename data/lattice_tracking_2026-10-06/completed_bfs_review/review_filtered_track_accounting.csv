@@ -1,0 +1,9 @@
+origin,track_identifiers,tracker,baseline_track_identifiers
+initial,131,BFS,131
+division_daughters,212,BFS,210
+continuation_children,6,BFS,0
+parentless_later,2,BFS,0
+initial,131,HOCT,0
+division_daughters,314,HOCT,0
+continuation_children,0,HOCT,0
+parentless_later,71,HOCT,0

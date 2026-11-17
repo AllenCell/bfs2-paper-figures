@@ -1,0 +1,43 @@
+name: capacity_scaling
+title: Hash-verified segmentation and tracking scaling receipts
+kind: tidy-csv
+status: COMPLETE
+produced_by: >-
+  Frozen imports of the producer's compiled tables and per-run receipts, each
+  indexed with source paths and SHA-256 hashes in its source_index.json or
+  source_audit.json; python scripts/stage_fresh_queue_tracking.py for the
+  synthetic tracking ladder
+source_path: 'D:\BFS_tracking_figure\scaling2; D:\BFS_tracking_figure\segooc; D:\BFS_tracking_figure\segscale\beaker_tvox_seg; D:\BFS_tracking_figure\fresh_2026-10-22'
+local_paths:
+- data/performance_scaling_2026-10-05
+- data/segmentation_scaling_2026-10-06_corrected
+- data/segmentation_scaling_2026-10-06_windows
+- data/segmentation_scaling_2026-10-08_windows
+- data/segmentation_scaling_2026-10-29_beaker
+- data/tracking_fresh_2026-10-24
+s3uri: null
+related_figures:
+- supp_figure_8
+- supp_figure_9
+- supp_figure_14
+files:
+  performance_scaling_2026-10-05/raw/segmentation/compare.csv: 149 streamed against in-memory mask comparisons, one row per pair of files.
+  performance_scaling_2026-10-05/raw/segmentation/receipts: Per-point WSL receipts for the in-memory and out-of-core segmentation series.
+  performance_scaling_2026-10-05/raw/tracking/scaling_limits.csv: Matched BFS and HOCT tracking attempts on the tiled CE and TRIF ladders.
+  segmentation_scaling_2026-10-06_corrected/raw/segmentation/points.csv: Compiled segmentation points with regenerated input volumes; superseded attempts are flagged.
+  segmentation_scaling_2026-10-06_windows/raw/windows: Native-Windows out-of-core receipts at 5.5, 44.2 and 176.8 Gvox.
+  segmentation_scaling_2026-10-08_windows/raw/windows: Native-Windows out-of-core receipt at 353.5 Gvox.
+  segmentation_scaling_2026-10-29_beaker/raw/beaker: H200 receipts at 1,060.6 Gvox, with and without ROI detection.
+  tracking_fresh_2026-10-24/ladder.csv: Synthetic object ladder, 50,000 to 1,000,000 nuclei per frame, BFS and HOCT, with CTC scores.
+  tracking_fresh_2026-10-24/job5: Generator records of each synthetic series, with objects and divisions per frame.
+  tracking_fresh_2026-10-24/points.csv: Out-of-core tracking capacity and identity runs.
+notes: >-
+  A run is completed only if its receipt says so and its mask or tracks were
+  saved; capped and failed attempts are kept as limits, never as timings. Input
+  volumes count voxels before cropping and downsampling, in decimal Gvox; memory
+  is in GiB. Segmentation inputs are XY-tiled copies of one restored lattice
+  H2B timepoint and the tracking ladder is synthetic, so these tables measure
+  capacity and not biological accuracy. The H200 run had ROI detection off and
+  different hardware, so its nuclear count is not comparable with the
+  workstation series. Output masks stayed at their source; their hashes, shapes
+  and label types are in each source_index.json.

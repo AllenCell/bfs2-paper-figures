@@ -1,0 +1,32 @@
+{
+  "figures": {
+    "supp_figure_5": {
+      "pdf_sha256": "41f5dccbef657411842519863e85073065ee2dcab5f4822cb2732cc9d67319e3",
+      "pages": 3,
+      "source": {
+        "commit": "9fe4c15",
+        "branch": "fix/label-free-full-field-views",
+        "dirty": false
+      }
+    },
+    "membrane_perimeter_review": {
+      "pdf_sha256": "ee307ff63a41b254ee7e8b1b7719a4551d7520cfb98bb3efe5d7f91b9942d733",
+      "pages": 3,
+      "source": {
+        "commit": "9fe4c15",
+        "branch": "fix/label-free-full-field-views",
+        "dirty": false
+      }
+    }
+  },
+  "tests": "50 focused tests passed",
+  "lint": "passed",
+  "crm_export": "both bundles and individual pages passed",
+  "text_collisions": 0,
+  "visual_review": "clear axes, all new-round diamond markers, PSF line, no clipping",
+  "population_pages": "first two pages pixel-identical to prior version at 2x",
+  "scorer_equivalence": "all original 2304 mask rows and 576 CNR guides agree within 1e-12",
+  "new_cells": 28,
+  "new_located_edges": 664,
+  "automatic_locator_promoted": false
+}

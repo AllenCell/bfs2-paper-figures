@@ -1,0 +1,32 @@
+{
+  "cases": 6,
+  "terminal_tracks": [
+    69,
+    128,
+    218,
+    219,
+    440,
+    469
+  ],
+  "sources": {
+    "tracking": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/tracking_data.json.gz",
+      "sha256": "20656842a8b08561354db41295d8122fe9f62c7d4fdee0e4172a14c45d4a28c1"
+    },
+    "fiducials": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/fiducials.csv",
+      "sha256": "999974c833184c3897e4a04e1248205d0283124dcb2e2dcda29548614484b64b"
+    },
+    "review": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/completed_bfs_review/annotations.csv",
+      "sha256": "73bcfdfb52372b0396245d59e039b80166434d2503760c041d36f9ca4def253b"
+    },
+    "prior": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/lattice-annotations-2026-10-06/prior_annotations.csv",
+      "sha256": "0df9b4896a2fabd6459b2b684d7663e1f95dfe5b79f551a4301b221c335c80eb"
+    }
+  },
+  "queue_sha256": "65260fe0a35f9c0b1ff9bc3d2718867d5af32d7397261aca32bd925d53993b00",
+  "confirmed_death_count": null,
+  "figure_scores_changed": false
+}

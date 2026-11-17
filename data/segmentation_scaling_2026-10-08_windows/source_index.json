@@ -1,0 +1,75 @@
+{
+  "snapshot_date": "2026-10-08",
+  "previous_snapshot": "segmentation_scaling_2026-10-06_windows",
+  "scope": "Completed 353.52225792 Gvox native-Windows OOC addendum; prior snapshots unchanged",
+  "runs": [
+    {
+      "arm": "win__s1_ds2__lat_T0200_xy512__OOC",
+      "point": "lat_T0200_xy512",
+      "series": "s1_ds2",
+      "variant": "OOC",
+      "platform": "win32",
+      "files": {
+        "result.json": "raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/result.json",
+        "memory.tsv": "raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/memory.tsv",
+        "counters.csv": "raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/counters.csv",
+        "run.log": "raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/run.log",
+        "metadata.json": "raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/metadata.json",
+        "input_volume.json": "raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/input_volume.json"
+      },
+      "output_mask": {
+        "source": "/mnt/d/BFS_tracking_figure/segooc/windows_runs/win__s1_ds2__lat_T0200_xy512__OOC/masks/nuclei_cp_masks.tif",
+        "shape": [
+          702,
+          15520,
+          32448
+        ],
+        "dtype": "uint32",
+        "pages": 702,
+        "compression": "ZSTD",
+        "bytes": 1874756496,
+        "sha256": "1bf5a97c0f8f88a2bfa052e2bfa9c7161dda724c3e86dcee9a6bb82ff50bc345"
+      },
+      "count_method": "compact nuclear label count from completed receipt",
+      "validation": "Saved mask shape/dtype and full file hash verified; input-volume metadata independently checked"
+    }
+  ],
+  "files": [
+    {
+      "file": "data/segmentation_scaling_2026-10-08_windows/raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/result.json",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/windows_runs/win__s1_ds2__lat_T0200_xy512__OOC/result.json",
+      "sha256": "40c7c1bc03d50dece34827a6e11c6c050e3af338f3b4fa2eb5e87e91ed917e88",
+      "bytes": 3647
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-08_windows/raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/memory.tsv",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/windows_runs/win__s1_ds2__lat_T0200_xy512__OOC/memory.tsv",
+      "sha256": "c0cb6d8f4befff95a4d4fbc2ff24cbd91ef53feb6bed79ba89c01df7a2f4355b",
+      "bytes": 115024
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-08_windows/raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/counters.csv",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/windows_runs/win__s1_ds2__lat_T0200_xy512__OOC/counters.csv",
+      "sha256": "dd55060e85b447a9500de3eeb54c39e24ea4d925c38c247ea79fe43742f14c2e",
+      "bytes": 148774
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-08_windows/raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/run.log",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/windows_runs/win__s1_ds2__lat_T0200_xy512__OOC/run.log",
+      "sha256": "de18f2e0d1938eef1efb5fd49bb119193c0d7417b712e9b0799fda6091d4f287",
+      "bytes": 5287
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-08_windows/raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/metadata.json",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/windows_runs/win__s1_ds2__lat_T0200_xy512__OOC/volumes/PreprocessCrops/lat_T0200_xy512_nuclei_3d_flows_masks_metadata.json",
+      "sha256": "f7b074d006a0e665339de1ba76c1b1a3b7d902477829f730cdd6fa51db5e3177",
+      "bytes": 161
+    },
+    {
+      "file": "data/segmentation_scaling_2026-10-08_windows/raw/windows/win__s1_ds2__lat_T0200_xy512__OOC/input_volume.json",
+      "source": "/mnt/d/BFS_tracking_figure/segooc/volumes/lat_T0200_xy512.json",
+      "sha256": "e41bfff0299d5de2420e85b166080dc3f8b40a5170064ea82508e4dc4350dfdb",
+      "bytes": 875
+    }
+  ]
+}

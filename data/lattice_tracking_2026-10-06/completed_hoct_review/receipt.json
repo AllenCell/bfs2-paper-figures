@@ -1,0 +1,24 @@
+{
+  "review_date": "2026-10-07",
+  "sources": {
+    "annotations.csv": "reviews/lattice-annotations-2026-10-06/user_annotations/ANNOTATE_HOCT_UNREVIEWED_AFTER_BFS.csv",
+    "template.csv": "reviews/lattice-annotations-2026-10-06/ANNOTATE_HOCT_UNREVIEWED_AFTER_BFS.csv",
+    "prior_hoct_annotations.csv": "reviews/lattice-annotations-2026-10-06/user_annotations/ANNOTATE_HOCT_DIVISIONS_AND_PARENTLESS.csv",
+    "prior_hoct_template.csv": "reviews/lattice-annotations-2026-10-06/ANNOTATE_HOCT_DIVISIONS_AND_PARENTLESS.csv",
+    "deduplication.csv": "reviews/lattice-annotations-2026-10-06/hoct-deduplicated-review/case_dispositions.csv",
+    "deduplication_receipt.json": "reviews/lattice-annotations-2026-10-06/hoct-deduplicated-review/receipt.json"
+  },
+  "sha256": {
+    "annotations.csv": "a6052b21714ab6b9df1e22107df27d5b6a21b491b28104574c727ea79ffd722f",
+    "template.csv": "41dc0dcb11c8646a0f03e4ee869d1d89452549a39edc07228d07434672940545",
+    "prior_hoct_annotations.csv": "5fdd6142733509a3ddd7bd945474deda763d50f5369f74b2cd9300cfc25af8ea",
+    "prior_hoct_template.csv": "6475c4795a83c40de7ad9f06009021a84d5fdeac6ca7398d7ba3392bfcc8e2f7",
+    "deduplication.csv": "3df801e831015eaf83de7e07be6a8c9ead586df5b98d5278eae98e0516ae3744",
+    "deduplication_receipt.json": "14c6ccf3c5147262695d03e494fdd9d1709fcaf737a36a15f2a25f821efc34bf"
+  },
+  "tracking_archive_sha256": {
+    "tracking_data.json.gz": "20656842a8b08561354db41295d8122fe9f62c7d4fdee0e4172a14c45d4a28c1",
+    "hoct_tracking_data.json.gz": "6fb8ea66a9ed99a5be1ae31ac53a95a4ce815f650ee087b3e2e4bb870291d11c"
+  },
+  "protocol": "Good division confirms displayed identities and timing. Bad verdict rejects that proposed event. Biological object reviews transferred from BFS do not certify HOCT parent/daughter links. Whole-track noncell exclusions require an explicit later-start classification, no descendants and no mixed-cell history in notes. Raw masks, annotations and lineages are preserved."
+}

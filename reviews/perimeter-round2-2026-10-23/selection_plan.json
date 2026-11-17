@@ -1,0 +1,20 @@
+{
+  "selection": "One new cell per stack and 10-um centroid-depth band, 50-90 um; nearest band centre, then label ID. No offset, IoU, CNR or model-ranking selection.",
+  "eligibility": "Existing scored reference population; positive corresponding labels in all four mask layers; full reference bounding box at least four voxels from acquisition edges. Correspondences are candidates for human review, not verified identity.",
+  "holdout_stacks": [
+    "F3-H-S17",
+    "F3-L-S18"
+  ],
+  "holdout_rule": "Freeze the candidate locator before opening annotation errors from these two previously unannotated stacks. Other 24 cells are development cases.",
+  "sources": {
+    "/tmp/bfs-figure-integration/data/boundary_alignment_2026-10-15/figure3/reference_objects.csv.gz": "dec228e94034251f34334aba611cfc675a3e6fd5513b347f3a488985350c3214",
+    "/mnt/f/seg_boundary_alignment_score/optimized/manifest.json": "9fc12705579122fad9c6dc46b042630be464c6cc790b0665ecb0c0cdb4dd77f9"
+  },
+  "prior_annotations_sha256": {
+    "ANNOTATE_PERIMETERS.csv": "2473b196d1e472ec3d74c8c1369aa2584d2fe7355449721e4b4124ee7030cf75",
+    "cell_inventory.csv": "d89cebe8909e18a2e1941e7ab6b77be9e11d2fd9d0727d5469f794a0be79f336",
+    "PRIOR_BOUNDARIES_READ_ONLY.csv": "50fdf24bfb5596412eeb57c0b85b62a5cc5a8a3953ad6ba78705e6402728029e"
+  },
+  "source_manifest_sha256": "584eb8fde5446cc2c6091f6198ba0f7090a7dbc541c39e9a624365a3fa46274e",
+  "script_sha256": "af4af037dac3eede7d95c4ee934124929f1e6b53183c0720eeb7250e518db64b"
+}

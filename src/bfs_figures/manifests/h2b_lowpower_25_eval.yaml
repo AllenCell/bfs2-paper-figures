@@ -1,0 +1,18 @@
+name: h2b_lowpower_25_eval
+title: Separate 25-stack low-power H2B evaluation with corrected references and object
+  filtering
+kind: tidy-csv
+produced_by: uv run python scripts/reconcile_workstation.py
+source_path: /mnt/f/single_tp_3500008568_20260501_25_5/Training/H2B_3D_compare_models_200_epoch_eval_25stacks_corrected
+local_path: data/h2b_lowpower_25/
+n_stacks: 25
+n_objects: 4938
+related_figures:
+- figure_2
+files:
+  raw_vs_preprocessed_4model_eval.csv: 80 model-condition-threshold rows
+notes: Fixed restored-trained weights. Same corrected model-assisted references across
+  conditions. Objects smaller than 2000 voxels or within 8 pixels of an XY boundary
+  removed from reference and prediction independently. Mean AP over 25 stacks, then
+  four checkpoints. No training-scene overlap. Not protocol-matched to the high-power
+  evaluation. Source scripts, per-object tables and audit in data/workstation_audit/.

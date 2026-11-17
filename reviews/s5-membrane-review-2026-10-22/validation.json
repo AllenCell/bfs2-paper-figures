@@ -1,0 +1,25 @@
+{
+  "cases": 8,
+  "human_sheet_untouched": true,
+  "unit_tests": "374 passed; 64 existing scikit-image warnings",
+  "source_volumes_modified": false,
+  "new_segmentation_inference": false,
+  "numbered_figures_modified": false,
+  "gui_environment": "C:\\dev\\BFS2_2.34.0_3.13\\BFS\\.venv\\Scripts\\python.exe",
+  "napari": "0.9.1",
+  "gui_checks": [
+    "all cases load",
+    "raw/restored independent point persistence",
+    "N and Shift+N Qt keyboard events",
+    "F2 Qt keyboard event",
+    "canvas mouse click and coordinate round-trip",
+    "mask visibility/model/selected toggles",
+    "orthogonal view cycle",
+    "verdict clear/ambiguous/no-visible-boundary"
+  ],
+  "code_sha256": {
+    "scripts/build_membrane_review.py": "e9ed37cdcd66da3fc254fe507e5179e6f229d0418aebe522b7181fd9e7ffa7ee",
+    "scripts/view_membrane_review.py": "c1dbd33a68db70cec658e83cf781f8744191b21b798529736265a340283625fc",
+    "scripts/membrane_review_data.py": "e5b5adc92fb343d475873bb2de82c5967111d4188d9cdbb42c8483ccffead2e7"
+  }
+}

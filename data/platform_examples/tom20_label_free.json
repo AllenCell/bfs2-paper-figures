@@ -1,0 +1,233 @@
+{
+  "scene": "3500008832_20260623_F7_10_S0",
+  "timepoint": 1,
+  "native_shape_zyx": [
+    71,
+    741,
+    701
+  ],
+  "spacing_zyx_um": [
+    0.3,
+    0.1625,
+    0.1625
+  ],
+  "z_index": 45,
+  "crop_zyx": [
+    0,
+    71,
+    0,
+    741,
+    0,
+    701
+  ],
+  "detail_crop_zyx": [
+    19,
+    49,
+    319,
+    393,
+    219,
+    293
+  ],
+  "label_free_model": "Nikon_40x_WI_l1grad_boundary",
+  "harmonization": "nuclei_by_cell",
+  "boundary_mode": "none",
+  "receipt_run_id": "run_20260924_132653_79cd0e1d",
+  "sources": [
+    {
+      "path": "/mnt/f/Tom20_str/configs/detected_crops.csv",
+      "sha256": "3ea69332854b760efc980f09d03566f465bc419c6e02472b591b30ec1d7fd0ef",
+      "bytes": 123
+    }
+  ],
+  "provenance_note": "Saved input overrides, native shape and output timestamps match the successful receipt. Historical output hashes were not recorded; current source hashes are frozen here. Native label IDs and the complete saved XY field are retained. Plane 45 shows broader cell cross-sections than plane 35; no labels were repaired or regenerated. XY masks use alpha 0.5.",
+  "rows": [
+    {
+      "id": "brightfield",
+      "channel": 0,
+      "camera": {
+        "elevation_deg": 30,
+        "azimuth_deg": -60,
+        "roll_deg": 12,
+        "projection": "orthographic",
+        "scale_bar_um": 10,
+        "scale_fontsize_pt": 28,
+        "roi_bounds_zyx": [
+          19,
+          49,
+          319,
+          393,
+          219,
+          293
+        ],
+        "vector_annotations": true
+      },
+      "xy_um": 0.1625,
+      "plane_asset": "tom20_label_free_brightfield_xy.npz",
+      "display_limits": [
+        15201.0,
+        55440.0
+      ],
+      "transfer_function": {
+        "step_um": 0.3,
+        "density_per_um": 0.2,
+        "opacity_exponent": 2,
+        "colour_exponent": 0.5
+      },
+      "sources": [
+        {
+          "path": "/mnt/f/Tom20_str/preprocessed/Raw_Crop/3500008832_20260623_F7_10_S0/3500008832_20260623_F7_10_S0_C0_T0001.tif",
+          "sha256": "51e3b15899e90cfa28ded1981cc5a876a569a173d3d6bad189b0eeb475e2cf19",
+          "bytes": 71431142
+        },
+        {
+          "path": "/mnt/f/Tom20_str/performance_reports/provenance_run/3500008832_20260623_F7_10_S0/provenance_segmentation_run_20260924_132653_79cd0e1d.json",
+          "sha256": "79eb998068a082a59a358b2c5512793850d16615c28784e0c3aa16aad119b96b",
+          "bytes": 34968
+        }
+      ],
+      "asset_hashes": {
+        "plane_asset": "5f030fbb95a15aecb7316b28f97ade6ac575433d068aa6fd6d3d2f27525bc470"
+      }
+    },
+    {
+      "id": "nuclei",
+      "channel": 2,
+      "camera": {
+        "elevation_deg": 30,
+        "azimuth_deg": -60,
+        "roll_deg": 12,
+        "projection": "orthographic",
+        "scale_bar_um": 10,
+        "scale_fontsize_pt": 28,
+        "roi_bounds_zyx": [
+          19,
+          49,
+          319,
+          393,
+          219,
+          293
+        ],
+        "vector_annotations": true
+      },
+      "xy_um": 0.1625,
+      "plane_asset": "tom20_label_free_nuclei_xy.npz",
+      "volume_asset": "tom20_label_free_nuclei_volume.npz",
+      "display_limits": [
+        0.0,
+        54262.0
+      ],
+      "transfer_function": {
+        "step_um": 0.3,
+        "density_per_um": 0.2,
+        "opacity_exponent": 2,
+        "colour_exponent": 0.5
+      },
+      "render_mode": "instance_surface_3d",
+      "surface_asset": "tom20_label_free_nuclei_3d.npz",
+      "surface_asset_sha256": "92001829bd860b21a75f7a178c87e4d9c4cbc1608c760c2bf1d9a02c4181a969",
+      "volume_shape_zyx": [
+        71,
+        741,
+        701
+      ],
+      "instance_count": 42,
+      "foreground_voxels": 2922288,
+      "surface_method": "Per-label marching cubes at 0.5; native voxel grid; no smoothing, decimation, downsampling or removal of labels. Zero padding closes surfaces at saved-volume boundaries. Coordinates use physical voxel sizes.",
+      "colour_mapping": "Deterministic hue = (label ID * golden-ratio conjugate) mod 1",
+      "model": "cpdino",
+      "cell_probability": 0.0,
+      "sources": [
+        {
+          "path": "/mnt/f/Tom20_str/preprocessed/LabelFree_Crop/3500008832_20260623_F7_10_S0/3500008832_20260623_F7_10_S0_C2_T0001.tif",
+          "sha256": "3a42bee40bb43f7811047619208f7ebb578302a8603eea248b82add432b14a18",
+          "bytes": 10678165
+        },
+        {
+          "path": "/mnt/f/Tom20_str/performance_reports/provenance_run/3500008832_20260623_F7_10_S0/provenance_segmentation_run_20260924_132653_79cd0e1d.json",
+          "sha256": "79eb998068a082a59a358b2c5512793850d16615c28784e0c3aa16aad119b96b",
+          "bytes": 34968
+        },
+        {
+          "path": "/mnt/f/Tom20_str/segmented/LabelFree_Crop_3d_flows/3500008832_20260623_F7_10_S0/3500008832_20260623_F7_10_S0_C2_T0001_cp_masks.tif",
+          "sha256": "3e1b27562d82b931b62034e7b4de7095fffcad766559636f3535e98791802532",
+          "bytes": 216631
+        }
+      ],
+      "asset_hashes": {
+        "plane_asset": "f1154587f9d06fa439aebc3e324fe6112df2c7ace073f4ac55eac4700e2079c6",
+        "volume_asset": "795d715301bc0728b15c334d60d998796b8b772d3993e28f49ac70ee96baf382",
+        "surface_asset": "92001829bd860b21a75f7a178c87e4d9c4cbc1608c760c2bf1d9a02c4181a969"
+      }
+    },
+    {
+      "id": "cells",
+      "channel": 3,
+      "camera": {
+        "elevation_deg": 30,
+        "azimuth_deg": -60,
+        "roll_deg": 12,
+        "projection": "orthographic",
+        "scale_bar_um": 10,
+        "scale_fontsize_pt": 28,
+        "roi_bounds_zyx": [
+          19,
+          49,
+          319,
+          393,
+          219,
+          293
+        ],
+        "vector_annotations": true
+      },
+      "xy_um": 0.1625,
+      "plane_asset": "tom20_label_free_cells_xy.npz",
+      "volume_asset": "tom20_label_free_cells_volume.npz",
+      "display_limits": [
+        0.0,
+        51098.0
+      ],
+      "transfer_function": {
+        "step_um": 0.3,
+        "density_per_um": 0.2,
+        "opacity_exponent": 2,
+        "colour_exponent": 0.5
+      },
+      "render_mode": "instance_surface_3d",
+      "surface_asset": "tom20_label_free_cells_3d.npz",
+      "surface_asset_sha256": "c22b60288221ab4f6981f033d5626dfecff0215769e04e8c9e623b9abf89934b",
+      "volume_shape_zyx": [
+        71,
+        741,
+        701
+      ],
+      "instance_count": 59,
+      "foreground_voxels": 8507480,
+      "surface_method": "Per-label marching cubes at 0.5; native voxel grid; no smoothing, decimation, downsampling or removal of labels. Zero padding closes surfaces at saved-volume boundaries. Coordinates use physical voxel sizes.",
+      "colour_mapping": "Deterministic hue = (label ID * golden-ratio conjugate) mod 1",
+      "model": "cpdino",
+      "cell_probability": 0.0,
+      "sources": [
+        {
+          "path": "/mnt/f/Tom20_str/preprocessed/LabelFree_Crop/3500008832_20260623_F7_10_S0/3500008832_20260623_F7_10_S0_C3_T0001.tif",
+          "sha256": "ce7c9a78377fa564ff946a3bb086cd6e58686699f5f7fd672d536e40262b8cc4",
+          "bytes": 13828477
+        },
+        {
+          "path": "/mnt/f/Tom20_str/performance_reports/provenance_run/3500008832_20260623_F7_10_S0/provenance_segmentation_run_20260924_132653_79cd0e1d.json",
+          "sha256": "79eb998068a082a59a358b2c5512793850d16615c28784e0c3aa16aad119b96b",
+          "bytes": 34968
+        },
+        {
+          "path": "/mnt/f/Tom20_str/segmented/LabelFree_Crop_3d_flows/3500008832_20260623_F7_10_S0/3500008832_20260623_F7_10_S0_C3_T0001_cp_masks.tif",
+          "sha256": "a0deb97f453acb2654e6f4150ce16b3a75e91327b73d0d10376d245bf9f0fb36",
+          "bytes": 374743
+        }
+      ],
+      "asset_hashes": {
+        "plane_asset": "a279edb8b03f9e340b330560c89694d35e24a5eec8038d16e642f370fb345d04",
+        "volume_asset": "c3ad2f6a6730901e866565505895ff7d7ca1becaf00331dc7556577b68d0f029",
+        "surface_asset": "c22b60288221ab4f6981f033d5626dfecff0215769e04e8c9e623b9abf89934b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "voxel_um": 0.14499219272808386,
+  "sources": [
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_DIVISION_RECOVERY.csv",
+      "sha256": "9a8998adb9c3dac158246b59c87bd0a761ee10f95af5f173ad395c1d3d0553c9",
+      "rows": 28
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FINAL.csv",
+      "sha256": "68423951a41c44ca5fd2f93b9ea83604ecd45c0309fbc32e67d90b62a0f367c5",
+      "rows": 41
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FINAL_v2.csv",
+      "sha256": "a0169aa7fbc594defb15f945c584a9518f54707bc1dfa6e4ec10f664bdbb5c1e",
+      "rows": 41
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FINAL_v3.csv",
+      "sha256": "1dc27c1e5108e8e64564b3dbcfbac7f0e5ea0e9cb0a526eb691c549712c7107d",
+      "rows": 42
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FINAL_v3_verdicts.csv",
+      "sha256": "1dc27c1e5108e8e64564b3dbcfbac7f0e5ea0e9cb0a526eb691c549712c7107d",
+      "rows": 42
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FINAL_v4.csv",
+      "sha256": "e6160981282267de3a41a1e91fcd1d933ebe36082a3aa5b98b190c4b5516c3a1",
+      "rows": 55
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FOLLOWUP3.csv",
+      "sha256": "dbc3046a8aadcb8ced91f355664dbc98e94494b67564c14805b84853bae1bb34",
+      "rows": 11
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_GUARDED.csv",
+      "sha256": "1c86d148b0876926608ce066ea81f19f6b7599f63bb1ad71ca77a2273d603a30",
+      "rows": 25
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_NEW_DIVISIONS.csv",
+      "sha256": "4fb417fddf22d57c4402495c75fa31865496bb7ad2f010a84663673ddbc15f21",
+      "rows": 6
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_RECOVERY_FINAL.csv",
+      "sha256": "d79241799e3992d611e16d19f64b7866bd6587caee7e0a46a57815112ff8b2da",
+      "rows": 8
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_REVIEW_CORRECT.csv",
+      "sha256": "4050fef47b8aca04b82074b098adb9ecdbbbb71ebf623b7f3fcf64fee9631243",
+      "rows": 14
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_SCRIPTCHECK_2PASS.csv",
+      "sha256": "949b5fcd5571e25fb1d691708d9a227879308f3d6f493e4472acf3b48826a0c5",
+      "rows": 41
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_SPECKS.csv",
+      "sha256": "8176ac7b5a8ff86edb7dc9cfae03a54716ccd7e85307a24e45b1cd052c5bff35",
+      "rows": 13
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_SPLIT_REVIEW.csv",
+      "sha256": "34ccfbc6649da0fb239de0a9a1fdf9a9b182643dc08a103251588302a7da5d55",
+      "rows": 33
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_UNEXPLAINED_37.csv",
+      "sha256": "7c7685e9862c7a01373edf059c863a8c61f0a4f3a77a0780fd17fb0dcb5a3e6e",
+      "rows": 37
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_VALIDATE_FULL_3PASS.csv",
+      "sha256": "cf287d00bbd6cb0289d3921405d63fc36550692d700b97c3c04e8b70acf1952f",
+      "rows": 37
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_parentless_subset.csv",
+      "sha256": "9f11514128d3d6c38279b1209496586041a023c04c8f46c7af47d648f1c73eed",
+      "rows": 45
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/bead_candidates_ANNOTATED_GAPFIX.csv",
+      "sha256": "c5d91dd370689e58f71110b4a5964c9537d84e80b6a9f40683fdc75de1f8d751",
+      "rows": 29
+    },
+    {
+      "path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/parentless_tracks.xlsx",
+      "sha256": "f57b932043fd51819fd81baad86f99df4b5807f31d41e30686f65237e8b77000",
+      "rows": 131
+    }
+  ],
+  "unlocated_workbook_comments": 3,
+  "rules": "Workbook category without a human comment is not treated as a human review."
+}

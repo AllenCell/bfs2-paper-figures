@@ -1,0 +1,38 @@
+{
+  "annotation_sha256": "2473b196d1e472ec3d74c8c1369aa2584d2fe7355449721e4b4124ee7030cf75",
+  "manifest_sha256": "18797007af6728a11a03db5e47b3efebcda90b18e1d950e85c1eb7452bbf2320",
+  "assets": {
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB01_F3-H-S00_ref68.npz": "ec24840b22ae5e7344ee778404b41d2eba765a24fb5dc9c1777df7a3d98fb13f",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB03_F3-H-S00_ref105.npz": "2e9020f1fe2c97c11e291580d77bca6ff15b42c86bf29e68aa05e1ce778fd86c",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB05_F3-H-S00_ref198.npz": "df5663263497441841fe72cc44d3c97ad42ae17d623c29547f50ed7ef536d420",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB06R_F3-L-S00_ref549.npz": "c94aba6373b83b96d01cd5173a5949d8a93bcbeeba9d936bafa4cdca117c5947",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB08_F3-L-S00_ref690.npz": "3e669f4672c9f7297530571662e2ad9e535666ae70ee58dedf1ee973c5e2112e",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB09_F3-H-S00_ref289.npz": "319c18ca2eb47115fa0e081f9ca305db6f43d8e147b95602477b1d988f763380",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB10_F3-L-S00_ref643.npz": "0290af2eaf0759df9ef07defe7b0f6515a4116a037fc8f4a6b94caff858129f5",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB11_F3-H-S13_ref110.npz": "1d0f552f16bcc6ec0836b14ded80e48cb291f76c2a5671104f726fcbabd79634",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB12_F3-H-S13_ref156.npz": "ad54b14a1841370bb3dc64c24b3dda5ddff7a03720ed535fd07645a324e30f3d",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB13_F3-H-S13_ref389.npz": "0d16d9fb0707ae9e67c65052ea39c2f7ff3d6067674778bb114d564e2f4690c5",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB14_F3-H-S13_ref472.npz": "a4e6099eddc52112093cabda65616ba2a54334e94bae618510c63ca12781a690",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB15_F3-H-S07_ref336.npz": "a0c5484eb1ea8d6b87b010471e3e23c14502bd34ac7b2016f8cdd3d7229916c4",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB16_F3-H-S07_ref215.npz": "2c26a1eaf3633dde10049477ea9cf72178368b5e29123dcad85ec03f568d784c",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB17_F3-H-S07_ref305.npz": "c7fabb6678f0d741450ea0b39c1fac4f3405c264c9f64e68ddf33e36be4771dd",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB18_F3-L-S12_ref230.npz": "d0cd13c6d64ccbaa2c4f717f29e3a4fdbd0153d99312cc84f214874410c76886",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB19_F3-L-S12_ref426.npz": "1cc3fcd781cac8bb42e613e8ac621e9b3f4852bd2185e811b20da859d2431001",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB20_F3-L-S12_ref842.npz": "d308b5e357e15c15d9d5faa3905d52b1900a7695838595dc787ea263fe038dec",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB21_F3-L-S12_ref837.npz": "7287886f9635c473b6e15a7e002fb89003542a07e960c9731d4f348be190f6b3",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB22_F3-L-S08_ref89.npz": "6bf611dfbd0b180453739b74e7cb61ac20f187d05976b755d5657825f0cb2a78",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB23_F3-L-S08_ref1008.npz": "4177d6c47a24c3dd33623962de09ebf55b23e2295cd000cb9c432ce830076671",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB24_F3-L-S08_ref804.npz": "2707c5d9f4ea6250b2f2872a6ae30ea1553ae01d7e8211ac8984b296a52b8291",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB02_F3-L-S00_ref225.npz": "c33740448211fdbedd507e9081eed323f3d15cfad5a9652ca320d54dc69e958f",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB04_F3-L-S00_ref284.npz": "5e8db9adf8e99210baeeff98ac760deea1689a23aeeafeed5a400e3040a1f49c",
+    "/mnt/d/BFS_repro_main_20261027/republish_v5/s5_perimeter/v5_round1/crops/MB07_F3-H-S00_ref58.npz": "e6ef7fa49e6151dfaa53523d839d160b6fc1f66d13334fe60dea719acc1c69a4"
+  },
+  "guides": 576,
+  "located": 550,
+  "implementation_sha256": {
+    "score_perimeter_human.py": "b1a68d4d7b56c1c32399f53f42aa9f78cf8b32376d2b11cf9566918b4dd063e6",
+    "score_perimeter_review.py": "6341df200b95062e88350e6263d82c03f9183607b9f93adb1e2d0c5564405a95",
+    "perimeter_review.py": "b4f5336b09be136c4c2ebf6c19974b90c3c6dddcce5101739f060ab1d262ec97"
+  },
+  "scope": "Direct mask-to-human radial distances; no automatic locator or acceptance filtering."
+}

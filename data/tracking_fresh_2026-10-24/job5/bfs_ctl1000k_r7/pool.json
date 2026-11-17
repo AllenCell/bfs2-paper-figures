@@ -1,0 +1,20 @@
+{
+ "pool_peak_total_gb": 4.871,
+ "pool_peak_used_gb": 2.289,
+ "pinned_live_peak_gb": 1.16,
+ "pinned_cum_gb": 1.16,
+ "pool_limit_gb": 43.009,
+ "cupy_gpu_memory_limit_env": "90%",
+ "oom_count": 0,
+ "oom_max_request_gb": 0.0,
+ "oom_first_s": null,
+ "oom_pool_total_at_first_gb": null,
+ "torch_imported": true,
+ "torch_memory_fraction_cap": 0.9,
+ "torch_cuda_initialized": true,
+ "torch_max_allocated_gb": 0.031,
+ "seconds": 2229.2,
+ "device_free_at_start_gb": 46.36,
+ "device_total_gb": 47.79,
+ "bfs2_file": "/home/derekt/bfs_wt/scaling3_main/bfs2/__init__.py"
+}

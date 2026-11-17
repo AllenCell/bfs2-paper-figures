@@ -1,0 +1,66 @@
+{
+ "event": "GATE_OPEN",
+ "label": "hoct_syn50k_nocap",
+ "time": "2026-10-24 08:39:58",
+ "waited_s": 61,
+ "samples": 7,
+ "window_s": 60.6,
+ "target_uuid": "GPU-f59eb010-73da-4b37-4fbf-a89519cd3b92",
+ "target_mem_max_mib": 450.0,
+ "target_util_max": 0.0,
+ "all_gpus_last": [
+  {
+   "index": "0",
+   "uuid": "GPU-f59eb010-73da-4b37-4fbf-a89519cd3b92",
+   "mem_mib": 450.0,
+   "util": 0.0
+  },
+  {
+   "index": "1",
+   "uuid": "GPU-3f190142-b569-f3f6-3d56-95c91d7642f1",
+   "mem_mib": 1569.0,
+   "util": 0.0
+  }
+ ],
+ "other_gpu_mem_max_mib": 1569.0,
+ "load": [
+  0.6,
+  2.92,
+  3.43
+ ],
+ "foreign": {
+  "pattern": [],
+  "libcuda": [],
+  "cvd_target": []
+ },
+ "compute_apps": "",
+ "disk": {
+  "d_read_mean_mbs": 0.0,
+  "d_write_mean_mbs": 0.0,
+  "f_total_mean_mbs": 0.0,
+  "c_total_mean_mbs": 1.0,
+  "win_cpu_mean_mbs": 0.3,
+  "d_read_max_mbs": 0.0,
+  "d_write_max_mbs": 0.1,
+  "f_total_max_mbs": 0.0,
+  "c_total_max_mbs": 8.4,
+  "win_cpu_max_mbs": 1.2,
+  "d_total_mean_mbs": 0.0,
+  "d_total_max_mbs": 0.1,
+  "samples": 30,
+  "wsl_io_hogs": []
+ },
+ "windows": {
+  "shared": {
+   "luid_0x00000000_0x0001f50a_phys_0": 18968576,
+   "luid_0x00000000_0x00020691_phys_0": 8192,
+   "luid_0x00000000_0x000206c1_phys_0": 16310272
+  },
+  "dedicated": {
+   "luid_0x00000000_0x0001f50a_phys_0": 1657925632,
+   "luid_0x00000000_0x00020691_phys_0": 0,
+   "luid_0x00000000_0x000206c1_phys_0": 480710656
+  },
+  "win_free_gb": 190.3
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "tracker": "BFS",
+  "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/lattice-annotations-2026-10-06/user_annotations/ANNOTATE_BFS_DIVISIONS_AND_PARENTLESS.csv",
+  "sha256": {
+    "annotations.csv": "73bcfdfb52372b0396245d59e039b80166434d2503760c041d36f9ca4def253b",
+    "template.csv": "0b6974b07dd4bca4bd71db8a5a964825b221c8365412997a2054fe07fafcf8c3",
+    "coverage_audit.csv": "614ed6939ec14984b87ea00422f55353876f219fb5de74aa94d61ffe934e1052"
+  },
+  "tracking_archive_sha256": "20656842a8b08561354db41295d8122fe9f62c7d4fdee0e4172a14c45d4a28c1",
+  "protocol": "Good division verdict confirms the displayed mother, daughters and timing; blank class is real_division. Noncell exclusions apply only to explicit bead/debris later-start tracks; segmentation fragments remain tracking errors. HOCT new review is incomplete. Source masks and lineage are unchanged."
+}

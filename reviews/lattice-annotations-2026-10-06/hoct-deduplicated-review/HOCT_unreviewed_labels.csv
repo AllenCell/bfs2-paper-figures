@@ -1,0 +1,97 @@
+case_id,timepoint,track_ids,mask_label,case_type
+T129:unlinked187,129,187,187,new_id_without_parent
+T131:unlinked193,131,193,193,new_id_without_parent
+T134:unlinked194,134,194,194,new_id_without_parent
+T135:unlinked195,135,195,195,new_id_without_parent
+T136:unlinked196,136,196,196,new_id_without_parent
+T136:unlinked197,136,197,197,new_id_without_parent
+T137:unlinked198,137,198,198,new_id_without_parent
+T139:unlinked202,139,202,202,new_id_without_parent
+T158:unlinked248,158,248,248,new_id_without_parent
+T163:unlinked253,163,253,253,new_id_without_parent
+T167:unlinked267,167,267,267,new_id_without_parent
+T167:unlinked268,167,268,268,new_id_without_parent
+T169:unlinked272,169,272,272,new_id_without_parent
+T173:unlinked286,173,286,286,new_id_without_parent
+T175:unlinked289,175,289,289,new_id_without_parent
+T175:unlinked296,175,296,296,new_id_without_parent
+T182:unlinked313,182,313,313,new_id_without_parent
+T195:unlinked364,195,364,364,new_id_without_parent
+T196:unlinked369,196,369,369,new_id_without_parent
+T202:unlinked385,202,385,385,new_id_without_parent
+T204:unlinked389,204,389,389,new_id_without_parent
+T206:unlinked396,206,396,396,new_id_without_parent
+T207:unlinked402,207,402,402,new_id_without_parent
+T222:unlinked447,222,447,447,new_id_without_parent
+T227:unlinked477,227,477,477,new_id_without_parent
+T231:unlinked494,231,494,494,new_id_without_parent
+T238:unlinked515,238,515,515,new_id_without_parent
+T251:unlinked536,251,536,536,new_id_without_parent
+T254:unlinked547,254,547,547,new_id_without_parent
+T254:unlinked548,254,548,548,new_id_without_parent
+T254:unlinked550,254,550,550,new_id_without_parent
+T263:unlinked563,263,563,563,new_id_without_parent
+T264:unlinked564,264,564,564,new_id_without_parent
+T269:unlinked568,269,568,568,new_id_without_parent
+T270:unlinked570,270,570,570,new_id_without_parent
+T273:unlinked576,273,576,576,new_id_without_parent
+T275:unlinked577,275,577,577,new_id_without_parent
+T276:unlinked580,276,580,580,new_id_without_parent
+T277:unlinked586,277,586,586,new_id_without_parent
+T279:unlinked592,279,592,592,new_id_without_parent
+T279:unlinked595,279,595,595,new_id_without_parent
+T287:unlinked621,287,621,621,new_id_without_parent
+T289:unlinked624,289,624,624,new_id_without_parent
+T289:unlinked626,289,626,626,new_id_without_parent
+T292:unlinked636,292,636,636,new_id_without_parent
+T294:unlinked637,294,637,637,new_id_without_parent
+T297:unlinked642,297,642,642,new_id_without_parent
+T298:unlinked649,298,649,649,new_id_without_parent
+"T104:parent25:children145,146",103,25 145 146,25,division_candidate
+"T119:parent84:children175,176",118,84 175 176,84,division_candidate
+"T120:parent110:children177,178",119,110 177 178,110,division_candidate
+"T126:parent138:children181,182",125,138 181 182,138,division_candidate
+"T127:parent46:children183,185",126,46 183 185,46,division_candidate
+"T139:parent135:children205,206",138,135 205 206,135,division_candidate
+"T143:parent48:children209,210",142,48 209 210,48,division_candidate
+"T151:parent201:children229,230",150,201 229 230,201,division_candidate
+"T172:parent132:children284,285",171,132 284 285,132,division_candidate
+"T180:parent202:children300,301",179,202 300 301,235,division_candidate
+"T181:parent114:children302,303",180,114 302 303,114,division_candidate
+"T182:parent230:children306,307",181,230 306 307,230,division_candidate
+"T183:parent231:children314,315",182,231 314 315,231,division_candidate
+"T186:parent105:children324,325",185,105 324 325,105,division_candidate
+"T186:parent301:children322,323",185,301 322 323,301,division_candidate
+"T186:parent307:children320,321",185,307 320 321,307,division_candidate
+"T191:parent262:children341,342",190,262 341 342,262,division_candidate
+"T194:parent251:children362,363",193,251 362 363,319,division_candidate
+"T194:parent318:children358,359",193,318 358 359,318,division_candidate
+"T197:parent257:children370,371",196,257 370 371,257,division_candidate
+"T205:parent314:children390,391",204,314 390 391,314,division_candidate
+"T213:parent321:children412,413",212,321 412 413,321,division_candidate
+"T215:parent358:children418,419",214,358 418 419,358,division_candidate
+"T219:parent323:children431,436",218,323 431 436,349,division_candidate
+"T222:parent104:children449,450",221,104 449 450,104,division_candidate
+"T222:parent419:children448,451",221,419 448 451,419,division_candidate
+"T225:parent33:children462,463",224,33 462 463,33,division_candidate
+"T225:parent431:children464,465",224,431 464 465,431,division_candidate
+"T225:parent64:children466,467",224,64 466 467,64,division_candidate
+"T228:parent453:children483,484",227,453 483 484,453,division_candidate
+"T229:parent118:children491,492",228,118 491 492,118,division_candidate
+"T243:parent199:children523,524",242,199 523 524,199,division_candidate
+"T245:parent407:children527,528",244,407 527 528,407,division_candidate
+"T246:parent437:children530,531",245,437 530 531,437,division_candidate
+"T252:parent176:children541,542",251,176 541 542,176,division_candidate
+"T252:parent524:children539,540",251,524 539 540,524,division_candidate
+"T254:parent96:children546,549",253,96 546 549,96,division_candidate
+"T276:parent569:children581,582",275,569 581 582,569,division_candidate
+"T277:parent448:children584,585",276,448 584 585,472,division_candidate
+"T280:parent582:children600,601",279,582 600 601,582,division_candidate
+"T283:parent65:children605,606",282,65 605 606,65,division_candidate
+"T285:parent108:children610,611",284,108 610 611,108,division_candidate
+"T286:parent37:children616,617",285,37 616 617,37,division_candidate
+"T289:parent584:children628,629",288,584 628 629,594,division_candidate
+"T291:parent490:children634,635",290,490 634 635,490,division_candidate
+"T295:parent391:children638,639",293,391 638 639,391,division_candidate
+"T298:parent483:children646,647",297,483 646 647,483,division_candidate
+"T299:parent639:children650,651",298,639 650 651,648,division_candidate

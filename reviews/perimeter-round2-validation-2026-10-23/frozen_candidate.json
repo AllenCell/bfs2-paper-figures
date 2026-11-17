@@ -1,0 +1,83 @@
+{
+  "frozen_utc": "2026-10-23T22:29:33.082619+00:00",
+  "git_commit": "46b49b603be3c26addb72575322fe49940dd477c",
+  "candidate": "context08 unchanged; context09 rejected",
+  "parameters": {
+    "intensity": {
+      "search_um": 4.0,
+      "step_um": 0.05,
+      "smooth_um": 0.1625,
+      "lateral_context_um": 0.8,
+      "axial_context_um": 0.5,
+      "min_prominence_fraction": 0.02,
+      "match_radius_um": 0.65,
+      "min_support": 0.6,
+      "max_residual_um": 0.2,
+      "max_width_um": 1000000.0,
+      "min_competitor_ratio": 2.0,
+      "min_raw_snr": 0
+    },
+    "ridge": {
+      "search_um": 4.0,
+      "step_um": 0.05,
+      "smooth_um": 0.12,
+      "lateral_context_um": 0.8,
+      "axial_context_um": 0.5,
+      "min_prominence_fraction": 0.03,
+      "match_radius_um": 0.65,
+      "min_support": 0.6,
+      "max_residual_um": 0.2,
+      "max_width_um": 1000000.0,
+      "min_competitor_ratio": 2.0,
+      "min_raw_snr": 0
+    },
+    "hessian_scales_um": [
+      0.2,
+      0.35,
+      0.5
+    ],
+    "inner_context_um": [
+      0.4,
+      0.25
+    ],
+    "agreement_native_pixels": 1,
+    "ambiguity_separation_um": 0.5,
+    "raw_snr_gate": false,
+    "status": "EXPERIMENTAL_NOT_VALIDATED"
+  },
+  "code_sha256": {
+    "src/bfs_figures/library/spatial_membrane_context.py": "dbdccdf977279a7b4bee09ac56bd3780f20151bd577a2d5558eb251efea8a871",
+    "src/bfs_figures/library/spatial_membrane.py": "e9aad782a06a26e010576a0732ad0fb9e67346a60bb2038b60d863f3a0577523",
+    "scripts/membrane_review_data.py": "9054b5aeea0b8c3a7e1a011779f0a3b26b2715531da06f7c2b5f4831ed6ede3d"
+  },
+  "source_sha256": {
+    "/mnt/f/BFS_membrane_perimeter_round2_20261023/ANNOTATE_PERIMETERS.csv": "b9cf5df1abfce2ac5a5133e45e7ab7ae8afc6a5ec26f7842ca6248288e2d5261",
+    "/mnt/f/BFS_membrane_perimeter_round2_20261023/manifest.json": "ba867bff10c89fd76a5318cff6acb157e2b93d59aa5954cf7d96580c88702e7f",
+    "/mnt/f/BFS_membrane_perimeter_round2_20261023/cell_inventory.csv": "91b0a917a9b84d6e3a46ef262ce8df6bc2f5604e8eed339af929e1bc69a5ea51",
+    "/mnt/f/BFS_membrane_perimeter_round2_20261023/selection_plan.json": "a664baaf215e67ce3d5f904ff590967aed959587eed64af2cefe43aacecbecbf"
+  },
+  "gates": {
+    "median_error_native_pixels_max": 1,
+    "fraction_accepted_within_two_pixels_min": 0.9,
+    "accepted_errors_over_1um_max": 0,
+    "coverage_each_power_min": 0.7,
+    "coverage_each_power_depth_band_min": 0.5,
+    "previous_single_edge_located_max_error_um": 1.0,
+    "reviewed_invisible_accepted_max": 0
+  },
+  "evaluation": {
+    "primary_error": "absolute along-guide offset error at native spacing",
+    "additional_error": "Euclidean distance including human off-guide distance; audit only, no relaxation",
+    "partitions": [
+      "previous perimeter development",
+      "round2 development",
+      "round2 prospective stack holdout"
+    ],
+    "holdout_stacks": [
+      "F3-H-S17",
+      "F3-L-S18"
+    ],
+    "promotion": "All original gates must pass, both new partitions independently; prior single-edge/failure controls retained. No tuning or annotation exclusions based on errors.",
+    "notes": "Review all notes; unresolved annotations remain in accountability tables and are not invented as boundary truth. Annotation rays within a cell are correlated. No population rescore unless passed."
+  }
+}

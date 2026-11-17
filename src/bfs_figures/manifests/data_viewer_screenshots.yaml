@@ -1,0 +1,39 @@
+name: data_viewer_screenshots
+title: BFS2 Data Viewer on the released Figure 5 tracks, screenshot crops
+kind: figure-source
+produced_by: >-
+  scripts/build_data_viewer_project.py (lays data/lattice_tracking_2026-10-06/rejoin_fix_full_2026-10-22/candidate_tracking_data.json.gz
+  out as the BFS2 project the viewer opens) and scripts/capture_data_viewer.py (starts
+  python -m bfs2.ui.dashboard.launch from BFS 1f79d49aa3301921c4e1a6a9ee975bec94a20df1, v2.41.0,
+  drives it in headless Chromium with Playwright and cuts the crops from full frames at
+  device pixel ratio 3, and 4 for panel B)
+source_path: 'D:\BFS_repro_main_20261111\fig5\T3_1_rejoin_fix_main'
+local_path: data/data_viewer_screenshots_2026-11-12/
+sha256: null
+s3uri: null
+related_figures:
+- supp_figure_12
+files:
+  receipt.json: BFS2 commit and version, browser and package versions, the source archive's SHA-256, the files of the generated viewer project with their SHA-256, every action taken in the window, the values read from the page, and per crop its frame, box, SHA-256, smallest type and placed width.
+  A1.png: Control rail, Chart section, beside the main chart with all 374 tracks (nuclear volume against time).
+  A2.png: KPI cards for the whole scene (38,141 objects, 374 tracks, 200 timepoints, mean and median volume).
+  B.png: Lineage panel after clicking the node of track 147 with Parent to daughters chosen; tracks 11, 147, 472 and 475 highlighted.
+  C.png: Main chart for those four tracks.
+  D.png: Main chart maximized, line with markers, box selection of track 147 from 9.0 to 23.4 h and the linear fit (35.38 um^3/h, R2 0.949).
+  E.png: Table panel for the 210 selected objects, rows T102 to T107 across the division of track 11.
+notes: >-
+  Window captures of the unmodified BFS2 Data Viewer, not exported charts and not
+  drawings. The viewer project is generated, not committed: tracking_data.json is the
+  released archive decompressed byte for byte, object_id_to_track_id.csv follows BFS2's
+  writer, and features.csv holds each tracking record's voxel count, volume and centroid
+  under the names BFS2's feature stage uses (gpu_voxels, gpu_volume_um3_C1,
+  gpu_centroid_z/y/x_um) so the viewer recognises a volume and a position. No value
+  comes from BFS2's feature stage and no intensity feature exists in the project. The
+  project holds all 374 tracker identifiers, including the 20 that Figure 5 removes
+  after review as not being cells. The viewer's default outlier rule leaves two objects
+  (track 96, T137 and T138, above 2.5 times the median volume) out of the cards, hence
+  38,141 of 38,143 objects. Full frames are scratch and are not kept; their header shows
+  local folder paths and is outside every crop. The paired napari window is not shown:
+  the image volumes are not on the capture workstation. Screenshots show capabilities
+  and report no new measurement; tests/test_supp_figure_12.py recomputes every on-screen
+  value from the released tracks.

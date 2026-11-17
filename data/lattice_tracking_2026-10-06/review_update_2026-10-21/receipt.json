@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "data/lattice_tracking_2026-10-06/completed_remaining_review/full_annotation_table.csv": "134e55e4ce90a4eb8f83a079d48a7731da6c22e83218cfd07e05a2dd864ac9fc",
+    "data/lattice_tracking_2026-10-06/review_update_2026-10-21/annotations.csv": "33b224adaeb7b7097cb9b99e96437031dee6c4574ca241a1b905faa88984c041"
+  },
+  "author_review_cases": 3,
+  "historical_rows": 358,
+  "current_rows": 364,
+  "superseded_historical_division_verdicts": 1,
+  "figure_scores_recomputed": false,
+  "tracked_masks_or_lineage_json_changed": false,
+  "rerun_whole_track_exclusions_added": [
+    490
+  ],
+  "rerun_real_nucleus_confirmed": [
+    407
+  ],
+  "corrected_rerun_division": {
+    "parent": 334,
+    "daughters": [
+      349,
+      350
+    ],
+    "timepoint": 211
+  }
+}

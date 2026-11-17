@@ -1,0 +1,9 @@
+power,model,reference_rows,paired_rows,unpaired_rows
+high,cpdino,1750,1734,16
+high,cpdino-vitb,1750,1729,21
+high,cpsam,1750,1734,16
+high,cpsam_v2,1750,1734,16
+low,cpdino,3007,2850,157
+low,cpdino-vitb,3007,2819,188
+low,cpsam,3007,2750,257
+low,cpsam_v2,3007,2786,221

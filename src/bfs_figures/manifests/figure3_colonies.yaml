@@ -1,0 +1,27 @@
+name: figure3_colonies
+title: Complete-colony membrane images and measured dropout at four depths and both
+  irradiances
+kind: figure-source
+produced_by: uv run --extra images python scripts/extract_figure3_colonies.py
+source_path: 'F: CAAX_FineTuning and Project_3.13_single tp_3.15%_488_40.7%_640; exact
+  sources and hashes in metadata.json'
+local_path: data/figure3_colonies/
+related_figures:
+- figure_3
+- figure_3_montage
+files:
+  high_planes.npz: 'Four full-source XY planes: raw/restored images, cpdino references
+    and cpsam predictions'
+  low_planes.npz: Same four fixed depths at lower irradiance; full source includes
+    a clipped neighboring colony, excluded by the display crop
+  metadata.json: Source hashes, complete-colony crop bounds, calibration/spacing,
+    selection and independent 3D best-IoU verification
+  visible_reference_scores.csv: One row per displayed reference, condition and plane;
+    archived whole-volume best IoU and matched status
+  visible_reference_summary.csv: 16 view-level detected/missed counts, restricted
+    to reference labels intersecting each colony crop
+notes: No new inference. Scene 0 is retained from the preceding review. The largest
+  complete reference footprint across four planes defines a crop with a 10% margin,
+  shared across all conditions/depths. The three largest visible raw misses recovered
+  after restoration at 75 um are marked. Views are different specimens between powers.
+  Cropping does not change plot populations or segmentation scores.

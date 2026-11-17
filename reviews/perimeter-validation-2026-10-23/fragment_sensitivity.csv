@@ -1,0 +1,17 @@
+view,power,model,input,cells,stacks,mean_um
+all_cells,H,cpdino,raw,12,3,0.5513066754569727
+all_cells,H,cpdino,restored,12,3,0.6702836649585987
+all_cells,H,cpsam,raw,12,3,0.5534765906923135
+all_cells,H,cpsam,restored,12,3,0.5522794216656225
+all_cells,L,cpdino,raw,11,3,1.129295803432629
+all_cells,L,cpdino,restored,11,3,0.6561542903923205
+all_cells,L,cpsam,raw,9,3,0.9407031968950491
+all_cells,L,cpsam,restored,9,3,0.6624908042870591
+conditional_boundary_view,H,cpdino,raw,11,3,0.5829119131379966
+conditional_boundary_view,H,cpdino,restored,11,3,0.5547533725991042
+conditional_boundary_view,H,cpsam,raw,11,3,0.5819417961605942
+conditional_boundary_view,H,cpsam,restored,11,3,0.578292615086538
+conditional_boundary_view,L,cpdino,raw,11,3,1.129295803432629
+conditional_boundary_view,L,cpdino,restored,11,3,0.6561542903923205
+conditional_boundary_view,L,cpsam,raw,9,3,0.9407031968950491
+conditional_boundary_view,L,cpsam,restored,9,3,0.6624908042870591

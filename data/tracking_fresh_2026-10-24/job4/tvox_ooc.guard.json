@@ -1,0 +1,27 @@
+{
+ "label": "tvox_ooc",
+ "cmd": [
+  "/home/derekt/miniforge3/envs/bfs2-trt11/bin/python",
+  "-",
+  "ooc_run.py"
+ ],
+ "cwd": "/home/derekt/bfs_wt/scaling3_fix847",
+ "started": "2026-10-24 17:04:15",
+ "gpu_uuid": "GPU-f59eb010-73da-4b37-4fbf-a89519cd3b92",
+ "rss_limit_gib": 150.0,
+ "avail_floor_gib": 30.0,
+ "time_cap_h": 24.0,
+ "returncode": 0,
+ "seconds": 22609.4,
+ "peak_tree_rss_gb": 43.36,
+ "min_avail_gb": 154.6,
+ "gpu_idle_mib": 383.0,
+ "gpu_peak_mib": 1956.0,
+ "gpu_util_max": 62.0,
+ "gpu_util_mean_when_busy": 11.9,
+ "gpu_samples": 112329,
+ "killed": null,
+ "status": "ok",
+ "ended": "2026-10-24 23:21:04",
+ "gpu_peak_minus_idle_gb": 1.54
+}

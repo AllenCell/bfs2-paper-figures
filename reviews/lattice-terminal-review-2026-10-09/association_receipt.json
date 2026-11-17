@@ -1,0 +1,57 @@
+{
+  "sources": {
+    "terminal_queue": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/lattice-terminal-review-2026-10-09/ANNOTATE_BFS_TERMINAL_TRACKS.csv",
+      "sha256": "65260fe0a35f9c0b1ff9bc3d2718867d5af32d7397261aca32bd925d53993b00"
+    },
+    "bfs_tracking": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/tracking_data.json.gz",
+      "sha256": "20656842a8b08561354db41295d8122fe9f62c7d4fdee0e4172a14c45d4a28c1"
+    },
+    "hoct_tracking": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/hoct_tracking_data.json.gz",
+      "sha256": "6fb8ea66a9ed99a5be1ae31ac53a95a4ce815f650ee087b3e2e4bb870291d11c"
+    },
+    "bfs_exclusions": {
+      "path": "results/2026-10-09/figure_5/reviewed_noncell_exclusions.csv",
+      "sha256": "7bb2dd8825eaa106c796b709bc3c954a5e7a3f36ac65ec4a7bbbf2ff6a18fa53"
+    },
+    "hoct_exclusions": {
+      "path": "results/2026-10-09/figure_5/hoct_noncell_exclusion_audit.csv",
+      "sha256": "2482666a213a298dd32134307a02c2177dadef2d8f83897f98dbec493eab8a3d"
+    },
+    "bfs_review": {
+      "path": "results/2026-10-09/figure_5/completed_bfs_review.csv",
+      "sha256": "1add543571991c02a70a2ad048fe2f648d9942980677dba334883cefe0e8ae48"
+    },
+    "bfs_divisions": {
+      "path": "results/2026-10-09/figure_5/bfs_division_prediction_audit.csv",
+      "sha256": "bd9885364df09f269e11a287a4527dde770f73313c34fae21a100bc61950efbd"
+    },
+    "prior": {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/lattice-annotations-2026-10-06/prior_annotations.csv",
+      "sha256": "0df9b4896a2fabd6459b2b684d7663e1f95dfe5b79f551a4301b221c335c80eb"
+    }
+  },
+  "output_sha256": "4c584a8096e4cd4897006bb8f8964fab26b19c08e5a4a13bab69f276e16502ea",
+  "prioritized_queue_sha256": "a9262293ebbac5bf198d05eb37be77a7f07bab34cf92acafeb109de3785ca8e5",
+  "frame_window": [
+    -3,
+    3
+  ],
+  "sensitivity_windows": [
+    [
+      -1,
+      1
+    ],
+    [
+      -5,
+      5
+    ]
+  ],
+  "voxel_um": 0.14499219272808386,
+  "ranking": "Unique same-frame prior human apoptosis context first; known mask/identity artifacts last; centroid distance within groups.",
+  "calibrated_probability": false,
+  "confirmed_death_count": null,
+  "annotations_or_figure_scores_changed": false
+}

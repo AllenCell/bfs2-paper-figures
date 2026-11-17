@@ -1,0 +1,7 @@
+arm,stage,frames,wall_s,gpu_s,peak_ram_gb,gpu_gb,status,source
+bfs_dn,tracking,600,301.6,301.6,2.21,1.2,measured_gpu_idle_at_start,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/sweeps/finetune/regen/timing_idle/fig6_ft_dn/resources.json
+bfs_raw,tracking,600,276,276,2.18,1.26,measured_gpu_idle_at_start,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/sweeps/finetune/regen/timing_idle/fig6_ft_raw/resources.json
+hoct_dn,tracking,600,394.5,394.5,5.2,28.04,measured_gpu_idle_at_start,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/sweeps/finetune/regen/timing_idle/hoct_ft_dn/resources.json
+hoct_raw,tracking,600,386.3,386.3,5.2,27.96,measured_gpu_idle_at_start,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/sweeps/finetune/regen/timing_idle/hoct_ft_raw/resources.json
+bfs_dn,denoise_sample,40,131.6,131.6,11.26,1.76,measured_idle_both_gpus,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/figure_preprocessing_ablation/v9_main_lag1/timing/denoise_1_20/resources.json;/mnt/d/BFS2_Projects/Project_Liberali_Organoid/figure_preprocessing_ablation/v9_main_lag1/timing/denoise_581_600/resources.json
+hoct_dn,denoise_sample,40,131.6,131.6,11.26,1.76,measured_idle_both_gpus,/mnt/d/BFS2_Projects/Project_Liberali_Organoid/figure_preprocessing_ablation/v9_main_lag1/timing/denoise_1_20/resources.json;/mnt/d/BFS2_Projects/Project_Liberali_Organoid/figure_preprocessing_ablation/v9_main_lag1/timing/denoise_581_600/resources.json

@@ -1,0 +1,29 @@
+name: assistant_screenshots
+title: Recorded BFS2 assistant session, screenshot crops and Video S1
+kind: figure-source
+produced_by: Playwright-driven BFS2 session (docs/supp-figure-11-capture-plan.md); crops cut from full frames at device pixel ratio 3; video edited with ffmpeg from the session recording
+source_path: 'F:\seg_boundary_alignment_score\s11_capture\rec (full frames, raw recording, event log, projects)'
+local_path: data/assistant_screenshots_2026-10-27/
+related_figures:
+- supp_figure_11
+files:
+  receipt.json: Software, model and session settings; per crop its frame, box, SHA-256, page and type size; both bfs_check_setup results; the saved note; each message's model, time and reported cost; the omitted take; and Video S1's edit list.
+  B1.png: Home, the setup request and the start of the reply.
+  B2.png: Home, the first tool calls in the expanded steps.
+  C1.png: Track page, the change banner with one row selected.
+  C2.png: Track page, the updated Search Radius widget.
+  D1.png: Claude window, the request after an import, the blocking check and the fix BFS2 applied.
+  D2.png: Claude window, the first two choices left to the user.
+  E1.png: Claude window, the correction.
+  E2.png: Claude window, the model line and the note saved for all projects.
+  E3.png: Second project, Notes Claude keeps listing that note.
+  E4.png: Second project, the setup request.
+  E5.png: Second project, the reply applying the note.
+  video_s1.mp4: Video S1, the whole session at 1920 x 1080 (9 min 42 s); waits at 8x and labelled, idle stretches cut.
+notes: >-
+  One session at BFS2 4b66ae47c (2.37.2), Claude Code 2.1.312, model alias opus
+  (claude-opus-5-5), high effort, Runs set to Drive the app, nothing run. The app
+  started with no saved project and an empty BFS_MEMORY_DIR. Crops are excerpts, not
+  retouched or redacted. A take with an OME-Zarr organoid dataset is omitted from both
+  the figure and the video because BFS2 2.37.2 does not read the OME-Zarr time axis;
+  receipt.json records it. Screenshots show capabilities and contain no measurements.

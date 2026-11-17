@@ -1,0 +1,1543 @@
+{
+  "destination": "/mnt/f/BFS_figure4_contour_diagnostics_20260924/harmonization",
+  "cases": [
+    {
+      "id": "F2-H-S24_cpsam_restored",
+      "stack": "F2-H-S24",
+      "model": "cpsam",
+      "input": "restored",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpsam_restored_00/runs/F2-H-S24/nuclei.tif",
+      "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "de431a7416b8c8d3d6a0cd15524e7e21b33a24de2e254dc5fade390228bc0f24",
+      "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+      "sections": [
+        {
+          "z": 50,
+          "y": 212,
+          "x": 438,
+          "crop_zyx": [
+            0,
+            101,
+            58,
+            367,
+            284,
+            593
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        },
+        {
+          "z": 170,
+          "y": 201,
+          "x": 392,
+          "crop_zyx": [
+            119,
+            220,
+            47,
+            356,
+            238,
+            547
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-H-S24_cpsam_raw",
+      "stack": "F2-H-S24",
+      "model": "cpsam",
+      "input": "raw",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpsam_raw_00/runs/F2-H-S24/nuclei.tif",
+      "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "6a74c326139895ddf06b400fb22c0f0747287e5888993eb0ccf291ac6eee2526",
+      "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+      "sections": [
+        {
+          "z": 50,
+          "y": 212,
+          "x": 438,
+          "crop_zyx": [
+            0,
+            101,
+            58,
+            367,
+            284,
+            593
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        },
+        {
+          "z": 170,
+          "y": 201,
+          "x": 392,
+          "crop_zyx": [
+            119,
+            220,
+            47,
+            356,
+            238,
+            547
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-H-S24_cpsam_br",
+      "stack": "F2-H-S24",
+      "model": "cpsam",
+      "input": "br",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpsam_br_20/runs/F2-H-S24/nuclei.tif",
+      "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "676ab1349609c9fd6c18fb0b16028cb3315a793df1fbecadf9601169dee0608c",
+      "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+      "sections": [
+        {
+          "z": 50,
+          "y": 212,
+          "x": 438,
+          "crop_zyx": [
+            0,
+            101,
+            58,
+            367,
+            284,
+            593
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        },
+        {
+          "z": 170,
+          "y": 201,
+          "x": 392,
+          "crop_zyx": [
+            119,
+            220,
+            47,
+            356,
+            238,
+            547
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-H-S24_cpsam_br_atten",
+      "stack": "F2-H-S24",
+      "model": "cpsam",
+      "input": "br_atten",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpsam_br_atten_20/runs/F2-H-S24/nuclei.tif",
+      "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "11f320d2daa9a3c33716fd29f8373c72373fde4777db6cc8967523ea927d7ecc",
+      "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+      "sections": [
+        {
+          "z": 50,
+          "y": 212,
+          "x": 438,
+          "crop_zyx": [
+            0,
+            101,
+            58,
+            367,
+            284,
+            593
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        },
+        {
+          "z": 170,
+          "y": 201,
+          "x": 392,
+          "crop_zyx": [
+            119,
+            220,
+            47,
+            356,
+            238,
+            547
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-H-S24_cpdino_restored",
+      "stack": "F2-H-S24",
+      "model": "cpdino",
+      "input": "restored",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpdino_restored_00/runs/F2-H-S24/nuclei.tif",
+      "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "c6a8ec3dca870c826afb86210c56b0fc4f055c259550898036ab1062c721308a",
+      "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+      "sections": [
+        {
+          "z": 50,
+          "y": 212,
+          "x": 438,
+          "crop_zyx": [
+            0,
+            101,
+            58,
+            367,
+            284,
+            593
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        },
+        {
+          "z": 170,
+          "y": 201,
+          "x": 392,
+          "crop_zyx": [
+            119,
+            220,
+            47,
+            356,
+            238,
+            547
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-H-S24_cpdino_raw",
+      "stack": "F2-H-S24",
+      "model": "cpdino",
+      "input": "raw",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpdino_raw_00/runs/F2-H-S24/nuclei.tif",
+      "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "0d43d55a639ce0289cf9be57132eb7b355b58e63d6de38652119015e0331db6a",
+      "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+      "sections": [
+        {
+          "z": 50,
+          "y": 212,
+          "x": 438,
+          "crop_zyx": [
+            0,
+            101,
+            58,
+            367,
+            284,
+            593
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        },
+        {
+          "z": 170,
+          "y": 201,
+          "x": 392,
+          "crop_zyx": [
+            119,
+            220,
+            47,
+            356,
+            238,
+            547
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-H-S24_cpdino_br",
+      "stack": "F2-H-S24",
+      "model": "cpdino",
+      "input": "br",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpdino_br_20/runs/F2-H-S24/nuclei.tif",
+      "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "fc6dc199fd0394963b12f9bcfcb72a3d2f087e766f8a1acd4044ebe1244023d7",
+      "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+      "sections": [
+        {
+          "z": 50,
+          "y": 212,
+          "x": 438,
+          "crop_zyx": [
+            0,
+            101,
+            58,
+            367,
+            284,
+            593
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        },
+        {
+          "z": 170,
+          "y": 201,
+          "x": 392,
+          "crop_zyx": [
+            119,
+            220,
+            47,
+            356,
+            238,
+            547
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-H-S24_cpdino_br_atten",
+      "stack": "F2-H-S24",
+      "model": "cpdino",
+      "input": "br_atten",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpdino_br_atten_20/runs/F2-H-S24/nuclei.tif",
+      "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "17c710520f7fedffa7a39293a5cf41c5a22155ab7da1402770e2ecc37ba2d9cb",
+      "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+      "sections": [
+        {
+          "z": 50,
+          "y": 212,
+          "x": 438,
+          "crop_zyx": [
+            0,
+            101,
+            58,
+            367,
+            284,
+            593
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        },
+        {
+          "z": 170,
+          "y": 201,
+          "x": 392,
+          "crop_zyx": [
+            119,
+            220,
+            47,
+            356,
+            238,
+            547
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-L-S21_cpsam_restored",
+      "stack": "F2-L-S21",
+      "model": "cpsam",
+      "input": "restored",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpsam_restored_00/runs/F2-L-S21/nuclei.tif",
+      "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "a45829d62979b3ee36b712ca4b6b7dbe140eb2fa14f78a37324908b206a03170",
+      "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+      "sections": [
+        {
+          "z": 50,
+          "y": 180,
+          "x": 430,
+          "crop_zyx": [
+            0,
+            101,
+            26,
+            335,
+            276,
+            585
+          ],
+          "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+        },
+        {
+          "z": 170,
+          "y": 199,
+          "x": 432,
+          "crop_zyx": [
+            120,
+            221,
+            45,
+            354,
+            278,
+            587
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-L-S21_cpsam_raw",
+      "stack": "F2-L-S21",
+      "model": "cpsam",
+      "input": "raw",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpsam_raw_00/runs/F2-L-S21/nuclei.tif",
+      "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "b2c2ee9310d564e9d12385a3c867da130efe91fae2bb1f256651ba5448b72589",
+      "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+      "sections": [
+        {
+          "z": 50,
+          "y": 180,
+          "x": 430,
+          "crop_zyx": [
+            0,
+            101,
+            26,
+            335,
+            276,
+            585
+          ],
+          "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+        },
+        {
+          "z": 170,
+          "y": 199,
+          "x": 432,
+          "crop_zyx": [
+            120,
+            221,
+            45,
+            354,
+            278,
+            587
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-L-S21_cpsam_br",
+      "stack": "F2-L-S21",
+      "model": "cpsam",
+      "input": "br",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpsam_br_40/runs/F2-L-S21/nuclei.tif",
+      "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "2e00dfec9ec208620e25f33745b584e3063b2e4a2f260e1e77ca722ed7ee4f48",
+      "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+      "sections": [
+        {
+          "z": 50,
+          "y": 180,
+          "x": 430,
+          "crop_zyx": [
+            0,
+            101,
+            26,
+            335,
+            276,
+            585
+          ],
+          "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+        },
+        {
+          "z": 170,
+          "y": 199,
+          "x": 432,
+          "crop_zyx": [
+            120,
+            221,
+            45,
+            354,
+            278,
+            587
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-L-S21_cpsam_br_atten",
+      "stack": "F2-L-S21",
+      "model": "cpsam",
+      "input": "br_atten",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpsam_br_atten_40/runs/F2-L-S21/nuclei.tif",
+      "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "fba8ecf0f800cea79fd70a40cd29b06cf338d8a66c8043c6cc88b8076bfd83fe",
+      "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+      "sections": [
+        {
+          "z": 50,
+          "y": 180,
+          "x": 430,
+          "crop_zyx": [
+            0,
+            101,
+            26,
+            335,
+            276,
+            585
+          ],
+          "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+        },
+        {
+          "z": 170,
+          "y": 199,
+          "x": 432,
+          "crop_zyx": [
+            120,
+            221,
+            45,
+            354,
+            278,
+            587
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-L-S21_cpdino_restored",
+      "stack": "F2-L-S21",
+      "model": "cpdino",
+      "input": "restored",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpdino_restored_00/runs/F2-L-S21/nuclei.tif",
+      "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "5056e918500e06334bca6aa1942b7994fcce0ea959917a0376956bdef7f175ca",
+      "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+      "sections": [
+        {
+          "z": 50,
+          "y": 180,
+          "x": 430,
+          "crop_zyx": [
+            0,
+            101,
+            26,
+            335,
+            276,
+            585
+          ],
+          "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+        },
+        {
+          "z": 170,
+          "y": 199,
+          "x": 432,
+          "crop_zyx": [
+            120,
+            221,
+            45,
+            354,
+            278,
+            587
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-L-S21_cpdino_raw",
+      "stack": "F2-L-S21",
+      "model": "cpdino",
+      "input": "raw",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpdino_raw_00/runs/F2-L-S21/nuclei.tif",
+      "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "28bfe21c7d16040785702771eb9f14e55017bcf81ba9a7335be916c52f8852ac",
+      "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+      "sections": [
+        {
+          "z": 50,
+          "y": 180,
+          "x": 430,
+          "crop_zyx": [
+            0,
+            101,
+            26,
+            335,
+            276,
+            585
+          ],
+          "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+        },
+        {
+          "z": 170,
+          "y": 199,
+          "x": 432,
+          "crop_zyx": [
+            120,
+            221,
+            45,
+            354,
+            278,
+            587
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-L-S21_cpdino_br",
+      "stack": "F2-L-S21",
+      "model": "cpdino",
+      "input": "br",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpdino_br_40/runs/F2-L-S21/nuclei.tif",
+      "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "bff6be9ce1dfd409cd936820e6684ab3e5bc9d659e9ba92a1a5e586b2cec9b71",
+      "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+      "sections": [
+        {
+          "z": 50,
+          "y": 180,
+          "x": 430,
+          "crop_zyx": [
+            0,
+            101,
+            26,
+            335,
+            276,
+            585
+          ],
+          "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+        },
+        {
+          "z": 170,
+          "y": 199,
+          "x": 432,
+          "crop_zyx": [
+            120,
+            221,
+            45,
+            354,
+            278,
+            587
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F2-L-S21_cpdino_br_atten",
+      "stack": "F2-L-S21",
+      "model": "cpdino",
+      "input": "br_atten",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpdino_br_atten_40/runs/F2-L-S21/nuclei.tif",
+      "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+      "nuclei_sha256": "abce5a8a93e7cf9ee3f40af8a573203f518f84485ecbb700cd26e1b434286038",
+      "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+      "sections": [
+        {
+          "z": 50,
+          "y": 180,
+          "x": 430,
+          "crop_zyx": [
+            0,
+            101,
+            26,
+            335,
+            276,
+            585
+          ],
+          "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+        },
+        {
+          "z": 170,
+          "y": 199,
+          "x": 432,
+          "crop_zyx": [
+            120,
+            221,
+            45,
+            354,
+            278,
+            587
+          ],
+          "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+        }
+      ],
+      "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only"
+    },
+    {
+      "id": "F3-H-S00_cpsam_restored",
+      "stack": "F3-H-S00",
+      "model": "cpsam",
+      "input": "restored",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpsam_restored_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpsam_restored_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "8cd2069d6e64b82026fb217eb8ea1d591ce5504d458b4cdc503414872bd307f7",
+      "cells_sha256": "ae6f2c2a060ff1d8dbf5b93593b9a814174efdf0c4429fd7b287397ea4f46fa9",
+      "sections": [
+        {
+          "z": 30,
+          "y": 356,
+          "x": 491,
+          "selected_reference_label": 11,
+          "centered_labels": {
+            "comparison": 11,
+            "raw_pred": 15,
+            "restored_pred": 15,
+            "new_cpdino": 15
+          },
+          "crop_zyx": [
+            0,
+            101,
+            190,
+            511,
+            337,
+            646
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 357,
+          "x": 479,
+          "selected_reference_label": 431,
+          "centered_labels": {
+            "comparison": 431,
+            "raw_pred": 261,
+            "restored_pred": 270,
+            "new_cpdino": 270
+          },
+          "crop_zyx": [
+            134,
+            241,
+            203,
+            512,
+            325,
+            634
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-H-S00_cpsam_raw",
+      "stack": "F3-H-S00",
+      "model": "cpsam",
+      "input": "raw",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpsam_raw_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpsam_raw_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "43b36507e1260c428f4dbff08af723fdd4548d32b536d5f369a61c4d5331b8f5",
+      "cells_sha256": "a3c052c4bb142f346a5ab4823463d80515d85368bde92ca08a9629fd94c8576b",
+      "sections": [
+        {
+          "z": 30,
+          "y": 356,
+          "x": 491,
+          "selected_reference_label": 11,
+          "centered_labels": {
+            "comparison": 11,
+            "raw_pred": 15,
+            "restored_pred": 15,
+            "new_cpdino": 15
+          },
+          "crop_zyx": [
+            0,
+            101,
+            190,
+            511,
+            337,
+            646
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 357,
+          "x": 479,
+          "selected_reference_label": 431,
+          "centered_labels": {
+            "comparison": 431,
+            "raw_pred": 261,
+            "restored_pred": 270,
+            "new_cpdino": 270
+          },
+          "crop_zyx": [
+            134,
+            241,
+            203,
+            512,
+            325,
+            634
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-H-S00_cpsam_br",
+      "stack": "F3-H-S00",
+      "model": "cpsam",
+      "input": "br",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "af0db9fdc7f00a76913a50c496c8763203fad303d4b92b01d2135a156508b60e",
+      "cells_sha256": "b358c858a620fefe38197aaaf16297caea36bacafd4f48495b7b49e7da352a0d",
+      "sections": [
+        {
+          "z": 30,
+          "y": 356,
+          "x": 491,
+          "selected_reference_label": 11,
+          "centered_labels": {
+            "comparison": 11,
+            "raw_pred": 15,
+            "restored_pred": 15,
+            "new_cpdino": 15
+          },
+          "crop_zyx": [
+            0,
+            101,
+            190,
+            511,
+            337,
+            646
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 357,
+          "x": 479,
+          "selected_reference_label": 431,
+          "centered_labels": {
+            "comparison": 431,
+            "raw_pred": 261,
+            "restored_pred": 270,
+            "new_cpdino": 270
+          },
+          "crop_zyx": [
+            134,
+            241,
+            203,
+            512,
+            325,
+            634
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-H-S00_cpsam_br_atten",
+      "stack": "F3-H-S00",
+      "model": "cpsam",
+      "input": "br_atten",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_atten_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_atten_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "99c0c0c2674b8d991b4649fe79beef33ea1b249f44cedae9cb0b7e0534ce42d7",
+      "cells_sha256": "7e501289ad14747df3af6f990ea7f00dd5760987d149b1a48ce282d011fd95be",
+      "sections": [
+        {
+          "z": 30,
+          "y": 356,
+          "x": 491,
+          "selected_reference_label": 11,
+          "centered_labels": {
+            "comparison": 11,
+            "raw_pred": 15,
+            "restored_pred": 15,
+            "new_cpdino": 15
+          },
+          "crop_zyx": [
+            0,
+            101,
+            190,
+            511,
+            337,
+            646
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 357,
+          "x": 479,
+          "selected_reference_label": 431,
+          "centered_labels": {
+            "comparison": 431,
+            "raw_pred": 261,
+            "restored_pred": 270,
+            "new_cpdino": 270
+          },
+          "crop_zyx": [
+            134,
+            241,
+            203,
+            512,
+            325,
+            634
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-H-S00_cpdino_restored",
+      "stack": "F3-H-S00",
+      "model": "cpdino",
+      "input": "restored",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpdino_restored_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpdino_restored_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "8cd2069d6e64b82026fb217eb8ea1d591ce5504d458b4cdc503414872bd307f7",
+      "cells_sha256": "93b1125de7058dfd5cd32c9555ab1f7e1d9120e01beaee2fa34bf24df672d1d7",
+      "sections": [
+        {
+          "z": 30,
+          "y": 356,
+          "x": 491,
+          "selected_reference_label": 11,
+          "centered_labels": {
+            "comparison": 11,
+            "raw_pred": 15,
+            "restored_pred": 15,
+            "new_cpdino": 15
+          },
+          "crop_zyx": [
+            0,
+            101,
+            190,
+            511,
+            337,
+            646
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 357,
+          "x": 479,
+          "selected_reference_label": 431,
+          "centered_labels": {
+            "comparison": 431,
+            "raw_pred": 261,
+            "restored_pred": 270,
+            "new_cpdino": 270
+          },
+          "crop_zyx": [
+            134,
+            241,
+            203,
+            512,
+            325,
+            634
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-H-S00_cpdino_raw",
+      "stack": "F3-H-S00",
+      "model": "cpdino",
+      "input": "raw",
+      "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpdino_raw_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpdino_raw_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "43b36507e1260c428f4dbff08af723fdd4548d32b536d5f369a61c4d5331b8f5",
+      "cells_sha256": "01f72237bbf1ebce95427fda8fc114702aa8590f6ce46072cb63787a8d2db40c",
+      "sections": [
+        {
+          "z": 30,
+          "y": 356,
+          "x": 491,
+          "selected_reference_label": 11,
+          "centered_labels": {
+            "comparison": 11,
+            "raw_pred": 15,
+            "restored_pred": 15,
+            "new_cpdino": 15
+          },
+          "crop_zyx": [
+            0,
+            101,
+            190,
+            511,
+            337,
+            646
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 357,
+          "x": 479,
+          "selected_reference_label": 431,
+          "centered_labels": {
+            "comparison": 431,
+            "raw_pred": 261,
+            "restored_pred": 270,
+            "new_cpdino": 270
+          },
+          "crop_zyx": [
+            134,
+            241,
+            203,
+            512,
+            325,
+            634
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-H-S00_cpdino_br",
+      "stack": "F3-H-S00",
+      "model": "cpdino",
+      "input": "br",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "af0db9fdc7f00a76913a50c496c8763203fad303d4b92b01d2135a156508b60e",
+      "cells_sha256": "712a9a11a959a3d89ef9827a58bf76dc046d91cb17abb6489a62753dc018a8e7",
+      "sections": [
+        {
+          "z": 30,
+          "y": 356,
+          "x": 491,
+          "selected_reference_label": 11,
+          "centered_labels": {
+            "comparison": 11,
+            "raw_pred": 15,
+            "restored_pred": 15,
+            "new_cpdino": 15
+          },
+          "crop_zyx": [
+            0,
+            101,
+            190,
+            511,
+            337,
+            646
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 357,
+          "x": 479,
+          "selected_reference_label": 431,
+          "centered_labels": {
+            "comparison": 431,
+            "raw_pred": 261,
+            "restored_pred": 270,
+            "new_cpdino": 270
+          },
+          "crop_zyx": [
+            134,
+            241,
+            203,
+            512,
+            325,
+            634
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-H-S00_cpdino_br_atten",
+      "stack": "F3-H-S00",
+      "model": "cpdino",
+      "input": "br_atten",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_atten_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_atten_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "99c0c0c2674b8d991b4649fe79beef33ea1b249f44cedae9cb0b7e0534ce42d7",
+      "cells_sha256": "96a2d3328f884e0113a352d4fbf3369212aec4843b8290a81c8ed80d16834bf9",
+      "sections": [
+        {
+          "z": 30,
+          "y": 356,
+          "x": 491,
+          "selected_reference_label": 11,
+          "centered_labels": {
+            "comparison": 11,
+            "raw_pred": 15,
+            "restored_pred": 15,
+            "new_cpdino": 15
+          },
+          "crop_zyx": [
+            0,
+            101,
+            190,
+            511,
+            337,
+            646
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 357,
+          "x": 479,
+          "selected_reference_label": 431,
+          "centered_labels": {
+            "comparison": 431,
+            "raw_pred": 261,
+            "restored_pred": 270,
+            "new_cpdino": 270
+          },
+          "crop_zyx": [
+            134,
+            241,
+            203,
+            512,
+            325,
+            634
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-L-S00_cpsam_restored",
+      "stack": "F3-L-S00",
+      "model": "cpsam",
+      "input": "restored",
+      "nuclei": "/mnt/f/BFS_CAAX_z_smoothing_20260919/restored/runs/cpsam/F3-L-S00/a3.09_p-6_normal_z2_xy0/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_CAAX_z_smoothing_20260919/restored/runs/cpsam/F3-L-S00/a3.09_p-6_normal_z2_xy0/cell_before_harmonization.tif",
+      "nuclei_sha256": "866c7f8eb868deda5565aabf0288476b9db8db03f124fc382e466e57c292636a",
+      "cells_sha256": "52da3ece9deedc431484aa57b0b73b00fb8dc6271a2b1d87ae4aa335bf330ca6",
+      "sections": [
+        {
+          "z": 30,
+          "y": 496,
+          "x": 568,
+          "selected_reference_label": 7,
+          "centered_labels": {
+            "comparison": 7,
+            "raw_pred": 32,
+            "restored_pred": 37,
+            "new_cpdino": 37
+          },
+          "crop_zyx": [
+            0,
+            101,
+            342,
+            651,
+            414,
+            723
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 494,
+          "x": 548,
+          "selected_reference_label": 1003,
+          "centered_labels": {
+            "comparison": 1003,
+            "raw_pred": 685,
+            "restored_pred": 660,
+            "new_cpdino": 660
+          },
+          "crop_zyx": [
+            120,
+            223,
+            340,
+            649,
+            394,
+            703
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-L-S00_cpsam_raw",
+      "stack": "F3-L-S00",
+      "model": "cpsam",
+      "input": "raw",
+      "nuclei": "/mnt/f/BFS_CAAX_z_smoothing_20260919/raw/runs/cpsam/F3-L-S00/a3.09_p-6_normal_z2_xy0/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_CAAX_z_smoothing_20260919/raw/runs/cpsam/F3-L-S00/a3.09_p-6_normal_z2_xy0/cell_before_harmonization.tif",
+      "nuclei_sha256": "bd9bf6cd65ddd35fd45addd84822d30f8d9c7cd772aeaa9d69ea28c3cf5c10dc",
+      "cells_sha256": "c669b834bee42cfd446aaa429dbdbee1e4db191fedcd25c4652ccdc6c0a4e31f",
+      "sections": [
+        {
+          "z": 30,
+          "y": 496,
+          "x": 568,
+          "selected_reference_label": 7,
+          "centered_labels": {
+            "comparison": 7,
+            "raw_pred": 32,
+            "restored_pred": 37,
+            "new_cpdino": 37
+          },
+          "crop_zyx": [
+            0,
+            101,
+            342,
+            651,
+            414,
+            723
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 494,
+          "x": 548,
+          "selected_reference_label": 1003,
+          "centered_labels": {
+            "comparison": 1003,
+            "raw_pred": 685,
+            "restored_pred": 660,
+            "new_cpdino": 660
+          },
+          "crop_zyx": [
+            120,
+            223,
+            340,
+            649,
+            394,
+            703
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-L-S00_cpsam_br",
+      "stack": "F3-L-S00",
+      "model": "cpsam",
+      "input": "br",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_20/runs/cpsam/F3-L-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_20/runs/cpsam/F3-L-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "28befc477ea6170dbb902c48b48c2db9fad1813eb6ae8dc15739b11d26c77d31",
+      "cells_sha256": "5a0f69ce76cde7715977b0223cd21fb91dc229a95c1a971c482703bbaeac44fc",
+      "sections": [
+        {
+          "z": 30,
+          "y": 496,
+          "x": 568,
+          "selected_reference_label": 7,
+          "centered_labels": {
+            "comparison": 7,
+            "raw_pred": 32,
+            "restored_pred": 37,
+            "new_cpdino": 37
+          },
+          "crop_zyx": [
+            0,
+            101,
+            342,
+            651,
+            414,
+            723
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 494,
+          "x": 548,
+          "selected_reference_label": 1003,
+          "centered_labels": {
+            "comparison": 1003,
+            "raw_pred": 685,
+            "restored_pred": 660,
+            "new_cpdino": 660
+          },
+          "crop_zyx": [
+            120,
+            223,
+            340,
+            649,
+            394,
+            703
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-L-S00_cpsam_br_atten",
+      "stack": "F3-L-S00",
+      "model": "cpsam",
+      "input": "br_atten",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_atten_20/runs/cpsam/F3-L-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_atten_20/runs/cpsam/F3-L-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "63f7a9f574597c3f1927b99b1cf008940f23355aa294e939c5287fc535519277",
+      "cells_sha256": "22df98eea349b5c56b716f72a5eaeb7d18639b7640786f9415c557dd9a8c470f",
+      "sections": [
+        {
+          "z": 30,
+          "y": 496,
+          "x": 568,
+          "selected_reference_label": 7,
+          "centered_labels": {
+            "comparison": 7,
+            "raw_pred": 32,
+            "restored_pred": 37,
+            "new_cpdino": 37
+          },
+          "crop_zyx": [
+            0,
+            101,
+            342,
+            651,
+            414,
+            723
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 494,
+          "x": 548,
+          "selected_reference_label": 1003,
+          "centered_labels": {
+            "comparison": 1003,
+            "raw_pred": 685,
+            "restored_pred": 660,
+            "new_cpdino": 660
+          },
+          "crop_zyx": [
+            120,
+            223,
+            340,
+            649,
+            394,
+            703
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-L-S00_cpdino_restored",
+      "stack": "F3-L-S00",
+      "model": "cpdino",
+      "input": "restored",
+      "nuclei": "/mnt/f/BFS_CAAX_z_smoothing_20260919/restored/runs/cpdino/F3-L-S00/a3.09_p-6_normal_z2_xy0/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_CAAX_z_smoothing_20260919/restored/runs/cpdino/F3-L-S00/a3.09_p-6_normal_z2_xy0/cell_before_harmonization.tif",
+      "nuclei_sha256": "4688d177211d0d5cb6767d18507e163beb6df827989989b2f4776c8d32434040",
+      "cells_sha256": "ed69676ab19edeff01c2d2ae8eb61960899c5df044ce5986de7abc1a4634ca46",
+      "sections": [
+        {
+          "z": 30,
+          "y": 496,
+          "x": 568,
+          "selected_reference_label": 7,
+          "centered_labels": {
+            "comparison": 7,
+            "raw_pred": 32,
+            "restored_pred": 37,
+            "new_cpdino": 37
+          },
+          "crop_zyx": [
+            0,
+            101,
+            342,
+            651,
+            414,
+            723
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 494,
+          "x": 548,
+          "selected_reference_label": 1003,
+          "centered_labels": {
+            "comparison": 1003,
+            "raw_pred": 685,
+            "restored_pred": 660,
+            "new_cpdino": 660
+          },
+          "crop_zyx": [
+            120,
+            223,
+            340,
+            649,
+            394,
+            703
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-L-S00_cpdino_raw",
+      "stack": "F3-L-S00",
+      "model": "cpdino",
+      "input": "raw",
+      "nuclei": "/mnt/f/BFS_CAAX_z_smoothing_20260919/raw/runs/cpdino/F3-L-S00/a3.09_p-6_normal_z2_xy0/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_CAAX_z_smoothing_20260919/raw/runs/cpdino/F3-L-S00/a3.09_p-6_normal_z2_xy0/cell_before_harmonization.tif",
+      "nuclei_sha256": "71444d890ac55fdda34770e85eca8726daa4470b9169ad7d07ff3d58dca01fc3",
+      "cells_sha256": "f7dcc619bf6ed57efa769e1d9faaf1d986b99c0b16dc7ccb493bb7c0762fc380",
+      "sections": [
+        {
+          "z": 30,
+          "y": 496,
+          "x": 568,
+          "selected_reference_label": 7,
+          "centered_labels": {
+            "comparison": 7,
+            "raw_pred": 32,
+            "restored_pred": 37,
+            "new_cpdino": 37
+          },
+          "crop_zyx": [
+            0,
+            101,
+            342,
+            651,
+            414,
+            723
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 494,
+          "x": 548,
+          "selected_reference_label": 1003,
+          "centered_labels": {
+            "comparison": 1003,
+            "raw_pred": 685,
+            "restored_pred": 660,
+            "new_cpdino": 660
+          },
+          "crop_zyx": [
+            120,
+            223,
+            340,
+            649,
+            394,
+            703
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-L-S00_cpdino_br",
+      "stack": "F3-L-S00",
+      "model": "cpdino",
+      "input": "br",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_20/runs/cpdino/F3-L-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_20/runs/cpdino/F3-L-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "28befc477ea6170dbb902c48b48c2db9fad1813eb6ae8dc15739b11d26c77d31",
+      "cells_sha256": "c12bf89554a5c96696e0ff1394950f763c34281b5c061fa2cb4c631298d4e91c",
+      "sections": [
+        {
+          "z": 30,
+          "y": 496,
+          "x": 568,
+          "selected_reference_label": 7,
+          "centered_labels": {
+            "comparison": 7,
+            "raw_pred": 32,
+            "restored_pred": 37,
+            "new_cpdino": 37
+          },
+          "crop_zyx": [
+            0,
+            101,
+            342,
+            651,
+            414,
+            723
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 494,
+          "x": 548,
+          "selected_reference_label": 1003,
+          "centered_labels": {
+            "comparison": 1003,
+            "raw_pred": 685,
+            "restored_pred": 660,
+            "new_cpdino": 660
+          },
+          "crop_zyx": [
+            120,
+            223,
+            340,
+            649,
+            394,
+            703
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    },
+    {
+      "id": "F3-L-S00_cpdino_br_atten",
+      "stack": "F3-L-S00",
+      "model": "cpdino",
+      "input": "br_atten",
+      "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_atten_20/runs/cpdino/F3-L-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+      "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_atten_20/runs/cpdino/F3-L-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+      "nuclei_sha256": "63f7a9f574597c3f1927b99b1cf008940f23355aa294e939c5287fc535519277",
+      "cells_sha256": "708dedbfb4caf7418f7329445c9fd26e5e2fdf5c8776af65492e8f9457f90fa2",
+      "sections": [
+        {
+          "z": 30,
+          "y": 496,
+          "x": 568,
+          "selected_reference_label": 7,
+          "centered_labels": {
+            "comparison": 7,
+            "raw_pred": 32,
+            "restored_pred": 37,
+            "new_cpdino": 37
+          },
+          "crop_zyx": [
+            0,
+            101,
+            342,
+            651,
+            414,
+            723
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        },
+        {
+          "z": 190,
+          "y": 494,
+          "x": 548,
+          "selected_reference_label": 1003,
+          "centered_labels": {
+            "comparison": 1003,
+            "raw_pred": 685,
+            "restored_pred": 660,
+            "new_cpdino": 660
+          },
+          "crop_zyx": [
+            120,
+            223,
+            340,
+            649,
+            394,
+            703
+          ],
+          "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+        }
+      ],
+      "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0"
+    }
+  ],
+  "no_inference": true,
+  "original_benchmark_unchanged": true
+}

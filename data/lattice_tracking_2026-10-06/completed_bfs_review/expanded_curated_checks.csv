@@ -1,0 +1,7 @@
+tracker,check,passed,total,percent
+BFS,Reviewed division checks,105,105,100.0
+BFS,Tracking follow-up checks,17,17,100.0
+BFS,False-division checks,13,14,92.85714285714286
+HOCT,Reviewed division checks,74,105,70.47619047619048
+HOCT,Tracking follow-up checks,7,17,41.1764705882353
+HOCT,False-division checks,7,14,50.0

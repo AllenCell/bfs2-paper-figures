@@ -1,0 +1,180 @@
+{
+  "cls_bench_extra_tables": {
+    "current": ""
+  },
+  "cls_bench_feature_sets": {
+    "current": "gpu+cp,gpu,cp"
+  },
+  "cls_bench_folds": {
+    "current": "5"
+  },
+  "cls_bench_gold_model": {
+    "current": ""
+  },
+  "cls_bench_merge_classes": {
+    "current": ""
+  },
+  "cls_bench_model_type": {
+    "current": "random_forest"
+  },
+  "cls_bench_output_dir": {
+    "current": "reports/classifier_benchmark"
+  },
+  "cls_bench_repeats": {
+    "current": "5"
+  },
+  "cls_bench_seed": {
+    "current": "0"
+  },
+  "cls_compare_leaf_sizes": {
+    "current": "False"
+  },
+  "cls_feature_families": {
+    "current": ""
+  },
+  "cls_min_samples_leaf": {
+    "current": "1"
+  },
+  "emb_batch_size": {
+    "current": "64"
+  },
+  "emb_channel_order": {
+    "current": ""
+  },
+  "emb_crop_size": {
+    "current": "0"
+  },
+  "emb_enabled": {
+    "current": "False"
+  },
+  "emb_level": {
+    "current": "fov"
+  },
+  "emb_model_dir": {
+    "current": "models/embeddings"
+  },
+  "emb_models": {
+    "current": ""
+  },
+  "feat_plate_annotation_columns": {
+    "current": ""
+  },
+  "feat_plate_annotations": {
+    "current": ""
+  },
+  "feat_plate_metadata_csv": {
+    "current": ""
+  },
+  "pipeline_run_profiling": {
+    "current": "False"
+  },
+  "prof_aggregation_level": {
+    "current": "well"
+  },
+  "prof_aggregation_statistic": {
+    "current": "median"
+  },
+  "prof_annotation_column": {
+    "current": "Metadata_paper_target"
+  },
+  "prof_batch_column": {
+    "current": "Metadata_Batch"
+  },
+  "prof_control_column": {
+    "current": "Metadata_control_type"
+  },
+  "prof_control_label": {
+    "current": "negcon"
+  },
+  "prof_corrections": {
+    "current": "mad"
+  },
+  "prof_embedding_methods": {
+    "current": "umap,tsne"
+  },
+  "prof_engine": {
+    "current": "dense"
+  },
+  "prof_fdr_threshold": {
+    "current": "0.05"
+  },
+  "prof_feature_families": {
+    "current": "all"
+  },
+  "prof_feature_selection": {
+    "current": "True"
+  },
+  "prof_feature_table": {
+    "current": ""
+  },
+  "prof_map_thresholds": {
+    "current": "0.25,0.5,0.75,0.95"
+  },
+  "prof_null_size": {
+    "current": "100000"
+  },
+  "prof_perturbation_column": {
+    "current": "Metadata_broad_sample"
+  },
+  "prof_seed": {
+    "current": "0"
+  },
+  "prof_tasks": {
+    "current": "PNSB,PNSBW,NSCB"
+  },
+  "seg_fix_plane_bleed": {
+    "current": "false"
+  },
+  "seg_mitotic_correction": {
+    "current": "false"
+  },
+  "seg_mitotic_correction_membrane_dir": {
+    "current": ""
+  },
+  "seg_roi_extend_dim_edges": {
+    "current": "True"
+  },
+  "seg_roi_timeout": {
+    "current": "0"
+  },
+  "seg_skip_roi_if_slow": {
+    "current": "True"
+  },
+  "seg_tensorrt_exact": {
+    "current": "False"
+  },
+  "seg_use_bfloat16": {
+    "current": "False",
+    "previous": "True"
+  },
+  "selfcal_reference_tp": {
+    "current": ""
+  },
+  "track_merge_hidden_max_frames": {
+    "current": "2"
+  },
+  "track_merge_hidden_newborn_daughters": {
+    "current": "False"
+  },
+  "track_merge_split_backward": {
+    "current": "false"
+  },
+  "track_merge_split_clean_cut": {
+    "current": "false"
+  },
+  "track_merge_split_next_frame": {
+    "current": "false"
+  },
+  "track_reclaim_lag_frames": {
+    "current": "0"
+  },
+  "track_reclaim_stolen_daughters": {
+    "current": "False"
+  },
+  "track_sister_refusion_max_frames": {
+    "current": "1"
+  },
+  "track_write_corrected_masks": {
+    "current": "false"
+  }
+}

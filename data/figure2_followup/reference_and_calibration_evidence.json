@@ -1,0 +1,41 @@
+{
+  "source_files": [
+    {
+      "source": "/mnt/f/irradiance/quarep_irradiance/CNR_METRICS.md",
+      "archived": "data/figure2_followup/CNR_METRICS.md",
+      "sha256": "cece74b3f1d005f4690a400795aa7a3268083ca4b30c2759d72614d36499a2ee"
+    },
+    {
+      "source": "/mnt/f/irradiance/files/Nikon1_10X_power_conversion_488_640.csv",
+      "archived": "data/figure2_followup/Nikon1_10X_power_conversion_488_640.csv",
+      "sha256": "09be521ac3cba986108c84d22387f8ce1c605abcdb8a4d08a15a469284c136f6"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/logs/bfs2_20260626_092743.jsonl",
+      "sha256": "e65dc0f8edc0ee64d941259482ba794c1c850c2ec643a7e93fa4d65db38da3a8"
+    },
+    {
+      "source": "/mnt/f/single_tp_3500008568_20260501_25_5/configs/processing_parameters_20260626_101729.csv",
+      "sha256": "100cf0ed7a9ec2fa5ad0277d93f2d59ae9b418f775c4b52cb8165f610e973b66"
+    }
+  ],
+  "reference_run_events": [
+    {
+      "event": "Pre-loading nuclei model pool \u2014 custom nuclei model: C:\\dev\\BFS2_main_source\\BFS\\models\\segmentation_models\\nuclei\\cpsam_20250926_160202 (2 per device)",
+      "level": "info",
+      "logger": null,
+      "timestamp": "2026-06-26T09:27:43.894505"
+    },
+    {
+      "event": "Loading nuclei channel from override: F:\\single_tp_3500008568_20260501_25_5\\preprocessed\\BROffsetCorrected_AttenuationCorrected_Denoised_Crop\\3500008568_20260501_25_5_S21\\3500008568_20260501_25_5_S21_C1_T0001.tif",
+      "run_id": "run_20260626_093844_91dbc6b2",
+      "stage": "segmentation",
+      "analysis_id": "analysis_9f0306efd533",
+      "level": "info",
+      "logger": null,
+      "timestamp": "2026-06-26T09:38:44.467580"
+    }
+  ],
+  "reference_checkpoint": "cpsam_20250926_160202",
+  "not_the_evaluated_checkpoint": true
+}

@@ -1,0 +1,861 @@
+figure,stack,gt_label,reason,reviewed_in
+figure2,F2-H-S00,13,debris,round2_blinded
+figure2,F2-H-S00,84,debris,round1_blinded
+figure2,F2-H-S00,238,debris,round1_blinded
+figure2,F2-H-S02,16,debris,round2_blinded
+figure2,F2-H-S02,40,debris,round2_blinded
+figure2,F2-H-S02,42,debris,round1_blinded
+figure2,F2-H-S02,51,debris,round1_blinded
+figure2,F2-H-S02,58,debris,round1_blinded
+figure2,F2-H-S02,131,debris,round1_blinded
+figure2,F2-H-S03,37,debris,round1_blinded
+figure2,F2-H-S03,77,debris,round1_blinded
+figure2,F2-H-S03,85,debris,round1_blinded
+figure2,F2-H-S03,108,debris,round1_blinded
+figure2,F2-H-S03,112,debris,round1_blinded
+figure2,F2-H-S03,118,half of a split nucleus,pass3_figure2
+figure2,F2-H-S03,130,half of a split nucleus,pass3_figure2
+figure2,F2-H-S03,150,debris,round1_blinded
+figure2,F2-H-S03,173,debris,round1_blinded
+figure2,F2-H-S03,230,debris,round2_blinded
+figure2,F2-H-S03,236,debris,round1_blinded
+figure2,F2-H-S03,248,half of a split nucleus,pass3_figure2
+figure2,F2-H-S03,311,half of a split nucleus,pass3_figure2
+figure2,F2-H-S03,543,debris,round1_blinded
+figure2,F2-H-S03,546,debris,round1_blinded
+figure2,F2-H-S04,13,debris,round1_blinded
+figure2,F2-H-S04,20,debris,round1_blinded
+figure2,F2-H-S04,32,debris,round1_blinded
+figure2,F2-H-S04,34,debris,round1_blinded
+figure2,F2-H-S04,35,debris,round2_blinded
+figure2,F2-H-S04,40,debris,pass3_figure2
+figure2,F2-H-S04,41,debris,round2_blinded
+figure2,F2-H-S04,51,debris,round1_blinded
+figure2,F2-H-S04,62,debris,round1_blinded
+figure2,F2-H-S04,77,debris,round2_blinded
+figure2,F2-H-S04,91,debris,round1_blinded
+figure2,F2-H-S04,98,debris,round1_blinded
+figure2,F2-H-S05,19,debris,round2_blinded
+figure2,F2-H-S05,29,debris,round1_blinded
+figure2,F2-H-S05,40,debris,round2_blinded
+figure2,F2-H-S05,52,debris,round2_blinded
+figure2,F2-H-S05,66,debris,round2_blinded
+figure2,F2-H-S05,79,debris,round2_blinded
+figure2,F2-H-S05,81,debris,round1_blinded
+figure2,F2-H-S05,88,debris,round1_blinded
+figure2,F2-H-S05,106,debris,round2_blinded
+figure2,F2-H-S06,76,debris,round2_blinded
+figure2,F2-H-S06,208,debris,round2_blinded
+figure2,F2-H-S06,302,debris,round2_blinded
+figure2,F2-H-S06,304,debris,round2_blinded
+figure2,F2-H-S07,37,debris,round1_blinded
+figure2,F2-H-S07,90,debris,round2_blinded
+figure2,F2-H-S07,186,debris,round1_blinded
+figure2,F2-H-S08,25,debris,round2_blinded
+figure2,F2-H-S08,36,debris,round1_blinded
+figure2,F2-H-S08,129,debris,round1_blinded
+figure2,F2-H-S08,156,debris,round1_blinded
+figure2,F2-H-S08,285,debris,round2_blinded
+figure2,F2-H-S09,5,debris,round2_blinded
+figure2,F2-H-S09,21,debris,round1_blinded
+figure2,F2-H-S09,25,debris,round1_blinded
+figure2,F2-H-S09,41,debris,round1_blinded
+figure2,F2-H-S09,52,debris,round2_blinded
+figure2,F2-H-S10,33,debris,round2_blinded
+figure2,F2-H-S10,302,debris,round2_blinded
+figure2,F2-H-S11,6,debris,round2_blinded
+figure2,F2-H-S11,9,debris,round1_blinded
+figure2,F2-H-S11,12,debris,round2_blinded
+figure2,F2-H-S11,21,debris,round2_blinded
+figure2,F2-H-S11,39,debris,round1_blinded
+figure2,F2-H-S11,53,debris,round2_blinded
+figure2,F2-H-S11,72,debris,round1_blinded
+figure2,F2-H-S11,75,debris,round1_blinded
+figure2,F2-H-S11,80,debris,round2_blinded
+figure2,F2-H-S11,164,debris,round2_blinded
+figure2,F2-H-S12,60,debris,round1_blinded
+figure2,F2-H-S13,7,debris,round2_blinded
+figure2,F2-H-S13,29,debris,round1_blinded
+figure2,F2-H-S13,94,debris,round2_blinded
+figure2,F2-H-S13,124,debris,round1_blinded
+figure2,F2-H-S13,325,debris,pass3_figure2
+figure2,F2-H-S14,5,debris,round1_blinded
+figure2,F2-H-S14,10,debris,round1_blinded
+figure2,F2-H-S14,11,debris,round2_blinded
+figure2,F2-H-S14,48,debris,round1_blinded
+figure2,F2-H-S14,110,debris,round1_blinded
+figure2,F2-H-S14,144,debris,round2_blinded
+figure2,F2-H-S14,404,debris,round1_blinded
+figure2,F2-H-S15,10,debris,round2_blinded
+figure2,F2-H-S15,22,debris,round2_blinded
+figure2,F2-H-S15,24,debris,round2_blinded
+figure2,F2-H-S15,40,debris,round1_blinded
+figure2,F2-H-S15,77,debris,round2_blinded
+figure2,F2-H-S15,93,debris,round2_blinded
+figure2,F2-H-S16,56,debris,round2_blinded
+figure2,F2-H-S16,70,debris,round2_blinded
+figure2,F2-H-S16,84,debris,round2_blinded
+figure2,F2-H-S16,166,debris,round2_blinded
+figure2,F2-H-S16,177,debris,round2_blinded
+figure2,F2-H-S17,67,debris,round2_blinded
+figure2,F2-H-S17,119,debris,round2_blinded
+figure2,F2-H-S17,189,debris,round1_blinded
+figure2,F2-H-S17,241,debris,round1_blinded
+figure2,F2-H-S17,426,debris,round1_blinded
+figure2,F2-H-S18,6,debris,round1_blinded
+figure2,F2-H-S18,34,debris,round1_blinded
+figure2,F2-H-S18,86,debris,round1_blinded
+figure2,F2-H-S18,265,debris,round2_blinded
+figure2,F2-H-S19,9,debris,round1_blinded
+figure2,F2-H-S19,90,debris,round1_blinded
+figure2,F2-H-S19,107,debris,round1_blinded
+figure2,F2-H-S19,164,debris,round2_blinded
+figure2,F2-H-S19,178,debris,round1_blinded
+figure2,F2-H-S19,207,debris,round2_blinded
+figure2,F2-H-S20,58,debris,round1_blinded
+figure2,F2-H-S20,101,debris,round1_blinded
+figure2,F2-H-S20,111,half of a split nucleus,pass3_figure2
+figure2,F2-H-S20,127,half of a split nucleus,pass3_figure2
+figure2,F2-H-S20,157,debris,round2_blinded
+figure2,F2-H-S20,166,debris,round2_blinded
+figure2,F2-H-S20,251,debris,round2_blinded
+figure2,F2-H-S20,252,debris,round2_blinded
+figure2,F2-H-S21,40,debris,round2_blinded
+figure2,F2-H-S21,43,debris,round2_blinded
+figure2,F2-H-S21,50,debris,round1_blinded
+figure2,F2-H-S23,11,debris,round1_blinded
+figure2,F2-H-S23,77,debris,round2_blinded
+figure2,F2-H-S23,186,debris,round1_blinded
+figure2,F2-H-S23,200,debris,round2_blinded
+figure2,F2-H-S23,217,debris,round1_blinded
+figure2,F2-H-S24,140,debris,round1_blinded
+figure2,F2-H-S24,150,debris,round1_blinded
+figure2,F2-H-S24,172,debris,round1_blinded
+figure2,F2-L-S00,42,debris,round1_blinded
+figure2,F2-L-S00,51,debris,round2_blinded
+figure2,F2-L-S02,27,debris,round2_blinded
+figure2,F2-L-S02,34,debris,round2_blinded
+figure2,F2-L-S02,37,debris,round2_blinded
+figure2,F2-L-S02,39,debris,round1_blinded
+figure2,F2-L-S02,72,debris,round2_blinded
+figure2,F2-L-S03,78,debris,round1_blinded
+figure2,F2-L-S04,35,debris,round2_blinded
+figure2,F2-L-S05,11,debris,round2_blinded
+figure2,F2-L-S06,34,debris,round1_blinded
+figure2,F2-L-S09,10,debris,round1_blinded
+figure2,F2-L-S09,48,debris,round2_blinded
+figure2,F2-L-S09,76,debris,round1_blinded
+figure2,F2-L-S09,91,debris,round2_blinded
+figure2,F2-L-S10,73,debris,round1_blinded
+figure2,F2-L-S11,140,debris,round2_blinded
+figure2,F2-L-S13,4,debris,pass3_figure2
+figure2,F2-L-S14,2,debris,round2_blinded
+figure2,F2-L-S14,130,debris,round2_blinded
+figure2,F2-L-S14,342,debris,round2_blinded
+figure2,F2-L-S17,94,debris,round1_blinded
+figure2,F2-L-S18,6,debris,round1_blinded
+figure2,F2-L-S18,14,debris,round2_blinded
+figure2,F2-L-S18,320,debris,round1_blinded
+figure2,F2-L-S19,100,debris,round2_blinded
+figure2,F2-L-S20,27,debris,round2_blinded
+figure2,F2-L-S20,37,debris,round1_blinded
+figure2,F2-L-S21,52,debris,round1_blinded
+figure3,F3-H-S00,14,debris,pass3_removals
+figure3,F3-H-S00,40,debris,round2_blinded
+figure3,F3-H-S00,42,piece of a viable cell (merge),pass3_uncertain
+figure3,F3-H-S00,65,debris,pass3_merges
+figure3,F3-H-S00,84,debris,pass3_removals
+figure3,F3-H-S00,91,debris,pass3_removals
+figure3,F3-H-S00,303,debris,pass3_removals
+figure3,F3-H-S00,304,debris,round1_blinded
+figure3,F3-H-S00,307,debris (parent of debris piece),pass3_merges
+figure3,F3-H-S01,78,debris,round1_confirmed_192
+figure3,F3-H-S01,130,debris,pass3_merges
+figure3,F3-H-S01,147,debris (parent of debris piece),pass3_merges
+figure3,F3-H-S01,279,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S01,280,debris,round1_blinded
+figure3,F3-H-S01,281,debris,round1_confirmed_192
+figure3,F3-H-S01,286,debris,pass3_removals
+figure3,F3-H-S01,293,debris,round1_confirmed_192
+figure3,F3-H-S02,21,debris,round1_confirmed_192
+figure3,F3-H-S02,40,debris,round1_blinded
+figure3,F3-H-S02,52,debris,round2_blinded
+figure3,F3-H-S02,58,debris,pass3_removals
+figure3,F3-H-S02,205,debris,round1_confirmed_192
+figure3,F3-H-S02,207,debris,round1_confirmed_192
+figure3,F3-H-S02,208,debris,round1_confirmed_192
+figure3,F3-H-S02,210,debris,round1_confirmed_192
+figure3,F3-H-S02,212,debris,round1_confirmed_192
+figure3,F3-H-S02,215,debris,pass3_removals
+figure3,F3-H-S03,38,debris,round1_confirmed_192
+figure3,F3-H-S03,42,debris,round1_confirmed_192
+figure3,F3-H-S03,139,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S03,286,debris,pass3_merges
+figure3,F3-H-S03,293,debris (parent of debris piece),pass3_merges
+figure3,F3-H-S03,341,debris,pass3_removals
+figure3,F3-H-S03,342,debris,pass3_removals
+figure3,F3-H-S03,344,debris,pass3_removals
+figure3,F3-H-S03,355,debris,round1_confirmed_192
+figure3,F3-H-S03,356,debris,round1_blinded
+figure3,F3-H-S03,361,debris,round1_blinded
+figure3,F3-H-S03,362,debris,round1_blinded
+figure3,F3-H-S03,363,debris,pass3_removals
+figure3,F3-H-S03,365,debris,round1_confirmed_192
+figure3,F3-H-S04,33,debris,round1_confirmed_192
+figure3,F3-H-S04,41,debris,round1_confirmed_192
+figure3,F3-H-S04,46,debris,pass3_removals
+figure3,F3-H-S04,49,debris,pass3_merges
+figure3,F3-H-S04,68,debris (parent of debris piece),pass3_merges
+figure3,F3-H-S04,252,debris,pass3_removals
+figure3,F3-H-S04,255,debris,pass3_removals
+figure3,F3-H-S04,256,debris,pass3_removals
+figure3,F3-H-S04,257,debris,pass3_removals
+figure3,F3-H-S04,259,debris,pass3_removals
+figure3,F3-H-S04,264,debris,round2_blinded
+figure3,F3-H-S05,25,debris,pass3_removals
+figure3,F3-H-S05,35,debris,round1_confirmed_192
+figure3,F3-H-S05,45,debris,round1_blinded
+figure3,F3-H-S05,66,debris,pass3_removals
+figure3,F3-H-S05,127,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S05,286,debris,pass3_removals
+figure3,F3-H-S05,287,debris,round1_confirmed_192
+figure3,F3-H-S06,58,debris,round1_confirmed_192
+figure3,F3-H-S06,63,debris,round2_blinded
+figure3,F3-H-S06,70,debris,pass3_removals
+figure3,F3-H-S06,78,debris,pass3_removals
+figure3,F3-H-S06,97,debris,round1_confirmed_192
+figure3,F3-H-S06,100,debris,round1_confirmed_192
+figure3,F3-H-S06,188,debris,round2_blinded
+figure3,F3-H-S06,309,debris,pass3_merges
+figure3,F3-H-S06,389,debris,pass3_removals
+figure3,F3-H-S06,390,debris,pass3_removals
+figure3,F3-H-S06,392,debris,pass3_removals
+figure3,F3-H-S06,393,debris,round1_blinded
+figure3,F3-H-S06,394,debris,pass3_removals
+figure3,F3-H-S06,401,debris,pass3_removals
+figure3,F3-H-S06,404,debris,round2_blinded
+figure3,F3-H-S06,405,debris,round2_blinded
+figure3,F3-H-S06,406,debris,round2_blinded
+figure3,F3-H-S06,414,debris,round1_confirmed_192
+figure3,F3-H-S06,416,debris,round1_confirmed_192
+figure3,F3-H-S06,417,piece of a viable cell (merge),pass3_uncertain
+figure3,F3-H-S06,419,debris,pass3_removals
+figure3,F3-H-S06,420,debris,pass3_removals
+figure3,F3-H-S07,112,debris,round1_confirmed_192
+figure3,F3-H-S07,337,debris,pass3_removals
+figure3,F3-H-S08,33,debris,round2_blinded
+figure3,F3-H-S08,65,debris,pass3_removals
+figure3,F3-H-S08,95,debris,pass3_removals
+figure3,F3-H-S08,99,debris,pass3_removals
+figure3,F3-H-S08,116,debris,pass3_removals
+figure3,F3-H-S08,261,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S08,275,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S08,350,debris,pass3_removals
+figure3,F3-H-S08,352,debris,pass3_removals
+figure3,F3-H-S08,354,debris,pass3_removals
+figure3,F3-H-S08,356,debris,pass3_removals
+figure3,F3-H-S08,357,debris,pass3_removals
+figure3,F3-H-S08,367,debris,pass3_removals
+figure3,F3-H-S09,2,debris,pass3_removals
+figure3,F3-H-S09,6,debris,pass3_removals
+figure3,F3-H-S09,22,debris,round2_blinded
+figure3,F3-H-S09,46,debris,round1_confirmed_192
+figure3,F3-H-S09,56,debris,pass3_removals
+figure3,F3-H-S09,196,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S09,279,debris,pass3_removals
+figure3,F3-H-S09,294,debris,round1_blinded
+figure3,F3-H-S10,33,debris,pass3_removals
+figure3,F3-H-S10,167,debris,pass3_removals
+figure3,F3-H-S10,169,debris,round1_confirmed_192
+figure3,F3-H-S11,7,debris,pass3_removals
+figure3,F3-H-S11,8,debris,pass3_removals
+figure3,F3-H-S11,9,debris,round2_blinded
+figure3,F3-H-S11,10,debris,pass3_removals
+figure3,F3-H-S11,13,debris,round1_confirmed_192
+figure3,F3-H-S11,16,debris,pass3_removals
+figure3,F3-H-S11,22,debris,round2_blinded
+figure3,F3-H-S11,23,debris,pass3_removals
+figure3,F3-H-S11,30,debris,round1_blinded
+figure3,F3-H-S11,32,debris,pass3_removals
+figure3,F3-H-S11,34,debris,round1_confirmed_192
+figure3,F3-H-S11,38,debris,pass3_removals
+figure3,F3-H-S12,21,debris,pass3_removals
+figure3,F3-H-S12,105,debris,round1_blinded
+figure3,F3-H-S12,106,debris,pass3_removals
+figure3,F3-H-S13,6,debris,round1_confirmed_192
+figure3,F3-H-S13,86,debris,pass3_removals
+figure3,F3-H-S13,95,debris,pass3_removals
+figure3,F3-H-S13,117,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S13,191,debris,pass3_removals
+figure3,F3-H-S13,334,debris,pass3_merges
+figure3,F3-H-S13,373,piece of a viable cell (merge),pass3_uncertain
+figure3,F3-H-S13,458,debris,round2_blinded
+figure3,F3-H-S13,501,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S13,556,debris,pass3_removals
+figure3,F3-H-S13,557,debris,round1_confirmed_192
+figure3,F3-H-S13,558,debris,pass3_removals
+figure3,F3-H-S13,575,debris,pass3_removals
+figure3,F3-H-S13,576,debris,round1_blinded
+figure3,F3-H-S13,583,debris,pass3_removals
+figure3,F3-H-S14,147,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S14,259,debris,pass3_removals
+figure3,F3-H-S15,10,debris,pass3_removals
+figure3,F3-H-S15,22,debris,pass3_merges
+figure3,F3-H-S15,25,debris,pass3_removals
+figure3,F3-H-S15,37,debris,pass3_removals
+figure3,F3-H-S15,44,debris,pass3_removals
+figure3,F3-H-S15,70,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S15,92,debris,pass3_removals
+figure3,F3-H-S15,95,debris,pass3_removals
+figure3,F3-H-S15,96,debris,pass3_removals
+figure3,F3-H-S16,44,debris,pass3_removals
+figure3,F3-H-S16,69,debris,pass3_removals
+figure3,F3-H-S16,74,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S16,80,debris,pass3_merges
+figure3,F3-H-S16,89,debris,pass3_removals
+figure3,F3-H-S16,297,debris,pass3_removals
+figure3,F3-H-S16,300,debris,pass3_removals
+figure3,F3-H-S16,301,debris,pass3_removals
+figure3,F3-H-S17,12,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S17,29,debris,round1_confirmed_192
+figure3,F3-H-S17,67,debris,pass3_removals
+figure3,F3-H-S17,118,debris,round1_confirmed_192
+figure3,F3-H-S17,129,debris,pass3_merges
+figure3,F3-H-S17,165,debris,pass3_merges
+figure3,F3-H-S17,520,debris,pass3_removals
+figure3,F3-H-S17,521,debris,pass3_removals
+figure3,F3-H-S17,539,debris,round1_blinded
+figure3,F3-H-S17,557,debris,round1_confirmed_192
+figure3,F3-H-S17,558,debris,round1_confirmed_192
+figure3,F3-H-S18,6,debris,round2_blinded
+figure3,F3-H-S18,22,debris,pass3_removals
+figure3,F3-H-S18,34,debris,pass3_removals
+figure3,F3-H-S18,62,debris,pass3_removals
+figure3,F3-H-S18,72,debris,round2_blinded
+figure3,F3-H-S18,356,debris,pass3_removals
+figure3,F3-H-S18,362,debris,pass3_removals
+figure3,F3-H-S18,364,debris,pass3_removals
+figure3,F3-H-S18,365,debris,pass3_removals
+figure3,F3-H-S19,15,debris,round1_confirmed_192
+figure3,F3-H-S19,19,debris,pass3_removals
+figure3,F3-H-S19,89,debris,round1_confirmed_192
+figure3,F3-H-S19,108,debris,pass3_removals
+figure3,F3-H-S19,160,debris,round2_blinded
+figure3,F3-H-S19,188,debris,pass3_merges
+figure3,F3-H-S19,215,debris,round1_confirmed_192
+figure3,F3-H-S19,217,debris,pass3_removals
+figure3,F3-H-S19,358,debris,round1_confirmed_192
+figure3,F3-H-S19,363,debris,pass3_removals
+figure3,F3-H-S20,87,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S20,126,debris,round1_confirmed_192
+figure3,F3-H-S20,127,debris,round1_confirmed_192
+figure3,F3-H-S21,7,debris,pass3_removals
+figure3,F3-H-S21,29,debris,round1_confirmed_192
+figure3,F3-H-S21,130,debris,round1_confirmed_192
+figure3,F3-H-S21,132,debris,pass3_removals
+figure3,F3-H-S21,133,debris,round1_confirmed_192
+figure3,F3-H-S21,134,debris,round1_confirmed_192
+figure3,F3-H-S22,52,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S22,92,piece of a viable cell (merge),round2_blinded
+figure3,F3-H-S22,138,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S22,149,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S22,253,debris,pass3_removals
+figure3,F3-H-S22,255,debris,pass3_removals
+figure3,F3-H-S23,24,debris,round1_confirmed_192
+figure3,F3-H-S23,78,debris,round1_confirmed_192
+figure3,F3-H-S23,91,debris,round1_confirmed_192
+figure3,F3-H-S23,191,debris,pass3_removals
+figure3,F3-H-S23,200,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S23,203,debris,round1_confirmed_192
+figure3,F3-H-S23,220,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S23,237,debris,pass3_removals
+figure3,F3-H-S23,253,piece of a viable cell (merge),pass3_merges
+figure3,F3-H-S23,477,debris,pass3_removals
+figure3,F3-H-S23,478,debris,round1_confirmed_192
+figure3,F3-H-S23,479,debris,round1_confirmed_192
+figure3,F3-H-S23,480,debris,round1_confirmed_192
+figure3,F3-H-S23,483,debris,pass3_removals
+figure3,F3-H-S23,484,debris,pass3_removals
+figure3,F3-H-S23,486,debris,pass3_removals
+figure3,F3-H-S24,186,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S00,84,debris,round1_confirmed_192
+figure3,F3-L-S00,100,debris,round1_confirmed_192
+figure3,F3-L-S00,118,debris,round1_confirmed_192
+figure3,F3-L-S00,144,debris,pass3_removals
+figure3,F3-L-S00,271,debris,round2_blinded
+figure3,F3-L-S00,282,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S00,287,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S00,520,debris,round1_blinded
+figure3,F3-L-S00,671,debris,pass3_removals
+figure3,F3-L-S00,673,debris,pass3_removals
+figure3,F3-L-S00,684,debris,pass3_removals
+figure3,F3-L-S00,685,debris,round1_confirmed_192
+figure3,F3-L-S00,687,debris,round1_confirmed_192
+figure3,F3-L-S01,1,debris,pass3_removals
+figure3,F3-L-S01,2,debris,pass3_removals
+figure3,F3-L-S01,31,debris,pass3_removals
+figure3,F3-L-S01,35,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S01,82,debris,pass3_removals
+figure3,F3-L-S01,94,debris,pass3_removals
+figure3,F3-L-S01,97,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S01,104,debris,pass3_removals
+figure3,F3-L-S01,108,debris,pass3_removals
+figure3,F3-L-S01,164,debris (parent of debris piece),pass3_merges
+figure3,F3-L-S01,183,debris,pass3_removals
+figure3,F3-L-S01,216,debris,pass3_merges
+figure3,F3-L-S01,262,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S01,372,debris,pass3_removals
+figure3,F3-L-S01,379,debris,round1_confirmed_192
+figure3,F3-L-S01,381,debris,pass3_removals
+figure3,F3-L-S02,6,debris,pass3_removals
+figure3,F3-L-S02,7,debris,pass3_removals
+figure3,F3-L-S02,34,debris,pass3_removals
+figure3,F3-L-S02,35,debris,pass3_removals
+figure3,F3-L-S02,139,debris,pass3_removals
+figure3,F3-L-S03,5,debris,pass3_removals
+figure3,F3-L-S03,19,debris,round1_confirmed_192
+figure3,F3-L-S03,59,debris,pass3_removals
+figure3,F3-L-S03,91,debris,pass3_removals
+figure3,F3-L-S03,124,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S03,151,debris,pass3_removals
+figure3,F3-L-S03,177,debris,pass3_merges
+figure3,F3-L-S03,187,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S03,202,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S03,217,debris (parent of debris piece),pass3_merges
+figure3,F3-L-S03,372,debris,round1_confirmed_192
+figure3,F3-L-S03,667,debris,pass3_removals
+figure3,F3-L-S03,674,debris,round1_confirmed_192
+figure3,F3-L-S04,69,debris,pass3_removals
+figure3,F3-L-S04,77,debris,round1_confirmed_192
+figure3,F3-L-S04,78,debris,pass3_removals
+figure3,F3-L-S04,100,debris,pass3_removals
+figure3,F3-L-S04,126,debris,round1_confirmed_192
+figure3,F3-L-S04,161,debris,round1_confirmed_192
+figure3,F3-L-S04,167,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S04,319,debris,round1_confirmed_192
+figure3,F3-L-S04,324,debris,pass3_removals
+figure3,F3-L-S04,328,debris,pass3_removals
+figure3,F3-L-S04,331,debris,round1_confirmed_192
+figure3,F3-L-S04,333,debris,round1_confirmed_192
+figure3,F3-L-S04,335,debris,round1_confirmed_192
+figure3,F3-L-S05,22,debris,pass3_removals
+figure3,F3-L-S05,35,debris,pass3_removals
+figure3,F3-L-S05,37,debris,pass3_removals
+figure3,F3-L-S05,88,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S05,95,debris,round1_confirmed_192
+figure3,F3-L-S05,97,debris,round2_blinded
+figure3,F3-L-S05,105,debris,pass3_removals
+figure3,F3-L-S05,118,debris,pass3_removals
+figure3,F3-L-S05,165,debris,pass3_merges
+figure3,F3-L-S05,189,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S05,273,debris,round2_blinded
+figure3,F3-L-S05,432,debris,pass3_removals
+figure3,F3-L-S05,433,debris,pass3_removals
+figure3,F3-L-S06,5,debris,pass3_removals
+figure3,F3-L-S06,6,debris,pass3_removals
+figure3,F3-L-S06,15,debris,round1_confirmed_192
+figure3,F3-L-S06,21,debris,pass3_removals
+figure3,F3-L-S06,35,debris,round1_confirmed_192
+figure3,F3-L-S06,55,debris,pass3_removals
+figure3,F3-L-S06,86,debris,round1_confirmed_192
+figure3,F3-L-S06,210,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S06,250,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S06,381,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S06,383,debris,pass3_removals
+figure3,F3-L-S06,400,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S06,443,debris,round1_confirmed_192
+figure3,F3-L-S06,472,debris,round1_confirmed_192
+figure3,F3-L-S06,501,debris,pass3_merges
+figure3,F3-L-S06,505,debris,pass3_removals
+figure3,F3-L-S06,509,debris (parent of debris piece),pass3_merges
+figure3,F3-L-S06,614,debris,pass3_removals
+figure3,F3-L-S06,615,debris,round1_confirmed_192
+figure3,F3-L-S06,618,debris,pass3_removals
+figure3,F3-L-S06,619,debris,pass3_removals
+figure3,F3-L-S06,620,debris,pass3_removals
+figure3,F3-L-S06,622,debris,round1_confirmed_192
+figure3,F3-L-S06,625,debris,pass3_removals
+figure3,F3-L-S06,634,debris,pass3_removals
+figure3,F3-L-S06,640,debris,pass3_removals
+figure3,F3-L-S07,8,debris,pass3_merges
+figure3,F3-L-S07,12,debris,pass3_removals
+figure3,F3-L-S07,16,debris (parent of debris piece),pass3_merges
+figure3,F3-L-S07,30,debris,pass3_merges
+figure3,F3-L-S07,63,debris,round1_confirmed_192
+figure3,F3-L-S07,71,debris,pass3_removals
+figure3,F3-L-S07,87,debris,pass3_removals
+figure3,F3-L-S07,176,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S07,362,debris (parent of debris piece),pass3_merges
+figure3,F3-L-S07,365,debris,pass3_removals
+figure3,F3-L-S07,366,debris,round1_confirmed_192
+figure3,F3-L-S07,367,debris,pass3_removals
+figure3,F3-L-S07,374,debris,pass3_removals
+figure3,F3-L-S07,377,debris,round1_confirmed_192
+figure3,F3-L-S07,379,debris,round1_confirmed_192
+figure3,F3-L-S08,2,debris,round1_confirmed_192
+figure3,F3-L-S08,28,debris,pass3_uncertain
+figure3,F3-L-S08,115,debris,pass3_removals
+figure3,F3-L-S08,179,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S08,210,debris,pass3_merges
+figure3,F3-L-S08,247,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S08,259,debris,round2_blinded
+figure3,F3-L-S08,276,debris,pass3_removals
+figure3,F3-L-S08,348,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S08,362,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S08,387,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S08,475,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S08,861,debris,pass3_removals
+figure3,F3-L-S08,901,debris,round2_blinded
+figure3,F3-L-S08,922,debris,round1_confirmed_192
+figure3,F3-L-S08,958,piece of a viable cell (merge),pass3_uncertain
+figure3,F3-L-S08,1024,debris,round1_confirmed_192
+figure3,F3-L-S08,1036,debris,pass3_removals
+figure3,F3-L-S08,1060,debris,pass3_removals
+figure3,F3-L-S08,1082,debris,round1_confirmed_192
+figure3,F3-L-S08,1097,piece of a viable cell (merge),round2_blinded
+figure3,F3-L-S08,1104,debris,pass3_removals
+figure3,F3-L-S08,1107,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S08,1109,debris,round1_confirmed_192
+figure3,F3-L-S08,1108,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S08,1120,piece of a viable cell (merge),round2_blinded
+figure3,F3-L-S08,1137,debris,round1_confirmed_192
+figure3,F3-L-S08,1146,debris,round2_blinded
+figure3,F3-L-S09,50,debris,round2_blinded
+figure3,F3-L-S09,61,debris,pass3_removals
+figure3,F3-L-S09,67,debris,pass3_removals
+figure3,F3-L-S09,147,debris,pass3_merges
+figure3,F3-L-S09,283,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S09,321,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S09,329,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S09,382,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S09,388,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S09,393,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S09,484,debris,round2_blinded
+figure3,F3-L-S09,603,debris,pass3_removals
+figure3,F3-L-S09,1065,debris,pass3_removals
+figure3,F3-L-S09,1068,debris,round1_confirmed_192
+figure3,F3-L-S09,1069,debris,pass3_removals
+figure3,F3-L-S09,1070,debris,pass3_removals
+figure3,F3-L-S09,1072,debris,round1_confirmed_192
+figure3,F3-L-S09,1073,debris,pass3_removals
+figure3,F3-L-S09,1076,debris,pass3_removals
+figure3,F3-L-S09,1077,debris,pass3_removals
+figure3,F3-L-S09,1108,piece of a viable cell (merge),pass3_uncertain
+figure3,F3-L-S09,1110,piece of a viable cell (merge),round2_blinded
+figure3,F3-L-S09,1130,debris,pass3_removals
+figure3,F3-L-S10,46,debris,round1_confirmed_192
+figure3,F3-L-S10,47,debris,round1_confirmed_192
+figure3,F3-L-S10,64,debris,pass3_removals
+figure3,F3-L-S10,80,debris,round1_confirmed_192
+figure3,F3-L-S10,137,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S10,186,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S10,203,piece of a viable cell (merge),round2_blinded
+figure3,F3-L-S10,223,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S10,229,debris,pass3_removals
+figure3,F3-L-S10,237,debris,pass3_removals
+figure3,F3-L-S10,245,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S10,264,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S10,305,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S10,322,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S10,334,debris,round1_confirmed_192
+figure3,F3-L-S10,367,debris,pass3_merges
+figure3,F3-L-S10,407,debris,pass3_removals
+figure3,F3-L-S10,578,debris,round1_confirmed_192
+figure3,F3-L-S10,665,debris,pass3_removals
+figure3,F3-L-S10,668,debris (small neighbouring piece),pass3_uncertain
+figure3,F3-L-S10,669,debris,pass3_removals
+figure3,F3-L-S10,670,debris,pass3_removals
+figure3,F3-L-S10,671,debris,pass3_uncertain
+figure3,F3-L-S10,672,debris (small neighbouring piece),pass3_uncertain
+figure3,F3-L-S10,683,debris,pass3_removals
+figure3,F3-L-S10,687,debris,pass3_removals
+figure3,F3-L-S11,27,debris,pass3_removals
+figure3,F3-L-S11,32,debris,pass3_removals
+figure3,F3-L-S11,47,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S11,55,debris,pass3_removals
+figure3,F3-L-S11,62,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S11,79,debris,pass3_removals
+figure3,F3-L-S11,92,debris,pass3_removals
+figure3,F3-L-S11,112,debris,round2_blinded
+figure3,F3-L-S11,255,debris,pass3_removals
+figure3,F3-L-S11,256,debris,pass3_removals
+figure3,F3-L-S11,258,debris,pass3_removals
+figure3,F3-L-S11,259,debris,pass3_removals
+figure3,F3-L-S11,262,debris,pass3_removals
+figure3,F3-L-S11,264,debris,round2_blinded
+figure3,F3-L-S12,8,debris,pass3_removals
+figure3,F3-L-S12,10,debris,pass3_removals
+figure3,F3-L-S12,48,debris,round1_confirmed_192
+figure3,F3-L-S12,52,debris,round1_confirmed_192
+figure3,F3-L-S12,60,debris,round1_confirmed_192
+figure3,F3-L-S12,307,debris,round1_confirmed_192
+figure3,F3-L-S12,391,debris,pass3_merges
+figure3,F3-L-S12,410,debris (parent of debris piece),pass3_merges
+figure3,F3-L-S12,466,debris,pass3_removals
+figure3,F3-L-S12,520,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S12,596,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S12,969,debris,pass3_removals
+figure3,F3-L-S12,975,debris,round1_confirmed_192
+figure3,F3-L-S12,976,debris,round1_confirmed_192
+figure3,F3-L-S12,983,debris,pass3_removals
+figure3,F3-L-S12,998,debris,pass3_removals
+figure3,F3-L-S12,1005,debris,round2_blinded
+figure3,F3-L-S13,22,debris,pass3_removals
+figure3,F3-L-S13,44,debris,round1_confirmed_192
+figure3,F3-L-S13,61,debris,pass3_removals
+figure3,F3-L-S13,69,debris,pass3_removals
+figure3,F3-L-S13,98,debris (parent of debris piece),pass3_merges
+figure3,F3-L-S13,103,debris,round2_blinded
+figure3,F3-L-S13,106,debris,pass3_removals
+figure3,F3-L-S13,108,debris,pass3_merges
+figure3,F3-L-S13,122,debris,round1_confirmed_192
+figure3,F3-L-S13,170,debris (parent of debris piece),pass3_merges
+figure3,F3-L-S13,176,debris,pass3_merges
+figure3,F3-L-S13,181,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S13,220,debris,round2_blinded
+figure3,F3-L-S13,269,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S13,277,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S13,350,debris,pass3_removals
+figure3,F3-L-S13,351,debris,round1_confirmed_192
+figure3,F3-L-S13,352,debris,pass3_removals
+figure3,F3-L-S13,359,debris,pass3_removals
+figure3,F3-L-S13,366,debris,pass3_removals
+figure3,F3-L-S13,368,debris,round1_confirmed_192
+figure3,F3-L-S13,369,debris,pass3_removals
+figure3,F3-L-S14,7,debris,pass3_removals
+figure3,F3-L-S14,43,debris,pass3_removals
+figure3,F3-L-S14,62,debris,round1_blinded
+figure3,F3-L-S14,76,debris,round1_blinded
+figure3,F3-L-S14,88,debris,pass3_removals
+figure3,F3-L-S14,90,debris,pass3_removals
+figure3,F3-L-S14,109,debris,round1_confirmed_192
+figure3,F3-L-S14,151,debris,round1_confirmed_192
+figure3,F3-L-S14,154,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S14,159,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S14,381,debris,round1_confirmed_192
+figure3,F3-L-S14,382,debris,pass3_removals
+figure3,F3-L-S14,386,debris,pass3_removals
+figure3,F3-L-S14,390,debris,pass3_removals
+figure3,F3-L-S14,391,debris,round2_blinded
+figure3,F3-L-S14,393,debris,round1_confirmed_192
+figure3,F3-L-S15,8,debris,pass3_removals
+figure3,F3-L-S15,23,debris,round1_blinded
+figure3,F3-L-S15,33,debris,round2_blinded
+figure3,F3-L-S15,34,debris,round1_confirmed_192
+figure3,F3-L-S15,47,debris,pass3_removals
+figure3,F3-L-S15,51,debris,round1_blinded
+figure3,F3-L-S15,73,debris,pass3_removals
+figure3,F3-L-S15,74,debris,pass3_removals
+figure3,F3-L-S15,77,debris,pass3_removals
+figure3,F3-L-S15,132,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S16,3,debris,round2_blinded
+figure3,F3-L-S16,8,debris,pass3_removals
+figure3,F3-L-S16,9,debris,round1_confirmed_192
+figure3,F3-L-S16,11,debris,round1_confirmed_192
+figure3,F3-L-S16,52,debris,round2_blinded
+figure3,F3-L-S16,63,debris,round2_blinded
+figure3,F3-L-S16,68,debris,pass3_removals
+figure3,F3-L-S16,82,debris,pass3_removals
+figure3,F3-L-S16,127,debris,round2_blinded
+figure3,F3-L-S16,131,debris,round2_blinded
+figure3,F3-L-S16,143,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S16,148,debris,pass3_removals
+figure3,F3-L-S16,180,debris,pass3_merges
+figure3,F3-L-S16,192,debris,pass3_removals
+figure3,F3-L-S16,197,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S16,323,debris,round1_confirmed_192
+figure3,F3-L-S16,330,debris,pass3_removals
+figure3,F3-L-S16,456,debris,pass3_removals
+figure3,F3-L-S16,457,debris,round1_confirmed_192
+figure3,F3-L-S16,458,debris,pass3_removals
+figure3,F3-L-S16,459,debris,pass3_removals
+figure3,F3-L-S16,460,debris,pass3_removals
+figure3,F3-L-S16,461,debris,pass3_removals
+figure3,F3-L-S16,464,debris,pass3_removals
+figure3,F3-L-S16,465,debris,pass3_removals
+figure3,F3-L-S16,467,debris,pass3_removals
+figure3,F3-L-S16,474,debris,pass3_removals
+figure3,F3-L-S16,476,debris,pass3_removals
+figure3,F3-L-S16,478,debris,pass3_removals
+figure3,F3-L-S16,480,debris,round1_confirmed_192
+figure3,F3-L-S16,481,debris,round1_confirmed_192
+figure3,F3-L-S17,29,debris,pass3_removals
+figure3,F3-L-S17,39,debris,pass3_removals
+figure3,F3-L-S17,40,debris,pass3_removals
+figure3,F3-L-S17,51,debris,round2_blinded
+figure3,F3-L-S17,54,debris,pass3_removals
+figure3,F3-L-S17,66,debris,pass3_removals
+figure3,F3-L-S17,67,debris,pass3_removals
+figure3,F3-L-S17,89,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S17,103,debris,pass3_removals
+figure3,F3-L-S17,110,debris,pass3_removals
+figure3,F3-L-S17,120,debris,pass3_removals
+figure3,F3-L-S17,263,debris,round1_confirmed_192
+figure3,F3-L-S17,297,debris,pass3_removals
+figure3,F3-L-S17,304,debris,pass3_removals
+figure3,F3-L-S17,305,debris,pass3_removals
+figure3,F3-L-S17,307,debris,pass3_removals
+figure3,F3-L-S17,308,debris,pass3_removals
+figure3,F3-L-S17,312,debris,pass3_removals
+figure3,F3-L-S18,6,debris,round1_confirmed_192
+figure3,F3-L-S18,12,debris,pass3_removals
+figure3,F3-L-S18,43,debris,pass3_removals
+figure3,F3-L-S18,75,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S18,76,debris,pass3_removals
+figure3,F3-L-S18,87,debris,round1_confirmed_192
+figure3,F3-L-S18,88,debris,round2_blinded
+figure3,F3-L-S18,90,debris,round1_confirmed_192
+figure3,F3-L-S18,93,debris,round1_confirmed_192
+figure3,F3-L-S18,98,debris,pass3_removals
+figure3,F3-L-S18,103,debris,pass3_removals
+figure3,F3-L-S18,114,debris,round1_confirmed_192
+figure3,F3-L-S18,117,debris,pass3_removals
+figure3,F3-L-S18,118,debris,round1_confirmed_192
+figure3,F3-L-S18,120,debris,round1_confirmed_192
+figure3,F3-L-S18,131,debris,round1_confirmed_192
+figure3,F3-L-S18,138,debris,pass3_removals
+figure3,F3-L-S18,139,debris,pass3_removals
+figure3,F3-L-S18,141,debris,round1_confirmed_192
+figure3,F3-L-S18,146,debris,round1_blinded
+figure3,F3-L-S18,164,debris,round1_confirmed_192
+figure3,F3-L-S18,230,debris,round1_confirmed_192
+figure3,F3-L-S18,436,debris,round1_confirmed_192
+figure3,F3-L-S18,438,debris,pass3_removals
+figure3,F3-L-S18,439,debris,pass3_removals
+figure3,F3-L-S18,440,debris,pass3_removals
+figure3,F3-L-S18,441,debris,round1_confirmed_192
+figure3,F3-L-S18,444,debris,round1_confirmed_192
+figure3,F3-L-S18,445,debris,pass3_removals
+figure3,F3-L-S18,447,debris,pass3_removals
+figure3,F3-L-S18,450,debris,round1_confirmed_192
+figure3,F3-L-S18,452,debris,pass3_removals
+figure3,F3-L-S18,460,debris,pass3_removals
+figure3,F3-L-S19,9,debris,pass3_removals
+figure3,F3-L-S19,32,debris,pass3_removals
+figure3,F3-L-S19,54,debris,pass3_removals
+figure3,F3-L-S19,95,debris,pass3_removals
+figure3,F3-L-S19,102,debris,pass3_merges
+figure3,F3-L-S19,104,debris,round2_blinded
+figure3,F3-L-S19,106,debris (parent of debris piece),pass3_merges
+figure3,F3-L-S19,112,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S19,323,piece of a viable cell (merge),round2_blinded
+figure3,F3-L-S19,347,debris,pass3_removals
+figure3,F3-L-S19,352,debris,pass3_removals
+figure3,F3-L-S19,353,debris,pass3_removals
+figure3,F3-L-S19,363,debris,round1_confirmed_192
+figure3,F3-L-S20,27,debris,pass3_removals
+figure3,F3-L-S20,105,debris,round1_confirmed_192
+figure3,F3-L-S20,109,debris,pass3_removals
+figure3,F3-L-S20,111,debris,round1_confirmed_192
+figure3,F3-L-S20,115,debris,round2_blinded
+figure3,F3-L-S20,147,debris,pass3_removals
+figure3,F3-L-S20,156,debris,pass3_removals
+figure3,F3-L-S20,161,debris,round1_confirmed_192
+figure3,F3-L-S20,195,debris,round2_blinded
+figure3,F3-L-S20,214,debris,pass3_removals
+figure3,F3-L-S20,233,debris,pass3_removals
+figure3,F3-L-S20,267,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S20,269,debris,pass3_removals
+figure3,F3-L-S20,315,debris,pass3_removals
+figure3,F3-L-S20,349,debris,round1_confirmed_192
+figure3,F3-L-S20,403,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S20,436,debris,round1_confirmed_192
+figure3,F3-L-S20,543,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S20,732,debris,round1_confirmed_192
+figure3,F3-L-S20,733,debris,pass3_removals
+figure3,F3-L-S20,734,debris,round1_confirmed_192
+figure3,F3-L-S20,735,debris,round1_confirmed_192
+figure3,F3-L-S20,737,debris,round1_confirmed_192
+figure3,F3-L-S20,738,debris,pass3_removals
+figure3,F3-L-S20,739,debris,pass3_removals
+figure3,F3-L-S20,741,debris,pass3_removals
+figure3,F3-L-S20,742,debris,pass3_removals
+figure3,F3-L-S20,743,debris,pass3_removals
+figure3,F3-L-S20,744,debris,pass3_removals
+figure3,F3-L-S20,745,debris,pass3_removals
+figure3,F3-L-S20,746,debris,pass3_removals
+figure3,F3-L-S20,747,debris,pass3_removals
+figure3,F3-L-S20,751,debris,pass3_removals
+figure3,F3-L-S20,752,debris,round1_confirmed_192
+figure3,F3-L-S20,754,debris,round1_blinded
+figure3,F3-L-S20,755,debris,pass3_removals
+figure3,F3-L-S20,758,debris,pass3_removals
+figure3,F3-L-S20,762,debris,pass3_removals
+figure3,F3-L-S20,769,debris,round1_confirmed_192
+figure3,F3-L-S20,770,debris,round1_confirmed_192
+figure3,F3-L-S20,771,debris,pass3_removals
+figure3,F3-L-S21,20,debris,pass3_removals
+figure3,F3-L-S21,96,debris,pass3_removals
+figure3,F3-L-S21,146,debris,pass3_removals
+figure3,F3-L-S21,166,debris,pass3_removals
+figure3,F3-L-S21,167,debris,pass3_removals
+figure3,F3-L-S21,188,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S21,198,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S21,202,debris,pass3_merges
+figure3,F3-L-S21,211,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S21,220,debris,round2_blinded
+figure3,F3-L-S21,256,debris,round2_blinded
+figure3,F3-L-S21,271,debris,pass3_removals
+figure3,F3-L-S21,386,debris,pass3_removals
+figure3,F3-L-S21,417,debris,round1_confirmed_192
+figure3,F3-L-S21,539,debris,pass3_removals
+figure3,F3-L-S21,703,debris,pass3_removals
+figure3,F3-L-S21,705,debris,pass3_removals
+figure3,F3-L-S21,706,debris,pass3_removals
+figure3,F3-L-S21,708,debris,pass3_removals
+figure3,F3-L-S21,709,debris,pass3_removals
+figure3,F3-L-S21,711,debris,pass3_removals
+figure3,F3-L-S21,740,debris,round1_confirmed_192
+figure3,F3-L-S22,6,debris,pass3_removals
+figure3,F3-L-S22,19,debris,round1_confirmed_192
+figure3,F3-L-S22,21,debris,round1_confirmed_192
+figure3,F3-L-S22,26,debris,pass3_removals
+figure3,F3-L-S22,31,debris,pass3_removals
+figure3,F3-L-S22,36,debris,round1_confirmed_192
+figure3,F3-L-S22,38,debris,pass3_removals
+figure3,F3-L-S22,55,debris,round1_confirmed_192
+figure3,F3-L-S22,67,debris,round1_confirmed_192
+figure3,F3-L-S22,84,debris,pass3_removals
+figure3,F3-L-S22,86,piece of a viable cell (merge),round2_blinded
+figure3,F3-L-S22,388,debris,pass3_removals
+figure3,F3-L-S22,394,debris,round1_confirmed_192
+figure3,F3-L-S22,406,debris,round2_blinded
+figure3,F3-L-S22,410,debris,round1_confirmed_192
+figure3,F3-L-S23,29,debris,round1_blinded
+figure3,F3-L-S23,34,debris,pass3_removals
+figure3,F3-L-S23,40,debris,pass3_removals
+figure3,F3-L-S23,53,debris,pass3_merges
+figure3,F3-L-S23,63,debris,pass3_removals
+figure3,F3-L-S23,66,debris (parent of debris piece),pass3_merges
+figure3,F3-L-S23,86,debris,pass3_removals
+figure3,F3-L-S23,100,debris,pass3_removals
+figure3,F3-L-S23,105,debris,pass3_removals
+figure3,F3-L-S23,116,debris,pass3_removals
+figure3,F3-L-S23,264,debris,round1_confirmed_192
+figure3,F3-L-S23,298,debris,pass3_removals
+figure3,F3-L-S23,303,debris,pass3_removals
+figure3,F3-L-S23,305,debris,pass3_removals
+figure3,F3-L-S23,307,debris,pass3_removals
+figure3,F3-L-S23,308,debris,pass3_removals
+figure3,F3-L-S23,309,debris,pass3_removals
+figure3,F3-L-S23,313,debris,pass3_removals
+figure3,F3-L-S24,26,debris,pass3_removals
+figure3,F3-L-S24,37,debris,pass3_removals
+figure3,F3-L-S24,42,debris,round1_blinded
+figure3,F3-L-S24,45,debris,round2_blinded
+figure3,F3-L-S24,47,debris,pass3_removals
+figure3,F3-L-S24,58,debris,round1_confirmed_192
+figure3,F3-L-S24,77,debris,round2_blinded
+figure3,F3-L-S24,80,debris,pass3_removals
+figure3,F3-L-S24,108,piece of a viable cell (merge),round2_blinded
+figure3,F3-L-S24,136,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S24,151,piece of a viable cell (merge),pass3_merges
+figure3,F3-L-S24,213,debris,pass3_removals
+figure3,F3-L-S24,214,debris,pass3_removals
+figure3,F3-L-S24,215,debris,round1_confirmed_192
+figure3,F3-L-S24,218,debris,round1_confirmed_192
+figure3,F3-L-S24,220,debris,round2_blinded
+figure3,F3-L-S24,222,debris,round1_confirmed_192
+figure3,F3-L-S24,223,debris,round1_confirmed_192
+figure3,F3-L-S24,224,debris,round1_confirmed_192
+figure3,F3-L-S24,225,debris,round1_confirmed_192

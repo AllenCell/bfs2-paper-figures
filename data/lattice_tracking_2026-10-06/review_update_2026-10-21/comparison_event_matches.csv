@@ -1,0 +1,586 @@
+case_id,reference_mother,timepoint,matched,prediction_parent,daughter_start,distance_um,radius_um,earliest_birth,latest_birth,tracker,reference_class
+"T222:parent5:children376,380",0,221,True,5.0,222.0,0.0,8.0,221,223,BFS original,real_division
+"T172:parent6:children246,247",0,171,True,6.0,172.0,0.0,8.0,171,173,BFS original,real_division
+"T141:parent7:children186,187",0,140,True,7.0,141.0,0.0,8.0,140,142,BFS original,real_division
+"T192:parent8:children291,294",0,191,True,8.0,192.0,0.0,8.0,191,193,BFS original,real_division
+"T192:parent9:children292,296",0,191,True,9.0,192.0,0.0,8.0,191,193,BFS original,real_division
+"T105:parent10:children147,148",0,104,True,10.0,105.0,0.0,8.0,104,106,BFS original,real_division
+"T148:parent11:children195,196",0,147,True,11.0,148.0,0.0,8.0,147,149,BFS original,real_division
+"T224:parent12:children388,389",0,223,True,12.0,224.0,0.0,8.0,223,225,BFS original,real_division
+"T245:parent13:children433,435",0,244,True,13.0,245.0,0.0,8.0,244,246,BFS original,real_division
+"T130:parent15:children171,172",0,129,True,15.0,130.0,0.0,8.0,129,131,BFS original,real_division
+"T190:parent16:children285,288",0,189,True,16.0,190.0,0.0,8.0,189,191,BFS original,real_division
+"T298:parent18:children502,505",0,297,True,18.0,298.0,0.0,8.0,297,299,BFS original,real_division
+"T194:parent19:children301,308",0,193,True,19.0,194.0,0.0,8.0,193,195,BFS original,real_division
+"T202:parent21:children328,330",0,201,True,21.0,202.0,0.0,8.0,201,203,BFS original,real_division
+"T171:parent22:children243,245",0,170,True,22.0,171.0,0.0,8.0,170,172,BFS original,real_division
+"T187:parent23:children276,277",0,186,True,23.0,187.0,0.0,8.0,186,188,BFS original,real_division
+"T175:parent25:children252,253",0,174,True,25.0,175.0,0.0,8.0,174,176,BFS original,real_division
+"T285:parent26:children479,482",0,284,True,26.0,285.0,0.0,8.0,284,286,BFS original,real_division
+"T104:parent29:children144,146",0,103,True,29.0,104.0,0.0,8.0,103,105,BFS original,real_division
+"T227:parent30:children397,398",0,226,True,30.0,227.0,0.0,8.0,226,228,BFS original,real_division
+"T229:parent31:children405,411",0,228,True,31.0,229.0,0.0,8.0,228,230,BFS original,real_division
+"T138:parent32:children178,179",0,137,True,32.0,138.0,0.0,8.0,137,139,BFS original,real_division
+"T199:parent34:children317,321",0,198,True,34.0,199.0,0.0,8.0,198,200,BFS original,real_division
+"T290:parent35:children495,496",0,289,True,35.0,290.0,0.0,8.0,289,291,BFS original,real_division
+"T198:parent37:children315,316",0,197,True,37.0,198.0,0.0,8.0,197,199,BFS original,real_division
+"T276:parent38:children463,464",0,275,True,38.0,276.0,0.0,8.0,275,277,BFS original,real_division
+"T206:parent39:children337,339",0,205,True,39.0,206.0,0.0,8.0,205,207,BFS original,real_division
+"T169:parent41:children237,240",0,168,True,41.0,169.0,0.0,8.0,168,170,BFS original,real_division
+"T131:parent44:children173,174",0,130,True,44.0,131.0,0.0,8.0,130,132,BFS original,real_division
+"T223:parent45:children382,384",0,222,True,45.0,223.0,0.0,8.0,222,224,BFS original,real_division
+"T221:parent46:children373,374",0,220,True,46.0,221.0,0.0,8.0,220,222,BFS original,real_division
+"T182:parent47:children263,264",0,181,True,47.0,182.0,0.0,8.0,181,183,BFS original,real_division
+"T139:parent48:children180,185",0,138,True,48.0,139.0,0.0,8.0,138,140,BFS original,real_division
+"T113:parent49:children161,163",0,112,True,49.0,113.0,0.0,8.0,112,114,BFS original,real_division
+"T167:parent50:children229,231",0,166,True,50.0,167.0,0.0,8.0,166,168,BFS original,real_division
+"T193:parent51:children297,300",0,192,True,51.0,193.0,0.0,8.0,192,194,BFS original,real_division
+"T148:parent52:children197,199",0,147,True,52.0,148.0,0.0,8.0,147,149,BFS original,real_division
+"T172:parent53:children248,249",0,171,True,53.0,172.0,0.0,8.0,171,173,BFS original,real_division
+"T221:parent54:children372,375",0,220,True,54.0,221.0,0.0,8.0,220,222,BFS original,real_division
+"T111:parent56:children159,160",0,110,True,56.0,111.0,0.0,8.0,110,112,BFS original,real_division
+"T157:parent57:children208,209",0,156,True,57.0,157.0,0.0,8.0,156,158,BFS original,real_division
+"T229:parent61:children406,410",0,228,True,61.0,229.0,0.0,8.0,228,230,BFS original,real_division
+"T232:parent62:children416,417",0,231,True,62.0,232.0,0.0,8.0,231,233,BFS original,real_division
+"T289:parent63:children491,492",0,288,True,63.0,289.0,0.0,8.0,288,290,BFS original,real_division
+"T143:parent64:children189,190",0,142,True,64.0,143.0,0.0,8.0,142,144,BFS original,real_division
+"T157:parent65:children210,212",0,156,True,65.0,157.0,0.0,8.0,156,158,BFS original,real_division
+"T194:parent66:children302,303",0,193,True,66.0,194.0,0.0,8.0,193,195,BFS original,real_division
+"T236:parent67:children425,426",0,235,True,67.0,236.0,0.0,8.0,235,237,BFS original,real_division
+"T289:parent68:children489,493",0,288,True,68.0,289.0,0.0,8.0,288,290,BFS original,real_division
+"T182:parent71:children266,268",0,181,True,71.0,182.0,0.0,8.0,181,183,BFS original,real_division
+"T143:parent72:children191,192",0,142,True,72.0,143.0,0.0,8.0,142,144,BFS original,real_division
+"T168:parent73:children232,233",0,167,True,73.0,168.0,0.0,8.0,167,169,BFS original,real_division
+"T247:parent74:children438,439",0,246,True,74.0,247.0,0.0,8.0,246,248,BFS original,real_division
+"T196:parent75:children311,313",0,195,True,75.0,196.0,0.0,8.0,195,197,BFS original,real_division
+"T213:parent76:children353,354",0,212,True,76.0,213.0,0.0,8.0,212,214,BFS original,real_division
+"T102:parent77:children141,142",0,101,True,77.0,102.0,0.0,8.0,101,103,BFS original,real_division
+"T107:parent78:children151,153",0,106,True,78.0,107.0,0.0,8.0,106,108,BFS original,real_division
+"T209:parent81:children345,346",0,208,True,81.0,209.0,0.0,8.0,208,210,BFS original,real_division
+"T189:parent83:children281,284",0,188,True,83.0,189.0,0.0,8.0,188,190,BFS original,real_division
+"T109:parent84:children155,156",0,108,True,84.0,109.0,0.0,8.0,108,110,BFS original,real_division
+"T280:parent85:children473,475",0,279,True,85.0,280.0,0.0,8.0,279,281,BFS original,real_division
+"T237:parent86:children427,429",0,236,True,86.0,237.0,0.0,8.0,236,238,BFS original,real_division
+"T182:parent88:children265,269",0,181,True,88.0,182.0,0.0,8.0,181,183,BFS original,real_division
+"T162:parent89:children220,221",0,161,True,89.0,162.0,0.0,8.0,161,163,BFS original,real_division
+"T165:parent92:children224,225",0,164,True,92.0,165.0,0.0,8.0,164,166,BFS original,real_division
+"T200:parent93:children323,324",0,199,True,93.0,200.0,0.0,8.0,199,201,BFS original,real_division
+"T190:parent94:children286,287",0,189,True,94.0,190.0,0.0,8.0,189,191,BFS original,real_division
+"T146:parent95:children193,194",0,145,True,95.0,146.0,0.0,8.0,145,147,BFS original,real_division
+"T237:parent96:children428,508",0,236,True,96.0,237.0,0.0,8.0,236,238,BFS original,real_division
+"T199:parent97:children318,319",0,198,True,97.0,199.0,0.0,8.0,198,200,BFS original,real_division
+"T188:parent99:children278,279",0,187,True,99.0,188.0,0.0,8.0,187,189,BFS original,real_division
+"T169:parent100:children238,239",0,168,True,100.0,169.0,0.0,8.0,168,170,BFS original,real_division
+"T164:parent101:children222,223",0,163,True,101.0,164.0,0.0,8.0,163,165,BFS original,real_division
+"T192:parent103:children293,295",0,191,True,103.0,192.0,0.0,8.0,191,193,BFS original,real_division
+"T194:parent105:children306,309",0,193,True,105.0,194.0,0.0,8.0,193,195,BFS original,real_division
+"T189:parent111:children282,283",0,188,True,111.0,189.0,0.0,8.0,188,190,BFS original,real_division
+"T184:parent112:children271,272",0,183,True,112.0,184.0,0.0,8.0,183,185,BFS original,real_division
+"T148:parent114:children198,200",0,147,True,114.0,148.0,0.0,8.0,147,149,BFS original,real_division
+"T285:parent116:children481,483",0,284,True,116.0,285.0,0.0,8.0,284,286,BFS original,real_division
+"T205:parent117:children334,335",0,204,True,117.0,205.0,0.0,8.0,204,206,BFS original,real_division
+"T207:parent119:children340,341",0,206,True,119.0,207.0,0.0,8.0,206,208,BFS original,real_division
+"T170:parent120:children241,242",0,169,True,120.0,170.0,0.0,8.0,169,171,BFS original,real_division
+"T218:parent121:children362,364",0,217,True,121.0,218.0,0.0,8.0,217,219,BFS original,real_division
+"T229:parent123:children407,409",0,228,True,123.0,229.0,0.0,8.0,228,230,BFS original,real_division
+"T101:parent124:children139,140",0,100,True,124.0,101.0,0.0,8.0,100,102,BFS original,real_division
+"T227:parent125:children401,404",0,226,True,125.0,227.0,0.0,8.0,226,228,BFS original,real_division
+"T173:parent126:children250,251",0,172,True,126.0,173.0,0.0,8.0,172,174,BFS original,real_division
+"T149:parent127:children201,202",0,148,True,127.0,149.0,0.0,8.0,148,150,BFS original,real_division
+"T223:parent129:children385,387",0,222,True,129.0,223.0,0.0,8.0,222,224,BFS original,real_division
+"T157:parent130:children211,213",0,156,True,130.0,157.0,0.0,8.0,156,158,BFS original,real_division
+"T226:parent131:children393,394",0,225,True,131.0,226.0,0.0,8.0,225,227,BFS original,real_division
+"T235:parent132:children423,424",0,234,True,132.0,235.0,0.0,8.0,234,236,BFS original,real_division
+"T219:parent133:children365,367",0,218,True,133.0,219.0,0.0,8.0,218,220,BFS original,real_division
+"T260:parent134:children454,455",0,259,True,134.0,260.0,0.0,8.0,259,261,BFS original,real_division
+"T193:parent135:children298,299",0,192,True,135.0,193.0,0.0,8.0,192,194,BFS original,real_division
+"T210:parent136:children347,351",0,210,True,136.0,210.0,0.0,8.0,210,212,BFS original,real_division
+"T200:parent137:children325,506",0,199,True,137.0,200.0,0.0,8.0,199,201,BFS original,real_division
+"T286:parent138:children484,485",0,285,True,138.0,286.0,0.0,8.0,285,287,BFS original,real_division
+"T109:parent145:children154,157",0,108,True,145.0,109.0,0.0,8.0,108,110,BFS original,real_division
+"T290:parent147:children494,497",0,289,True,147.0,290.0,0.0,8.0,289,291,BFS original,real_division
+"T161:parent207:children218,219",0,160,True,207.0,161.0,0.0,8.0,160,162,BFS original,real_division
+"T166:parent216:children227,228",0,165,True,216.0,166.0,0.0,8.0,165,167,BFS original,real_division
+"T176:parent244:children257,258",0,175,True,244.0,176.0,0.0,8.0,175,177,BFS original,real_division
+"T227:parent381:children400,402",0,226,True,381.0,227.0,0.0,8.0,226,228,BFS original,real_division
+"T257:parent445:children450,451",0,256,True,445.0,257.0,0.0,8.0,256,258,BFS original,real_division
+"HOCT:T120:parent110:children177,178",0,119,False,,,,8.0,119,121,BFS original,real_division
+v4_T269_426_merge,0,269,False,,,,8.0,269,271,BFS original,non_division
+v4_T277_406_merge,0,277,False,,,,8.0,277,279,BFS original,non_division
+v4_T215_132_G2,0,214,False,,,,8.0,214,216,BFS original,non_division
+rc_T136_bead,0,136,False,,,,8.0,136,138,BFS original,non_division
+rc_T219_bead,0,219,False,,,,8.0,219,221,BFS original,non_division
+rc_T257_bead,0,257,False,,,,8.0,257,259,BFS original,non_division
+rc_T294_bead,0,294,False,,,,8.0,294,296,BFS original,non_division
+rc_T225_371_bead,0,224,False,,,,8.0,224,226,BFS original,non_division
+f3_T218_54_prophase,0,218,False,,,,8.0,218,220,BFS original,non_division
+f3_T194_93_prophase,0,194,False,,,,8.0,194,199,BFS original,non_division
+v4d_T190_273_bead_debris,0,190,False,,,,8.0,190,192,BFS original,non_division
+v4d_T233_301_bead,0,233,False,,,,8.0,233,235,BFS original,non_division
+v4d_T297_98_segsplit,0,297,False,,,,8.0,297,299,BFS original,non_division
+"T278:parent347:children468,469",0,277,True,347.0,278.0,0.0,8.0,277,279,BFS original,non_division
+"HOCT:T104:parent25:children145,146",0,103,False,,,,8.0,103,105,BFS original,non_division
+"HOCT:T119:parent84:children175,176",0,118,False,,,,8.0,118,120,BFS original,non_division
+"HOCT:T126:parent138:children181,182",0,125,False,,,,8.0,125,127,BFS original,non_division
+"HOCT:T127:parent46:children183,185",0,126,False,,,,8.0,126,128,BFS original,non_division
+"HOCT:T139:parent135:children205,206",0,138,False,,,,8.0,138,140,BFS original,non_division
+"HOCT:T143:parent48:children209,210",0,142,False,,,,8.0,142,144,BFS original,non_division
+"HOCT:T151:parent201:children229,230",0,150,False,,,,8.0,150,152,BFS original,non_division
+"HOCT:T172:parent132:children284,285",0,171,False,,,,8.0,171,173,BFS original,non_division
+"HOCT:T180:parent202:children300,301",0,179,False,,,,8.0,179,181,BFS original,non_division
+"HOCT:T181:parent114:children302,303",0,180,False,,,,8.0,180,182,BFS original,non_division
+"HOCT:T182:parent230:children306,307",0,181,False,,,,8.0,181,183,BFS original,non_division
+"HOCT:T183:parent231:children314,315",0,182,False,,,,8.0,182,184,BFS original,non_division
+"HOCT:T186:parent105:children324,325",0,185,False,,,,8.0,185,187,BFS original,non_division
+"HOCT:T186:parent301:children322,323",0,185,False,,,,8.0,185,187,BFS original,non_division
+"HOCT:T186:parent307:children320,321",0,185,False,,,,8.0,185,187,BFS original,non_division
+"HOCT:T191:parent262:children341,342",0,190,False,,,,8.0,190,192,BFS original,non_division
+"HOCT:T194:parent251:children362,363",0,193,False,,,,8.0,193,195,BFS original,non_division
+"HOCT:T194:parent318:children358,359",0,193,False,,,,8.0,193,195,BFS original,non_division
+"HOCT:T197:parent257:children370,371",0,196,False,,,,8.0,196,198,BFS original,non_division
+"HOCT:T205:parent314:children390,391",0,204,False,,,,8.0,204,206,BFS original,non_division
+"HOCT:T213:parent321:children412,413",0,212,False,,,,8.0,212,214,BFS original,non_division
+"HOCT:T215:parent358:children418,419",0,214,False,,,,8.0,214,216,BFS original,non_division
+"HOCT:T219:parent323:children431,436",0,218,False,,,,8.0,218,220,BFS original,non_division
+"HOCT:T222:parent104:children449,450",0,221,False,,,,8.0,221,223,BFS original,non_division
+"HOCT:T222:parent419:children448,451",0,221,False,,,,8.0,221,223,BFS original,non_division
+"HOCT:T225:parent33:children462,463",0,224,False,,,,8.0,224,226,BFS original,non_division
+"HOCT:T225:parent431:children464,465",0,224,False,,,,8.0,224,226,BFS original,non_division
+"HOCT:T225:parent64:children466,467",0,224,False,,,,8.0,224,226,BFS original,non_division
+"HOCT:T228:parent453:children483,484",0,227,False,,,,8.0,227,229,BFS original,non_division
+"HOCT:T229:parent118:children491,492",0,228,False,,,,8.0,228,230,BFS original,non_division
+"HOCT:T243:parent199:children523,524",0,242,False,,,,8.0,242,244,BFS original,non_division
+"HOCT:T245:parent407:children527,528",0,244,False,,,,8.0,244,246,BFS original,non_division
+"HOCT:T246:parent437:children530,531",0,245,False,,,,8.0,245,247,BFS original,non_division
+"HOCT:T252:parent176:children541,542",0,251,False,,,,8.0,251,253,BFS original,non_division
+"HOCT:T252:parent524:children539,540",0,251,False,,,,8.0,251,253,BFS original,non_division
+"HOCT:T254:parent96:children546,549",0,253,False,,,,8.0,253,255,BFS original,non_division
+"HOCT:T276:parent569:children581,582",0,275,False,,,,8.0,275,277,BFS original,non_division
+"HOCT:T277:parent448:children584,585",0,276,False,,,,8.0,276,278,BFS original,non_division
+"HOCT:T280:parent582:children600,601",0,279,False,,,,8.0,279,281,BFS original,non_division
+"HOCT:T283:parent65:children605,606",0,282,False,,,,8.0,282,284,BFS original,non_division
+"HOCT:T285:parent108:children610,611",0,284,False,,,,8.0,284,286,BFS original,non_division
+"HOCT:T286:parent37:children616,617",0,285,False,,,,8.0,285,287,BFS original,non_division
+"HOCT:T289:parent584:children628,629",0,288,False,,,,8.0,288,290,BFS original,non_division
+"HOCT:T291:parent490:children634,635",0,290,False,,,,8.0,290,292,BFS original,non_division
+"HOCT:T295:parent391:children638,639",0,294,False,,,,8.0,294,296,BFS original,non_division
+"HOCT:T298:parent483:children646,647",0,297,False,,,,8.0,297,299,BFS original,non_division
+"HOCT:T299:parent639:children650,651",0,298,False,,,,8.0,298,300,BFS original,non_division
+"HOCT:T125:parent98:children179,180",0,124,False,,,,8.0,124,126,BFS original,non_division
+"HOCT:T151:parent196:children231,232",0,150,False,,,,8.0,150,152,BFS original,non_division
+"HOCT:T155:parent112:children238,239",0,154,False,,,,8.0,154,156,BFS original,non_division
+"HOCT:T166:parent43:children259,260",0,165,False,,,,8.0,165,167,BFS original,non_division
+"HOCT:T185:parent179:children317,318",0,184,False,,,,8.0,184,186,BFS original,non_division
+"HOCT:T189:parent288:children332,333",0,188,False,,,,8.0,188,190,BFS original,non_division
+"HOCT:T190:parent127:children338,339",0,189,False,,,,8.0,189,191,BFS original,non_division
+"HOCT:T190:parent327:children334,337",0,189,False,,,,8.0,189,191,BFS original,non_division
+"HOCT:T196:parent99:children366,367",0,195,False,,,,8.0,195,197,BFS original,non_division
+"HOCT:T199:parent362:children377,378",0,198,False,,,,8.0,198,200,BFS original,non_division
+"HOCT:T200:parent347:children382,383",0,199,False,,,,8.0,199,201,BFS original,non_division
+"HOCT:T200:parent42:children380,381",0,199,False,,,,8.0,199,201,BFS original,non_division
+"HOCT:T205:parent303:children393,394",0,204,False,,,,8.0,204,206,BFS original,non_division
+"HOCT:T208:parent363:children403,404",0,207,False,,,,8.0,207,209,BFS original,non_division
+"HOCT:T210:parent111:children407,408",0,209,False,,,,8.0,209,211,BFS original,non_division
+"HOCT:T215:parent333:children420,421",0,214,False,,,,8.0,214,216,BFS original,non_division
+"HOCT:T220:parent285:children437,438",0,219,False,,,,8.0,219,221,BFS original,non_division
+"HOCT:T223:parent209:children452,453",0,222,False,,,,8.0,222,224,BFS original,non_division
+"HOCT:T227:parent131:children480,481",0,226,False,,,,8.0,226,228,BFS original,non_division
+"HOCT:T229:parent191:children485,486",0,228,False,,,,8.0,228,230,BFS original,non_division
+"HOCT:T229:parent266:children487,488",0,228,False,,,,8.0,228,230,BFS original,non_division
+"HOCT:T232:parent451:children499,500",0,231,False,,,,8.0,231,233,BFS original,non_division
+"HOCT:T233:parent88:children501,502",0,232,False,,,,8.0,232,234,BFS original,non_division
+"HOCT:T240:parent415:children517,518",0,239,False,,,,8.0,239,241,BFS original,non_division
+"HOCT:T251:parent478:children534,535",0,250,False,,,,8.0,250,252,BFS original,non_division
+"HOCT:T253:parent527:children544,545",0,252,False,,,,8.0,252,254,BFS original,non_division
+"HOCT:T276:parent207:children578,579",0,275,False,,,,8.0,275,277,BFS original,non_division
+"HOCT:T285:parent588:children612,614",0,284,False,,,,8.0,284,286,BFS original,non_division
+"T222:parent5:children376,380",0,221,True,5.0,222.0,0.0007403511250400152,8.0,221,223,BFS rerun,real_division
+"T172:parent6:children246,247",0,171,True,8.0,172.0,0.00022642055822310684,8.0,171,173,BFS rerun,real_division
+"T141:parent7:children186,187",0,140,True,6.0,141.0,0.000244850040408688,8.0,140,142,BFS rerun,real_division
+"T192:parent8:children291,294",0,191,True,7.0,192.0,0.0009109702025262314,8.0,191,193,BFS rerun,real_division
+"T192:parent9:children292,296",0,191,True,9.0,192.0,0.0005478609930781518,8.0,191,193,BFS rerun,real_division
+"T105:parent10:children147,148",0,104,True,11.0,105.0,0.000702989398133048,8.0,104,106,BFS rerun,real_division
+"T148:parent11:children195,196",0,147,True,14.0,148.0,0.0002621344137478982,8.0,147,149,BFS rerun,real_division
+"T224:parent12:children388,389",0,223,True,12.0,224.0,0.0014200139684772673,8.0,223,225,BFS rerun,real_division
+"T245:parent13:children433,435",0,244,True,13.0,245.0,0.010000802964034484,8.0,244,246,BFS rerun,real_division
+"T130:parent15:children171,172",0,129,True,20.0,130.0,0.00041769116769959264,8.0,129,131,BFS rerun,real_division
+"T190:parent16:children285,288",0,189,True,17.0,190.0,0.00046435003850809264,8.0,189,191,BFS rerun,real_division
+"T298:parent18:children502,505",0,297,True,16.0,298.0,0.002738702988835304,8.0,297,299,BFS rerun,real_division
+"T194:parent19:children301,308",0,193,True,19.0,194.0,0.00033234356087783975,8.0,193,195,BFS rerun,real_division
+"T202:parent21:children328,330",0,201,True,25.0,202.0,0.001293917810790019,8.0,201,203,BFS rerun,real_division
+"T171:parent22:children243,245",0,170,True,22.0,171.0,0.0011507689084571354,8.0,170,172,BFS rerun,real_division
+"T187:parent23:children276,277",0,186,True,23.0,187.0,0.000295697347135924,8.0,186,188,BFS rerun,real_division
+"T175:parent25:children252,253",0,174,True,29.0,175.0,0.0007802752659711278,8.0,174,176,BFS rerun,real_division
+"T285:parent26:children479,482",0,284,True,24.0,285.0,0.00077289055557717,8.0,284,286,BFS rerun,real_division
+"T104:parent29:children144,146",0,103,True,28.0,104.0,0.0012695209669069383,8.0,103,105,BFS rerun,real_division
+"T227:parent30:children397,398",0,226,True,31.0,227.0,0.02345078696460665,8.0,226,228,BFS rerun,real_division
+"T229:parent31:children405,411",0,228,True,34.0,229.0,0.00015226737307076535,8.0,228,230,BFS rerun,real_division
+"T138:parent32:children178,179",0,137,True,33.0,138.0,0.0005763213403299036,8.0,137,139,BFS rerun,real_division
+"T199:parent34:children317,321",0,198,True,35.0,199.0,0.0007248002606293424,8.0,198,200,BFS rerun,real_division
+"T290:parent35:children495,496",0,289,True,32.0,290.0,0.00019494281484978815,8.0,289,291,BFS rerun,real_division
+"T198:parent37:children315,316",0,197,True,36.0,198.0,0.0006387532859803982,8.0,197,199,BFS rerun,real_division
+"T276:parent38:children463,464",0,275,True,37.0,276.0,0.0003949401122304726,8.0,275,277,BFS rerun,real_division
+"T206:parent39:children337,339",0,205,True,38.0,206.0,0.000706827787271899,8.0,205,207,BFS rerun,real_division
+"T169:parent41:children237,240",0,168,True,42.0,169.0,0.0005724599844219759,8.0,168,170,BFS rerun,real_division
+"T131:parent44:children173,174",0,130,True,44.0,131.0,0.0009433802147513789,8.0,130,132,BFS rerun,real_division
+"T223:parent45:children382,384",0,222,True,47.0,223.0,0.016589972574628617,8.0,222,224,BFS rerun,real_division
+"T221:parent46:children373,374",0,220,True,45.0,221.0,0.001220335163220329,8.0,220,222,BFS rerun,real_division
+"T182:parent47:children263,264",0,181,True,46.0,182.0,0.0007116798049649085,8.0,181,183,BFS rerun,real_division
+"T139:parent48:children180,185",0,138,True,48.0,139.0,0.0009552024587981729,8.0,138,140,BFS rerun,real_division
+"T113:parent49:children161,163",0,112,True,49.0,113.0,0.0003129453181183068,8.0,112,114,BFS rerun,real_division
+"T167:parent50:children229,231",0,166,True,50.0,167.0,0.00034692874984886717,8.0,166,168,BFS rerun,real_division
+"T193:parent51:children297,300",0,192,True,53.0,193.0,0.0003661449365587449,8.0,192,194,BFS rerun,real_division
+"T148:parent52:children197,199",0,147,True,52.0,148.0,0.0007567399293758886,8.0,147,149,BFS rerun,real_division
+"T172:parent53:children248,249",0,171,True,55.0,172.0,0.00047009946580069286,8.0,171,173,BFS rerun,real_division
+"T221:parent54:children372,375",0,220,True,58.0,221.0,0.0009715695288011146,8.0,220,222,BFS rerun,real_division
+"T111:parent56:children159,160",0,110,True,59.0,111.0,0.00012023677609921996,8.0,110,112,BFS rerun,real_division
+"T157:parent57:children208,209",0,156,True,60.0,157.0,0.0006210715240479824,8.0,156,158,BFS rerun,real_division
+"T229:parent61:children406,410",0,228,True,61.0,229.0,0.0006177190213816205,8.0,228,230,BFS rerun,real_division
+"T232:parent62:children416,417",0,231,True,62.0,232.0,0.0001714839716143872,8.0,231,233,BFS rerun,real_division
+"T289:parent63:children491,492",0,288,True,64.0,289.0,0.008620159683519053,8.0,288,290,BFS rerun,real_division
+"T143:parent64:children189,190",0,142,True,63.0,143.0,0.0005123459626812325,8.0,142,144,BFS rerun,real_division
+"T157:parent65:children210,212",0,156,True,69.0,157.0,0.0009223092842094591,8.0,156,158,BFS rerun,real_division
+"T194:parent66:children302,303",0,193,True,70.0,194.0,0.0005088307166628011,8.0,193,195,BFS rerun,real_division
+"T236:parent67:children425,426",0,235,True,67.0,236.0,0.00042866426826910435,8.0,235,237,BFS rerun,real_division
+"T289:parent68:children489,493",0,288,True,66.0,289.0,0.0073778043170705946,8.0,288,290,BFS rerun,real_division
+"T182:parent71:children266,268",0,181,True,75.0,182.0,0.0004264024270903075,8.0,181,183,BFS rerun,real_division
+"T143:parent72:children191,192",0,142,True,72.0,143.0,0.0002706751254958346,8.0,142,144,BFS rerun,real_division
+"T168:parent73:children232,233",0,167,True,74.0,168.0,0.0008439013049822863,8.0,167,169,BFS rerun,real_division
+"T247:parent74:children438,439",0,246,True,76.0,247.0,0.01067170369945855,8.0,246,248,BFS rerun,real_division
+"T196:parent75:children311,313",0,195,True,71.0,196.0,0.0013142424720082745,8.0,195,197,BFS rerun,real_division
+"T213:parent76:children353,354",0,212,True,73.0,213.0,0.0018112028893182011,8.0,212,214,BFS rerun,real_division
+"T102:parent77:children141,142",0,101,True,80.0,102.0,0.0001357595131470018,8.0,101,103,BFS rerun,real_division
+"T107:parent78:children151,153",0,106,True,77.0,107.0,0.00012394189515548424,8.0,106,108,BFS rerun,real_division
+"T209:parent81:children345,346",0,208,True,81.0,209.0,0.00022991436562634957,8.0,208,210,BFS rerun,real_division
+"T189:parent83:children281,284",0,188,True,85.0,189.0,0.00015884905363526663,8.0,188,190,BFS rerun,real_division
+"T109:parent84:children155,156",0,108,True,83.0,109.0,0.0004707436991088982,8.0,108,110,BFS rerun,real_division
+"T280:parent85:children473,475",0,279,True,84.0,280.0,0.0008160435892096276,8.0,279,281,BFS rerun,real_division
+"T237:parent86:children427,429",0,236,True,86.0,237.0,0.0003482022824792782,8.0,236,238,BFS rerun,real_division
+"T182:parent88:children265,269",0,181,True,89.0,182.0,0.0006619149166186177,8.0,181,183,BFS rerun,real_division
+"T162:parent89:children220,221",0,161,True,90.0,162.0,0.0003459459435273123,8.0,161,163,BFS rerun,real_division
+"T165:parent92:children224,225",0,164,True,93.0,165.0,0.0005399730718824179,8.0,164,166,BFS rerun,real_division
+"T200:parent93:children323,324",0,199,True,98.0,200.0,0.000792787870637104,8.0,199,201,BFS rerun,real_division
+"T190:parent94:children286,287",0,189,True,96.0,190.0,0.0005783018959061534,8.0,189,191,BFS rerun,real_division
+"T146:parent95:children193,194",0,145,True,95.0,146.0,0.0005899955496314901,8.0,145,147,BFS rerun,real_division
+"T237:parent96:children428,508",0,236,True,94.0,237.0,0.0005687552005804537,8.0,236,238,BFS rerun,real_division
+"T199:parent97:children318,319",0,198,True,92.0,199.0,0.0010102312270493785,8.0,198,200,BFS rerun,real_division
+"T188:parent99:children278,279",0,187,True,99.0,188.0,0.0005113104803523663,8.0,187,189,BFS rerun,real_division
+"T169:parent100:children238,239",0,168,True,102.0,169.0,0.0006575113841145918,8.0,168,170,BFS rerun,real_division
+"T164:parent101:children222,223",0,163,True,100.0,164.0,0.000694240542066268,8.0,163,165,BFS rerun,real_division
+"T192:parent103:children293,295",0,191,True,106.0,192.0,0.0011272752690379773,8.0,191,193,BFS rerun,real_division
+"T194:parent105:children306,309",0,193,True,105.0,194.0,0.000495838434960047,8.0,193,195,BFS rerun,real_division
+"T189:parent111:children282,283",0,188,True,109.0,189.0,0.0010323486323210295,8.0,188,190,BFS rerun,real_division
+"T184:parent112:children271,272",0,183,True,113.0,184.0,0.0004681713787594172,8.0,183,185,BFS rerun,real_division
+"T148:parent114:children198,200",0,147,True,117.0,148.0,0.00015237692165200758,8.0,147,149,BFS rerun,real_division
+"T285:parent116:children481,483",0,284,True,115.0,285.0,0.0005674405318630759,8.0,284,286,BFS rerun,real_division
+"T205:parent117:children334,335",0,204,True,118.0,205.0,0.0003528999575755774,8.0,204,206,BFS rerun,real_division
+"T207:parent119:children340,341",0,206,True,119.0,207.0,0.0013465328313411137,8.0,206,208,BFS rerun,real_division
+"T170:parent120:children241,242",0,169,True,120.0,170.0,0.003006564133227324,8.0,169,171,BFS rerun,real_division
+"T218:parent121:children362,364",0,217,True,122.0,218.0,0.00032882012833884174,8.0,217,219,BFS rerun,real_division
+"T229:parent123:children407,409",0,228,True,123.0,229.0,0.0009687339911171857,8.0,228,230,BFS rerun,real_division
+"T101:parent124:children139,140",0,100,True,124.0,101.0,0.0007586987278019653,8.0,100,102,BFS rerun,real_division
+"T227:parent125:children401,404",0,226,True,126.0,227.0,0.04019413748703197,8.0,226,228,BFS rerun,real_division
+"T173:parent126:children250,251",0,172,True,125.0,173.0,0.0016086508628722245,8.0,172,174,BFS rerun,real_division
+"T149:parent127:children201,202",0,148,True,128.0,149.0,0.000983335066766344,8.0,148,150,BFS rerun,real_division
+"T223:parent129:children385,387",0,222,True,129.0,223.0,0.009433611141632848,8.0,222,224,BFS rerun,real_division
+"T157:parent130:children211,213",0,156,True,130.0,157.0,0.00027392920621274654,8.0,156,158,BFS rerun,real_division
+"T226:parent131:children393,394",0,225,True,131.0,226.0,0.0003188115658730681,8.0,225,227,BFS rerun,real_division
+"T235:parent132:children423,424",0,234,True,132.0,235.0,0.0002877223717347939,8.0,234,236,BFS rerun,real_division
+"T219:parent133:children365,367",0,218,True,135.0,219.0,0.0005554952154959024,8.0,218,220,BFS rerun,real_division
+"T260:parent134:children454,455",0,259,True,136.0,260.0,0.0014161067075795979,8.0,259,261,BFS rerun,real_division
+"T193:parent135:children298,299",0,192,True,138.0,193.0,0.0007657461033042476,8.0,192,194,BFS rerun,real_division
+"T210:parent136:children347,351",0,210,True,334.0,210.0,0.021154324675574415,8.0,210,212,BFS rerun,real_division
+"T200:parent137:children325,506",0,199,True,137.0,200.0,0.00167477936466241,8.0,199,201,BFS rerun,real_division
+"T286:parent138:children484,485",0,285,True,134.0,286.0,0.0004463644432999286,8.0,285,287,BFS rerun,real_division
+"T109:parent145:children154,157",0,108,True,145.0,109.0,0.00041325834244531625,8.0,108,110,BFS rerun,real_division
+"T290:parent147:children494,497",0,289,True,147.0,290.0,0.0004319718010492634,8.0,289,291,BFS rerun,real_division
+"T161:parent207:children218,219",0,160,True,207.0,161.0,0.0005754634582331681,8.0,160,162,BFS rerun,real_division
+"T166:parent216:children227,228",0,165,True,216.0,166.0,0.001009733555723319,8.0,165,167,BFS rerun,real_division
+"T176:parent244:children257,258",0,175,True,244.0,176.0,0.0005580209027296139,8.0,175,177,BFS rerun,real_division
+"T227:parent381:children400,402",0,226,True,384.0,227.0,0.009729931390469652,8.0,226,228,BFS rerun,real_division
+"T257:parent445:children450,451",0,256,True,447.0,257.0,0.0012943627138645825,8.0,256,258,BFS rerun,real_division
+"HOCT:T120:parent110:children177,178",0,119,False,,,,8.0,119,121,BFS rerun,real_division
+v4_T269_426_merge,0,269,False,,,,8.0,269,271,BFS rerun,non_division
+v4_T277_406_merge,0,277,False,,,,8.0,277,279,BFS rerun,non_division
+v4_T215_132_G2,0,214,False,,,,8.0,214,216,BFS rerun,non_division
+rc_T136_bead,0,136,False,,,,8.0,136,138,BFS rerun,non_division
+rc_T219_bead,0,219,False,,,,8.0,219,221,BFS rerun,non_division
+rc_T257_bead,0,257,False,,,,8.0,257,259,BFS rerun,non_division
+rc_T294_bead,0,294,False,,,,8.0,294,296,BFS rerun,non_division
+rc_T225_371_bead,0,224,False,,,,8.0,224,226,BFS rerun,non_division
+f3_T218_54_prophase,0,218,False,,,,8.0,218,220,BFS rerun,non_division
+f3_T194_93_prophase,0,194,False,,,,8.0,194,199,BFS rerun,non_division
+v4d_T190_273_bead_debris,0,190,False,,,,8.0,190,192,BFS rerun,non_division
+v4d_T233_301_bead,0,233,False,,,,8.0,233,235,BFS rerun,non_division
+v4d_T297_98_segsplit,0,297,False,,,,8.0,297,299,BFS rerun,non_division
+"T278:parent347:children468,469",0,277,True,350.0,278.0,0.001020639437837091,8.0,277,279,BFS rerun,non_division
+"HOCT:T104:parent25:children145,146",0,103,False,,,,8.0,103,105,BFS rerun,non_division
+"HOCT:T119:parent84:children175,176",0,118,False,,,,8.0,118,120,BFS rerun,non_division
+"HOCT:T126:parent138:children181,182",0,125,False,,,,8.0,125,127,BFS rerun,non_division
+"HOCT:T127:parent46:children183,185",0,126,False,,,,8.0,126,128,BFS rerun,non_division
+"HOCT:T139:parent135:children205,206",0,138,False,,,,8.0,138,140,BFS rerun,non_division
+"HOCT:T143:parent48:children209,210",0,142,False,,,,8.0,142,144,BFS rerun,non_division
+"HOCT:T151:parent201:children229,230",0,150,False,,,,8.0,150,152,BFS rerun,non_division
+"HOCT:T172:parent132:children284,285",0,171,False,,,,8.0,171,173,BFS rerun,non_division
+"HOCT:T180:parent202:children300,301",0,179,False,,,,8.0,179,181,BFS rerun,non_division
+"HOCT:T181:parent114:children302,303",0,180,False,,,,8.0,180,182,BFS rerun,non_division
+"HOCT:T182:parent230:children306,307",0,181,False,,,,8.0,181,183,BFS rerun,non_division
+"HOCT:T183:parent231:children314,315",0,182,False,,,,8.0,182,184,BFS rerun,non_division
+"HOCT:T186:parent105:children324,325",0,185,False,,,,8.0,185,187,BFS rerun,non_division
+"HOCT:T186:parent301:children322,323",0,185,False,,,,8.0,185,187,BFS rerun,non_division
+"HOCT:T186:parent307:children320,321",0,185,False,,,,8.0,185,187,BFS rerun,non_division
+"HOCT:T191:parent262:children341,342",0,190,False,,,,8.0,190,192,BFS rerun,non_division
+"HOCT:T194:parent251:children362,363",0,193,False,,,,8.0,193,195,BFS rerun,non_division
+"HOCT:T194:parent318:children358,359",0,193,False,,,,8.0,193,195,BFS rerun,non_division
+"HOCT:T197:parent257:children370,371",0,196,False,,,,8.0,196,198,BFS rerun,non_division
+"HOCT:T205:parent314:children390,391",0,204,False,,,,8.0,204,206,BFS rerun,non_division
+"HOCT:T213:parent321:children412,413",0,212,False,,,,8.0,212,214,BFS rerun,non_division
+"HOCT:T215:parent358:children418,419",0,214,False,,,,8.0,214,216,BFS rerun,non_division
+"HOCT:T219:parent323:children431,436",0,218,False,,,,8.0,218,220,BFS rerun,non_division
+"HOCT:T222:parent104:children449,450",0,221,False,,,,8.0,221,223,BFS rerun,non_division
+"HOCT:T222:parent419:children448,451",0,221,False,,,,8.0,221,223,BFS rerun,non_division
+"HOCT:T225:parent33:children462,463",0,224,False,,,,8.0,224,226,BFS rerun,non_division
+"HOCT:T225:parent431:children464,465",0,224,False,,,,8.0,224,226,BFS rerun,non_division
+"HOCT:T225:parent64:children466,467",0,224,False,,,,8.0,224,226,BFS rerun,non_division
+"HOCT:T228:parent453:children483,484",0,227,False,,,,8.0,227,229,BFS rerun,non_division
+"HOCT:T229:parent118:children491,492",0,228,False,,,,8.0,228,230,BFS rerun,non_division
+"HOCT:T243:parent199:children523,524",0,242,False,,,,8.0,242,244,BFS rerun,non_division
+"HOCT:T245:parent407:children527,528",0,244,False,,,,8.0,244,246,BFS rerun,non_division
+"HOCT:T246:parent437:children530,531",0,245,False,,,,8.0,245,247,BFS rerun,non_division
+"HOCT:T252:parent176:children541,542",0,251,False,,,,8.0,251,253,BFS rerun,non_division
+"HOCT:T252:parent524:children539,540",0,251,False,,,,8.0,251,253,BFS rerun,non_division
+"HOCT:T254:parent96:children546,549",0,253,False,,,,8.0,253,255,BFS rerun,non_division
+"HOCT:T276:parent569:children581,582",0,275,False,,,,8.0,275,277,BFS rerun,non_division
+"HOCT:T277:parent448:children584,585",0,276,False,,,,8.0,276,278,BFS rerun,non_division
+"HOCT:T280:parent582:children600,601",0,279,False,,,,8.0,279,281,BFS rerun,non_division
+"HOCT:T283:parent65:children605,606",0,282,False,,,,8.0,282,284,BFS rerun,non_division
+"HOCT:T285:parent108:children610,611",0,284,False,,,,8.0,284,286,BFS rerun,non_division
+"HOCT:T286:parent37:children616,617",0,285,False,,,,8.0,285,287,BFS rerun,non_division
+"HOCT:T289:parent584:children628,629",0,288,False,,,,8.0,288,290,BFS rerun,non_division
+"HOCT:T291:parent490:children634,635",0,290,False,,,,8.0,290,292,BFS rerun,non_division
+"HOCT:T295:parent391:children638,639",0,294,False,,,,8.0,294,296,BFS rerun,non_division
+"HOCT:T298:parent483:children646,647",0,297,False,,,,8.0,297,299,BFS rerun,non_division
+"HOCT:T299:parent639:children650,651",0,298,False,,,,8.0,298,300,BFS rerun,non_division
+"HOCT:T125:parent98:children179,180",0,124,False,,,,8.0,124,126,BFS rerun,non_division
+"HOCT:T151:parent196:children231,232",0,150,False,,,,8.0,150,152,BFS rerun,non_division
+"HOCT:T155:parent112:children238,239",0,154,False,,,,8.0,154,156,BFS rerun,non_division
+"HOCT:T166:parent43:children259,260",0,165,False,,,,8.0,165,167,BFS rerun,non_division
+"HOCT:T185:parent179:children317,318",0,184,False,,,,8.0,184,186,BFS rerun,non_division
+"HOCT:T189:parent288:children332,333",0,188,False,,,,8.0,188,190,BFS rerun,non_division
+"HOCT:T190:parent127:children338,339",0,189,False,,,,8.0,189,191,BFS rerun,non_division
+"HOCT:T190:parent327:children334,337",0,189,False,,,,8.0,189,191,BFS rerun,non_division
+"HOCT:T196:parent99:children366,367",0,195,False,,,,8.0,195,197,BFS rerun,non_division
+"HOCT:T199:parent362:children377,378",0,198,False,,,,8.0,198,200,BFS rerun,non_division
+"HOCT:T200:parent347:children382,383",0,199,False,,,,8.0,199,201,BFS rerun,non_division
+"HOCT:T200:parent42:children380,381",0,199,False,,,,8.0,199,201,BFS rerun,non_division
+"HOCT:T205:parent303:children393,394",0,204,False,,,,8.0,204,206,BFS rerun,non_division
+"HOCT:T208:parent363:children403,404",0,207,False,,,,8.0,207,209,BFS rerun,non_division
+"HOCT:T210:parent111:children407,408",0,209,False,,,,8.0,209,211,BFS rerun,non_division
+"HOCT:T215:parent333:children420,421",0,214,False,,,,8.0,214,216,BFS rerun,non_division
+"HOCT:T220:parent285:children437,438",0,219,False,,,,8.0,219,221,BFS rerun,non_division
+"HOCT:T223:parent209:children452,453",0,222,False,,,,8.0,222,224,BFS rerun,non_division
+"HOCT:T227:parent131:children480,481",0,226,False,,,,8.0,226,228,BFS rerun,non_division
+"HOCT:T229:parent191:children485,486",0,228,False,,,,8.0,228,230,BFS rerun,non_division
+"HOCT:T229:parent266:children487,488",0,228,False,,,,8.0,228,230,BFS rerun,non_division
+"HOCT:T232:parent451:children499,500",0,231,False,,,,8.0,231,233,BFS rerun,non_division
+"HOCT:T233:parent88:children501,502",0,232,False,,,,8.0,232,234,BFS rerun,non_division
+"HOCT:T240:parent415:children517,518",0,239,False,,,,8.0,239,241,BFS rerun,non_division
+"HOCT:T251:parent478:children534,535",0,250,False,,,,8.0,250,252,BFS rerun,non_division
+"HOCT:T253:parent527:children544,545",0,252,False,,,,8.0,252,254,BFS rerun,non_division
+"HOCT:T276:parent207:children578,579",0,275,False,,,,8.0,275,277,BFS rerun,non_division
+"HOCT:T285:parent588:children612,614",0,284,False,,,,8.0,284,286,BFS rerun,non_division
+"T222:parent5:children376,380",0,221,False,,,,8.0,221,223,HOCT,real_division
+"T172:parent6:children246,247",0,171,True,259.0,172.0,7.812038856204945,8.0,171,173,HOCT,real_division
+"T141:parent7:children186,187",0,140,True,8.0,141.0,0.0,8.0,140,142,HOCT,real_division
+"T192:parent8:children291,294",0,191,True,9.0,192.0,0.0,8.0,191,193,HOCT,real_division
+"T192:parent9:children292,296",0,191,True,10.0,192.0,0.0,8.0,191,193,HOCT,real_division
+"T105:parent10:children147,148",0,104,True,11.0,105.0,0.0,8.0,104,106,HOCT,real_division
+"T148:parent11:children195,196",0,147,True,12.0,148.0,0.0,8.0,147,149,HOCT,real_division
+"T224:parent12:children388,389",0,223,True,13.0,224.0,0.0,8.0,223,225,HOCT,real_division
+"T245:parent13:children433,435",0,244,True,14.0,245.0,0.0,8.0,244,246,HOCT,real_division
+"T130:parent15:children171,172",0,129,True,16.0,130.0,0.0,8.0,129,131,HOCT,real_division
+"T190:parent16:children285,288",0,189,False,,,,8.0,189,191,HOCT,real_division
+"T298:parent18:children502,505",0,297,True,19.0,298.0,0.0,8.0,297,299,HOCT,real_division
+"T194:parent19:children301,308",0,193,True,20.0,194.0,0.0,8.0,193,195,HOCT,real_division
+"T202:parent21:children328,330",0,201,False,,,,8.0,201,203,HOCT,real_division
+"T171:parent22:children243,245",0,170,True,23.0,171.0,0.0,8.0,170,172,HOCT,real_division
+"T187:parent23:children276,277",0,186,True,24.0,187.0,0.0,8.0,186,188,HOCT,real_division
+"T175:parent25:children252,253",0,174,True,26.0,175.0,0.0,8.0,174,176,HOCT,real_division
+"T285:parent26:children479,482",0,284,True,27.0,285.0,0.0,8.0,284,286,HOCT,real_division
+"T104:parent29:children144,146",0,103,True,30.0,104.0,0.0,8.0,103,105,HOCT,real_division
+"T227:parent30:children397,398",0,226,True,32.0,227.0,0.0,8.0,226,228,HOCT,real_division
+"T229:parent31:children405,411",0,228,False,,,,8.0,228,230,HOCT,real_division
+"T138:parent32:children178,179",0,137,True,34.0,138.0,0.0,8.0,137,139,HOCT,real_division
+"T199:parent34:children317,321",0,198,True,36.0,199.0,0.0,8.0,198,200,HOCT,real_division
+"T290:parent35:children495,496",0,289,True,485.0,290.0,7.813944801349976,8.0,289,291,HOCT,real_division
+"T198:parent37:children315,316",0,197,False,,,,8.0,197,199,HOCT,real_division
+"T276:parent38:children463,464",0,275,False,,,,8.0,275,277,HOCT,real_division
+"T206:parent39:children337,339",0,205,True,41.0,206.0,0.0,8.0,205,207,HOCT,real_division
+"T169:parent41:children237,240",0,168,False,,,,8.0,168,170,HOCT,real_division
+"T131:parent44:children173,174",0,130,True,183.0,131.0,0.0,8.0,130,132,HOCT,real_division
+"T223:parent45:children382,384",0,222,False,,,,8.0,222,224,HOCT,real_division
+"T221:parent46:children373,374",0,220,False,,,,8.0,220,222,HOCT,real_division
+"T182:parent47:children263,264",0,181,True,49.0,182.0,0.0,8.0,181,183,HOCT,real_division
+"T139:parent48:children180,185",0,138,True,50.0,139.0,0.0,8.0,138,140,HOCT,real_division
+"T113:parent49:children161,163",0,112,True,51.0,113.0,0.0,8.0,112,114,HOCT,real_division
+"T167:parent50:children229,231",0,166,True,52.0,167.0,0.0,8.0,166,168,HOCT,real_division
+"T193:parent51:children297,300",0,192,False,,,,8.0,192,194,HOCT,real_division
+"T148:parent52:children197,199",0,147,True,54.0,148.0,0.0,8.0,147,149,HOCT,real_division
+"T172:parent53:children248,249",0,171,False,,,,8.0,171,173,HOCT,real_division
+"T221:parent54:children372,375",0,220,False,,,,8.0,220,222,HOCT,real_division
+"T111:parent56:children159,160",0,110,True,58.0,111.0,0.0,8.0,110,112,HOCT,real_division
+"T157:parent57:children208,209",0,156,True,59.0,157.0,0.0,8.0,156,158,HOCT,real_division
+"T229:parent61:children406,410",0,228,False,,,,8.0,228,230,HOCT,real_division
+"T232:parent62:children416,417",0,231,True,467.0,232.0,0.0,8.0,231,233,HOCT,real_division
+"T289:parent63:children491,492",0,288,False,,,,8.0,288,290,HOCT,real_division
+"T143:parent64:children189,190",0,142,True,66.0,143.0,0.0,8.0,142,144,HOCT,real_division
+"T157:parent65:children210,212",0,156,True,67.0,157.0,0.0,8.0,156,158,HOCT,real_division
+"T194:parent66:children302,303",0,193,True,68.0,194.0,0.0,8.0,193,195,HOCT,real_division
+"T236:parent67:children425,426",0,235,True,69.0,236.0,0.0,8.0,235,237,HOCT,real_division
+"T289:parent68:children489,493",0,288,True,70.0,289.0,0.0,8.0,288,290,HOCT,real_division
+"T182:parent71:children266,268",0,181,True,73.0,182.0,0.0,8.0,181,183,HOCT,real_division
+"T143:parent72:children191,192",0,142,True,74.0,143.0,0.0,8.0,142,144,HOCT,real_division
+"T168:parent73:children232,233",0,167,True,75.0,168.0,0.0,8.0,167,169,HOCT,real_division
+"T247:parent74:children438,439",0,246,False,,,,8.0,246,248,HOCT,real_division
+"T196:parent75:children311,313",0,195,True,77.0,196.0,0.0,8.0,195,197,HOCT,real_division
+"T213:parent76:children353,354",0,212,True,78.0,213.0,0.0,8.0,212,214,HOCT,real_division
+"T102:parent77:children141,142",0,101,True,79.0,102.0,0.0,8.0,101,103,HOCT,real_division
+"T107:parent78:children151,153",0,106,True,80.0,107.0,0.0,8.0,106,108,HOCT,real_division
+"T209:parent81:children345,346",0,208,False,,,,8.0,208,210,HOCT,real_division
+"T189:parent83:children281,284",0,188,True,85.0,189.0,0.0,8.0,188,190,HOCT,real_division
+"T109:parent84:children155,156",0,108,True,86.0,109.0,0.0,8.0,108,110,HOCT,real_division
+"T280:parent85:children473,475",0,279,True,87.0,280.0,0.0,8.0,279,281,HOCT,real_division
+"T237:parent86:children427,429",0,236,True,501.0,237.0,0.0,8.0,236,238,HOCT,real_division
+"T182:parent88:children265,269",0,181,True,90.0,182.0,0.0,8.0,181,183,HOCT,real_division
+"T162:parent89:children220,221",0,161,False,,,,8.0,161,163,HOCT,real_division
+"T165:parent92:children224,225",0,164,True,94.0,165.0,0.0,8.0,164,166,HOCT,real_division
+"T200:parent93:children323,324",0,199,False,,,,8.0,199,201,HOCT,real_division
+"T190:parent94:children286,287",0,189,False,,,,8.0,189,191,HOCT,real_division
+"T146:parent95:children193,194",0,145,False,,,,8.0,145,147,HOCT,real_division
+"T237:parent96:children428,508",0,236,False,,,,8.0,236,238,HOCT,real_division
+"T199:parent97:children318,319",0,198,False,,,,8.0,198,200,HOCT,real_division
+"T188:parent99:children278,279",0,187,True,101.0,188.0,0.0,8.0,187,189,HOCT,real_division
+"T169:parent100:children238,239",0,168,True,102.0,169.0,0.0,8.0,168,170,HOCT,real_division
+"T164:parent101:children222,223",0,163,True,103.0,164.0,0.0,8.0,163,165,HOCT,real_division
+"T192:parent103:children293,295",0,191,True,324.0,192.0,0.0,8.0,191,193,HOCT,real_division
+"T194:parent105:children306,309",0,193,True,107.0,194.0,0.0,8.0,193,195,HOCT,real_division
+"T189:parent111:children282,283",0,188,False,,,,8.0,188,190,HOCT,real_division
+"T184:parent112:children271,272",0,183,False,,,,8.0,183,185,HOCT,real_division
+"T148:parent114:children198,200",0,147,True,116.0,148.0,0.0,8.0,147,149,HOCT,real_division
+"T285:parent116:children481,483",0,284,False,,,,8.0,284,286,HOCT,real_division
+"T205:parent117:children334,335",0,204,False,,,,8.0,204,206,HOCT,real_division
+"T207:parent119:children340,341",0,206,True,121.0,207.0,0.0,8.0,206,208,HOCT,real_division
+"T170:parent120:children241,242",0,169,True,276.0,171.0,7.944090640083796,8.0,169,171,HOCT,real_division
+"T218:parent121:children362,364",0,217,True,123.0,218.0,0.0,8.0,217,219,HOCT,real_division
+"T229:parent123:children407,409",0,228,True,247.0,229.0,0.0,8.0,228,230,HOCT,real_division
+"T101:parent124:children139,140",0,100,True,120.0,101.0,4.145917309055874,8.0,100,102,HOCT,real_division
+"T227:parent125:children401,404",0,226,True,338.0,227.0,0.0,8.0,226,228,HOCT,real_division
+"T173:parent126:children250,251",0,172,True,128.0,173.0,0.0,8.0,172,174,HOCT,real_division
+"T149:parent127:children201,202",0,148,False,,,,8.0,148,150,HOCT,real_division
+"T223:parent129:children385,387",0,222,True,331.0,223.0,6.586176139345486,8.0,222,224,HOCT,real_division
+"T157:parent130:children211,213",0,156,True,125.0,157.0,7.0051400382317395,8.0,156,158,HOCT,real_division
+"T226:parent131:children393,394",0,225,True,267.0,226.0,0.0,8.0,225,227,HOCT,real_division
+"T235:parent132:children423,424",0,234,True,134.0,235.0,0.0,8.0,234,236,HOCT,real_division
+"T219:parent133:children365,367",0,218,False,,,,8.0,218,220,HOCT,real_division
+"T260:parent134:children454,455",0,259,True,547.0,260.0,0.0,8.0,259,261,HOCT,real_division
+"T193:parent135:children298,299",0,192,True,139.0,193.0,7.284454556333635,8.0,192,194,HOCT,real_division
+"T210:parent136:children347,351",0,210,True,378.0,210.0,0.0,8.0,210,212,HOCT,real_division
+"T200:parent137:children325,506",0,199,False,,,,8.0,199,201,HOCT,real_division
+"T286:parent138:children484,485",0,285,True,180.0,286.0,0.0,8.0,285,287,HOCT,real_division
+"T109:parent145:children154,157",0,108,True,145.0,109.0,0.0,8.0,108,110,HOCT,real_division
+"T290:parent147:children494,497",0,289,True,149.0,290.0,0.0,8.0,289,291,HOCT,real_division
+"T161:parent207:children218,219",0,160,True,239.0,161.0,0.0,8.0,160,162,HOCT,real_division
+"T166:parent216:children227,228",0,165,True,109.0,166.0,0.0,8.0,165,167,HOCT,real_division
+"T176:parent244:children257,258",0,175,False,,,,8.0,175,177,HOCT,real_division
+"T227:parent381:children400,402",0,226,False,,,,8.0,226,228,HOCT,real_division
+"T257:parent445:children450,451",0,256,True,541.0,257.0,0.0,8.0,256,258,HOCT,real_division
+"HOCT:T120:parent110:children177,178",0,119,True,110.0,120.0,0.0,8.0,119,121,HOCT,real_division
+v4_T269_426_merge,0,269,True,491.0,270.0,0.0070313214116630935,8.0,269,271,HOCT,non_division
+v4_T277_406_merge,0,277,False,,,,8.0,277,279,HOCT,non_division
+v4_T215_132_G2,0,214,False,,,,8.0,214,216,HOCT,non_division
+rc_T136_bead,0,136,False,,,,8.0,136,138,HOCT,non_division
+rc_T219_bead,0,219,False,,,,8.0,219,221,HOCT,non_division
+rc_T257_bead,0,257,True,500.0,258.0,0.0047243780496369955,8.0,257,259,HOCT,non_division
+rc_T294_bead,0,294,False,,,,8.0,294,296,HOCT,non_division
+rc_T225_371_bead,0,224,True,406.0,225.0,0.00808928063802625,8.0,224,226,HOCT,non_division
+f3_T218_54_prophase,0,218,True,56.0,218.0,0.010463218607981536,8.0,218,220,HOCT,non_division
+f3_T194_93_prophase,0,194,True,95.0,194.0,0.0019407263589298954,8.0,194,199,HOCT,non_division
+v4d_T190_273_bead_debris,0,190,False,,,,8.0,190,192,HOCT,non_division
+v4d_T233_301_bead,0,233,True,465.0,234.0,0.0022527161979126716,8.0,233,235,HOCT,non_division
+v4d_T297_98_segsplit,0,297,False,,,,8.0,297,299,HOCT,non_division
+"T278:parent347:children468,469",0,277,True,408.0,278.0,0.0,8.0,277,279,HOCT,non_division
+"HOCT:T104:parent25:children145,146",0,103,True,25.0,104.0,0.0,8.0,103,105,HOCT,non_division
+"HOCT:T119:parent84:children175,176",0,118,True,84.0,119.0,0.0,8.0,118,120,HOCT,non_division
+"HOCT:T126:parent138:children181,182",0,125,True,138.0,126.0,0.0,8.0,125,127,HOCT,non_division
+"HOCT:T127:parent46:children183,185",0,126,True,46.0,127.0,0.0,8.0,126,128,HOCT,non_division
+"HOCT:T139:parent135:children205,206",0,138,True,135.0,139.0,0.0,8.0,138,140,HOCT,non_division
+"HOCT:T143:parent48:children209,210",0,142,True,48.0,143.0,0.0,8.0,142,144,HOCT,non_division
+"HOCT:T151:parent201:children229,230",0,150,True,201.0,151.0,0.0,8.0,150,152,HOCT,non_division
+"HOCT:T172:parent132:children284,285",0,171,True,132.0,172.0,0.0,8.0,171,173,HOCT,non_division
+"HOCT:T180:parent202:children300,301",0,179,True,202.0,180.0,0.0,8.0,179,181,HOCT,non_division
+"HOCT:T181:parent114:children302,303",0,180,True,114.0,181.0,0.0,8.0,180,182,HOCT,non_division
+"HOCT:T182:parent230:children306,307",0,181,True,230.0,182.0,0.0,8.0,181,183,HOCT,non_division
+"HOCT:T183:parent231:children314,315",0,182,True,231.0,183.0,0.0,8.0,182,184,HOCT,non_division
+"HOCT:T186:parent105:children324,325",0,185,True,105.0,186.0,0.0,8.0,185,187,HOCT,non_division
+"HOCT:T186:parent301:children322,323",0,185,True,301.0,186.0,0.0,8.0,185,187,HOCT,non_division
+"HOCT:T186:parent307:children320,321",0,185,True,307.0,186.0,0.0,8.0,185,187,HOCT,non_division
+"HOCT:T191:parent262:children341,342",0,190,True,262.0,191.0,0.0,8.0,190,192,HOCT,non_division
+"HOCT:T194:parent251:children362,363",0,193,True,251.0,194.0,0.0,8.0,193,195,HOCT,non_division
+"HOCT:T194:parent318:children358,359",0,193,True,318.0,194.0,0.0,8.0,193,195,HOCT,non_division
+"HOCT:T197:parent257:children370,371",0,196,True,257.0,197.0,0.0,8.0,196,198,HOCT,non_division
+"HOCT:T205:parent314:children390,391",0,204,True,314.0,205.0,0.0,8.0,204,206,HOCT,non_division
+"HOCT:T213:parent321:children412,413",0,212,True,321.0,213.0,0.0,8.0,212,214,HOCT,non_division
+"HOCT:T215:parent358:children418,419",0,214,True,358.0,215.0,0.0,8.0,214,216,HOCT,non_division
+"HOCT:T219:parent323:children431,436",0,218,True,323.0,219.0,0.0,8.0,218,220,HOCT,non_division
+"HOCT:T222:parent104:children449,450",0,221,True,104.0,222.0,0.0,8.0,221,223,HOCT,non_division
+"HOCT:T222:parent419:children448,451",0,221,True,419.0,222.0,0.0,8.0,221,223,HOCT,non_division
+"HOCT:T225:parent33:children462,463",0,224,True,33.0,225.0,0.0,8.0,224,226,HOCT,non_division
+"HOCT:T225:parent431:children464,465",0,224,True,431.0,225.0,0.0,8.0,224,226,HOCT,non_division
+"HOCT:T225:parent64:children466,467",0,224,True,64.0,225.0,0.0,8.0,224,226,HOCT,non_division
+"HOCT:T228:parent453:children483,484",0,227,True,453.0,228.0,0.0,8.0,227,229,HOCT,non_division
+"HOCT:T229:parent118:children491,492",0,228,True,118.0,229.0,0.0,8.0,228,230,HOCT,non_division
+"HOCT:T243:parent199:children523,524",0,242,True,199.0,243.0,0.0,8.0,242,244,HOCT,non_division
+"HOCT:T245:parent407:children527,528",0,244,True,407.0,245.0,0.0,8.0,244,246,HOCT,non_division
+"HOCT:T246:parent437:children530,531",0,245,True,437.0,246.0,0.0,8.0,245,247,HOCT,non_division
+"HOCT:T252:parent176:children541,542",0,251,True,176.0,252.0,0.0,8.0,251,253,HOCT,non_division
+"HOCT:T252:parent524:children539,540",0,251,True,524.0,252.0,0.0,8.0,251,253,HOCT,non_division
+"HOCT:T254:parent96:children546,549",0,253,True,96.0,254.0,0.0,8.0,253,255,HOCT,non_division
+"HOCT:T276:parent569:children581,582",0,275,True,569.0,276.0,0.0,8.0,275,277,HOCT,non_division
+"HOCT:T277:parent448:children584,585",0,276,True,448.0,277.0,0.0,8.0,276,278,HOCT,non_division
+"HOCT:T280:parent582:children600,601",0,279,True,582.0,280.0,0.0,8.0,279,281,HOCT,non_division
+"HOCT:T283:parent65:children605,606",0,282,True,65.0,283.0,0.0,8.0,282,284,HOCT,non_division
+"HOCT:T285:parent108:children610,611",0,284,True,108.0,285.0,0.0,8.0,284,286,HOCT,non_division
+"HOCT:T286:parent37:children616,617",0,285,True,37.0,286.0,0.0,8.0,285,287,HOCT,non_division
+"HOCT:T289:parent584:children628,629",0,288,True,584.0,289.0,0.0,8.0,288,290,HOCT,non_division
+"HOCT:T291:parent490:children634,635",0,290,True,490.0,291.0,0.0,8.0,290,292,HOCT,non_division
+"HOCT:T295:parent391:children638,639",0,294,True,391.0,295.0,0.0,8.0,294,296,HOCT,non_division
+"HOCT:T298:parent483:children646,647",0,297,True,483.0,298.0,0.0,8.0,297,299,HOCT,non_division
+"HOCT:T299:parent639:children650,651",0,298,True,639.0,299.0,0.0,8.0,298,300,HOCT,non_division
+"HOCT:T125:parent98:children179,180",0,124,True,98.0,125.0,0.0,8.0,124,126,HOCT,non_division
+"HOCT:T151:parent196:children231,232",0,150,True,196.0,151.0,0.0,8.0,150,152,HOCT,non_division
+"HOCT:T155:parent112:children238,239",0,154,True,112.0,155.0,0.0,8.0,154,156,HOCT,non_division
+"HOCT:T166:parent43:children259,260",0,165,True,43.0,166.0,0.0,8.0,165,167,HOCT,non_division
+"HOCT:T185:parent179:children317,318",0,184,True,179.0,185.0,0.0,8.0,184,186,HOCT,non_division
+"HOCT:T189:parent288:children332,333",0,188,True,288.0,189.0,0.0,8.0,188,190,HOCT,non_division
+"HOCT:T190:parent127:children338,339",0,189,True,127.0,190.0,0.0,8.0,189,191,HOCT,non_division
+"HOCT:T190:parent327:children334,337",0,189,True,327.0,190.0,0.0,8.0,189,191,HOCT,non_division
+"HOCT:T196:parent99:children366,367",0,195,True,99.0,196.0,0.0,8.0,195,197,HOCT,non_division
+"HOCT:T199:parent362:children377,378",0,198,True,362.0,199.0,0.0,8.0,198,200,HOCT,non_division
+"HOCT:T200:parent347:children382,383",0,199,True,347.0,200.0,0.0,8.0,199,201,HOCT,non_division
+"HOCT:T200:parent42:children380,381",0,199,True,42.0,200.0,0.0,8.0,199,201,HOCT,non_division
+"HOCT:T205:parent303:children393,394",0,204,True,303.0,205.0,0.0,8.0,204,206,HOCT,non_division
+"HOCT:T208:parent363:children403,404",0,207,True,363.0,208.0,0.0,8.0,207,209,HOCT,non_division
+"HOCT:T210:parent111:children407,408",0,209,True,111.0,210.0,0.0,8.0,209,211,HOCT,non_division
+"HOCT:T215:parent333:children420,421",0,214,True,333.0,215.0,0.0,8.0,214,216,HOCT,non_division
+"HOCT:T220:parent285:children437,438",0,219,True,285.0,220.0,0.0,8.0,219,221,HOCT,non_division
+"HOCT:T223:parent209:children452,453",0,222,True,209.0,223.0,0.0,8.0,222,224,HOCT,non_division
+"HOCT:T227:parent131:children480,481",0,226,True,131.0,227.0,0.0,8.0,226,228,HOCT,non_division
+"HOCT:T229:parent191:children485,486",0,228,True,191.0,229.0,0.0,8.0,228,230,HOCT,non_division
+"HOCT:T229:parent266:children487,488",0,228,True,266.0,229.0,0.0,8.0,228,230,HOCT,non_division
+"HOCT:T232:parent451:children499,500",0,231,True,451.0,232.0,0.0,8.0,231,233,HOCT,non_division
+"HOCT:T233:parent88:children501,502",0,232,True,88.0,233.0,0.0,8.0,232,234,HOCT,non_division
+"HOCT:T240:parent415:children517,518",0,239,True,415.0,240.0,0.0,8.0,239,241,HOCT,non_division
+"HOCT:T251:parent478:children534,535",0,250,True,478.0,251.0,0.0,8.0,250,252,HOCT,non_division
+"HOCT:T253:parent527:children544,545",0,252,True,527.0,253.0,0.0,8.0,252,254,HOCT,non_division
+"HOCT:T276:parent207:children578,579",0,275,True,207.0,276.0,0.0,8.0,275,277,HOCT,non_division
+"HOCT:T285:parent588:children612,614",0,284,True,588.0,285.0,0.0,8.0,284,286,HOCT,non_division

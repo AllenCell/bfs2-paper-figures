@@ -1,0 +1,5 @@
+arm,truth_track,founder,arm_track,matched
+gold,0,3,1,True
+gold,0,1,2,True
+gold,0,2,3,True
+gold,0,4,4,True

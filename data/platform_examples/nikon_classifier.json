@@ -1,0 +1,102 @@
+{
+  "scene": "3500008161_20251118_Nikon1_25.23_40.6_S8",
+  "timepoint": 1,
+  "z_index": 76,
+  "spacing_zyx_um": [
+    0.5,
+    0.161888442968421,
+    0.161888442968421
+  ],
+  "native_shape_zyx": [
+    211,
+    969,
+    1033
+  ],
+  "selection": "S8 plane 76 (38 um), visually reviewed among S8/S13/S17 native planes. Shows large prophase, metaphase and telophase predictions with few apoptotic sections. Illustrative selection, not a class-frequency or accuracy sample; all labels retained.",
+  "classifier_replay": "Exact class and probability match using the saved checkpoint with scikit-learn 1.9.0.",
+  "max_feature_volume_error_um3": 0.0004998184886915169,
+  "visible_class_counts_area_ge_150_pixels": {
+    "interphase": 30,
+    "telophase": 6,
+    "metaphase": 3,
+    "prophase": 1
+  },
+  "xy_asset_sha256": "35c2e3a4094bf0a28856679da814b721735128f14ffe243270dcc8d8397068f1",
+  "sources": [
+    {
+      "path": "/mnt/f/CAAX_FineTuning/classification/predictions.csv",
+      "sha256": "048e32da6f950b8477d842e5e9781b5da290d23b2d1f89458e7396c6f318c112",
+      "bytes": 753303
+    },
+    {
+      "path": "/mnt/f/CAAX_FineTuning/features/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_features.csv",
+      "sha256": "6964e2b20b85a62d93d88544a14c0f56bff43a94d23a502fdc9c8aeb01ae6453",
+      "bytes": 164495639
+    },
+    {
+      "path": "/mnt/f/CAAX_FineTuning/models/random_forest_classifier_20260814_084058.pkl",
+      "sha256": "2c5d054fb19ce50694ff3e244a5c6e971b8e22029da83a430bd6fec199afc034",
+      "bytes": 1308271
+    }
+  ],
+  "layers": {
+    "h2b": {
+      "asset": "nikon_classifier_h2b_volume.npz",
+      "asset_sha256": "e1eb9ebec92ec996a8bd91fada0c9738f5c36c356901609639c3c1146389a3a0",
+      "sources": [
+        {
+          "path": "/mnt/f/CAAX_FineTuning/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008161_20251118_Nikon1_25.23_40.6_S8/3500008161_20251118_Nikon1_25.23_40.6_S8_C1_T0001.tif",
+          "sha256": "d427da2168c83bdaa94313f2590b415060242ba917d74de806161876afb2a4b8",
+          "bytes": 160865274
+        }
+      ],
+      "camera": {
+        "elevation_deg": 30,
+        "azimuth_deg": -60,
+        "projection": "orthographic",
+        "vector_annotations": true,
+        "scale_bar_um": 20
+      },
+      "display_limits": [
+        0.0,
+        31529.0
+      ],
+      "transfer_function": {
+        "step_um": 1,
+        "aggregation": "maximum",
+        "density_per_um": 0.2,
+        "opacity_exponent": 2,
+        "colour_exponent": 0.5
+      },
+      "display_sampling": "Every second voxel in Z/Y/X, spacing doubled; no averaging."
+    },
+    "nuclei": {
+      "render_mode": "instance_surface_3d",
+      "surface_asset": "nikon_classifier_nuclei_3d.npz",
+      "surface_asset_sha256": "2961a5e9464cb3df18cef82afdbbe460fb40c2bd68091e6160c590fe611e3acd",
+      "volume_shape_zyx": [
+        211,
+        969,
+        1033
+      ],
+      "instance_count": 354,
+      "foreground_voxels": 20392939,
+      "camera": {
+        "elevation_deg": 30,
+        "azimuth_deg": -60,
+        "projection": "orthographic",
+        "vector_annotations": true,
+        "scale_bar_um": 20
+      },
+      "surface_method": "Display-only marching cubes at 0.5 with step 2; native fallback for thin objects. Every positive label retained; source masks unchanged. Physical coordinates and zero-padded volume boundaries.",
+      "colour_mapping": "Deterministic hue = (label ID * golden-ratio conjugate) mod 1",
+      "sources": [
+        {
+          "path": "/mnt/f/CAAX_FineTuning/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S8/3500008161_20251118_Nikon1_25.23_40.6_S8_C1_T0001_cp_masks.tif",
+          "sha256": "977a4a785b3aaa0f0c45b6c08180d82508cefa738d6b5874e50391dcc57f4af7",
+          "bytes": 1588927
+        }
+      ]
+    }
+  }
+}

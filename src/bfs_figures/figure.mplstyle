@@ -1,0 +1,82 @@
+# Cell Reports Methods figure style for the BFS2 manuscript.
+#
+# Activated by every figure module with:
+#     plt.style.use("bfs_figures.figure")
+#
+# The numbers here mirror bfs_figures.settings.figures; that module is the
+# documented source with the provenance comments, this file is what matplotlib
+# reads. tests/test_style.py asserts the two stay in agreement.
+
+# LINES
+lines.linewidth:      0.8
+lines.markersize:     2.5
+lines.markeredgewidth: 0.5
+
+# FONT -- ~7 pt at final print size. Avenir first, Arial as the CRM-sanctioned
+# fallback, then two more so this renders on a machine with neither installed.
+font.family:          sans-serif
+font.sans-serif:      Avenir, Arial, Helvetica, DejaVu Sans
+font.size:            7.0
+
+# AXES
+axes.linewidth:       0.5
+axes.edgecolor:       17212B
+axes.labelcolor:      17212B
+axes.labelsize:       7.0
+axes.labelpad:        2.5
+axes.titlesize:       7.5
+axes.titleweight:     bold
+axes.titlepad:        3.0
+axes.spines.top:      False
+axes.spines.right:    False
+axes.grid:            False
+axes.prop_cycle:      cycler('color', ['1F6FB4', 'E69F00', '7356A6', '0E7C7B', 'C0392B', '66727F'])
+
+# TICKS
+xtick.labelsize:      7.0
+ytick.labelsize:      7.0
+xtick.color:          17212B
+ytick.color:          17212B
+xtick.major.width:    0.5
+ytick.major.width:    0.5
+xtick.major.size:     2.5
+ytick.major.size:     2.5
+xtick.major.pad:      2.0
+ytick.major.pad:      2.0
+xtick.direction:      out
+ytick.direction:      out
+
+# GRID -- off by default; when a figure switches it on it gets these.
+grid.color:           D9DEE4
+grid.linewidth:       0.5
+
+# LEGEND -- a legend placed inside the axes sits over the data, so it carries a
+# near-opaque white backing rather than letting curves read through its text.
+legend.frameon:       True
+legend.framealpha:    0.88
+legend.facecolor:     white
+legend.edgecolor:     white
+legend.borderpad:     0.25
+legend.fontsize:      7.0
+legend.labelspacing:  0.3
+legend.handlelength:  1.6
+legend.handletextpad: 0.5
+legend.borderaxespad: 0.3
+
+# FIGURE
+figure.dpi:           300
+figure.facecolor:     white
+figure.titlesize:     8.0
+figure.titleweight:   bold
+
+# SAVING -- fonttype 42 keeps text editable in Illustrator; svg.fonttype none
+# emits text as text rather than outlines.
+savefig.dpi:          300
+savefig.format:       pdf
+savefig.facecolor:    white
+savefig.transparent:  False
+savefig.bbox:         standard
+savefig.pad_inches:   0.01
+pdf.fonttype:         42
+ps.fonttype:          42
+svg.fonttype:         none

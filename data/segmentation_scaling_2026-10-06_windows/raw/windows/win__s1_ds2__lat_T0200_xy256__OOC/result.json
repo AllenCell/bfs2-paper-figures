@@ -1,0 +1,165 @@
+{
+ "arm": "win__s1_ds2__lat_T0200_xy256__OOC",
+ "code_sha": "7285986cf0c0c79f28455566f3997861cc334c54",
+ "started": "2026-10-06 00:06:01",
+ "pid": 30628,
+ "ram_cap_gb": 150.0,
+ "env": {
+  "CUPY_GPU_MEMORY_LIMIT": "90%",
+  "BFS_SEG_OOC_DIR": "D:\\BFS_tracking_figure\\segooc\\scratch",
+  "CUPY_CACHE_DIR": "C:\\Users\\derekt\\.cache\\bfs2\\cupy_kernels"
+ },
+ "platform": "win32",
+ "engines": {
+  "nuclei": "D:\\BFS_tracking_figure\\segscale\\models\\h2b_cpdino_f2\\trt_cache\\trt_engines_NVIDIA_RTX_PRO_5000_Blackwell_sm120\\H2B_3D_compare_cpdino_c1_b32_384x384_fp16.plan"
+ },
+ "device_used_after_load_gb": 5.57,
+ "save_seconds": 247.0,
+ "job_seconds": 17709.5,
+ "state": "complete",
+ "n_nuclei": 51514,
+ "n_cells": null,
+ "output_shape": [
+  702,
+  15520,
+  16224
+ ],
+ "input_voxels": 176761128960,
+ "ooc": {
+  "ram_budget_gb": 16.0,
+  "downsample": 2,
+  "scratch_dir": "D:\\BFS_tracking_figure\\segooc\\scratch",
+  "scratch_estimate_gb": 473.29,
+  "input_nuclei": {
+   "path": "D:\\BFS_tracking_figure\\segooc\\volumes\\lat_T0200_xy256.tif",
+   "shape": [
+    702,
+    15520,
+    16224
+   ],
+   "downsampled": [
+    351,
+    7760,
+    8112
+   ],
+   "factor": 2,
+   "planes_read": 351,
+   "reader": "strips",
+   "seconds": 14.548
+  },
+  "load_s": 15.13,
+  "roi": [
+   0,
+   351,
+   23,
+   7741,
+   38,
+   8102
+  ],
+  "roi_s": 283.177,
+  "stretch_nuclei": [
+   0.0,
+   6752.0
+  ],
+  "nuclei": {
+   "network": {
+    "forwards": 23153,
+    "slotted_forwards": 23153,
+    "tiles": 630418,
+    "padding_tiles": 0,
+    "pass_seconds": {
+     "YX": 3576.142,
+     "ZY": 3341.481,
+     "ZX": 5304.86
+    },
+    "pass_detail": {
+     "YX": {
+      "input_s": 68.679,
+      "yf_io_s": 130.589
+     },
+     "ZY": {
+      "input_s": 76.696,
+      "yf_io_s": 304.262
+     },
+     "ZX": {
+      "input_s": 317.828,
+      "yf_io_s": 1801.0
+     }
+    },
+    "cellpose_tiles": 630418,
+    "zx_chunk_planes": 113
+   },
+   "network_s": 12222.631,
+   "smoothing": {
+    "passes": 3,
+    "slab_rows": 94,
+    "halo_rows": 8,
+    "seconds": 1712.914
+   },
+   "smoothing_s": 1712.936,
+   "masks": {
+    "engine": "block_cuda",
+    "points": 1688541968,
+    "cores": 11529,
+    "foreground_cores": 9093,
+    "escaped_per_level": [
+     53,
+     0
+    ],
+    "pointwise": 0,
+    "occupied_bins": 199028,
+    "seeds": 52985,
+    "largest_object_box_voxels": 194166,
+    "dynamics_s": 1770.258,
+    "assemble_s": 635.011,
+    "tail_s": 614.08
+   },
+   "masks_s": 3019.441,
+   "tiled_yf_gb": {
+    "read": 3552.9,
+    "written": 1596.4
+   },
+   "seconds": 16955.022
+  },
+  "scratch_allocated_gb": 409.397,
+  "windows_scratch": {
+   "trim_passes": 12,
+   "throttle_wait_s": 5.7,
+   "flush_s": 378.3,
+   "unlock_s": 462.8,
+   "peak_mapped_ws_gb": 17.39,
+   "cap_gb": 8.0,
+   "released_gb": 812.4,
+   "prefetch_requests": 1698,
+   "prefetch_dropped": 0,
+   "prefetch_gb": 3601.9
+  },
+  "seconds": 17462.075,
+  "n_nuclei": 51514,
+  "n_cells": null
+ },
+ "torch_peak_alloc_gb": 0.102,
+ "torch_peak_resv_gb": 2.348,
+ "seg_memfix": {
+  "tokens": [
+   "ooc"
+  ],
+  "source": "seg_memfix",
+  "settings": {
+   "band_ram_gb": "",
+   "band_dir": "",
+   "ooc_ram_gb": "",
+   "ooc_dir": "D:\\BFS_tracking_figure\\segooc\\scratch"
+  },
+  "alloc_conf": null,
+  "env": {
+   "BFS_SEG_OOC_DIR": "D:\\BFS_tracking_figure\\segooc\\scratch"
+  }
+ },
+ "seconds_total": 17730.3,
+ "peak_rss_gb": 39.88,
+ "peak_private_gb": 32.62,
+ "windows_free_min_gb": 172.4,
+ "gpu_device_peak_gb": 6.62,
+ "scratch_peak_gb": 421.98
+}

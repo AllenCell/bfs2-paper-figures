@@ -1,0 +1,18 @@
+{
+ "arm": "zoom4_ooc",
+ "masks": "/home/derekt/ooctrack_dev/ladder/z4/big",
+ "frames": 5,
+ "track_s": 99.3,
+ "ctc_s": 55.4,
+ "peak_rss_gb": 5.76,
+ "min_available_gb": 185.2,
+ "tracks": 2528,
+ "per_tile": {
+  "tracks": 316.0,
+  "parent_links": 16.0
+ },
+ "extra": {
+  "track_ooc": "True",
+  "track_ooc_ram_gb": "2"
+ }
+}

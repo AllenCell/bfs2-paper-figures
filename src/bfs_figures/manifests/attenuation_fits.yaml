@@ -1,0 +1,42 @@
+name: attenuation_fits
+title: Saved depth-attenuation exponential fits for the Nikon benchmark scenes
+kind: tidy-csv
+status: COMPLETE
+produced_by: uv run python scripts/reconcile_workstation.py
+source_path: 'F:\Project_3.13_single tp_25%_488_40.6%_640\preprocessed\BROffsetCorrected_AttenuationCorrected_Crop; F:\single_tp_3500008568_20260501_25_5\preprocessed\BROffsetCorrected_AttenuationCorrected_Crop'
+local_path: data/workstation_audit/attenuation_fits.csv
+s3uri: null
+n_rows: 100
+n_scenes: 50
+related_figures:
+- supp_figure_13
+columns:
+  project: Acquisition the scene belongs to, high or low irradiance; 25 scenes each.
+  scene: Scene folder name; the QC_Diagnostics/z_fit_params.csv inside it is the source row.
+  channel: C0 = 488 nm CAAX membrane, C1 = 640 nm H2B nuclei.
+  time_index: Timepoint; 1 throughout, since these are single-timepoint stacks.
+  z_len: Planes in the cropped stack the fit was made on, at 0.5 um per plane.
+  z_fit_start: Index of the first fitted plane.
+  z_exp_a: Natural logarithm of the fitted signal statistic at z_fit_start, in camera counts after black-reference subtraction.
+  z_exp_b: Slope of the log statistic per plane; negative for a signal that decays with depth.
+  target_value: Signal level the gain raises a plane to, the target percentile of the measured statistic.
+  target_percentile: Percentile that set target_value; 60 throughout.
+  z_model_used: Model BFS2 used; exp throughout.
+  boost_only_z: 1 when the gain is never below 1; 1 throughout.
+  z_boost_min_index: Manual first boosted plane; -1 means not set.
+  z_boost_min_frac: Manual first boosted plane as a fraction of the stack; empty means not set.
+  half_depth_um: Added by the reconciliation script, 0.5 ln(2) / -z_exp_b.
+notes: >-
+  The fitted statistic is the 99.5th minus the 10th percentile of each
+  black-reference-subtracted plane, so the model is
+  exp(z_exp_a + z_exp_b * (z - z_fit_start)) from z_fit_start on, and the
+  boost-only gain is max(1, target_value / model). The table holds parameters
+  only: the applied gains (z_time_gains.csv) and any saved per-plane profile of
+  each scene stayed on the acquisition drive. One
+  low-irradiance scene, S21, is released as voxels before and after correction in
+  data/platform_examples (restoration_*blackref_volume.npz and
+  restoration_*depth_volume.npz, every second plane and pixel), which is what
+  Figure S13 A and B measure; reviews/figure1-dual-channel/2026-09-23/provenance.json
+  records that staging and its check against the saved gains. Maximum gain and
+  the percentiles are not columns of the saved file. These are decay scales of
+  the pipeline's intensity statistic, not optical attenuation coefficients.

@@ -1,0 +1,46 @@
+name: performance_benchmark
+title: Segmentation and denoise throughput against the Cellpose default configuration
+kind: tidy-csv
+produced_by: python scripts/reduce_october_throughput.py
+source_path: F:\BFS2_perf_benchmark_20261022
+local_paths:
+- data/performance/results.csv
+- data/performance/october_2026/results/comparisons.csv
+sha256: 4282e4f69560f149c1d1ac4c59937ac9954f51d0f7c8b64486a3528382c16d86
+s3uri: null
+n_rows: 11
+build: BFS commit 2f8bea617d60d9cad425818932c9198cdb52d9f1; Python 3.13, PyTorch 2.14.1, TensorRT
+  11.1, native Windows
+hardware: 1x NVIDIA RTX PRO 5000 Blackwell (48 GB), single idle GPU per run
+dataset: scene 3500008816_20260624_B2_1_S0, cropped 197x810x803 (ZxYxX), single timepoint
+related_figures:
+- figure_1
+- supp_figure_10
+columns:
+  variant: Configuration label (A-G segmentation, P/P2/Q/R denoising).
+  stage: segment or denoise.
+  backend: PyTorch, TensorRT or torch.compile.
+  precision: Numeric precision; TensorRT uses mixed fp16/fp32 inference.
+  roi_crop: Whether ROI bounding-box cropping was enabled.
+  downsample: Factor applied to Z, Y and X before segmentation (2 changes 197x810x803 to 99x405x402).
+  dims_processed: Grid reported by the timing parser; may precede ROI cropping.
+  nuclei_inference_s: Nuclei inference wall time, seconds.
+  cyto_inference_s: Cell inference wall time, seconds.
+  nuclei_objects: Distinct nonzero labels in the saved post-harmonization nuclear mask.
+  cyto_objects: Distinct nonzero labels in the saved cell mask.
+  inference_total_s: Mean summed nuclear/cell inference, or mean denoising phase time, in seconds.
+  wall_s: Full CLI invocation, including IO.
+  speedup_vs_cellpose_default: 'Segmentation: mean baseline A divided by mean time; denoising: cold
+    P divided by mean phase time.'
+  notes: Free text from the benchmark run.
+  n_timed_runs: Number of timing repeats of the same stack; not independent samples.
+  n_stacks: Number of distinct stacks (one).
+notes: sha256 is that of results.csv. comparisons.csv is the saved-mask comparison table of the same
+  runs (object counts and matches at IoU 0.5), read by Figure 1D for the like-for-like backend pair.
+  October 22 completed matched control. A/E/F/G are means of two timed runs; B/C/D one each.
+  E/F differ only in seg_use_tensorrt. All 181 nuclear and 198 cell saved labels match at IoU > 0.5;
+  mean matched IoU 0.9995/0.9992. Twelve saved-mask repeat/build-cache hash comparisons are identical.
+  These are backend-agreement results, not independent accuracy. Counts refer to saved post-harmonization
+  masks; raw timing receipts count nuclei before harmonization. P/P2/Q are single denoising runs;
+  R averages two cached runs. Historical August results are preserved in results_august_2026.csv.
+  Engine-build runs remain archived but are excluded from means.

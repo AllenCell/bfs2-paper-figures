@@ -1,0 +1,91 @@
+name: lattice_tracking_current
+title: Validated AICS61 lattice tracking, June 2026 acquisition, T100–T299
+kind: figure-source
+produced_by: >-
+  Current BFS rejoin-fix arm rerun on BFS main 1f79d49aa3301921c4e1a6a9ee975bec94a20df1
+  (v2.41.0, 11 November 2026) with the masks and parameters of the BFS PR842 full rerun at
+  8ec5ffe7531d538c0e854ba8fa830ca4bab93acb (merged to BFS main as
+  2f8bea617d60d9cad425818932c9198cdb52d9f1), staged by scripts/stage_from_run.py;
+  its scoring tables are byte-identical to the PR842 run, whose verification records are kept;
+  historical BFS PR777 run at 96dde40f8aedabc74df395177074455c30c81aec;
+  hand-annotation scorer g_score.py; portable plotting reductions from archived
+  tracking_data.json.gz, fiducials.csv and source score receipts.
+source_path: 'D:\BFS_repro_main_20261111\fig5\T3_1_rejoin_fix_main; D:\BFS_tracking_figure\exp\rerun_rejoin_lineage_fix_20261022_v2'
+local_path: data/lattice_tracking_2026-10-06/
+sha256: null
+s3uri: null
+n_timepoints: 200
+first_timepoint: 100
+last_timepoint: 299
+frame_interval_min: 5.0
+related_figures: [figure_5]
+files:
+  rejoin_fix_full_2026-10-22/: Current Figure 5 full rerun (tracking outputs from BFS main 1f79d49aa; verification records of the PR842 run), frozen follow-up reference, same-exclusion comparison and correct daughter links.
+  review_update_2026-10-21/: Historical three-run comparison, amended T211 event window, archived BFS rerun, human paired-run annotations, matched exclusion audit, and traced mask-versus-filtered-JSON daughter-label discrepancy.
+  source_index.json: Full SHA-256 receipts, source identities, scored arm and code version.
+  tracking_data.json.gz: Lossless complete final tracking records, including fiducial tracks.
+  hoct_tracking_data.json.gz: Lossless complete bead-filtered HOCT tracking records matching the scored arm.
+  end_cell_counts.csv: Original bead-filtered endpoint counts and 237-cell predicted-division budget.
+  completed_bfs_review/: Frozen completed 76-case review, exclusion audit, all-106 prediction classifications, review-filtered reductions and current expanded 105-event tables.
+  completed_hoct_review/: Frozen completed remaining 96-case HOCT review, eight earlier verdicts, biological-transfer receipts, joint 106-event/61-negative scoring and conservative noncell exclusions.
+  fiducials.csv: Five bead track identifiers across all 200 evaluated frames.
+  census.csv: Cell census, cumulative distinct track IDs, and conditional population and track-ID baselines.
+  curated_checks.csv: Reviewed division checks, mixed tracking follow-up cases and false-division checks, each with explicit denominator.
+  partial_ctc.csv: Latest validated BFS division recall and unchanged HOCT comparison on 39 partial CTC events.
+  latest_partial_ctc/: Exact marker overlaps, CTC lineage rows, per-event matches, source hashes and official-scorer verification.
+  division_recall_comparison.csv: Both matching rules on the same 39 annotated reference divisions.
+  event_window_matches.csv: All 78 tracker/reference event-window matches and fixed scoring parameters.
+  review_check_metrics.csv: Confusion counts, precision, recall and F1 on reviewed positive and negative checks.
+  population_balance.csv: Exact endpoint accounting of divisions, later unlinked starts and ends without children.
+  reviewed_case_details.csv: All scored review cases and matched prediction IDs, including repeated division checks.
+  track_accounting.csv: Initial cells, binary-division daughters, continuation children and later parentless tracks.
+notes: >-
+  Current Figure 5 (22 October): BFS is the verified complete PR842 rerun, scored
+  on the 106-positive/89-negative review windows with the same noncell exclusions.
+  BFS retains 354 IDs and 233 final cells, matches 106/106 events with one false
+  positive (F1 0.995305); HOCT retains 477 IDs and 234 final cells, matches 75/106
+  (F1 0.570342). The T210 daughter has correct reciprocal parent links; T211
+  remains fused. These data replace the July 300-frame Figure 5 inputs. The acquisitions and
+  evaluated windows are different and are not pooled. Curated development checks
+  informed tracker refinement; they are partial, not independent held-out or
+  complete-movie truth. Positive events remain prediction-selected, not independent
+  complete-movie truth. Population and identifier budgets use predicted divisions,
+  exclude five BFS bead fiducials and are not independent accuracy limits. HOCT
+  census uses its already bead-filtered scored output, without applying BFS label identifiers. The partial
+  CTC reference has a separate matching rule. Earlier review stages (52/13 and
+  105/14 check scores, the 106/61 joint reference, the 39-event CTC comparison and
+  the 21 October paired rerun) are superseded; their tables are exported with a
+  historical_ or original_ prefix and their values are recorded in this manifest's
+  completed_joint_review and paired_rerun_update_2026_10_21 entries.
+
+completed_joint_review: >-
+  The 96-case remaining HOCT sheet is complete (one good and 95 bad verdicts).
+  Its one confirmed division extends the previous 105-event reference; 47
+  rejected division calls extend the previous 14 negative windows to 61.
+  Eight earlier HOCT start verdicts and unambiguous reciprocal biological-label
+  transfers are included. A/D exclude 16 reviewed BFS and 39 reviewed HOCT
+  later-start noncell tracks. Three further HOCT candidates are retained for
+  descendants or mixed-cell history. Fragments and false divisions remain
+  graph errors; no masks or lineages are repaired. Baselines are 343 IDs and
+  237 cells; final outputs are BFS 351 IDs/233 objects and HOCT 477 IDs/234
+  objects. Prior BFS-only reductions are preserved. Joint event matching uses
+  the same fixed 8 micrometre / three-frame rule for both trackers.
+
+paired_rerun_update_2026_10_21: >-
+  The 21 October Figure 5 used the amended 106-positive/89-negative reference.
+  Original BFS and rerun both match 105/106 events (F1 0.990566); HOCT F1 is
+  0.570342. Noncell-filtered totals are 351/353/477 IDs and 233/233/234 final
+  cells. Event matching does not certify daughter identities. The author-supplied
+  rerun daughter349 is present in the T210 TIFF but absent from the filtered JSON.
+  T211 label353 overlaps both prior349 and prior353. Quality filters do not
+  retroactively remove TIFF labels; the frame trace is preserved in the audit.
+
+current_rejoin_update_2026_10_22: >-
+  Figure 5 restores the author-selected six-panel BFS-versus-HOCT layout. BFS
+  uses the verified complete PR842 rerun: 354 retained IDs, 233 final cells,
+  106/106 matched events, one false positive, F1 0.995305. HOCT retains 477 IDs,
+  234 final cells, 75/106 matched events, F1 0.570342. Same 106-positive/89-negative
+  review windows and noncell exclusions. The 17 follow-up tests are replayed
+  after exclusions: BFS 17/17, HOCT 6/17 (old 7/17 included an excluded bead).
+  Original dataset and corrected-run receipt paths are preserved in the archive.
+  The T210 daughter has correct reciprocal parent links; T211 remains fused.

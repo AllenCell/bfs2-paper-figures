@@ -1,0 +1,64 @@
+name: mitotic_phase_ablation
+title: Per-stage mitotic-phase classifiers on plate 3500008816 (Figure 7)
+kind: tidy-csv
+produced_by: >-
+  PY="$PY" bash scripts/build_figure7_data.sh "D:\classifier annotations_8816_nikon_mitotic"
+  "D:\classifier annotations_8816_nikon_mitotic\annotations\mitotic_annotations_20261110_150913.csv"
+  sisters_reviewed 2026-11-10
+source_path: 'D:\classifier annotations_8816_nikon_mitotic'
+primary_data:
+  feature_tables: 'D:\classifier annotations_8816_nikon_mitotic\features'
+  annotations: 'D:\classifier annotations_8816_nikon_mitotic\annotations\mitotic_annotations_20261110_150913.csv'
+  bad_mask_review: 'D:\classifier annotations_8816_nikon_mitotic\annotations\mitotic_annotations_review.csv'
+  sister_review: 'D:\classifier annotations_8816_nikon_mitotic\annotations\sister_review_20261109'
+  preprocessed_stages: 'F:\Labelfree_8816_3D_BoundingBox\preprocessed'
+  masks: '\\allen\aics\bfs\BFS_paper_2026\Fig7_mitotic_phase_classifier\inputs\bfs_projects\3500008816\segmented\BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows'
+  file_list: 'F:\Labelfree_8816_3D_BoundingBox\paths_csv\file_list_20260808_213231.csv'
+  black_reference: '\\allen\aics\microscopy\PRODUCTION\OpticalControl\BlackReference\Nikon0\br_20260622\br_20260622.nd2'
+local_paths:
+  - data/mitotic_ablation_filtered_2026-11-03/
+  - data/mitotic_ablation_leaf1_boosted_2026-11-04/
+  - data/mitotic_ablation_leaf1_features_rerun_2026-11-07/
+  - data/mitotic_ablation_leaf1_gold_2026-11-04/
+  - data/mitotic_ablation_leaf1_rerun_july_denoise_2026-11-07/
+  - data/mitotic_ablation_leaf1_reviewed_2026-11-05/
+  - data/mitotic_ablation_leaf1_scored_with_predicted_2026-11-04/
+  - data/mitotic_ablation_leaf1_second_pass_2026-11-06/
+  - data/mitotic_ablation_leaf1_sisters_2026-11-08/
+  - data/mitotic_ablation_leaf1_sisters_reviewed_2026-11-10/
+  - data/mitotic_ablation_leaf3_boosted_2026-11-04/
+  - data/mitotic_ablation_leaf3_features_rerun_2026-11-07/
+  - data/mitotic_ablation_leaf3_gold_2026-11-04/
+  - data/mitotic_ablation_leaf3_rerun_july_denoise_2026-11-07/
+  - data/mitotic_ablation_leaf3_reviewed_2026-11-05/
+  - data/mitotic_ablation_leaf3_scored_with_predicted_2026-11-04/
+  - data/mitotic_ablation_leaf3_second_pass_2026-11-06/
+  - data/mitotic_ablation_leaf3_sisters_2026-11-08/
+  - data/mitotic_ablation_leaf3_sisters_reviewed_2026-11-10/
+  - data/mitotic_boost_annotations_2026-11-04.csv
+sha256: null
+s3uri: null
+n_objects: 1890
+related_figures: [figure_7]
+files:
+  scores.csv: Scores (AUROC and others) per preprocessing stage and feature set, with 95% intervals.
+  importance_by_family.csv: Random-forest importance by feature family, with bootstrap-refit intervals.
+  mitotic_fnr_vs_z.csv: Mitotic miss rate and partial AUROC per 10 um z-centroid bin and stage.
+  miss_rate_tests.csv: Pooled and 20 um band miss rates with exact McNemar tests against + Denoise.
+  phase_recall_tests.csv: Recall per phase (earlier versions) or phase group above and below 40 um, Raw against + Denoise, McNemar.
+  learning_curve.csv: Held-out AUROC and mitotic recall against training size (leaf3 folders only).
+  scene_bootstrap.csv: Scene-level bootstrap (2,000 resamples of scenes, thresholds recomputed) of AUROC, miss rates and their differences from + Denoise (sisters_reviewed folders only).
+  out_of_fold_probabilities.csv.gz: Out-of-fold mitotic probabilities and predicted classes per object, stage and feature set, with the scored labels.
+notes: >-
+  The headline is data/mitotic_ablation_leaf3_sisters_reviewed_2026-11-10/.
+  data/mitotic_ablation_leaf1_sisters_reviewed_2026-11-10/ is the same data version, written by the
+  same build command with the default forest (min_samples_leaf=1). The other folders are the earlier
+  data versions that bfs-figures figure-7 also draws, built from earlier annotation exports or from
+  the superseded feature tables in features\old_20261106\ and features\denoised_july_20261106\. The raw ND2s are one file per scene of plate
+  3500008816 (263 of the 379 rows of the file list, the scenes with a segmentation), kept by FMS. The
+  four preprocessed stages and the nucleus and cell masks of those 263 scenes, the annotation exports
+  and the feature tables are in the VAST archive under Fig7_mitotic_phase_classifier\ (the archive's
+  00_index\path_map.tsv lists each file). The masks are given at their archive copy. Their working copy on E: failed in
+  November 2026, and the archive copied them from the lumenoid backup
+  \\allen\aics\lumenoid\bfs_workflow_outputs\3500008816_nikon_mitotic_classifier\3500008816\segmented\. The file list is also in BFS reproducibility/fig7_mitotic/paper_params/file_lists/, byte
+  for byte. Reproduction from the ND2s: BFS reproducibility/fig7_mitotic/.

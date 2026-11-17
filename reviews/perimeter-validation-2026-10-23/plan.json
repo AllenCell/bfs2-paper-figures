@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-10-23T20:31:31.511894+00:00",
+  "source_root": "/mnt/f/BFS_membrane_perimeter_review_20261023",
+  "files": {
+    "ANNOTATE_PERIMETERS.csv": "2473b196d1e472ec3d74c8c1369aa2584d2fe7355449721e4b4124ee7030cf75",
+    "manifest.json": "584eb8fde5446cc2c6091f6198ba0f7090a7dbc541c39e9a624365a3fa46274e",
+    "cell_inventory.csv": "d89cebe8909e18a2e1941e7ab6b77be9e11d2fd9d0727d5469f794a0be79f336"
+  },
+  "commit": "1e8265a700e63249b2d467b022909a3aaf77e6ee",
+  "evaluation": "Frozen refined locator at pre-existing reference-guided anchors and directions. No use of human points for selection, localization or acceptance. New perimeter edges on previously inspected development cells, not independent cell validation.",
+  "missingness": "Only located annotations contribute errors. Ambiguous, invisible and unreviewed remain separate. Each cell and stack is a cluster.",
+  "figure_status": "Supplement 5 remains the original population draft until metric validation supports replacement."
+}

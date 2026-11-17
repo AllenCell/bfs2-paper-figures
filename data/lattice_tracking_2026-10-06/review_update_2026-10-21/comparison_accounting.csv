@@ -1,0 +1,13 @@
+origin,track_identifiers,tracker
+initial,131,BFS original
+division_daughters,212,BFS original
+continuation_children,6,BFS original
+parentless_later,2,BFS original
+initial,131,BFS rerun
+division_daughters,212,BFS rerun
+continuation_children,6,BFS rerun
+parentless_later,4,BFS rerun
+initial,131,HOCT
+division_daughters,314,HOCT
+continuation_children,0,HOCT
+parentless_later,32,HOCT

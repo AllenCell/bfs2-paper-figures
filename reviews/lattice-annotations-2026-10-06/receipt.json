@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "file": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/source_index.json",
+      "sha256": "f3439723c81db4dfa6a9af05c46dde64240e47da580035bfa553473f997d8c39"
+    },
+    {
+      "file": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/score.json",
+      "sha256": "8ba590407f43668dec2d4f02650d36eba5b4bb52493b405d66697ad4ffe0ec21"
+    },
+    {
+      "file": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/hoct_score.json",
+      "sha256": "db5baf931016764bdd19908ddb961ea93f12e3535d20d0efe31b760fe2794637"
+    },
+    {
+      "file": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/g_score_source.txt",
+      "sha256": "a346cf3f0feeeadab2a40a5400e3d59261e3fc7a471e661109fd151c6915405c"
+    },
+    {
+      "file": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/fiducials.csv",
+      "sha256": "999974c833184c3897e4a04e1248205d0283124dcb2e2dcda29548614484b64b"
+    },
+    {
+      "file": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/event_window_matches.csv",
+      "sha256": "e422c05baaddf01d31ea83d4fde1db74facf79bbdcf02f0ff5e195dfab6cc8be"
+    },
+    {
+      "file": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/tracking_data.json.gz",
+      "sha256": "20656842a8b08561354db41295d8122fe9f62c7d4fdee0e4172a14c45d4a28c1"
+    },
+    {
+      "file": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/hoct_tracking_data.json.gz",
+      "sha256": "6fb8ea66a9ed99a5be1ae31ac53a95a4ce815f650ee087b3e2e4bb870291d11c"
+    }
+  ],
+  "prior_annotations_sha256": "0df9b4896a2fabd6459b2b684d7663e1f95dfe5b79f551a4301b221c335c80eb",
+  "voxel_um": 0.14499219272808386,
+  "display_labels": "HOCT original RES masks preserve per-record mask_label; bead-filtered CTC RES renumbers labels. Current bead-filtered lineage IDs remain in track_ids. Original masks may show beads excluded from the scored lineage.",
+  "first_timepoint": 100,
+  "last_timepoint": 299,
+  "matching": "Previous annotations within 2 frames and 8 um of mother/daughter/start are context only. Exclude curated current prediction IDs and matched events from the existing 39-event human-annotated reference. Also exclude HOCT division calls whose parent or daughter has a unique same-frame BFS human-review match: <=2 um, >=2 um separation from the next nearest nucleus, within birth-3 to birth+2 frames. This reuses biological annotations, not current-tracker good/bad verdicts.",
+  "counts": [
+    {
+      "tracker": "BFS",
+      "case_type": "division_candidate",
+      "disposition": "already_annotated_reference_event",
+      "rows": 1
+    },
+    {
+      "tracker": "BFS",
+      "case_type": "division_candidate",
+      "disposition": "already_scored_curated_event",
+      "rows": 47
+    },
+    {
+      "tracker": "BFS",
+      "case_type": "division_candidate",
+      "disposition": "needs_review",
+      "rows": 58
+    },
+    {
+      "tracker": "BFS",
+      "case_type": "new_id_without_parent",
+      "disposition": "needs_review",
+      "rows": 18
+    },
+    {
+      "tracker": "HOCT",
+      "case_type": "division_candidate",
+      "disposition": "already_annotated_reference_event",
+      "rows": 3
+    },
+    {
+      "tracker": "HOCT",
+      "case_type": "division_candidate",
+      "disposition": "already_human_annotated_bfs_nucleus",
+      "rows": 39
+    },
+    {
+      "tracker": "HOCT",
+      "case_type": "division_candidate",
+      "disposition": "already_scored_curated_event",
+      "rows": 36
+    },
+    {
+      "tracker": "HOCT",
+      "case_type": "division_candidate",
+      "disposition": "needs_review",
+      "rows": 79
+    },
+    {
+      "tracker": "HOCT",
+      "case_type": "new_id_without_parent",
+      "disposition": "needs_review",
+      "rows": 71
+    }
+  ],
+  "limitations": "These queues cannot establish full movie recall: truly missed divisions without a predicted event or unlinked start require independent exhaustive annotation. Existing curated false negatives and the two CTC rejections already have annotations."
+}

@@ -1,0 +1,5 @@
+[guard] gen_ref: pid 2529574 started 2026-10-24 17:01:52: /home/derekt/miniforge3/envs/bfs2-trt11/bin/python /mnt/d/BFS_tracking_figure/work/fresh_queue/lib/tile_series.py /home/derekt/ooctrack_dev/synth/tile_r6/01_ST/SEG /mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/ref --tiles 1 1 1 --pad 2 16 16 --zoom 3 --frames 3
+{"t": 0, "objects_tile": 300, "objects_big": 300, "gvox_big": 0.303369408, "fg_fraction": 0.10460520132603482, "bytes_big": 2789588, "write_s": 1.6}
+{"t": 1, "objects_tile": 304, "objects_big": 304, "gvox_big": 0.303369408, "fg_fraction": 0.10451086089735191, "bytes_big": 2809172, "write_s": 1.5}
+{"t": 2, "objects_tile": 304, "objects_big": 304, "gvox_big": 0.303369408, "fg_fraction": 0.10497072598697889, "bytes_big": 2794436, "write_s": 1.4}
+[guard] DONE gen_ref: ok; 5.1 s, peak tree RSS 0.72 GiB, GPU peak None MiB (idle None), min avail 197.5 GiB

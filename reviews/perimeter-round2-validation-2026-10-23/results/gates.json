@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "previous_perimeter": {
+      "median_error": true,
+      "within_two_pixels": true,
+      "no_large_errors": false,
+      "power_coverage": false,
+      "depth_coverage": false,
+      "invisible": true
+    },
+    "round2_development": {
+      "median_error": true,
+      "within_two_pixels": false,
+      "no_large_errors": false,
+      "power_coverage": false,
+      "depth_coverage": false,
+      "invisible": true
+    },
+    "round2_prospective_stack_holdout": {
+      "median_error": true,
+      "within_two_pixels": false,
+      "no_large_errors": false,
+      "power_coverage": false,
+      "depth_coverage": false,
+      "invisible": true
+    },
+    "old_controls": {
+      "old_edges": true,
+      "invisible": true
+    }
+  },
+  "passed": false,
+  "population_rescoring_authorized_by_validation": false
+}

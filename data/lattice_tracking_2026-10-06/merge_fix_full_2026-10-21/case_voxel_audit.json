@@ -1,0 +1,54 @@
+[
+  {
+    "role": "parent_at_T209",
+    "timepoint": 209,
+    "source_object_id": 193,
+    "candidate_track_id": 321,
+    "source_voxels": 355912,
+    "correct_track_voxels_within_source": 355912,
+    "total_candidate_track_voxels": 355912,
+    "overlapping_track_ids": {
+      "321": 355912
+    },
+    "source_coverage": 1.0
+  },
+  {
+    "role": "daughter349_at_T210",
+    "timepoint": 210,
+    "source_object_id": 208,
+    "candidate_track_id": null,
+    "source_voxels": 132552,
+    "correct_track_voxels_within_source": 0,
+    "total_candidate_track_voxels": 0,
+    "overlapping_track_ids": {
+      "135": 132552
+    },
+    "source_coverage": 0.0
+  },
+  {
+    "role": "daughter350_at_T210",
+    "timepoint": 210,
+    "source_object_id": 205,
+    "candidate_track_id": 336,
+    "source_voxels": 150760,
+    "correct_track_voxels_within_source": 150760,
+    "total_candidate_track_voxels": 150760,
+    "overlapping_track_ids": {
+      "336": 150760
+    },
+    "source_coverage": 1.0
+  },
+  {
+    "role": "merged_object_at_T211",
+    "timepoint": 211,
+    "source_object_id": 181,
+    "candidate_track_id": 337,
+    "source_voxels": 270944,
+    "correct_track_voxels_within_source": 270944,
+    "total_candidate_track_voxels": 270944,
+    "overlapping_track_ids": {
+      "337": 270944
+    },
+    "source_coverage": 1.0
+  }
+]

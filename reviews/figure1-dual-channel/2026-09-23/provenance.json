@@ -1,0 +1,662 @@
+{
+  "schema": 1,
+  "status": "Review: both channels with paired contrast",
+  "renderer": {
+    "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/scripts/review_figure1_dual_channel.py",
+    "sha256": "158fa5954569e1730354b2b0a842d35b8bba1e24fb36007940bbf4405e838ccc",
+    "bytes": 9033
+  },
+  "staging_renderer": {
+    "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/scripts/review_figure1_restoration_channels.py",
+    "sha256": "6663afa45706b429952ad7795dc26355d9cb3e09e0547b6a548ece6920a205a1",
+    "bytes": 14824
+  },
+  "volume_renderer": {
+    "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/src/bfs_figures/library/visualize/instance_volume.py",
+    "sha256": "e30d85971f8b58869b01561ac57236bc0c88aa21d5ad523330c4972eac007387",
+    "bytes": 8276
+  },
+  "shared_panel_renderer": {
+    "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/src/bfs_figures/library/visualize/platform_panels.py",
+    "sha256": "b0ea98a806641dc9a69ad5a561ee72c5557916bbaeda9266d04dad410a44c348",
+    "bytes": 16287
+  },
+  "workflow_glyph_renderer": {
+    "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/src/bfs_figures/library/visualize/workflow_glyphs.py",
+    "sha256": "55862601316e7b88412ce4eec8e4512f6e3c69bcffd1a3dc0a47da985c50c133",
+    "bytes": 5291
+  },
+  "native_sources_and_verification": [
+    {
+      "native_verification": {
+        "voxels": 163544199,
+        "blackref_mismatches": 0,
+        "attenuation_mismatches": 0
+      },
+      "name": "H2B",
+      "channel": 1,
+      "wavelength_nm": 640,
+      "scene": "3500008568_20260501_25_5_S21",
+      "timepoint": 1,
+      "records": [
+        {
+          "key": "raw",
+          "title": "Raw input",
+          "source": {
+            "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/Raw_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+            "sha256": "85c9f2eb088068743809046a7f0144151325ad66e3dc5c7dc2e230c0d0f035d2",
+            "bytes": 137885185
+          },
+          "asset": "C1_raw.npz",
+          "native_shape_zyx": [
+            221,
+            807,
+            917
+          ],
+          "display_shape_zyx": [
+            111,
+            404,
+            459
+          ],
+          "native_spacing_zyx_um": [
+            0.5,
+            0.1625,
+            0.1625
+          ],
+          "display_stride_zyx": [
+            2,
+            2,
+            2
+          ],
+          "camera": {
+            "elevation_deg": 8,
+            "azimuth_deg": -65,
+            "roll_deg": 0,
+            "projection": "orthographic",
+            "scale_bar_um": 20,
+            "scale_fontsize_pt": 34,
+            "show_frame": true
+          },
+          "transfer_function": {
+            "aggregation": "maximum",
+            "step_um": 0.325,
+            "interpolation_order": 0
+          },
+          "percentiles_1_50_99p99": [
+            92.0,
+            105.0,
+            180.0
+          ],
+          "corner_median": 104.0,
+          "corner_mean": 103.96154154154154,
+          "display_limits": [
+            90.0,
+            180.0
+          ],
+          "display_gamma": 0.5,
+          "display_clipped_fraction_below": 0.003801413527680272,
+          "display_clipped_fraction_above": 9.954625563245249e-05
+        },
+        {
+          "key": "blackref",
+          "title": "Black-reference\nsubtraction",
+          "source": {
+            "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+            "sha256": "709de0efc527173370b2c54361f96a5c9eaedc9475204183b8d2e481537e5325",
+            "bytes": 118303237
+          },
+          "asset": "C1_blackref.npz",
+          "native_shape_zyx": [
+            221,
+            807,
+            917
+          ],
+          "display_shape_zyx": [
+            111,
+            404,
+            459
+          ],
+          "native_spacing_zyx_um": [
+            0.5,
+            0.1625,
+            0.1625
+          ],
+          "display_stride_zyx": [
+            2,
+            2,
+            2
+          ],
+          "camera": {
+            "elevation_deg": 8,
+            "azimuth_deg": -65,
+            "roll_deg": 0,
+            "projection": "orthographic",
+            "scale_bar_um": 20,
+            "scale_fontsize_pt": 34,
+            "show_frame": true
+          },
+          "transfer_function": {
+            "aggregation": "maximum",
+            "step_um": 0.325,
+            "interpolation_order": 0
+          },
+          "percentiles_1_50_99p99": [
+            0.0,
+            5.0,
+            80.0
+          ],
+          "corner_median": 1.0,
+          "corner_mean": 3.322887887887888,
+          "display_limits": [
+            18.0,
+            80.0
+          ],
+          "display_gamma": 1.5,
+          "display_clipped_fraction_below": 0.9055192350183614,
+          "display_clipped_fraction_above": 9.478513652460459e-05
+        },
+        {
+          "key": "depth",
+          "title": "Z-attenuation\ncorrection",
+          "source": {
+            "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+            "sha256": "214fe8131569501978351cf1d5572b97cb65cf4ebc73c1d76c3bec67e1814eaa",
+            "bytes": 118373283
+          },
+          "asset": "C1_depth.npz",
+          "native_shape_zyx": [
+            221,
+            807,
+            917
+          ],
+          "display_shape_zyx": [
+            111,
+            404,
+            459
+          ],
+          "native_spacing_zyx_um": [
+            0.5,
+            0.1625,
+            0.1625
+          ],
+          "display_stride_zyx": [
+            2,
+            2,
+            2
+          ],
+          "camera": {
+            "elevation_deg": 8,
+            "azimuth_deg": -65,
+            "roll_deg": 0,
+            "projection": "orthographic",
+            "scale_bar_um": 20,
+            "scale_fontsize_pt": 34,
+            "show_frame": true
+          },
+          "transfer_function": {
+            "aggregation": "maximum",
+            "step_um": 0.325,
+            "interpolation_order": 0
+          },
+          "percentiles_1_50_99p99": [
+            0.0,
+            5.0,
+            81.0
+          ],
+          "corner_median": 1.0,
+          "corner_mean": 3.7805555555555554,
+          "display_limits": [
+            18.0,
+            80.0
+          ],
+          "display_gamma": 1.5,
+          "display_clipped_fraction_below": 0.8747720735684238,
+          "display_clipped_fraction_above": 0.00010105232392166967
+        },
+        {
+          "key": "denoised",
+          "title": "Denoising",
+          "source": {
+            "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C1_T0001.tif",
+            "sha256": "0087138b2a88103b2ec01881347264084b4d52c7e149def92471c08597863c86",
+            "bytes": 264576067
+          },
+          "asset": "C1_denoised.npz",
+          "native_shape_zyx": [
+            221,
+            807,
+            917
+          ],
+          "display_shape_zyx": [
+            111,
+            404,
+            459
+          ],
+          "native_spacing_zyx_um": [
+            0.5,
+            0.1625,
+            0.1625
+          ],
+          "display_stride_zyx": [
+            2,
+            2,
+            2
+          ],
+          "camera": {
+            "elevation_deg": 8,
+            "azimuth_deg": -65,
+            "roll_deg": 0,
+            "projection": "orthographic",
+            "scale_bar_um": 20,
+            "scale_fontsize_pt": 34,
+            "show_frame": true
+          },
+          "transfer_function": {
+            "aggregation": "maximum",
+            "step_um": 0.325,
+            "interpolation_order": 0
+          },
+          "percentiles_1_50_99p99": [
+            0.0,
+            2470.0,
+            60089.0
+          ],
+          "corner_median": 0.0,
+          "corner_mean": 332.1955005005005,
+          "display_limits": [
+            0,
+            60089.0
+          ]
+        }
+      ],
+      "fit": {
+        "channel": "C1",
+        "time_index": 1,
+        "z_len": 221,
+        "z_fit_start": 20,
+        "z_exp_a": 4.062259733920602,
+        "z_exp_b": -0.0041947409104997,
+        "target_value": 42.0,
+        "target_percentile": 60.0,
+        "z_model_used": "exp",
+        "boost_only_z": 1,
+        "z_boost_min_index": -1,
+        "z_boost_min_frac": null
+      },
+      "attenuation_mu_per_um": 0.0083894818209994,
+      "deepest_saved_gain": 1.6725645065307615,
+      "diagnostics": [
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+          "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d",
+          "bytes": 294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_time_gains.csv",
+          "sha256": "6758ddc950db68e008e4692b78e471d33a4c1aa82cf559c8b79bcc2f41e5dd2d",
+          "bytes": 103138
+        }
+      ],
+      "black_reference_projection": {
+        "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/SensorQC/br_20260428_BR_projection_640_S21.tif",
+        "sha256": "7972e597af17910dc139bfcc52cb4f1236aa0eff6de1d202d868fbd1a4d27c1d",
+        "bytes": 1480294
+      },
+      "paired_window_rule": "Black-reference and attenuation-corrected images share one fixed window and gamma at every z. Black point: black-reference corner-voxel 99th percentile. White point: entire black-reference display volume 99.99th percentile. Raw and denoised use separately recorded windows; brightness across all four stages is not directly comparable.",
+      "paired_display_curve": {
+        "gamma": 1.5,
+        "formula": "display = clip((intensity - low) / (high - low), 0, 1) ** gamma",
+        "scope": "identical across both paired stages and both channels; display only"
+      },
+      "raw_display_curve": {
+        "limits": [
+          90.0,
+          180.0
+        ],
+        "gamma": 0.5,
+        "formula": "display = clip((intensity - low) / (high - low), 0, 1) ** gamma",
+        "scope": "shared lower limit 90 and gamma; channel-specific upper limits; display only",
+        "rule": "Author-selected lower limit 90; each upper limit is the maximum 99.99th percentile across its raw, black-reference and attenuation-corrected display volumes. Both raw views use a square-root curve. Brightness across channels is not a quantitative comparison of camera offset or noise."
+      }
+    },
+    {
+      "native_verification": {
+        "voxels": 163544199,
+        "blackref_mismatches": 0,
+        "attenuation_mismatches": 0
+      },
+      "name": "CAAX",
+      "channel": 0,
+      "wavelength_nm": 488,
+      "scene": "3500008568_20260501_25_5_S21",
+      "timepoint": 1,
+      "records": [
+        {
+          "key": "raw",
+          "title": "Raw input",
+          "source": {
+            "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/Raw_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C0_T0001.tif",
+            "sha256": "b1140fd8302d7b27b2d42861feb22417c7fbabc68cf606a1991327bcf0e0b2f0",
+            "bytes": 166244195
+          },
+          "asset": "C0_raw.npz",
+          "native_shape_zyx": [
+            221,
+            807,
+            917
+          ],
+          "display_shape_zyx": [
+            111,
+            404,
+            459
+          ],
+          "native_spacing_zyx_um": [
+            0.5,
+            0.1625,
+            0.1625
+          ],
+          "display_stride_zyx": [
+            2,
+            2,
+            2
+          ],
+          "camera": {
+            "elevation_deg": 8,
+            "azimuth_deg": -65,
+            "roll_deg": 0,
+            "projection": "orthographic",
+            "scale_bar_um": 20,
+            "scale_fontsize_pt": 34,
+            "show_frame": true
+          },
+          "transfer_function": {
+            "aggregation": "maximum",
+            "step_um": 0.325,
+            "interpolation_order": 0
+          },
+          "percentiles_1_50_99p99": [
+            90.0,
+            117.0,
+            716.0
+          ],
+          "corner_median": 102.0,
+          "corner_mean": 102.42895395395395,
+          "display_limits": [
+            90.0,
+            716.0
+          ],
+          "display_gamma": 0.5,
+          "display_clipped_fraction_below": 0.007270034546291584,
+          "display_clipped_fraction_above": 9.988633556872733e-05
+        },
+        {
+          "key": "blackref",
+          "title": "Black-reference\nsubtraction",
+          "source": {
+            "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C0_T0001.tif",
+            "sha256": "d2eaac9e3f793c60b7ae8cf79f7bd433fe4f35593f869032457f2afd499d92d2",
+            "bytes": 154360366
+          },
+          "asset": "C0_blackref.npz",
+          "native_shape_zyx": [
+            221,
+            807,
+            917
+          ],
+          "display_shape_zyx": [
+            111,
+            404,
+            459
+          ],
+          "native_spacing_zyx_um": [
+            0.5,
+            0.1625,
+            0.1625
+          ],
+          "display_stride_zyx": [
+            2,
+            2,
+            2
+          ],
+          "camera": {
+            "elevation_deg": 8,
+            "azimuth_deg": -65,
+            "roll_deg": 0,
+            "projection": "orthographic",
+            "scale_bar_um": 20,
+            "scale_fontsize_pt": 34,
+            "show_frame": true
+          },
+          "transfer_function": {
+            "aggregation": "maximum",
+            "step_um": 0.325,
+            "interpolation_order": 0
+          },
+          "percentiles_1_50_99p99": [
+            0.0,
+            17.0,
+            616.0
+          ],
+          "corner_median": 0.0,
+          "corner_mean": 2.046238738738739,
+          "display_limits": [
+            16.0,
+            616.0
+          ],
+          "display_gamma": 1.5,
+          "display_clipped_fraction_below": 0.4839329234106947,
+          "display_clipped_fraction_above": 9.949767278441322e-05
+        },
+        {
+          "key": "depth",
+          "title": "Z-attenuation\ncorrection",
+          "source": {
+            "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C0_T0001.tif",
+            "sha256": "e140f22aa4dd4beb385e4c2df3c423ce6754eaecad818d65c46d05fddd853bc9",
+            "bytes": 154840427
+          },
+          "asset": "C0_depth.npz",
+          "native_shape_zyx": [
+            221,
+            807,
+            917
+          ],
+          "display_shape_zyx": [
+            111,
+            404,
+            459
+          ],
+          "native_spacing_zyx_um": [
+            0.5,
+            0.1625,
+            0.1625
+          ],
+          "display_stride_zyx": [
+            2,
+            2,
+            2
+          ],
+          "camera": {
+            "elevation_deg": 8,
+            "azimuth_deg": -65,
+            "roll_deg": 0,
+            "projection": "orthographic",
+            "scale_bar_um": 20,
+            "scale_fontsize_pt": 34,
+            "show_frame": true
+          },
+          "transfer_function": {
+            "aggregation": "maximum",
+            "step_um": 0.325,
+            "interpolation_order": 0
+          },
+          "percentiles_1_50_99p99": [
+            0.0,
+            26.0,
+            618.0
+          ],
+          "corner_median": 0.0,
+          "corner_mean": 3.2696996996996996,
+          "display_limits": [
+            16.0,
+            616.0
+          ],
+          "display_gamma": 1.5,
+          "display_clipped_fraction_below": 0.3932053291886334,
+          "display_clipped_fraction_above": 0.00010187823233833717
+        },
+        {
+          "key": "denoised",
+          "title": "Denoising",
+          "source": {
+            "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Denoised_Crop/3500008568_20260501_25_5_S21/3500008568_20260501_25_5_S21_C0_T0001.tif",
+            "sha256": "702aa2bd26ba53ac62477ca93b57632b356edf7be4c63b932e3a7f1182b02fa2",
+            "bytes": 277415155
+          },
+          "asset": "C0_denoised.npz",
+          "native_shape_zyx": [
+            221,
+            807,
+            917
+          ],
+          "display_shape_zyx": [
+            111,
+            404,
+            459
+          ],
+          "native_spacing_zyx_um": [
+            0.5,
+            0.1625,
+            0.1625
+          ],
+          "display_stride_zyx": [
+            2,
+            2,
+            2
+          ],
+          "camera": {
+            "elevation_deg": 8,
+            "azimuth_deg": -65,
+            "roll_deg": 0,
+            "projection": "orthographic",
+            "scale_bar_um": 20,
+            "scale_fontsize_pt": 34,
+            "show_frame": true
+          },
+          "transfer_function": {
+            "aggregation": "maximum",
+            "step_um": 0.325,
+            "interpolation_order": 0
+          },
+          "percentiles_1_50_99p99": [
+            0.0,
+            1480.0,
+            35660.66049999744
+          ],
+          "corner_median": 233.0,
+          "corner_mean": 276.4399074074074,
+          "display_limits": [
+            0,
+            35660.66049999744
+          ]
+        }
+      ],
+      "fit": {
+        "channel": "C0",
+        "time_index": 1,
+        "z_len": 221,
+        "z_fit_start": 10,
+        "z_exp_a": 6.343568902743543,
+        "z_exp_b": -0.0100942114761806,
+        "target_value": 266.0,
+        "target_percentile": 60.0,
+        "z_model_used": "exp",
+        "boost_only_z": 1,
+        "z_boost_min_index": -1,
+        "z_boost_min_frac": null
+      },
+      "attenuation_mu_per_um": 0.0201884229523612,
+      "deepest_saved_gain": 3.895070791244507,
+      "diagnostics": [
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_fit_params.csv",
+          "sha256": "7e547e7f54d817485e43a326f692fd0c50f30257e6fa5ef71831f9e49f96573d",
+          "bytes": 294
+        },
+        {
+          "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_AttenuationCorrected_Crop/3500008568_20260501_25_5_S21/QC_Diagnostics/z_time_gains.csv",
+          "sha256": "6758ddc950db68e008e4692b78e471d33a4c1aa82cf559c8b79bcc2f41e5dd2d",
+          "bytes": 103138
+        }
+      ],
+      "black_reference_projection": {
+        "path": "/mnt/f/single_tp_3500008568_20260501_25_5/preprocessed/BROffsetCorrected_Crop/SensorQC/br_20260428_BR_projection_488_S21.tif",
+        "sha256": "299beecb7c3d5cf60c0f60abb233b28c3267be567c59381e20d7ea4c822a8b89",
+        "bytes": 1480294
+      },
+      "paired_window_rule": "Black-reference and attenuation-corrected images share one fixed window and gamma at every z. Black point: black-reference corner-voxel 99th percentile. White point: entire black-reference display volume 99.99th percentile. Raw and denoised use separately recorded windows; brightness across all four stages is not directly comparable.",
+      "paired_display_curve": {
+        "gamma": 1.5,
+        "formula": "display = clip((intensity - low) / (high - low), 0, 1) ** gamma",
+        "scope": "identical across both paired stages and both channels; display only"
+      },
+      "raw_display_curve": {
+        "limits": [
+          90.0,
+          716.0
+        ],
+        "gamma": 0.5,
+        "formula": "display = clip((intensity - low) / (high - low), 0, 1) ** gamma",
+        "scope": "shared lower limit 90 and gamma; channel-specific upper limits; display only",
+        "rule": "Author-selected lower limit 90; each upper limit is the maximum 99.99th percentile across its raw, black-reference and attenuation-corrected display volumes. Both raw views use a square-root curve. Brightness across channels is not a quantitative comparison of camera offset or noise."
+      }
+    }
+  ],
+  "layout": {
+    "page_mm": [
+      174,
+      279
+    ],
+    "panel_a_mm": [
+      170,
+      26
+    ],
+    "panel_a_letter_gutter_mm": 9,
+    "panel_b_mm": [
+      170,
+      72
+    ],
+    "b_tile_mm": 28,
+    "panel_c_mm": [
+      170,
+      134
+    ],
+    "c_row_gap_mm": 3,
+    "c_title_pad_pt": 1.5,
+    "c_header_offset_mm": 3.5,
+    "c_tile_mm": 40,
+    "font_sizes_unchanged": true
+  },
+  "outputs": [
+    {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/figure1-dual-channel/2026-09-23/panel_a_workflow.pdf",
+      "sha256": "25012f9d102b8f1eef08fa69ba32e580c5c9bec0ad0122009c6901930e8425d1",
+      "bytes": 53531
+    },
+    {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/figure1-dual-channel/2026-09-23/panel_b_dual_channel.pdf",
+      "sha256": "b92699ec6d5227cbf80c7572b6dc0cff1ad9b7577f9dda3ed8dac4b0b65a79fd",
+      "bytes": 1473792
+    },
+    {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/figure1-dual-channel/2026-09-23/panel_c_compact.pdf",
+      "sha256": "7ee464e83a1979616a5ce60e2507a25c372a967db52b0aa2ad05b59845232139",
+      "bytes": 1194211
+    },
+    {
+      "path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/figure1-dual-channel/2026-09-23/figure_1_dual_channel.pdf",
+      "sha256": "aab6618615ed4d87048667c258ac0fcb1784c8bb8762f4dad023e01e47a91099",
+      "bytes": 2853685
+    }
+  ]
+}

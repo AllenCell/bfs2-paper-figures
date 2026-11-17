@@ -1,0 +1,26 @@
+{
+  "review_date": "2026-10-09",
+  "sources": {
+    "annotations.csv": "reviews/lattice-remaining-review-2026-10-09/user_annotations/ANNOTATE_HOCT_LINKS_AND_APOPTOSIS.csv",
+    "template.csv": "reviews/lattice-remaining-review-2026-10-09/ANNOTATE_HOCT_LINKS_AND_APOPTOSIS.csv"
+  },
+  "sha256": {
+    "annotations.csv": "e6bd20d1b87f9a269ea1d827b730f8e6b6032df53f121fe702f7c09951c05ee8",
+    "template.csv": "14eb8ae6ed132ec3fc40973ee7891a0ae3b5e1b661026b33f912630c52e2bded"
+  },
+  "tracking_archive_sha256": {
+    "tracking_data.json.gz": "20656842a8b08561354db41295d8122fe9f62c7d4fdee0e4172a14c45d4a28c1",
+    "hoct_tracking_data.json.gz": "6fb8ea66a9ed99a5be1ae31ac53a95a4ce815f650ee087b3e2e4bb870291d11c"
+  },
+  "protocol": "All 34 original cases completed. Terminal good/apoptotic_debris with explicit apoptosis notes denotes a distinct dying cell, not a whole-track noncell exclusion. Corrected ID fields are preserved in their author-specified namespace; no lineage repair. Each prediction may be credited once: confirmed positive-event matches cannot also be false predictions in neighboring rejected-link windows.",
+  "derived_sha256": {
+    "apoptosis_adjusted_cell_counts.csv": "de8d3fd0fb4baf1d124319da7546a2be68fb2655f2cb0e186947e8041bd01d5b",
+    "apoptosis_event_audit.csv": "84a93416f72e04a27dc29b0477707f0c64a34baf8167ec481f45a36fe6776671",
+    "full_annotation_table.csv": "134e55e4ce90a4eb8f83a079d48a7731da6c22e83218cfd07e05a2dd864ac9fc",
+    "full_bfs_annotation_table.csv": "297966beedf25efb796248bb00e8ec20c76acdcd821416d2804042e50985ad6e",
+    "full_hoct_annotation_table.csv": "ec3c95a0aed04dc11e86b814fd5fe6b822c418ac28272645939e907ab12adaea",
+    "hoct_division_prediction_audit.csv": "063d544b3ee923cb5d4dbe16e12d8b7d421eaba9b46987b12abddeb44eeb264c",
+    "joint_review_metrics.csv": "6bc8b9b95ef435870614acd38e7e3552317a925a51f2522767260108dd8eda16",
+    "terminal_outcome_audit.csv": "715940ca00c4a7879d3bf7cee9ab2e0f610aa7024b5670d22da7c78021df945d"
+  }
+}

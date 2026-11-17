@@ -1,0 +1,46 @@
+{
+ "arm": "beaker_h200__s1_ds2__lat_T0200_xy1536__OOC_noroi",
+ "host": "4a62e62e57a0",
+ "started": "2026-10-27T18:23:35+00:00",
+ "code_sha": "4b66ae47c",
+ "input": "/data/tvox_seg/volumes/lat_T0200_xy1536.tif",
+ "scratch": {
+  "dir": "/results/tvox_scratch",
+  "free_tb_at_start": 21.31
+ },
+ "df": "Filesystem                           Type     Size  Used Avail Use% Mounted on\noverlay                              overlay  485G  212G  274G  44% /\ntmpfs                                tmpfs     64M     0   64M   0% /dev\nshm                                  tmpfs     32G     0   32G   0% /dev/shm\n/dev/root                            ext4     485G  212G  274G  44% /usr/bin/nvidia-smi\n/dev/mapper/vg.01-lv_ephemeral       ext4      28T  6.8T   20T  26% /results\n10.146.0.86@tcp:/gutkjb4v/workspaces lustre   9.0T  8.2T  819G  92% /data\ntmpfs                                tmpfs   1000G   12K 1000G   1% /proc/driver/nvidia\ntmpfs                                tmpfs    400G  3.6M  400G   1% /run/nvidia-persistenced/socket\ntmpfs                                tmpfs   1000G     0 1000G   0% /proc/acpi\ntmpfs                                tmpfs   1000G     0 1000G   0% /proc/scsi\ntmpfs                                tmpfs   1000G     0 1000G   0% /sys/firmware\n",
+ "env": {
+  "CUPY_GPU_MEMORY_LIMIT": "90%",
+  "BFS_SEG_OOC_DIR": "/results/tvox_scratch",
+  "BFS_SEG_OOC_RAM_GB": "16"
+ },
+ "gpu": "NVIDIA H200, 143771 MiB, 580.105.08",
+ "state": "complete",
+ "model": {
+  "weights": "/data/tvox_seg/models/h2b_cpdino_f2/H2B_3D_compare_cpdino",
+  "backbone": "dino_vitl",
+  "backend": "trt16"
+ },
+ "model_load_s": 9.8,
+ "device_used_after_load_gb": 2.83,
+ "job_seconds": 160834.8,
+ "segmentation_seconds": 159523.9,
+ "save_seconds": 1310.8,
+ "n_nuclei": 300945,
+ "output_shape": [
+  702,
+  31040,
+  48672
+ ],
+ "input_voxels": 1060566773760,
+ "ended": "2026-10-29T15:06:01+00:00",
+ "seconds_total": 160946.1,
+ "peak_rss_gb": 248.7,
+ "peak_private_gb": 18.97,
+ "min_available_gb": 1708.0,
+ "gpu_device_peak_gb": 3.28,
+ "gpu_idle_gb": 0.7,
+ "scratch_peak_gb": 0.0,
+ "torch_peak_alloc_gb": 1.728,
+ "torch_peak_resv_gb": 1.73
+}

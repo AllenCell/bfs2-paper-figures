@@ -1,0 +1,37 @@
+{
+ "arm": "beaker_h200__s1_ds2__lat_T0200_xy1536__OOC",
+ "host": "daec87f7f2b5",
+ "started": "2026-10-25T17:14:55+00:00",
+ "code_sha": "f822c1b27",
+ "input": "/data/tvox_seg/volumes/lat_T0200_xy1536.tif",
+ "scratch": {
+  "dir": "/results/tvox_scratch",
+  "free_tb_at_start": 21.39
+ },
+ "df": "Filesystem                           Type     Size  Used Avail Use% Mounted on\noverlay                              overlay  485G  139G  346G  29% /\ntmpfs                                tmpfs     64M     0   64M   0% /dev\nshm                                  tmpfs     32G     0   32G   0% /dev/shm\n/dev/root                            ext4     485G  139G  346G  29% /usr/bin/nvidia-smi\n10.146.0.86@tcp:/gutkjb4v/workspaces lustre   9.0T  8.2T  834G  91% /data\n/dev/mapper/vg.01-lv_ephemeral       ext4      28T  6.7T   20T  26% /results\ntmpfs                                tmpfs   1000G   12K 1000G   1% /proc/driver/nvidia\ntmpfs                                tmpfs    400G  3.6M  400G   1% /run/nvidia-persistenced/socket\ntmpfs                                tmpfs   1000G     0 1000G   0% /proc/acpi\ntmpfs                                tmpfs   1000G     0 1000G   0% /proc/scsi\ntmpfs                                tmpfs   1000G     0 1000G   0% /sys/firmware\n",
+ "env": {
+  "CUPY_GPU_MEMORY_LIMIT": "90%",
+  "BFS_SEG_OOC_DIR": "/results/tvox_scratch",
+  "BFS_SEG_OOC_RAM_GB": "16"
+ },
+ "gpu": "NVIDIA H200, 143771 MiB, 580.105.08",
+ "state": "failed: error: 'I' format requires 0 <= number <= 4294967295",
+ "model": {
+  "weights": "/data/tvox_seg/models/h2b_cpdino_f2/H2B_3D_compare_cpdino",
+  "backbone": "dino_vitl",
+  "backend": "trt16"
+ },
+ "model_load_s": 112.7,
+ "device_used_after_load_gb": 2.87,
+ "traceback": "Traceback (most recent call last):\n  File \"/data/tvox_seg/code/tvox_seg_job.py\", line 246, in <module>\n    orch.save_segmentation_results(nm, cm, OUT / \"masks\", nuclei_filename=\"nuclei\", cyto_filename=None)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/tvox_seg/code/bfs2/segmentation/orchestrator.py\", line 6132, in save_segmentation_results\n    _save_mask(nuclei_masks, nuclei_stem, \"nuclei\")\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/tvox_seg/code/bfs2/segmentation/orchestrator.py\", line 6095, in _save_mask\n    masks.write_tiff(out_file)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/data/tvox_seg/code/bfs2/segmentation/ooc.py\", line 426, in write_tiff\n    tifffile.imwrite(fh, self.pages(dtype), shape=self.full_shape, dtype=dtype, **kw)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/.venv/lib/python3.13/site-packages/tifffile/tifffile.py\", line 1550, in imwrite\n    return tif.write(\n           ~~~~~~~~~^\n        data,\n        ^^^^^\n    ...<29 lines>...\n        returnoffset=returnoffset,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/app/.venv/lib/python3.13/site-packages/tifffile/tifffile.py\", line 3920, in write\n    pack(offsetformat, offset if size > 0 else 0)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/.venv/lib/python3.13/site-packages/tifffile/tifffile.py\", line 4396, in _pack\n    return struct.pack(fmt, *val)\n           ~~~~~~~~~~~^^^^^^^^^^^\nstruct.error: 'I' format requires 0 <= number <= 4294967295\n",
+ "ended": "2026-10-27T07:21:17+00:00",
+ "seconds_total": 137181.8,
+ "peak_rss_gb": 249.89,
+ "peak_private_gb": 31.41,
+ "min_available_gb": 1629.6,
+ "gpu_device_peak_gb": 8.26,
+ "gpu_idle_gb": 0.7,
+ "scratch_peak_gb": 0.0,
+ "torch_peak_alloc_gb": 3.567,
+ "torch_peak_resv_gb": 5.689
+}

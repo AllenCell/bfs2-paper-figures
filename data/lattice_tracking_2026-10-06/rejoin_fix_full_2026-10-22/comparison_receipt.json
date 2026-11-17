@@ -1,0 +1,18 @@
+{
+  "candidate_sha256": "912eaaa7b83c594b5188ace1e8248dd3165c22d25518b5965b940ff4f474781c",
+  "unchanged_reference_files": {
+    "annotations.csv": "33b224adaeb7b7097cb9b99e96437031dee6c4574ca241a1b905faa88984c041",
+    "comparison_exclusions.csv": "33e4e41dcf85709df7a1deab717b7441b6a0fa015d63ac6414ef33189708c68d",
+    "corrected_reference_windows.csv": "3afbd2f89516e410c7ff111f20cf30e72b809ae8f5831276953b0f40bf197659"
+  },
+  "daughter349_observation_retained": true,
+  "exact_reviewed_parent_daughter_links_correct": true,
+  "raw_track_ids": 374,
+  "retained_track_ids": 354,
+  "first_cells": 131,
+  "last_cells": 233,
+  "excluded_observations": 1153,
+  "excluded_observations_absent": 1,
+  "exclusions_requiring_geometry_review": 0,
+  "unreviewed_prediction_parents": ""
+}

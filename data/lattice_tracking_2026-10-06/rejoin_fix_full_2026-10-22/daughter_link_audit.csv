@@ -1,0 +1,5 @@
+role,timepoint,object_id,track_id,present,track_start,track_end,parent_id,children_ids,terminal_merge
+parent_at_T209,209,193,321,True,202,209,,336 337,
+daughter349_at_T210,210,208,336,True,210,210,321.0,,"{'status': 'segmentation_merge_candidate', 'observed_timepoint': 210, 'observed_object_id': 208, 'merged_timepoint': 211, 'merged_object_id': 181, 'host_previous_object_id': 182, 'observed_overlap_fraction': 0.6631661536604503, 'host_overlap_fraction': 0.7151852924145917, 'combined_volume_ratio': 0.7662270084387232, 'parent_repair': {'parent_object_id': 193, 'displaced_object_id': 182}}"
+daughter350_at_T210,210,205,337,True,210,277,321.0,,
+merged_object_at_T211,211,181,338,True,210,299,,,

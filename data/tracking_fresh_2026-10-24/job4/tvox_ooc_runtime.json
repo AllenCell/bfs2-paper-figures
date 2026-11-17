@@ -1,0 +1,18 @@
+{
+ "arm": "tvox_ooc",
+ "masks": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job4/tvox/big",
+ "frames": 3,
+ "track_s": 14423.7,
+ "ctc_s": 8135.2,
+ "peak_rss_gb": 43.37,
+ "min_available_gb": 154.7,
+ "tracks": 1016400,
+ "per_tile": {
+  "tracks": 308.0,
+  "parent_links": 8.0
+ },
+ "extra": {
+  "track_ooc": "True",
+  "track_ooc_ram_gb": "16"
+ }
+}

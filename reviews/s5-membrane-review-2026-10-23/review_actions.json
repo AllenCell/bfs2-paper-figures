@@ -1,0 +1,60 @@
+[
+  {
+    "case_id": "MB01_F3-H-S00_ref68",
+    "role": "original_failure_site_retained",
+    "followup": [
+      "MB01R_F3-H-S00_ref68"
+    ],
+    "original_note": "move membrane crossing to right edge where it is correct"
+  },
+  {
+    "case_id": "MB02_F3-L-S00_ref225",
+    "role": "retained_completed_annotation",
+    "followup": [],
+    "original_note": ""
+  },
+  {
+    "case_id": "MB03_F3-H-S00_ref105",
+    "role": "original_failure_site_retained",
+    "followup": [
+      "MB03R_F3-H-S00_ref105"
+    ],
+    "original_note": "move boundary to top or bottom"
+  },
+  {
+    "case_id": "MB04_F3-L-S00_ref284",
+    "role": "retained_completed_annotation",
+    "followup": [],
+    "original_note": ""
+  },
+  {
+    "case_id": "MB05_F3-H-S00_ref198",
+    "role": "original_failure_site_retained",
+    "followup": [
+      "MB05R_F3-H-S00_ref198"
+    ],
+    "original_note": "move membrane crossing to bottom"
+  },
+  {
+    "case_id": "MB06_F3-L-S00_ref536",
+    "role": "original_poor_or_ambiguous_site_retained_for_audit",
+    "followup": [
+      "MB06R_F3-L-S00_ref549"
+    ],
+    "original_note": "use a different example this is not a good z plane or example"
+  },
+  {
+    "case_id": "MB07_F3-H-S00_ref58",
+    "role": "retained_completed_annotation",
+    "followup": [],
+    "original_note": ""
+  },
+  {
+    "case_id": "MB08_F3-L-S00_ref690",
+    "role": "original_poor_or_ambiguous_site_retained_for_audit",
+    "followup": [
+      "MB08R_F3-L-S00_ref690"
+    ],
+    "original_note": "pick a slightly lower z slice"
+  }
+]

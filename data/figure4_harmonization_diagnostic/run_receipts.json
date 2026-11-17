@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "F2-H-S24_cpdino_br",
+    "stack": "F2-H-S24",
+    "model": "cpdino",
+    "input": "br",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpdino_br_20/runs/F2-H-S24/nuclei.tif",
+    "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "fc6dc199fd0394963b12f9bcfcb72a3d2f087e766f8a1acd4044ebe1244023d7",
+    "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+    "sections": [
+      {
+        "z": 50,
+        "y": 212,
+        "x": 438,
+        "crop_zyx": [
+          0,
+          101,
+          58,
+          367,
+          284,
+          593
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      },
+      {
+        "z": 170,
+        "y": 201,
+        "x": 392,
+        "crop_zyx": [
+          119,
+          220,
+          47,
+          356,
+          238,
+          547
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 263,
+    "foreground_before_boundary": 15646576,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 43,
+    "boundary_voxels_reassigned": 206394,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 265,
+    "output_objects": 278,
+    "input_foreground": 15646576,
+    "output_foreground": 15646533,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-H-S24_cpdino_br\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "f0d1fcbde16dba69a9dcb5c4965db3c0898e2383cc28ef7eb48ab2cc06189eec",
+    "seconds": 2.7139475345611572
+  },
+  {
+    "id": "F2-H-S24_cpdino_br_atten",
+    "stack": "F2-H-S24",
+    "model": "cpdino",
+    "input": "br_atten",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpdino_br_atten_20/runs/F2-H-S24/nuclei.tif",
+    "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "17c710520f7fedffa7a39293a5cf41c5a22155ab7da1402770e2ecc37ba2d9cb",
+    "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+    "sections": [
+      {
+        "z": 50,
+        "y": 212,
+        "x": 438,
+        "crop_zyx": [
+          0,
+          101,
+          58,
+          367,
+          284,
+          593
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      },
+      {
+        "z": 170,
+        "y": 201,
+        "x": 392,
+        "crop_zyx": [
+          119,
+          220,
+          47,
+          356,
+          238,
+          547
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 263,
+    "foreground_before_boundary": 15898960,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 13,
+    "boundary_voxels_reassigned": 212670,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 265,
+    "output_objects": 280,
+    "input_foreground": 15898960,
+    "output_foreground": 15898947,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-H-S24_cpdino_br_atten\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "4e2d3f29a912c8485e995c3ff26ef8c71f95bf0b4186de345266700dff5e4c84",
+    "seconds": 2.7027089595794678
+  },
+  {
+    "id": "F2-H-S24_cpdino_raw",
+    "stack": "F2-H-S24",
+    "model": "cpdino",
+    "input": "raw",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpdino_raw_00/runs/F2-H-S24/nuclei.tif",
+    "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "0d43d55a639ce0289cf9be57132eb7b355b58e63d6de38652119015e0331db6a",
+    "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+    "sections": [
+      {
+        "z": 50,
+        "y": 212,
+        "x": 438,
+        "crop_zyx": [
+          0,
+          101,
+          58,
+          367,
+          284,
+          593
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      },
+      {
+        "z": 170,
+        "y": 201,
+        "x": 392,
+        "crop_zyx": [
+          119,
+          220,
+          47,
+          356,
+          238,
+          547
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 263,
+    "foreground_before_boundary": 15740496,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 38,
+    "boundary_voxels_reassigned": 206086,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 265,
+    "output_objects": 278,
+    "input_foreground": 15740496,
+    "output_foreground": 15740458,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-H-S24_cpdino_raw\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "b973d7e963763cb522e0b8c2214f34f4012764b76506e452fac27e39dc28ca74",
+    "seconds": 2.7323975563049316
+  },
+  {
+    "id": "F2-H-S24_cpdino_restored",
+    "stack": "F2-H-S24",
+    "model": "cpdino",
+    "input": "restored",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpdino_restored_00/runs/F2-H-S24/nuclei.tif",
+    "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "c6a8ec3dca870c826afb86210c56b0fc4f055c259550898036ab1062c721308a",
+    "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+    "sections": [
+      {
+        "z": 50,
+        "y": 212,
+        "x": 438,
+        "crop_zyx": [
+          0,
+          101,
+          58,
+          367,
+          284,
+          593
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      },
+      {
+        "z": 170,
+        "y": 201,
+        "x": 392,
+        "crop_zyx": [
+          119,
+          220,
+          47,
+          356,
+          238,
+          547
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 270,
+    "foreground_before_boundary": 18290464,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 1090,
+    "boundary_voxels_reassigned": 210120,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 272,
+    "output_objects": 283,
+    "input_foreground": 18290464,
+    "output_foreground": 18289374,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-H-S24_cpdino_restored\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "f8138c22b9f62ea4e146856cd098cd2df7809f55a97e6683b53c5340e0c8b64d",
+    "seconds": 2.7166152000427246
+  },
+  {
+    "id": "F2-H-S24_cpsam_br",
+    "stack": "F2-H-S24",
+    "model": "cpsam",
+    "input": "br",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpsam_br_20/runs/F2-H-S24/nuclei.tif",
+    "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "676ab1349609c9fd6c18fb0b16028cb3315a793df1fbecadf9601169dee0608c",
+    "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+    "sections": [
+      {
+        "z": 50,
+        "y": 212,
+        "x": 438,
+        "crop_zyx": [
+          0,
+          101,
+          58,
+          367,
+          284,
+          593
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      },
+      {
+        "z": 170,
+        "y": 201,
+        "x": 392,
+        "crop_zyx": [
+          119,
+          220,
+          47,
+          356,
+          238,
+          547
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 256,
+    "foreground_before_boundary": 14004360,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 31,
+    "boundary_voxels_reassigned": 428911,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 259,
+    "output_objects": 276,
+    "input_foreground": 14004360,
+    "output_foreground": 14004329,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-H-S24_cpsam_br\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "2a2d133d4bd20cd289f4b0c7f788b55e7e261d16e85ee449378b198e9145c2c9",
+    "seconds": 2.7280590534210205
+  },
+  {
+    "id": "F2-H-S24_cpsam_br_atten",
+    "stack": "F2-H-S24",
+    "model": "cpsam",
+    "input": "br_atten",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpsam_br_atten_20/runs/F2-H-S24/nuclei.tif",
+    "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "11f320d2daa9a3c33716fd29f8373c72373fde4777db6cc8967523ea927d7ecc",
+    "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+    "sections": [
+      {
+        "z": 50,
+        "y": 212,
+        "x": 438,
+        "crop_zyx": [
+          0,
+          101,
+          58,
+          367,
+          284,
+          593
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      },
+      {
+        "z": 170,
+        "y": 201,
+        "x": 392,
+        "crop_zyx": [
+          119,
+          220,
+          47,
+          356,
+          238,
+          547
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 260,
+    "foreground_before_boundary": 14843776,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 14,
+    "boundary_voxels_reassigned": 255874,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 265,
+    "output_objects": 274,
+    "input_foreground": 14843776,
+    "output_foreground": 14843762,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-H-S24_cpsam_br_atten\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "fa9e579f0f326fa64550b12b10f1f8d0b72a3f179c9a5ac51b0ba233e54d4969",
+    "seconds": 2.7346503734588623
+  },
+  {
+    "id": "F2-H-S24_cpsam_raw",
+    "stack": "F2-H-S24",
+    "model": "cpsam",
+    "input": "raw",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpsam_raw_00/runs/F2-H-S24/nuclei.tif",
+    "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "6a74c326139895ddf06b400fb22c0f0747287e5888993eb0ccf291ac6eee2526",
+    "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+    "sections": [
+      {
+        "z": 50,
+        "y": 212,
+        "x": 438,
+        "crop_zyx": [
+          0,
+          101,
+          58,
+          367,
+          284,
+          593
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      },
+      {
+        "z": 170,
+        "y": 201,
+        "x": 392,
+        "crop_zyx": [
+          119,
+          220,
+          47,
+          356,
+          238,
+          547
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 255,
+    "foreground_before_boundary": 14157368,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 29,
+    "boundary_voxels_reassigned": 446259,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 257,
+    "output_objects": 276,
+    "input_foreground": 14157368,
+    "output_foreground": 14157339,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-H-S24_cpsam_raw\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "1bb244853ffe8527fcd07447b6e6a04ce286aa9ad576eff24f09045102a8f42b",
+    "seconds": 11.454079389572144
+  },
+  {
+    "id": "F2-H-S24_cpsam_restored",
+    "stack": "F2-H-S24",
+    "model": "cpsam",
+    "input": "restored",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpsam_restored_00/runs/F2-H-S24/nuclei.tif",
+    "cells": "/mnt/f/Project_3.13_single tp_25%_488_40.6%_640/segmented/BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows/3500008161_20251118_Nikon1_25.23_40.6_S24/3500008161_20251118_Nikon1_25.23_40.6_S24_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "de431a7416b8c8d3d6a0cd15524e7e21b33a24de2e254dc5fade390228bc0f24",
+    "cells_sha256": "dab35f1dfe29f4b934aa5cb8f4e7115c16408eb3d6ef4017c9f766d1b6a6967d",
+    "sections": [
+      {
+        "z": 50,
+        "y": 212,
+        "x": 438,
+        "crop_zyx": [
+          0,
+          101,
+          58,
+          367,
+          284,
+          593
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      },
+      {
+        "z": 170,
+        "y": 201,
+        "x": 392,
+        "crop_zyx": [
+          119,
+          220,
+          47,
+          356,
+          238,
+          547
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 268,
+    "foreground_before_boundary": 17993032,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 747,
+    "boundary_voxels_reassigned": 239894,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 270,
+    "output_objects": 281,
+    "input_foreground": 17993032,
+    "output_foreground": 17992285,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-H-S24_cpsam_restored\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "bb45af575e39b137f5037750e3291ab054dc7756aea33096c7792a617914fcd3",
+    "seconds": 12.260777235031128
+  },
+  {
+    "id": "F2-L-S21_cpdino_br",
+    "stack": "F2-L-S21",
+    "model": "cpdino",
+    "input": "br",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpdino_br_40/runs/F2-L-S21/nuclei.tif",
+    "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "bff6be9ce1dfd409cd936820e6684ab3e5bc9d659e9ba92a1a5e586b2cec9b71",
+    "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+    "sections": [
+      {
+        "z": 50,
+        "y": 180,
+        "x": 430,
+        "crop_zyx": [
+          0,
+          101,
+          26,
+          335,
+          276,
+          585
+        ],
+        "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+      },
+      {
+        "z": 170,
+        "y": 199,
+        "x": 432,
+        "crop_zyx": [
+          120,
+          221,
+          45,
+          354,
+          278,
+          587
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 144,
+    "foreground_before_boundary": 6291136,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 20525,
+    "boundary_voxels_reassigned": 309867,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 147,
+    "output_objects": 173,
+    "input_foreground": 6291136,
+    "output_foreground": 6270611,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-L-S21_cpdino_br\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "194e5af427fe3d25e28a4c1ecc424554f0f7f03f6742c909f93f13998d20a023",
+    "seconds": 2.4328744411468506
+  },
+  {
+    "id": "F2-L-S21_cpdino_br_atten",
+    "stack": "F2-L-S21",
+    "model": "cpdino",
+    "input": "br_atten",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpdino_br_atten_40/runs/F2-L-S21/nuclei.tif",
+    "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "abce5a8a93e7cf9ee3f40af8a573203f518f84485ecbb700cd26e1b434286038",
+    "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+    "sections": [
+      {
+        "z": 50,
+        "y": 180,
+        "x": 430,
+        "crop_zyx": [
+          0,
+          101,
+          26,
+          335,
+          276,
+          585
+        ],
+        "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+      },
+      {
+        "z": 170,
+        "y": 199,
+        "x": 432,
+        "crop_zyx": [
+          120,
+          221,
+          45,
+          354,
+          278,
+          587
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 144,
+    "foreground_before_boundary": 6302648,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 20488,
+    "boundary_voxels_reassigned": 344557,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 145,
+    "output_objects": 172,
+    "input_foreground": 6302648,
+    "output_foreground": 6282160,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-L-S21_cpdino_br_atten\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "dea173a803134c4c31e91bc2b16b57f46d2d8a89ed892fbf9f4b84d0607a7abf",
+    "seconds": 2.468961000442505
+  },
+  {
+    "id": "F2-L-S21_cpdino_raw",
+    "stack": "F2-L-S21",
+    "model": "cpdino",
+    "input": "raw",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpdino_raw_00/runs/F2-L-S21/nuclei.tif",
+    "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "28bfe21c7d16040785702771eb9f14e55017bcf81ba9a7335be916c52f8852ac",
+    "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+    "sections": [
+      {
+        "z": 50,
+        "y": 180,
+        "x": 430,
+        "crop_zyx": [
+          0,
+          101,
+          26,
+          335,
+          276,
+          585
+        ],
+        "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+      },
+      {
+        "z": 170,
+        "y": 199,
+        "x": 432,
+        "crop_zyx": [
+          120,
+          221,
+          45,
+          354,
+          278,
+          587
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 85,
+    "foreground_before_boundary": 2114296,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 7634,
+    "boundary_voxels_reassigned": 39702,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 85,
+    "output_objects": 103,
+    "input_foreground": 2114296,
+    "output_foreground": 2106662,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-L-S21_cpdino_raw\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "d957c0e0ff9a5b3cb945720cba6abe1f5e53b04c3e6a3d640624646c1d494599",
+    "seconds": 2.4470126628875732
+  },
+  {
+    "id": "F2-L-S21_cpdino_restored",
+    "stack": "F2-L-S21",
+    "model": "cpdino",
+    "input": "restored",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpdino_restored_00/runs/F2-L-S21/nuclei.tif",
+    "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "5056e918500e06334bca6aa1942b7994fcce0ea959917a0376956bdef7f175ca",
+    "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+    "sections": [
+      {
+        "z": 50,
+        "y": 180,
+        "x": 430,
+        "crop_zyx": [
+          0,
+          101,
+          26,
+          335,
+          276,
+          585
+        ],
+        "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+      },
+      {
+        "z": 170,
+        "y": 199,
+        "x": 432,
+        "crop_zyx": [
+          120,
+          221,
+          45,
+          354,
+          278,
+          587
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 216,
+    "foreground_before_boundary": 15768240,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 48595,
+    "boundary_voxels_reassigned": 989892,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 219,
+    "output_objects": 275,
+    "input_foreground": 15768240,
+    "output_foreground": 15719645,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-L-S21_cpdino_restored\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "998534964e99442cdfd71c878c3af95eeaf6095289bee5295ef8dbce5cbcb5c8",
+    "seconds": 2.4104480743408203
+  },
+  {
+    "id": "F2-L-S21_cpsam_br",
+    "stack": "F2-L-S21",
+    "model": "cpsam",
+    "input": "br",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpsam_br_40/runs/F2-L-S21/nuclei.tif",
+    "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "2e00dfec9ec208620e25f33745b584e3063b2e4a2f260e1e77ca722ed7ee4f48",
+    "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+    "sections": [
+      {
+        "z": 50,
+        "y": 180,
+        "x": 430,
+        "crop_zyx": [
+          0,
+          101,
+          26,
+          335,
+          276,
+          585
+        ],
+        "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+      },
+      {
+        "z": 170,
+        "y": 199,
+        "x": 432,
+        "crop_zyx": [
+          120,
+          221,
+          45,
+          354,
+          278,
+          587
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 102,
+    "foreground_before_boundary": 3688384,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 19105,
+    "boundary_voxels_reassigned": 236556,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 108,
+    "output_objects": 131,
+    "input_foreground": 3688384,
+    "output_foreground": 3669279,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-L-S21_cpsam_br\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "f44f6fb198851c9450a6959a98e779de57f992c2e001dc4674d4b2f01af0b74a",
+    "seconds": 2.477658987045288
+  },
+  {
+    "id": "F2-L-S21_cpsam_br_atten",
+    "stack": "F2-L-S21",
+    "model": "cpsam",
+    "input": "br_atten",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F2_cpsam_br_atten_40/runs/F2-L-S21/nuclei.tif",
+    "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "fba8ecf0f800cea79fd70a40cd29b06cf338d8a66c8043c6cc88b8076bfd83fe",
+    "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+    "sections": [
+      {
+        "z": 50,
+        "y": 180,
+        "x": 430,
+        "crop_zyx": [
+          0,
+          101,
+          26,
+          335,
+          276,
+          585
+        ],
+        "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+      },
+      {
+        "z": 170,
+        "y": 199,
+        "x": 432,
+        "crop_zyx": [
+          120,
+          221,
+          45,
+          354,
+          278,
+          587
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 110,
+    "foreground_before_boundary": 4342944,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 20578,
+    "boundary_voxels_reassigned": 356649,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 117,
+    "output_objects": 141,
+    "input_foreground": 4342944,
+    "output_foreground": 4322366,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-L-S21_cpsam_br_atten\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "dd737835708b2dff698623c4f502d0ac8fb6dd91128d5095c39d850545600d88",
+    "seconds": 2.3799192905426025
+  },
+  {
+    "id": "F2-L-S21_cpsam_raw",
+    "stack": "F2-L-S21",
+    "model": "cpsam",
+    "input": "raw",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpsam_raw_00/runs/F2-L-S21/nuclei.tif",
+    "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "b2c2ee9310d564e9d12385a3c867da130efe91fae2bb1f256651ba5448b72589",
+    "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+    "sections": [
+      {
+        "z": 50,
+        "y": 180,
+        "x": 430,
+        "crop_zyx": [
+          0,
+          101,
+          26,
+          335,
+          276,
+          585
+        ],
+        "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+      },
+      {
+        "z": 170,
+        "y": 199,
+        "x": 432,
+        "crop_zyx": [
+          120,
+          221,
+          45,
+          354,
+          278,
+          587
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 72,
+    "foreground_before_boundary": 2237904,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 12490,
+    "boundary_voxels_reassigned": 151105,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 77,
+    "output_objects": 94,
+    "input_foreground": 2237904,
+    "output_foreground": 2225414,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-L-S21_cpsam_raw\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "553f3a45bad533faef90a33c43b6257ecb73fba319ffdc2215b4ea08dfb79713",
+    "seconds": 2.483255624771118
+  },
+  {
+    "id": "F2-L-S21_cpsam_restored",
+    "stack": "F2-L-S21",
+    "model": "cpsam",
+    "input": "restored",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F2_cpsam_restored_00/runs/F2-L-S21/nuclei.tif",
+    "cells": "/mnt/f/single_tp_3500008568_20260501_25_5/Training/seg_ablation_640_5_cell/BR_atten_denoise/model_cpdino_cell/eval_masks/3500008568_20260501_25_5_S21_C0_T0001_cp_masks.tif",
+    "nuclei_sha256": "a45829d62979b3ee36b712ca4b6b7dbe140eb2fa14f78a37324908b206a03170",
+    "cells_sha256": "0ae53a8e40b8b2cab281d710dbe003490267771e5a4273d03cac7759e85554fe",
+    "sections": [
+      {
+        "z": 50,
+        "y": 180,
+        "x": 430,
+        "crop_zyx": [
+          0,
+          101,
+          26,
+          335,
+          276,
+          585
+        ],
+        "selection": "User-circled junction, identical to the preceding 3D diagnostic"
+      },
+      {
+        "z": 170,
+        "y": 199,
+        "x": 432,
+        "crop_zyx": [
+          120,
+          221,
+          45,
+          354,
+          278,
+          587
+        ],
+        "selection": "Centroid of the restored cpdino XY label nearest the fixed upper-central field location (25% height, 47% width), among labels with >=80 plane pixels; chosen by position without using CPSAM agreement"
+      }
+    ],
+    "guidance": "fixed restored historical cell mask in the same source crop; diagnostic only",
+    "merged_labels_before_boundary": 205,
+    "foreground_before_boundary": 14826288,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 44965,
+    "boundary_voxels_reassigned": 1321728,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 205,
+    "output_objects": 272,
+    "input_foreground": 14826288,
+    "output_foreground": 14781323,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F2-L-S21_cpsam_restored\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "b41ef0030500d19ed14ab471b955b4248be6ba2cae7b731b048d02e85faec17b",
+    "seconds": 2.526165723800659
+  },
+  {
+    "id": "F3-H-S00_cpdino_br",
+    "stack": "F3-H-S00",
+    "model": "cpdino",
+    "input": "br",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "af0db9fdc7f00a76913a50c496c8763203fad303d4b92b01d2135a156508b60e",
+    "cells_sha256": "712a9a11a959a3d89ef9827a58bf76dc046d91cb17abb6489a62753dc018a8e7",
+    "sections": [
+      {
+        "z": 30,
+        "y": 356,
+        "x": 491,
+        "selected_reference_label": 11,
+        "centered_labels": {
+          "comparison": 11,
+          "raw_pred": 15,
+          "restored_pred": 15,
+          "new_cpdino": 15
+        },
+        "crop_zyx": [
+          0,
+          101,
+          190,
+          511,
+          337,
+          646
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 357,
+        "x": 479,
+        "selected_reference_label": 431,
+        "centered_labels": {
+          "comparison": 431,
+          "raw_pred": 261,
+          "restored_pred": 270,
+          "new_cpdino": 270
+        },
+        "crop_zyx": [
+          134,
+          241,
+          203,
+          512,
+          325,
+          634
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 292,
+    "foreground_before_boundary": 16275576,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 18029,
+    "boundary_voxels_reassigned": 232272,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 296,
+    "output_objects": 295,
+    "input_foreground": 16275576,
+    "output_foreground": 16257547,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-H-S00_cpdino_br\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "958d13ede38bb4fe2a173336620415de5cfd8c77bd7923a2ef12e34950048bbc",
+    "seconds": 4.194489479064941
+  },
+  {
+    "id": "F3-H-S00_cpdino_br_atten",
+    "stack": "F3-H-S00",
+    "model": "cpdino",
+    "input": "br_atten",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_atten_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_atten_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "99c0c0c2674b8d991b4649fe79beef33ea1b249f44cedae9cb0b7e0534ce42d7",
+    "cells_sha256": "96a2d3328f884e0113a352d4fbf3369212aec4843b8290a81c8ed80d16834bf9",
+    "sections": [
+      {
+        "z": 30,
+        "y": 356,
+        "x": 491,
+        "selected_reference_label": 11,
+        "centered_labels": {
+          "comparison": 11,
+          "raw_pred": 15,
+          "restored_pred": 15,
+          "new_cpdino": 15
+        },
+        "crop_zyx": [
+          0,
+          101,
+          190,
+          511,
+          337,
+          646
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 357,
+        "x": 479,
+        "selected_reference_label": 431,
+        "centered_labels": {
+          "comparison": 431,
+          "raw_pred": 261,
+          "restored_pred": 270,
+          "new_cpdino": 270
+        },
+        "crop_zyx": [
+          134,
+          241,
+          203,
+          512,
+          325,
+          634
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 284,
+    "foreground_before_boundary": 16649120,
+    "unmatched_nuclear_voxels_dropped": 2152,
+    "boundary_voxels_removed": 34842,
+    "boundary_voxels_reassigned": 359988,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 288,
+    "output_objects": 292,
+    "input_foreground": 16651272,
+    "output_foreground": 16614278,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-H-S00_cpdino_br_atten\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "7b38a2ae7e62d1f8665bb3d0b9a675375c6a9c092675957e91b1c77debfa0a25",
+    "seconds": 4.264255046844482
+  },
+  {
+    "id": "F3-H-S00_cpdino_raw",
+    "stack": "F3-H-S00",
+    "model": "cpdino",
+    "input": "raw",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpdino_raw_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpdino_raw_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "43b36507e1260c428f4dbff08af723fdd4548d32b536d5f369a61c4d5331b8f5",
+    "cells_sha256": "01f72237bbf1ebce95427fda8fc114702aa8590f6ce46072cb63787a8d2db40c",
+    "sections": [
+      {
+        "z": 30,
+        "y": 356,
+        "x": 491,
+        "selected_reference_label": 11,
+        "centered_labels": {
+          "comparison": 11,
+          "raw_pred": 15,
+          "restored_pred": 15,
+          "new_cpdino": 15
+        },
+        "crop_zyx": [
+          0,
+          101,
+          190,
+          511,
+          337,
+          646
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 357,
+        "x": 479,
+        "selected_reference_label": 431,
+        "centered_labels": {
+          "comparison": 431,
+          "raw_pred": 261,
+          "restored_pred": 270,
+          "new_cpdino": 270
+        },
+        "crop_zyx": [
+          134,
+          241,
+          203,
+          512,
+          325,
+          634
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 292,
+    "foreground_before_boundary": 16273352,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 18255,
+    "boundary_voxels_reassigned": 228712,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 296,
+    "output_objects": 295,
+    "input_foreground": 16273352,
+    "output_foreground": 16255097,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-H-S00_cpdino_raw\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "b916a07ffd01d4f3d1b2bcd56b2ec0f01911e520d3ba95dba1e1fea1bdad97dd",
+    "seconds": 4.126164674758911
+  },
+  {
+    "id": "F3-H-S00_cpdino_restored",
+    "stack": "F3-H-S00",
+    "model": "cpdino",
+    "input": "restored",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpdino_restored_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpdino_restored_00/runs/cpdino/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "8cd2069d6e64b82026fb217eb8ea1d591ce5504d458b4cdc503414872bd307f7",
+    "cells_sha256": "93b1125de7058dfd5cd32c9555ab1f7e1d9120e01beaee2fa34bf24df672d1d7",
+    "sections": [
+      {
+        "z": 30,
+        "y": 356,
+        "x": 491,
+        "selected_reference_label": 11,
+        "centered_labels": {
+          "comparison": 11,
+          "raw_pred": 15,
+          "restored_pred": 15,
+          "new_cpdino": 15
+        },
+        "crop_zyx": [
+          0,
+          101,
+          190,
+          511,
+          337,
+          646
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 357,
+        "x": 479,
+        "selected_reference_label": 431,
+        "centered_labels": {
+          "comparison": 431,
+          "raw_pred": 261,
+          "restored_pred": 270,
+          "new_cpdino": 270
+        },
+        "crop_zyx": [
+          134,
+          241,
+          203,
+          512,
+          325,
+          634
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 295,
+    "foreground_before_boundary": 18299808,
+    "unmatched_nuclear_voxels_dropped": 2336,
+    "boundary_voxels_removed": 20073,
+    "boundary_voxels_reassigned": 355014,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 302,
+    "output_objects": 300,
+    "input_foreground": 18302144,
+    "output_foreground": 18279735,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-H-S00_cpdino_restored\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "789c305a267ffd18ae5614b87a86c73512ccdf190e5571f3812c8d2c3ff09468",
+    "seconds": 4.490451097488403
+  },
+  {
+    "id": "F3-H-S00_cpsam_br",
+    "stack": "F3-H-S00",
+    "model": "cpsam",
+    "input": "br",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "af0db9fdc7f00a76913a50c496c8763203fad303d4b92b01d2135a156508b60e",
+    "cells_sha256": "b358c858a620fefe38197aaaf16297caea36bacafd4f48495b7b49e7da352a0d",
+    "sections": [
+      {
+        "z": 30,
+        "y": 356,
+        "x": 491,
+        "selected_reference_label": 11,
+        "centered_labels": {
+          "comparison": 11,
+          "raw_pred": 15,
+          "restored_pred": 15,
+          "new_cpdino": 15
+        },
+        "crop_zyx": [
+          0,
+          101,
+          190,
+          511,
+          337,
+          646
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 357,
+        "x": 479,
+        "selected_reference_label": 431,
+        "centered_labels": {
+          "comparison": 431,
+          "raw_pred": 261,
+          "restored_pred": 270,
+          "new_cpdino": 270
+        },
+        "crop_zyx": [
+          134,
+          241,
+          203,
+          512,
+          325,
+          634
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 291,
+    "foreground_before_boundary": 16275576,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 31224,
+    "boundary_voxels_reassigned": 246479,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 296,
+    "output_objects": 294,
+    "input_foreground": 16275576,
+    "output_foreground": 16244352,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-H-S00_cpsam_br\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "41c998587cb479c5a390f7f3900b86fcab67cc6166011003d33d7de6c8985e2e",
+    "seconds": 4.176640033721924
+  },
+  {
+    "id": "F3-H-S00_cpsam_br_atten",
+    "stack": "F3-H-S00",
+    "model": "cpsam",
+    "input": "br_atten",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_atten_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_atten_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "99c0c0c2674b8d991b4649fe79beef33ea1b249f44cedae9cb0b7e0534ce42d7",
+    "cells_sha256": "7e501289ad14747df3af6f990ea7f00dd5760987d149b1a48ce282d011fd95be",
+    "sections": [
+      {
+        "z": 30,
+        "y": 356,
+        "x": 491,
+        "selected_reference_label": 11,
+        "centered_labels": {
+          "comparison": 11,
+          "raw_pred": 15,
+          "restored_pred": 15,
+          "new_cpdino": 15
+        },
+        "crop_zyx": [
+          0,
+          101,
+          190,
+          511,
+          337,
+          646
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 357,
+        "x": 479,
+        "selected_reference_label": 431,
+        "centered_labels": {
+          "comparison": 431,
+          "raw_pred": 261,
+          "restored_pred": 270,
+          "new_cpdino": 270
+        },
+        "crop_zyx": [
+          134,
+          241,
+          203,
+          512,
+          325,
+          634
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 283,
+    "foreground_before_boundary": 16651272,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 1598,
+    "boundary_voxels_reassigned": 321812,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 288,
+    "output_objects": 289,
+    "input_foreground": 16651272,
+    "output_foreground": 16649674,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-H-S00_cpsam_br_atten\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "5ddd38ddc1a3f58dfe80cd6c0548643107c07c5c87eaf4b99e539bd1c32cdd32",
+    "seconds": 4.206828594207764
+  },
+  {
+    "id": "F3-H-S00_cpsam_raw",
+    "stack": "F3-H-S00",
+    "model": "cpsam",
+    "input": "raw",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpsam_raw_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpsam_raw_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "43b36507e1260c428f4dbff08af723fdd4548d32b536d5f369a61c4d5331b8f5",
+    "cells_sha256": "a3c052c4bb142f346a5ab4823463d80515d85368bde92ca08a9629fd94c8576b",
+    "sections": [
+      {
+        "z": 30,
+        "y": 356,
+        "x": 491,
+        "selected_reference_label": 11,
+        "centered_labels": {
+          "comparison": 11,
+          "raw_pred": 15,
+          "restored_pred": 15,
+          "new_cpdino": 15
+        },
+        "crop_zyx": [
+          0,
+          101,
+          190,
+          511,
+          337,
+          646
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 357,
+        "x": 479,
+        "selected_reference_label": 431,
+        "centered_labels": {
+          "comparison": 431,
+          "raw_pred": 261,
+          "restored_pred": 270,
+          "new_cpdino": 270
+        },
+        "crop_zyx": [
+          134,
+          241,
+          203,
+          512,
+          325,
+          634
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 291,
+    "foreground_before_boundary": 16273352,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 27631,
+    "boundary_voxels_reassigned": 247793,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 296,
+    "output_objects": 294,
+    "input_foreground": 16273352,
+    "output_foreground": 16245721,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-H-S00_cpsam_raw\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "a56f6a7f4c7c79ef735687734fda59ff173be95f2b8ef43e5b91d86d43c8dbc1",
+    "seconds": 4.3470213413238525
+  },
+  {
+    "id": "F3-H-S00_cpsam_restored",
+    "stack": "F3-H-S00",
+    "model": "cpsam",
+    "input": "restored",
+    "nuclei": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpsam_restored_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_final_figures_20260921/jobs/F3_cpsam_restored_00/runs/cpsam/F3-H-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "8cd2069d6e64b82026fb217eb8ea1d591ce5504d458b4cdc503414872bd307f7",
+    "cells_sha256": "ae6f2c2a060ff1d8dbf5b93593b9a814174efdf0c4429fd7b287397ea4f46fa9",
+    "sections": [
+      {
+        "z": 30,
+        "y": 356,
+        "x": 491,
+        "selected_reference_label": 11,
+        "centered_labels": {
+          "comparison": 11,
+          "raw_pred": 15,
+          "restored_pred": 15,
+          "new_cpdino": 15
+        },
+        "crop_zyx": [
+          0,
+          101,
+          190,
+          511,
+          337,
+          646
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 357,
+        "x": 479,
+        "selected_reference_label": 431,
+        "centered_labels": {
+          "comparison": 431,
+          "raw_pred": 261,
+          "restored_pred": 270,
+          "new_cpdino": 270
+        },
+        "crop_zyx": [
+          134,
+          241,
+          203,
+          512,
+          325,
+          634
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 294,
+    "foreground_before_boundary": 18297208,
+    "unmatched_nuclear_voxels_dropped": 4936,
+    "boundary_voxels_removed": 4433,
+    "boundary_voxels_reassigned": 302395,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 302,
+    "output_objects": 298,
+    "input_foreground": 18302144,
+    "output_foreground": 18292775,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-H-S00_cpsam_restored\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "dcb5046084aa95dddef0493ac586c566efb0503db9053ad078a7431cf639928c",
+    "seconds": 4.5116167068481445
+  },
+  {
+    "id": "F3-L-S00_cpdino_br",
+    "stack": "F3-L-S00",
+    "model": "cpdino",
+    "input": "br",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_20/runs/cpdino/F3-L-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_20/runs/cpdino/F3-L-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "28befc477ea6170dbb902c48b48c2db9fad1813eb6ae8dc15739b11d26c77d31",
+    "cells_sha256": "c12bf89554a5c96696e0ff1394950f763c34281b5c061fa2cb4c631298d4e91c",
+    "sections": [
+      {
+        "z": 30,
+        "y": 496,
+        "x": 568,
+        "selected_reference_label": 7,
+        "centered_labels": {
+          "comparison": 7,
+          "raw_pred": 32,
+          "restored_pred": 37,
+          "new_cpdino": 37
+        },
+        "crop_zyx": [
+          0,
+          101,
+          342,
+          651,
+          414,
+          723
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 494,
+        "x": 548,
+        "selected_reference_label": 1003,
+        "centered_labels": {
+          "comparison": 1003,
+          "raw_pred": 685,
+          "restored_pred": 660,
+          "new_cpdino": 660
+        },
+        "crop_zyx": [
+          120,
+          223,
+          340,
+          649,
+          394,
+          703
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 631,
+    "foreground_before_boundary": 33628400,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 35298,
+    "boundary_voxels_reassigned": 497025,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 638,
+    "output_objects": 640,
+    "input_foreground": 33628400,
+    "output_foreground": 33593102,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-L-S00_cpdino_br\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "434f8f34f743680124d5260df94eed9d0fcb11eb8e71a13f6aa441244844b55e",
+    "seconds": 7.468092918395996
+  },
+  {
+    "id": "F3-L-S00_cpdino_br_atten",
+    "stack": "F3-L-S00",
+    "model": "cpdino",
+    "input": "br_atten",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_atten_20/runs/cpdino/F3-L-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpdino_br_atten_20/runs/cpdino/F3-L-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "63f7a9f574597c3f1927b99b1cf008940f23355aa294e939c5287fc535519277",
+    "cells_sha256": "708dedbfb4caf7418f7329445c9fd26e5e2fdf5c8776af65492e8f9457f90fa2",
+    "sections": [
+      {
+        "z": 30,
+        "y": 496,
+        "x": 568,
+        "selected_reference_label": 7,
+        "centered_labels": {
+          "comparison": 7,
+          "raw_pred": 32,
+          "restored_pred": 37,
+          "new_cpdino": 37
+        },
+        "crop_zyx": [
+          0,
+          101,
+          342,
+          651,
+          414,
+          723
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 494,
+        "x": 548,
+        "selected_reference_label": 1003,
+        "centered_labels": {
+          "comparison": 1003,
+          "raw_pred": 685,
+          "restored_pred": 660,
+          "new_cpdino": 660
+        },
+        "crop_zyx": [
+          120,
+          223,
+          340,
+          649,
+          394,
+          703
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 636,
+    "foreground_before_boundary": 35292528,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 79447,
+    "boundary_voxels_reassigned": 530047,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 643,
+    "output_objects": 644,
+    "input_foreground": 35292528,
+    "output_foreground": 35213081,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-L-S00_cpdino_br_atten\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "7df545d4d2d0403ebc3418606fab6d11183456eaf094a045d76b7c880a84ac61",
+    "seconds": 7.374474287033081
+  },
+  {
+    "id": "F3-L-S00_cpdino_raw",
+    "stack": "F3-L-S00",
+    "model": "cpdino",
+    "input": "raw",
+    "nuclei": "/mnt/f/BFS_CAAX_z_smoothing_20260919/raw/runs/cpdino/F3-L-S00/a3.09_p-6_normal_z2_xy0/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_CAAX_z_smoothing_20260919/raw/runs/cpdino/F3-L-S00/a3.09_p-6_normal_z2_xy0/cell_before_harmonization.tif",
+    "nuclei_sha256": "71444d890ac55fdda34770e85eca8726daa4470b9169ad7d07ff3d58dca01fc3",
+    "cells_sha256": "f7dcc619bf6ed57efa769e1d9faaf1d986b99c0b16dc7ccb493bb7c0762fc380",
+    "sections": [
+      {
+        "z": 30,
+        "y": 496,
+        "x": 568,
+        "selected_reference_label": 7,
+        "centered_labels": {
+          "comparison": 7,
+          "raw_pred": 32,
+          "restored_pred": 37,
+          "new_cpdino": 37
+        },
+        "crop_zyx": [
+          0,
+          101,
+          342,
+          651,
+          414,
+          723
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 494,
+        "x": 548,
+        "selected_reference_label": 1003,
+        "centered_labels": {
+          "comparison": 1003,
+          "raw_pred": 685,
+          "restored_pred": 660,
+          "new_cpdino": 660
+        },
+        "crop_zyx": [
+          120,
+          223,
+          340,
+          649,
+          394,
+          703
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 630,
+    "foreground_before_boundary": 33399328,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 9740,
+    "boundary_voxels_reassigned": 475713,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 639,
+    "output_objects": 642,
+    "input_foreground": 33399328,
+    "output_foreground": 33389588,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-L-S00_cpdino_raw\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "b976d4aaf6120e1b47ff59d38e1e2340fa172ff3792772fe2004f708c038f9b7",
+    "seconds": 7.2651801109313965
+  },
+  {
+    "id": "F3-L-S00_cpdino_restored",
+    "stack": "F3-L-S00",
+    "model": "cpdino",
+    "input": "restored",
+    "nuclei": "/mnt/f/BFS_CAAX_z_smoothing_20260919/restored/runs/cpdino/F3-L-S00/a3.09_p-6_normal_z2_xy0/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_CAAX_z_smoothing_20260919/restored/runs/cpdino/F3-L-S00/a3.09_p-6_normal_z2_xy0/cell_before_harmonization.tif",
+    "nuclei_sha256": "4688d177211d0d5cb6767d18507e163beb6df827989989b2f4776c8d32434040",
+    "cells_sha256": "ed69676ab19edeff01c2d2ae8eb61960899c5df044ce5986de7abc1a4634ca46",
+    "sections": [
+      {
+        "z": 30,
+        "y": 496,
+        "x": 568,
+        "selected_reference_label": 7,
+        "centered_labels": {
+          "comparison": 7,
+          "raw_pred": 32,
+          "restored_pred": 37,
+          "new_cpdino": 37
+        },
+        "crop_zyx": [
+          0,
+          101,
+          342,
+          651,
+          414,
+          723
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 494,
+        "x": 548,
+        "selected_reference_label": 1003,
+        "centered_labels": {
+          "comparison": 1003,
+          "raw_pred": 685,
+          "restored_pred": 660,
+          "new_cpdino": 660
+        },
+        "crop_zyx": [
+          120,
+          223,
+          340,
+          649,
+          394,
+          703
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 657,
+    "foreground_before_boundary": 40867024,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 41304,
+    "boundary_voxels_reassigned": 609998,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 666,
+    "output_objects": 666,
+    "input_foreground": 40867024,
+    "output_foreground": 40825720,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-L-S00_cpdino_restored\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "4aeb717bf97823c67caff4b142e599d2e4918d2b58a9afc93038b3f4b2865688",
+    "seconds": 7.356090068817139
+  },
+  {
+    "id": "F3-L-S00_cpsam_br",
+    "stack": "F3-L-S00",
+    "model": "cpsam",
+    "input": "br",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_20/runs/cpsam/F3-L-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_20/runs/cpsam/F3-L-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "28befc477ea6170dbb902c48b48c2db9fad1813eb6ae8dc15739b11d26c77d31",
+    "cells_sha256": "5a0f69ce76cde7715977b0223cd21fb91dc229a95c1a971c482703bbaeac44fc",
+    "sections": [
+      {
+        "z": 30,
+        "y": 496,
+        "x": 568,
+        "selected_reference_label": 7,
+        "centered_labels": {
+          "comparison": 7,
+          "raw_pred": 32,
+          "restored_pred": 37,
+          "new_cpdino": 37
+        },
+        "crop_zyx": [
+          0,
+          101,
+          342,
+          651,
+          414,
+          723
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 494,
+        "x": 548,
+        "selected_reference_label": 1003,
+        "centered_labels": {
+          "comparison": 1003,
+          "raw_pred": 685,
+          "restored_pred": 660,
+          "new_cpdino": 660
+        },
+        "crop_zyx": [
+          120,
+          223,
+          340,
+          649,
+          394,
+          703
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 624,
+    "foreground_before_boundary": 33628400,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 35958,
+    "boundary_voxels_reassigned": 492446,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 638,
+    "output_objects": 631,
+    "input_foreground": 33628400,
+    "output_foreground": 33592442,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-L-S00_cpsam_br\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "9d163eb1e052495405e48c7359d4e5dc3c0bd4bb3c21e3d30a05708efc9ad138",
+    "seconds": 7.051895380020142
+  },
+  {
+    "id": "F3-L-S00_cpsam_br_atten",
+    "stack": "F3-L-S00",
+    "model": "cpsam",
+    "input": "br_atten",
+    "nuclei": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_atten_20/runs/cpsam/F3-L-S00/a3.09_p-6_normal/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_figure4_ablation_20260923/jobs/F3_cpsam_br_atten_20/runs/cpsam/F3-L-S00/a3.09_p-6_normal/cell_before_harmonization.tif",
+    "nuclei_sha256": "63f7a9f574597c3f1927b99b1cf008940f23355aa294e939c5287fc535519277",
+    "cells_sha256": "22df98eea349b5c56b716f72a5eaeb7d18639b7640786f9415c557dd9a8c470f",
+    "sections": [
+      {
+        "z": 30,
+        "y": 496,
+        "x": 568,
+        "selected_reference_label": 7,
+        "centered_labels": {
+          "comparison": 7,
+          "raw_pred": 32,
+          "restored_pred": 37,
+          "new_cpdino": 37
+        },
+        "crop_zyx": [
+          0,
+          101,
+          342,
+          651,
+          414,
+          723
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 494,
+        "x": 548,
+        "selected_reference_label": 1003,
+        "centered_labels": {
+          "comparison": 1003,
+          "raw_pred": 685,
+          "restored_pred": 660,
+          "new_cpdino": 660
+        },
+        "crop_zyx": [
+          120,
+          223,
+          340,
+          649,
+          394,
+          703
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 629,
+    "foreground_before_boundary": 35292528,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 17432,
+    "boundary_voxels_reassigned": 576834,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 643,
+    "output_objects": 634,
+    "input_foreground": 35292528,
+    "output_foreground": 35275096,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-L-S00_cpsam_br_atten\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "30d0314c5d9317426d84fb4afbeec19a4c252f941e0dceb4a881e6996df02518",
+    "seconds": 7.157806158065796
+  },
+  {
+    "id": "F3-L-S00_cpsam_raw",
+    "stack": "F3-L-S00",
+    "model": "cpsam",
+    "input": "raw",
+    "nuclei": "/mnt/f/BFS_CAAX_z_smoothing_20260919/raw/runs/cpsam/F3-L-S00/a3.09_p-6_normal_z2_xy0/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_CAAX_z_smoothing_20260919/raw/runs/cpsam/F3-L-S00/a3.09_p-6_normal_z2_xy0/cell_before_harmonization.tif",
+    "nuclei_sha256": "bd9bf6cd65ddd35fd45addd84822d30f8d9c7cd772aeaa9d69ea28c3cf5c10dc",
+    "cells_sha256": "c669b834bee42cfd446aaa429dbdbee1e4db191fedcd25c4652ccdc6c0a4e31f",
+    "sections": [
+      {
+        "z": 30,
+        "y": 496,
+        "x": 568,
+        "selected_reference_label": 7,
+        "centered_labels": {
+          "comparison": 7,
+          "raw_pred": 32,
+          "restored_pred": 37,
+          "new_cpdino": 37
+        },
+        "crop_zyx": [
+          0,
+          101,
+          342,
+          651,
+          414,
+          723
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 494,
+        "x": 548,
+        "selected_reference_label": 1003,
+        "centered_labels": {
+          "comparison": 1003,
+          "raw_pred": 685,
+          "restored_pred": 660,
+          "new_cpdino": 660
+        },
+        "crop_zyx": [
+          120,
+          223,
+          340,
+          649,
+          394,
+          703
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 623,
+    "foreground_before_boundary": 33392080,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 33470,
+    "boundary_voxels_reassigned": 424594,
+    "state": "complete",
+    "gpu": 1,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 640,
+    "output_objects": 629,
+    "input_foreground": 33392080,
+    "output_foreground": 33358610,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-L-S00_cpsam_raw\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "fd2d45f3900c49f898743847c94d9f583572264405cb8bddd211ad917eb76be9",
+    "seconds": 7.2645463943481445
+  },
+  {
+    "id": "F3-L-S00_cpsam_restored",
+    "stack": "F3-L-S00",
+    "model": "cpsam",
+    "input": "restored",
+    "nuclei": "/mnt/f/BFS_CAAX_z_smoothing_20260919/restored/runs/cpsam/F3-L-S00/a3.09_p-6_normal_z2_xy0/nuclei_before_harmonization.tif",
+    "cells": "/mnt/f/BFS_CAAX_z_smoothing_20260919/restored/runs/cpsam/F3-L-S00/a3.09_p-6_normal_z2_xy0/cell_before_harmonization.tif",
+    "nuclei_sha256": "866c7f8eb868deda5565aabf0288476b9db8db03f124fc382e466e57c292636a",
+    "cells_sha256": "52da3ece9deedc431484aa57b0b73b00fb8dc6271a2b1d87ae4aa335bf330ca6",
+    "sections": [
+      {
+        "z": 30,
+        "y": 496,
+        "x": 568,
+        "selected_reference_label": 7,
+        "centered_labels": {
+          "comparison": 7,
+          "raw_pred": 32,
+          "restored_pred": 37,
+          "new_cpdino": 37
+        },
+        "crop_zyx": [
+          0,
+          101,
+          342,
+          651,
+          414,
+          723
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      },
+      {
+        "z": 190,
+        "y": 494,
+        "x": 548,
+        "selected_reference_label": 1003,
+        "centered_labels": {
+          "comparison": 1003,
+          "raw_pred": 685,
+          "restored_pred": 660,
+          "new_cpdino": 660
+        },
+        "crop_zyx": [
+          120,
+          223,
+          340,
+          649,
+          394,
+          703
+        ],
+        "selection": "Reference-plane cell nearest fixed 25% height/47% width of main colony; no prediction agreement used. Shared 50-um windows expand to include whole centered labels in all compared masks, with 5-um margins, bounded by the saved acquisition."
+      }
+    ],
+    "guidance": "same-stage pre-harmonization cell prediction; guiding nuclei are cpdino CP-3, not Figure 2 CP0",
+    "merged_labels_before_boundary": 657,
+    "foreground_before_boundary": 40867032,
+    "unmatched_nuclear_voxels_dropped": 0,
+    "boundary_voxels_removed": 7876,
+    "boundary_voxels_reassigned": 632167,
+    "state": "complete",
+    "gpu": 0,
+    "source_sha256": "1aa951f5a179ff4c00ddc73d06cc9b8b0e824ad2fe026122ed51db8a0a5d6729",
+    "settings": {
+      "relabel_mode": "nuclei_by_cell",
+      "boundary_mode": "reassign",
+      "keep_unmatched": true,
+      "ensure_sequential": false,
+      "use_gpu": true
+    },
+    "input_objects": 666,
+    "output_objects": 668,
+    "input_foreground": 40867032,
+    "output_foreground": 40859156,
+    "output_path": "F:\\BFS_figure4_contour_diagnostics_20260924\\harmonization\\F3-L-S00_cpsam_restored\\nuclei_by_cells_reassign.tif",
+    "output_sha256": "841d19fa83d75cb5dde68d676fda89c1eabd1241ad578691f0fa69f2a88a51fa",
+    "seconds": 7.059645652770996
+  }
+]

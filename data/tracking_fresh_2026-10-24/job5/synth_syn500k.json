@@ -1,0 +1,117 @@
+{
+ "args": {
+  "n": 500000,
+  "frames": 10,
+  "out": "/mnt/d/BFS_tracking_figure/fresh_2026-10-22/job5/CTC",
+  "name": "syn500k",
+  "radius_um": 3.5,
+  "control_of": 0,
+  "div_rate": 0.045,
+  "seed": 0,
+  "perfect_res": false,
+  "no_write": false
+ },
+ "shape": [
+  40,
+  7309,
+  7309
+ ],
+ "voxel_um": [
+  1.0,
+  0.41,
+  0.41
+ ],
+ "packing": 0.25,
+ "sigma_um": 0.455,
+ "drift_um": [
+  0.0,
+  0.105,
+  0.17500000000000002
+ ],
+ "marker_um": 1.575,
+ "frames": [
+  {
+   "t": 0,
+   "objects": 500000,
+   "divisions": 0,
+   "nn_over_diam_median": 1.082,
+   "mask_objects": 500000,
+   "voxels_per_object": 979.0
+  },
+  {
+   "t": 1,
+   "objects": 503637,
+   "divisions": 3637,
+   "nn_over_diam_median": 1.079,
+   "mask_objects": 503637,
+   "voxels_per_object": 971.6
+  },
+  {
+   "t": 2,
+   "objects": 507408,
+   "divisions": 3771,
+   "nn_over_diam_median": 1.076,
+   "mask_objects": 507408,
+   "voxels_per_object": 964.4
+  },
+  {
+   "t": 3,
+   "objects": 511064,
+   "divisions": 3656,
+   "nn_over_diam_median": 1.074,
+   "mask_objects": 511064,
+   "voxels_per_object": 957.9
+  },
+  {
+   "t": 4,
+   "objects": 514724,
+   "divisions": 3660,
+   "nn_over_diam_median": 1.071,
+   "mask_objects": 514724,
+   "voxels_per_object": 951.7
+  },
+  {
+   "t": 5,
+   "objects": 518296,
+   "divisions": 3572,
+   "nn_over_diam_median": 1.069,
+   "mask_objects": 518296,
+   "voxels_per_object": 946.3
+  },
+  {
+   "t": 6,
+   "objects": 521840,
+   "divisions": 3544,
+   "nn_over_diam_median": 1.068,
+   "mask_objects": 521840,
+   "voxels_per_object": 941.3
+  },
+  {
+   "t": 7,
+   "objects": 525496,
+   "divisions": 3656,
+   "nn_over_diam_median": 1.066,
+   "mask_objects": 525496,
+   "voxels_per_object": 936.6
+  },
+  {
+   "t": 8,
+   "objects": 528999,
+   "divisions": 3503,
+   "nn_over_diam_median": 1.064,
+   "mask_objects": 528999,
+   "voxels_per_object": 932.6
+  },
+  {
+   "t": 9,
+   "objects": 532506,
+   "divisions": 3507,
+   "nn_over_diam_median": 1.063,
+   "mask_objects": 532506,
+   "voxels_per_object": 929.1
+  }
+ ],
+ "tracks": 565012,
+ "divisions": 65012,
+ "seconds": 923.5
+}

@@ -1,0 +1,42 @@
+{
+  "figure_1": {
+    "sha256": "595f5056d1422931be82d588a732cba2897988da046ac9a3921a8e3a0fdf9abd",
+    "pages": 1,
+    "layout_errors": [],
+    "spec_errors": [],
+    "source": {
+      "commit": "b927aa7",
+      "branch": "fix/label-free-full-field-views",
+      "dirty": false
+    }
+  },
+  "supp_figure_5": {
+    "sha256": "e925d0dd2d523cf63784196087a9539923bcf6b12bcd760adb0bb37d30e560d4",
+    "pages": 2,
+    "layout_errors": [],
+    "spec_errors": [],
+    "source": {
+      "commit": "b927aa7",
+      "branch": "fix/label-free-full-field-views",
+      "dirty": false
+    }
+  },
+  "membrane_boundary_review": {
+    "sha256": "485cef44deacf64b9026aca9055f8cc5ecde9c717eb01b850a20847a8f259401",
+    "pages": 6,
+    "layout_errors": [],
+    "spec_errors": [],
+    "source": {
+      "commit": "b927aa7",
+      "branch": "fix/label-free-full-field-views",
+      "dirty": false
+    }
+  },
+  "tests": {
+    "pytest_passed": 419,
+    "ruff": "passed",
+    "windows_gui": "passed: 24 cell planes exercised; real multipoint clicks, navigation and menu-conflict repair retested on first/last cells",
+    "user_annotations_modified": false,
+    "fresh_population_scores": false
+  }
+}

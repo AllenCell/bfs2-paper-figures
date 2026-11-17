@@ -1,0 +1,249 @@
+{
+  "score_arm": "pr777_lattice",
+  "n_frames": 200,
+  "first_timepoint": 100,
+  "last_timepoint": 299,
+  "code_sha": "96dde40f8aedabc74df395177074455c30c81aec",
+  "files": [
+    {
+      "file": "score.json",
+      "source_path": "/mnt/d/BFS_tracking_figure/exp/pr777_lattice/score.json",
+      "sha256": "8ba590407f43668dec2d4f02650d36eba5b4bb52493b405d66697ad4ffe0ec21",
+      "bytes": 76389
+    },
+    {
+      "file": "params_used.json",
+      "source_path": "/mnt/d/BFS_tracking_figure/exp/pr777_lattice/params_used.json",
+      "sha256": "266a415f4fd375bff660fa9b7cefc69367a2beecdff063d63b97b3652f0d5317",
+      "bytes": 1215
+    },
+    {
+      "file": "fiducials.csv",
+      "source_path": "/mnt/d/BFS_tracking_figure/exp/pr777_lattice/stitched_with_metadata_S0/fiducials.csv",
+      "sha256": "999974c833184c3897e4a04e1248205d0283124dcb2e2dcda29548614484b64b",
+      "bytes": 110352
+    },
+    {
+      "file": "frame_statistics_original.csv",
+      "source_path": "/mnt/d/BFS_tracking_figure/exp/pr777_lattice/stitched_with_metadata_S0/frame_statistics.csv",
+      "sha256": "e3e58e203ef9485eb79932ae0478e9248552c1ecfbf2c2e9a676eddbe4528f32",
+      "bytes": 9556
+    },
+    {
+      "file": "acquisition_params.json",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/validate_2pass_params.json",
+      "sha256": "3b3376f2d8a2018412812814426b2a67fcac97825039fa92e3c9d9cff70fd2cc",
+      "bytes": 2069
+    },
+    {
+      "file": "g_score_source.txt",
+      "source_path": "/mnt/d/BFS_tracking_figure/work/combined/g_score.py",
+      "sha256": "a346cf3f0feeeadab2a40a5400e3d59261e3fc7a471e661109fd151c6915405c",
+      "bytes": 15030
+    },
+    {
+      "file": "mask_validation_notes.md",
+      "source_path": "/mnt/d/BFS_tracking_figure/work/pr777/PROGRESS.md",
+      "sha256": "eb2fedc3eeca1ca54f94ec26ccdb5ab3911447378d606ee2f8d76b16966d619b",
+      "bytes": 10593
+    },
+    {
+      "file": "hoct_score.json",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/workstation_audit/tracking_review_2026-09-29/inputs/lattice/score_beadfilt.json",
+      "sha256": "db5baf931016764bdd19908ddb961ea93f12e3535d20d0efe31b760fe2794637",
+      "bytes": 84282
+    },
+    {
+      "file": "partial_ctc_metrics.json",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/workstation_audit/tracking_review_2026-09-29/inputs/lattice/ctc_partial_metrics_compact.json",
+      "sha256": "f0c538af53e94350c678a4176767d7b59744038346652cd455432d2b20ed2ce4",
+      "bytes": 1530
+    },
+    {
+      "file": "annotations/ANNOTATE_DIVISION_RECOVERY.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_DIVISION_RECOVERY.csv",
+      "sha256": "9a8998adb9c3dac158246b59c87bd0a761ee10f95af5f173ad395c1d3d0553c9",
+      "bytes": 17271
+    },
+    {
+      "file": "annotations/ANNOTATE_FINAL.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FINAL.csv",
+      "sha256": "68423951a41c44ca5fd2f93b9ea83604ecd45c0309fbc32e67d90b62a0f367c5",
+      "bytes": 16618
+    },
+    {
+      "file": "annotations/ANNOTATE_FINAL_v2.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FINAL_v2.csv",
+      "sha256": "a0169aa7fbc594defb15f945c584a9518f54707bc1dfa6e4ec10f664bdbb5c1e",
+      "bytes": 17320
+    },
+    {
+      "file": "annotations/ANNOTATE_FINAL_v3.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FINAL_v3.csv",
+      "sha256": "1dc27c1e5108e8e64564b3dbcfbac7f0e5ea0e9cb0a526eb691c549712c7107d",
+      "bytes": 23596
+    },
+    {
+      "file": "annotations/ANNOTATE_FINAL_v3_verdicts.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FINAL_v3_verdicts.csv",
+      "sha256": "1dc27c1e5108e8e64564b3dbcfbac7f0e5ea0e9cb0a526eb691c549712c7107d",
+      "bytes": 23596
+    },
+    {
+      "file": "annotations/ANNOTATE_FINAL_v4.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FINAL_v4.csv",
+      "sha256": "e6160981282267de3a41a1e91fcd1d933ebe36082a3aa5b98b190c4b5516c3a1",
+      "bytes": 38727
+    },
+    {
+      "file": "annotations/ANNOTATE_FOLLOWUP3.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_FOLLOWUP3.csv",
+      "sha256": "dbc3046a8aadcb8ced91f355664dbc98e94494b67564c14805b84853bae1bb34",
+      "bytes": 6150
+    },
+    {
+      "file": "annotations/ANNOTATE_GUARDED.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_GUARDED.csv",
+      "sha256": "1c86d148b0876926608ce066ea81f19f6b7599f63bb1ad71ca77a2273d603a30",
+      "bytes": 15600
+    },
+    {
+      "file": "annotations/ANNOTATE_NEW_DIVISIONS.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_NEW_DIVISIONS.csv",
+      "sha256": "4fb417fddf22d57c4402495c75fa31865496bb7ad2f010a84663673ddbc15f21",
+      "bytes": 3136
+    },
+    {
+      "file": "annotations/ANNOTATE_RECOVERY_FINAL.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_RECOVERY_FINAL.csv",
+      "sha256": "d79241799e3992d611e16d19f64b7866bd6587caee7e0a46a57815112ff8b2da",
+      "bytes": 4747
+    },
+    {
+      "file": "annotations/ANNOTATE_REVIEW_CORRECT.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_REVIEW_CORRECT.csv",
+      "sha256": "4050fef47b8aca04b82074b098adb9ecdbbbb71ebf623b7f3fcf64fee9631243",
+      "bytes": 7538
+    },
+    {
+      "file": "annotations/ANNOTATE_SCRIPTCHECK_2PASS.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_SCRIPTCHECK_2PASS.csv",
+      "sha256": "949b5fcd5571e25fb1d691708d9a227879308f3d6f493e4472acf3b48826a0c5",
+      "bytes": 23771
+    },
+    {
+      "file": "annotations/ANNOTATE_SPECKS.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_SPECKS.csv",
+      "sha256": "8176ac7b5a8ff86edb7dc9cfae03a54716ccd7e85307a24e45b1cd052c5bff35",
+      "bytes": 4280
+    },
+    {
+      "file": "annotations/ANNOTATE_SPLIT_REVIEW.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_SPLIT_REVIEW.csv",
+      "sha256": "34ccfbc6649da0fb239de0a9a1fdf9a9b182643dc08a103251588302a7da5d55",
+      "bytes": 10526
+    },
+    {
+      "file": "annotations/ANNOTATE_UNEXPLAINED_37.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_UNEXPLAINED_37.csv",
+      "sha256": "7c7685e9862c7a01373edf059c863a8c61f0a4f3a77a0780fd17fb0dcb5a3e6e",
+      "bytes": 27773
+    },
+    {
+      "file": "annotations/ANNOTATE_VALIDATE_FULL_3PASS.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_VALIDATE_FULL_3PASS.csv",
+      "sha256": "cf287d00bbd6cb0289d3921405d63fc36550692d700b97c3c04e8b70acf1952f",
+      "bytes": 23610
+    },
+    {
+      "file": "annotations/ANNOTATE_parentless_subset.csv",
+      "source_path": "/mnt/f/Lattice_20260626_AICS61_H2B_2.34_3.13/testing/ANNOTATE_parentless_subset.csv",
+      "sha256": "9f11514128d3d6c38279b1209496586041a023c04c8f46c7af47d648f1c73eed",
+      "bytes": 4907
+    },
+    {
+      "file": "tracking_data.json.gz",
+      "source_path": "/mnt/d/BFS_tracking_figure/exp/pr777_lattice/stitched_with_metadata_S0/tracking_data.json",
+      "sha256": "20656842a8b08561354db41295d8122fe9f62c7d4fdee0e4172a14c45d4a28c1",
+      "bytes": 3776996,
+      "uncompressed_sha256": "e89811f92742d5f8d7756526a423181e4a064eec8d6e645ac59dd804abe0aa67"
+    },
+    {
+      "file": "hoct_tracking_data.json.gz",
+      "source_path": "/mnt/d/BFS_tracking_figure/lattice_hoct/beadfilt/hoct/stitched_with_metadata_S0/tracking_data.json",
+      "sha256": "6fb8ea66a9ed99a5be1ae31ac53a95a4ce815f650ee087b3e2e4bb870291d11c",
+      "bytes": 1855113,
+      "uncompressed_sha256": "6a761e3c5f1e204f854863603c9262861bd2cdcc4644d391278742c5fb19674a"
+    },
+    {
+      "file": "latest_partial_ctc/division_matches.csv",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/latest_partial_ctc/division_matches.csv",
+      "sha256": "befcb7d5e6f8b4ccb8f8699380f2826076604fce382358b72fb50ebd8078bef9",
+      "bytes": 2648
+    },
+    {
+      "file": "latest_partial_ctc/division_scores.csv",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/latest_partial_ctc/division_scores.csv",
+      "sha256": "be4c618b9ff046c64706227c2b2518dc2cc18f66415fedc8b75651ee989840bc",
+      "bytes": 150
+    },
+    {
+      "file": "latest_partial_ctc/events.json",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/latest_partial_ctc/events.json",
+      "sha256": "7c064adf17862cc4a38c640c636d3e9eafe05ea657ce8a0f87252081b973a831",
+      "bytes": 28305
+    },
+    {
+      "file": "latest_partial_ctc/marker_overlaps.csv",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/latest_partial_ctc/marker_overlaps.csv",
+      "sha256": "e44095078e36fa1d2b3f2061f95026d6358539d93db13ed3231514e843ea17ca",
+      "bytes": 2854
+    },
+    {
+      "file": "latest_partial_ctc/prediction_lineage.txt",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/latest_partial_ctc/prediction_lineage.txt",
+      "sha256": "dc58662e62529b8fb5f876eec49afbe63a5092010f02c31e0e3b2e16563388d8",
+      "bytes": 5153
+    },
+    {
+      "file": "latest_partial_ctc/receipt.json",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/latest_partial_ctc/receipt.json",
+      "sha256": "0a61c40748b89cf9442a7fb07cad547a70e5776f5e56aec9b4333ccd9cfa31bf",
+      "bytes": 34811
+    },
+    {
+      "file": "latest_partial_ctc/reference_lineage.txt",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/data/lattice_tracking_2026-10-06/latest_partial_ctc/reference_lineage.txt",
+      "sha256": "ffc12214b949dc059990c84c0b1ea38af249ea4ec75c0b364f7a252b122fc414",
+      "bytes": 1526
+    },
+    {
+      "file": "completed_bfs_review/annotations.csv",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/lattice-annotations-2026-10-06/user_annotations/ANNOTATE_BFS_DIVISIONS_AND_PARENTLESS.csv",
+      "sha256": "73bcfdfb52372b0396245d59e039b80166434d2503760c041d36f9ca4def253b",
+      "bytes": 74910
+    },
+    {
+      "file": "completed_bfs_review/template.csv",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/lattice-annotations-2026-10-06/ANNOTATE_BFS_DIVISIONS_AND_PARENTLESS.csv",
+      "sha256": "0b6974b07dd4bca4bd71db8a5a964825b221c8365412997a2054fe07fafcf8c3",
+      "bytes": 73707
+    },
+    {
+      "file": "completed_bfs_review/coverage_audit.csv",
+      "source_path": "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/reviews/lattice-annotations-2026-10-06/coverage_audit.csv",
+      "sha256": "614ed6939ec14984b87ea00422f55353876f219fb5de74aa94d61ffe934e1052",
+      "bytes": 27037
+    },
+    {
+      "file": "completed_bfs_review/receipt.json",
+      "source_path": "Completed BFS review snapshot receipt",
+      "sha256": "9e9ddc6cac025a43c13b6546532ef8eb0a9f3d47d01d68c02e94b54dd6b36aea",
+      "bytes": 898
+    }
+  ],
+  "partial_ctc_source_arm": "pr777_lattice; freshly scored unchanged 39-event partial CTC GT",
+  "limits": "Curated development checks are not an exhaustive movie-wide reference. Census budget uses predicted divisions and is not independent accuracy ground truth.",
+  "hoct_census_scope": "Already bead-filtered HOCT source matching hoct_score.json; do not exclude BFS bead identifiers from HOCT labels.",
+  "historical_partial_ctc_source_arm": "merged, dd9e9218; unchanged lineage checks; exported-mask fixes at T232\u2013T236 are separately documented"
+}

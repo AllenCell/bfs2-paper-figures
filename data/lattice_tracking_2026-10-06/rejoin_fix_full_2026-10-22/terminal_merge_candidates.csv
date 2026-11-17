@@ -1,0 +1,4 @@
+track_id,status,observed_timepoint,observed_object_id,merged_timepoint,merged_object_id,host_previous_object_id,observed_overlap_fraction,host_overlap_fraction,combined_volume_ratio,parent_repair
+166,segmentation_merge_candidate,120,130,121,138,137,0.6898181112046087,0.8797699634577367,1.0233961794536743,
+248,segmentation_merge_candidate,175,151,176,156,176,0.886176362071086,0.6995327012196304,0.9864229380113511,
+336,segmentation_merge_candidate,210,208,211,181,182,0.6631661536604503,0.7151852924145917,0.7662270084387232,"{'parent_object_id': 193, 'displaced_object_id': 182}"

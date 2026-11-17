@@ -1,0 +1,122 @@
+[
+  {
+    "power": "high",
+    "condition": "raw",
+    "model": "cpsam",
+    "n_objects": 9081,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 1.1102230246251565e-16,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_high/raw/model_cpsam/volumetric_object_eval.csv",
+    "sha256": "43bda67a2a9f6bfabfa355e438d0c9b36b555228a2acbf94889bca2d5b57cf02"
+  },
+  {
+    "power": "high",
+    "condition": "raw",
+    "model": "cpsam_v2",
+    "n_objects": 9081,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 1.1102230246251565e-16,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_high/raw/model_cpsam_v2/volumetric_object_eval.csv",
+    "sha256": "d7319b47212034099e877e063109bb833f93d8141f2755d8fe0e946aaebf58dc"
+  },
+  {
+    "power": "high",
+    "condition": "raw",
+    "model": "cpdino-vitb",
+    "n_objects": 9081,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 1.1102230246251565e-16,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_high/raw/model_cpdino-vitb/volumetric_object_eval.csv",
+    "sha256": "6f429caa21947caa21426d2e67d2ca381d5be9f3fba31041ba6d1693d1cac9db"
+  },
+  {
+    "power": "high",
+    "condition": "preprocessed",
+    "model": "cpsam",
+    "n_objects": 9081,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 3.3306690738754696e-16,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_high/preprocessed/model_cpsam/volumetric_object_eval.csv",
+    "sha256": "3def4edbbdd1eed638bf01049db84f2e462b1232fd26d5826d08f5b254132424"
+  },
+  {
+    "power": "high",
+    "condition": "preprocessed",
+    "model": "cpsam_v2",
+    "n_objects": 9081,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 1.1102230246251565e-16,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_high/preprocessed/model_cpsam_v2/volumetric_object_eval.csv",
+    "sha256": "534b67c4dc1c14cb84efeab86df27a5821e165bde9cf3a22b6a18c1af7d169e0"
+  },
+  {
+    "power": "high",
+    "condition": "preprocessed",
+    "model": "cpdino-vitb",
+    "n_objects": 9081,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 1.1102230246251565e-16,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_high/preprocessed/model_cpdino-vitb/volumetric_object_eval.csv",
+    "sha256": "0b9832151439ceedcf8f9a2452263e3e12d6cd260289f76293897e80d0e724fa"
+  },
+  {
+    "power": "low",
+    "condition": "raw",
+    "model": "cpsam",
+    "n_objects": 16210,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 1.1102230246251565e-16,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_low/raw/model_cpsam/volumetric_object_eval.csv",
+    "sha256": "6e8b56b687b4cf583ffb5d99e2aac529ed33c073b751cdeba40564b4c0134b9b"
+  },
+  {
+    "power": "low",
+    "condition": "raw",
+    "model": "cpsam_v2",
+    "n_objects": 16210,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 8.326672684688674e-17,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_low/raw/model_cpsam_v2/volumetric_object_eval.csv",
+    "sha256": "e640bfc08991dc1e7eee25de05d9d7d105c4a6a7cd4cf794f75bd0ba28980756"
+  },
+  {
+    "power": "low",
+    "condition": "raw",
+    "model": "cpdino-vitb",
+    "n_objects": 16210,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 7.632783294297951e-17,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_low/raw/model_cpdino-vitb/volumetric_object_eval.csv",
+    "sha256": "78cb13e83bd3f7eaf47c83f958e63d114a9f451818572018bebaafa69f6941d7"
+  },
+  {
+    "power": "low",
+    "condition": "preprocessed",
+    "model": "cpsam",
+    "n_objects": 16210,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 0.0,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_low/preprocessed/model_cpsam/volumetric_object_eval.csv",
+    "sha256": "1b880fd26d894ba5b07b4798877b60e7d4395c5120e01b263c4ca479d1213fcd"
+  },
+  {
+    "power": "low",
+    "condition": "preprocessed",
+    "model": "cpsam_v2",
+    "n_objects": 16210,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 2.220446049250313e-16,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_low/preprocessed/model_cpsam_v2/volumetric_object_eval.csv",
+    "sha256": "934a3da6f81c020f2548fe997816a444e9539ac0456557cf3a6e9ac91aede92f"
+  },
+  {
+    "power": "low",
+    "condition": "preprocessed",
+    "model": "cpdino-vitb",
+    "n_objects": 16210,
+    "n_scenes": 25,
+    "mean_iou_all_reference_max_error": 1.1102230246251565e-16,
+    "source": "/mnt/f/CAAX_FineTuning/training/training/CAAX_eval_cpdinoGT_low/preprocessed/model_cpdino-vitb/volumetric_object_eval.csv",
+    "sha256": "ca38361a24524430670856aa9ecaa3ddd0ca2390de1ffaca03a7ddf9b0dacd8f"
+  }
+]
