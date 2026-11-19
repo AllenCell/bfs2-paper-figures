@@ -468,7 +468,9 @@
     {
       "root": "/mnt/f/CAAX_FineTuning/training/training",
       "patterns": [
-        "features_ablation*/**/*.csv",
+        "features_ablation_v2/*/features/features.parquet",
+        "features_ablation_low_v2/*/features/features.parquet",
+        "features_ablation_low_v2/*/features/processing_parameters_*.csv",
         "ablation_figures_high/*.csv",
         "ablation_figures_low/*.csv"
       ],
