@@ -1,6 +1,6 @@
 {
-  "unique_files": 17200,
-  "local_bytes": 2306174908845,
+  "unique_files": 17178,
+  "local_bytes": 2307058740895,
   "original_containers": 268,
   "black_reference_files": 5,
   "hash_status": {
@@ -9,14 +9,14 @@
     "directory_present_8246_files": 1,
     "pending_full_hash": 2853,
     "unavailable_in_this_environment": 799,
-    "verified_cached_size_mtime": 13544,
-    "verified_full_content": 1
+    "verified_cached_size_mtime": 13514,
+    "verified_full_content": 9
   },
   "gaps": 1,
   "archive_status": {
     "archived": 5157,
     "fms": 272,
-    "not_archived": 11363,
+    "not_archived": 11341,
     "repository": 408
   },
   "figures": [
@@ -46,8 +46,8 @@
     },
     {
       "figure": "figure_4",
-      "files": 1438,
-      "local_bytes": 97161721847,
+      "files": 1416,
+      "local_bytes": 98045553897,
       "original_containers": 3,
       "unavailable": 6,
       "pending_hash": 321
