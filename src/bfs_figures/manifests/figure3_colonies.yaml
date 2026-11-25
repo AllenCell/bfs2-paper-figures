@@ -7,8 +7,8 @@ source_path: 'F: CAAX_FineTuning and Project_3.13_single tp_3.15%_488_40.7%_640;
   sources and hashes in metadata.json'
 local_path: data/figure3_colonies/
 related_figures:
-- figure_3
-- figure_3_montage
+- historical_figure_3
+- historical_figure_3_montage
 files:
   high_planes.npz: 'Four full-source XY planes: raw/restored images, cpdino references
     and cpsam predictions'

@@ -231,6 +231,15 @@ def resolve(path: str, index: dict[tuple[str, ...], tuple[str, ...]] | None = No
         if held is not None:
             if any(_key(v)[: len(held)] == held for vs in index.values() for v in vs):
                 return Location(text, "archived", (windows_form(text),))
+            # A folder moved to the archive whole (release/vast_pending.tsv) is not in
+            # the index, but everything under it is archived.
+            if any(
+                held[: len(_key(r.vast))] == _key(r.vast)
+                for rs in _rows().values()
+                for r in rs
+                if r.coverage == "whole_folder"
+            ):
+                return Location(text, "archived", (windows_form(text),))
             return Location(text, "not_archived")
         found = resolve(text)
         if found.status == "in_partial_folder":

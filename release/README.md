@@ -41,12 +41,19 @@ They are resolved through two tables copied from the archive's `00_index\`:
   `path_map.tsv` collapsed to folders by `scripts/build_vast_path_map.py`. `coverage` is
   `whole_folder` when everything the workstation folder held was archived and `listed_files` when
   only the files directly in it that the figures read were; subfolders holding archived files
-  have their own rows. `files`, `bytes`, `categories` and `figures` summarise each row. The one row
-  of [`vast_pending.tsv`](vast_pending.tsv), `categories` `moved_whole`, adds the tracking workspace
-  `D:\BFS_tracking_figure`, which was moved whole to `CTC_Tracking_Data\BFS_tracking_figure` and
-  which the archive index does not list. A folder whose copy the index does not list yet can be
-  added there the same way (`categories` `copy_in_progress`); delete its row once the index lists
-  its files, and rebuild the map. Index rows that cannot be a folder prefix (files of a Git commit,
+  have their own rows. `files`, `bytes`, `categories` and `figures` summarise each row.
+  [`vast_pending.tsv`](vast_pending.tsv) adds rows the archive index cannot give:
+  - `moved_whole`: the tracking workspace `D:\BFS_tracking_figure`, moved whole to
+    `CTC_Tracking_Data\BFS_tracking_figure`, which the index does not list;
+  - `same_content`: a workstation file whose byte-identical copy (sha256 of both checked) is
+    already archived under another path, so it was not copied again;
+    `same_content_recorded_hash` is the same for a file no longer on the workstation, matched
+    by its recorded sha256;
+  - `symlinked_folder`: a workstation folder that is a symlink to a folder archived elsewhere
+    (the Figure 6 `regen_main_lag1` arms reuse the preprocessed frames of `regen`).
+
+  A folder whose copy the index does not list yet can be added the same way (`categories`
+  `copy_in_progress`); delete its row once the index lists its files, and rebuild the map. Index rows that cannot be a folder prefix (files of a Git commit,
   notes written for the archive, files the archive renamed) are left out of the map; their files
   still resolve through the archive's index.
 - `external_sources.tsv`: every raw source a display item uses, one row per file (or per folder or
@@ -65,9 +72,8 @@ They are resolved through two tables copied from the archive's `00_index\`:
 With `--archive-index` (the archive's per-file index), every file is settled exactly as
 `archived` or `not_archived`; without it, a file directly in a partially archived folder stays
 `in_partial_folder`. The archive keeps the data behind the final figures, not the workstation
-drives. Most `not_archived` rows are the published pre-regeneration Figure 2 and 3 run under
-`F:\BFS_final_figures_20260921` and other superseded inputs; the regeneration that replaced them
-is archived. After the archive index changes, refresh
+drives. The only `not_archived` rows are the 200 stitched Figure 5 OME-TIFFs and their folder,
+which are to be deposited on public S3 instead. After the archive index changes, refresh
 the map and the columns without touching any source file:
 
 ```bash
@@ -99,11 +105,24 @@ black-reference/gain diagnostics and all eight committed lossless display volume
 The original May acquisition remains one container shared with Figure 2; the additional
 channel and processing files do not represent additional acquisitions.
 
+The inventories list what the final figures use, not every earlier run. Besides the raw
+acquisitions and each figure's committed inputs, they list every file those inputs name as their
+source (role `current_source`): the masks a score table was computed from, the images a panel
+was cut from, the run receipts and settings a staged table records. Paths named as an earlier or
+superseded run (`published_*`, `original_*`, `previous`, `superseded_*` and the like), code (kept
+in git) and a step's own outputs are not sources. A file the earlier checkout of this repository
+held is listed by its path here when this repository commits it.
+
 `figure_2.csv` describes the approved matched r09 Figure 2 now drawn by `bfs-figures figure-2`.
-Its corrected scored masks are resolved through completed scoring/inference receipts. Preserved
-historical controls and superseded repair receipts are retained under distinct roles. The
-committed image sections under `data/figure2_matched/` make the artwork portable; they do not
-replace the full image stacks for segmentation or scoring.
+Every mask behind Figures 2 to 4 was regenerated on BFS main defadd9e6 (`republish_v5`) and
+rescored; the inventories list those masks and references, and what each republished case read
+(its settings, input image and checkpoint, from the republish case tables). From the September
+2026 study `F:\BFS_final_figures_20260921` they list only what the republish still reads: the
+study definition, checkpoints, input images, the current case receipts, the reference metadata and
+the cross-model agreement scores. Its published masks and references, other receipts, scoring
+caches, job projects and repair records are superseded and not listed. The committed image
+sections under `data/figure2_matched/` make the artwork portable; they do not replace the full
+image stacks for segmentation or scoring.
 
 `figure_3.csv` describes the currently published historical Figure 3. The anisotropy-3.09
 alternative is separate in `figure_3_matched_review.csv`. Do not combine their scores or claim

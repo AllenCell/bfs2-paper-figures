@@ -8,7 +8,7 @@ local_path: data/h2b_lowpower_25/
 n_stacks: 25
 n_objects: 4938
 related_figures:
-- figure_2
+- historical_figure_2
 files:
   raw_vs_preprocessed_4model_eval.csv: 80 model-condition-threshold rows
 notes: Fixed restored-trained weights. Same corrected model-assisted references across

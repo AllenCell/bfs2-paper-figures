@@ -257,6 +257,89 @@ def write_csv(path, rows, fields=None):
         writer.writerows(rows)
 
 
+# A committed figure input names the files it was made from. Keys and columns that
+# name an earlier or superseded run, or where a committed copy came from, are not
+# sources of the final figure.
+HISTORICAL_KEYS = ("published", "superseded", "original", "previous", "old_", "before")
+# Code (kept in git) and what a step wrote are not its sources.
+NOT_SOURCE_WORDS = ("renderer", "script", "output")
+NOT_A_SOURCE = {"source_path", "CUPY_CACHE_DIR"}
+CODE_SUFFIXES = (".py", ".sh", ".ipynb")
+# The earlier checkout of this repository; a file committed here is listed by its repository path.
+OLD_CHECKOUT = "/mnt/c/Users/derekt/Documents/GitHub/bfs-paper-figures/"
+
+
+def _source_key(key):
+    lowered = key.lower()
+    return (
+        key not in NOT_A_SOURCE
+        and not lowered.startswith(HISTORICAL_KEYS)
+        and not any(word in lowered for word in NOT_SOURCE_WORDS)
+    )
+
+
+def _workstation_file(value):
+    """The normalized path of an existing local workstation file, else None."""
+    if not isinstance(value, str) or "\n" in value:
+        return None
+    normalized = normalize(value.strip())
+    if not normalized.startswith("/mnt/") or normalized.endswith(CODE_SUFFIXES):
+        return None
+    if normalized.startswith(OLD_CHECKOUT) and (ROOT / normalized[len(OLD_CHECKOUT) :]).is_file():
+        return None
+    if Path(normalized).is_file():
+        return normalized
+    return None
+
+
+def current_sources(inv, path, figures):
+    """List the files a committed figure input names as its sources (role current_source)."""
+    evidence = str(path.relative_to(ROOT))
+    if path.suffix == ".json" and path.stat().st_size < (32 << 20):
+
+        def walk(obj):
+            if isinstance(obj, list):
+                for item in obj:
+                    walk(item)
+            elif isinstance(obj, dict):
+                for key, value in obj.items():
+                    if not _source_key(key):
+                        continue
+                    source = _workstation_file(value)
+                    if source:
+                        sha = obj.get("sha256", "") if key in ("path", "source") else ""
+                        sha = sha or obj.get(key.removesuffix("_path") + "_sha256", "")
+                        inv.add(source, figures, "current_source", evidence, recorded_sha=sha)
+                    elif isinstance(value, (dict, list)):
+                        walk(value)
+
+        try:
+            walk(json.loads(path.read_text(encoding="utf-8")))
+        except (UnicodeDecodeError, json.JSONDecodeError):
+            return
+    elif path.suffix == ".csv" and path.stat().st_size < (64 << 20):
+        with path.open(encoding="utf-8", newline="") as f:
+            reader = csv.DictReader(f)
+            columns = [
+                c
+                for c in reader.fieldnames or []
+                if _source_key(c)
+                and (c == "path" or c.endswith("_path") or c.startswith("source_"))
+            ]
+            if not columns:
+                return
+            for row in reader:
+                for c in columns:
+                    source = _workstation_file(row.get(c))
+                    if source:
+                        sha = (
+                            row.get(c.removesuffix("path") + "sha256", "")
+                            if c.endswith("path")
+                            else ""
+                        )
+                        inv.add(source, figures, "current_source", evidence, recorded_sha=sha or "")
+
+
 def build(args):
     plan = json.loads(args.plan.read_text())
     output = args.output
@@ -326,6 +409,7 @@ def build(args):
                 inv.add(
                     item["path"], [fig], "committed_render_input", f"figures/provenance/{fig}.json"
                 )
+                current_sources(inv, ROOT / item["path"], [fig])
 
     for s in plan["selectors"]:
         print(f"Scanning {s['role']}: {s['root']}", flush=True)
@@ -350,7 +434,6 @@ def build(args):
                 inv.add(source, s["figures"], s["role"], "release/source-plan.json", s["scope"])
 
     for rel, figures in [
-        ("data/figure3_colonies/metadata.json", ["figure_3", "figure_3_montage"]),
         ("data/figure2_matched/metadata.json", ["figure_2"]),
         ("data/platform_examples/metadata.json", ["figure_1"]),
         # Figure S4 draws the Figure 3 S00 images and the masks of all four models
@@ -365,12 +448,19 @@ def build(args):
             keep_missing=True,
         )
 
-    # Preserve the complete 800-case analysis, including corrected inputs and
-    # superseded receipts. Current scored masks come from complete.json, not an
-    # old job-directory guess. Historical layer predictions are not promoted.
+    # The matched Figure 2/3 benchmark as the final figures use it. Every mask was
+    # regenerated on BFS main defadd9e6 (republish_v5) and rescored; the committed
+    # tables name those masks and their references, and the current-sources pass
+    # below lists them. From the September study the republish still reads only its
+    # definition, checkpoints, input images, the current case receipts (it rewrites
+    # them to point at the new masks), the reference metadata and, for Figure 3,
+    # the cross-model agreement scores. The September masks, references, other
+    # receipts, scoring caches, job projects and repairs are superseded: they are
+    # not listed, so they are not staged for release.
     study_path = ROOT / "data/matched_benchmark_complete_2026-09-22/study.json"
     study = json.loads(study_path.read_text())
     benchmark = Path(args.benchmark_root)
+    current_receipt = {2: "nuclei", 3: "cell_by_nuclei_expand"}
     for num, fig in [(2, "figure_2"), (3, "figure_3_matched_review")]:
         inv.add(study_path.relative_to(ROOT), [fig], "study_definition", "matched benchmark")
         print(f"Reading complete matched Figure {num} receipts", flush=True)
@@ -386,70 +476,61 @@ def build(args):
             )
         for r in data["records"]:
             for name, layer in r["layers"].items():
-                if name in (
-                    "reference",
-                    "raw_image",
-                    "h2b_denoised",
-                    "caax_denoised",
-                    "h2b_raw",
-                    "caax_raw",
-                    "nuclei",
-                ):
+                if name in ("raw_image", "h2b_denoised", "caax_denoised", "h2b_raw", "caax_raw"):
                     inv.add(
                         layer["path"],
                         [fig],
-                        "reference_mask" if name in ("reference", "nuclei") else "processed_image",
+                        "processed_image",
                         str(study_path.relative_to(ROOT)),
                         r["id"] + ":" + name,
                     )
-        for p in sorted((benchmark / "analysis/reference").glob(f"F{num}-*/*")):
-            if p.is_file():
-                inv.add(p, [fig], "reference_scoring_cache", "matched benchmark")
-                if p.suffix == ".json":
-                    inv.walk(json.loads(p.read_text()), [fig], "reference_source", str(p))
-        casefiles = list((benchmark / "analysis/cases").glob(f"F{num}-*/*/*/*/complete.json"))
+        for p in sorted((benchmark / "analysis/reference").glob(f"F{num}-*/metadata.json")):
+            inv.add(p, [fig], "reference_scoring_cache", "read by the republish assembly")
+        name = current_receipt[num]
+        casefiles = sorted(
+            (benchmark / "analysis/cases").glob(f"F{num}-*/*/*/{name}/complete.json")
+        )
         if not casefiles:
             inv.gaps.append(dict(kind="missing_case_receipts", source=str(benchmark), detail=fig))
-        receipts = set()
         for p in casefiles:
-            d = json.loads(p.read_text())
-            for sibling in p.parent.iterdir():
-                if sibling.is_file():
-                    inv.add(sibling, [fig], "scoring_record", str(p))
-            inv.walk(d, [fig], "scored_prediction_or_run_evidence", str(p))
-            if d.get("source_receipt"):
-                receipts.add(d["source_receipt"])
-        visited_projects = set()
-        for p in sorted(receipts):
-            d = json.loads(Path(normalize(p)).read_text())
-            inv.walk(d, [fig], "inference_source_or_settings", p)
-            path = Path(normalize(p))
-            project = next((x for x in path.parents if (x / "project.json").is_file()), None)
-            if project and project not in visited_projects:
-                visited_projects.add(project)
-                inv.add(project / "project.json", [fig], "inference_project", p)
-                inv.walk(
-                    json.loads((project / "project.json").read_text()),
-                    [fig],
-                    "inference_source_or_settings",
-                    str(project / "project.json"),
-                )
-        for key, replacement in study.get("validated_replacements", {}).items():
-            if key.startswith(f"F{num}-"):
-                inv.walk(
-                    replacement,
-                    [fig],
-                    "superseded_repair_evidence",
-                    str(study_path.relative_to(ROOT)),
-                )
-        for rel in [
-            "stack_scores.csv",
-            "ap_per_stack.csv",
-            "model_summary.csv",
-            "old_vs_new_ap50.csv",
-        ]:
+            inv.add(p, [fig], "scoring_record", "read by the republish assembly")
+        if num == 3:
             inv.add(
-                benchmark / "analysis" / rel, [fig], "complete_analysis_table", "matched benchmark"
+                benchmark / "diagnostics/cross_model_agreement/scores.csv",
+                [fig],
+                "complete_analysis_table",
+                "read by the republish assembly",
+            )
+
+    # What each republished case read: its settings, input image and checkpoint.
+    republish = Path(args.republish_root)
+    evidence = "republish_v5 case table"
+    with (republish / "fig2/cases.csv").open(encoding="utf-8", newline="") as f:
+        for c in csv.DictReader(f):
+            figs = ["figure_2", "supp_figure_2"]
+            inv.add(c["published_params_csv"], figs, "inference_settings", evidence)
+            inv.add(
+                c["input_path"], figs, "processed_image", evidence, recorded_sha=c["input_sha256"]
+            )
+            inv.add(
+                c["checkpoint"],
+                figs,
+                "fine_tuned_checkpoint",
+                evidence,
+                recorded_sha=c["checkpoint_sha256"],
+            )
+    with (republish / "fig3/tools/cases.jsonl").open(encoding="utf-8") as f:
+        for line in f:
+            c = json.loads(line)
+            figs = ["figure_3", "figure_3_matched_review", "supp_figure_4"]
+            inv.add(c["params"], figs, "inference_settings", evidence)
+    # A Figure 4 case is built from its published job's project.json (records and base_params)
+    for case_file in sorted(republish.glob("fig4/fig4_*/case.json")):
+        c = json.loads(case_file.read_text(encoding="utf-8"))
+        for source in c["sources"]:
+            job = Path(normalize(source))
+            inv.add(
+                job / "project.json", ["figure_4", "supp_figure_6"], "inference_settings", evidence
             )
 
     # Figure S3 rescores Figure 2's saved masks on eight of its stacks against the
@@ -556,6 +637,16 @@ if __name__ == "__main__":
             )
         ),
         help="the matched benchmark run (complete on the workstation; its figure files archived)",
+    )
+    parser.add_argument(
+        "--republish-root",
+        default=str(
+            archive_path(
+                "Fig2-4_S2-S6_TablesS1-S2_segmentation_benchmarks/regen_run_outputs/"
+                "BFS_repro_main_20261027/republish_v5"
+            )
+        ),
+        help="the republish_v5 run Figures 2-4 draw (its case tables name each case's inputs)",
     )
     parser.add_argument("--hash-all", action="store_true")
     parser.add_argument(
