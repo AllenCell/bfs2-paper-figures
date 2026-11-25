@@ -1,5 +1,6 @@
 """Release manifests must not conflate inaccessible sources with verified files."""
 
+import ast
 import csv
 import importlib.util
 import json
@@ -264,14 +265,11 @@ def test_figures_2_to_4_list_the_masks_their_scores_come_from():
 
 
 def test_the_superseded_september_run_is_not_listed():
-    """From the September study only what the republish reads is listed: no old masks."""
-    old = [
-        r["source_uri"]
-        for r in _rows("files.csv")
-        if "/BFS_final_figures_20260921/" in r["source_uri"]
-    ]
+    """From the September study only what is still read is listed: no other old masks."""
+    old = [r for r in _rows("files.csv") if "/BFS_final_figures_20260921/" in r["source_uri"]]
     assert old
-    for uri in old:
+    for row in old:
+        uri = row["source_uri"]
         rest = uri.split("/BFS_final_figures_20260921/", 1)[1]
         assert (
             rest.endswith(("/nuclei/complete.json", "/cell_by_nuclei_expand/complete.json"))
@@ -279,4 +277,28 @@ def test_the_superseded_september_run_is_not_listed():
             or rest == "diagnostics/cross_model_agreement/scores.csv"
             # the settings each republished case read (jobs/, or diagnostics/ for replacements)
             or rest.endswith("/processing_parameters.csv")
+            # the original references S5's perimeter rescore matches its reviewed cells in
+            or (row["roles"] == "reference_mask" and row["figures"] == "supp_figure_5")
         ), uri
+
+
+def test_every_listed_file_is_archived_kept_by_fms_or_committed():
+    statuses = {r["archive_status"] for r in _rows("files.csv")}
+    assert statuses <= {"archived", "fms", "repository"}, statuses
+
+
+def test_s5_lists_the_reference_masks_its_perimeter_rescore_matches_in():
+    listed = {module.normalize(r["source_uri"]) for r in _rows("by-figure/supp_figure_5.csv")}
+    refs = set()
+    for manifest in (ROOT / "reviews/perimeter-rescore-defadd9e6-2026-10-30").glob(
+        "round*/manifest.json"
+    ):
+        for case in json.loads(manifest.read_text(encoding="utf-8"))["cases"]:
+            paths = case["source_paths"]
+            refs.add(
+                module.normalize(
+                    (ast.literal_eval(paths) if isinstance(paths, str) else paths)["reference"]
+                )
+            )
+    assert len(refs) == 8
+    assert refs <= listed

@@ -72,8 +72,9 @@ They are resolved through two tables copied from the archive's `00_index\`:
 With `--archive-index` (the archive's per-file index), every file is settled exactly as
 `archived` or `not_archived`; without it, a file directly in a partially archived folder stays
 `in_partial_folder`. The archive keeps the data behind the final figures, not the workstation
-drives. The only `not_archived` rows are the 200 stitched Figure 5 OME-TIFFs and their folder,
-which are to be deposited on public S3 instead. After the archive index changes, refresh
+drives. Every listed file is archived (or kept by FMS or this repository); the 200 stitched
+Figure 5 OME-TIFFs were archived on 2026-11-25 and are also to be deposited on public S3. After the
+archive index changes, refresh
 the map and the columns without touching any source file:
 
 ```bash

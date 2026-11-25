@@ -14,6 +14,7 @@ committed CSVs, without reading any source file.
 from __future__ import annotations
 
 import argparse
+import ast
 import csv
 import hashlib
 import json
@@ -531,6 +532,20 @@ def build(args):
             job = Path(normalize(source))
             inv.add(
                 job / "project.json", ["figure_4", "supp_figure_6"], "inference_settings", evidence
+            )
+
+    # Figure S5's perimeter rescore finds each reviewed cell in the regenerated masks by matching
+    # it in the original reference mask its review was drawn on (eight masks).
+    rescore = ROOT / "reviews/perimeter-rescore-defadd9e6-2026-10-30"
+    for manifest in sorted(rescore.glob("round*/manifest.json")):
+        for case in json.loads(manifest.read_text(encoding="utf-8"))["cases"]:
+            paths = case["source_paths"]
+            paths = ast.literal_eval(paths) if isinstance(paths, str) else paths
+            inv.add(
+                paths["reference"],
+                ["supp_figure_5"],
+                "reference_mask",
+                "read by scripts/rescore_perimeter_human_masks.py",
             )
 
     # Figure S3 rescores Figure 2's saved masks on eight of its stacks against the
