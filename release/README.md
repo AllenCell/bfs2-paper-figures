@@ -58,7 +58,9 @@ They are resolved through two tables copied from the archive's `00_index\`:
   still resolve through the archive's index.
 - `external_sources.tsv`: every raw source a display item uses, one row per file (or per folder or
   annotation set where the source is not a single file), taken from the public data manifest's rows
-  with a non-empty `used_by_figures`. FMS keeps the raw acquisitions, so they are not copied into
+  with a non-empty `used_by_figures`. The Figure 5 input is the stitched OME-TIFF folder and its OME-Zarr copy (the
+  copy to deposit); the lattice tile CZIs they were stitched from, which no BFS run read, are in the archive's
+  `00_index/public_data_manifest_provenance_20261202.csv`, not here. FMS keeps the raw acquisitions, so they are not copied into
   the archive. `s3_url` is the public URL: the FMS S3 object, or the Cell Tracking Challenge download
   for its datasets; it is empty for a source that is not public yet. `allen_path` is the file's
   `\\allen` location. `where` is `Allen FMS (S3 + \\allen)` for the FMS copy,
