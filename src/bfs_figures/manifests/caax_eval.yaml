@@ -21,8 +21,8 @@ n_stacks: 25
 n_objects_high: 9081
 n_objects_low: 16210
 related_figures:
-- figure_3
-- figure_4
+- historical_figure_3
+- historical_figure_4
 - historical_supp_figure_3
 - historical_supp_figure_5
 files:

@@ -9,6 +9,7 @@ from bfs_figures.library import data_locations as dl
 
 ARCHIVE = dl.ARCHIVE_ROOT
 FIG = ARCHIVE + "\\Fig2-4\\regen_run_outputs"
+ALIAS_CATEGORIES = {"same_content", "same_content_recorded_hash", "symlinked_folder"}
 
 
 @pytest.fixture
@@ -128,6 +129,11 @@ def test_committed_map_rows_keep_the_original_path_under_the_archive():
     for row in rows:
         assert row["vast_prefix"].startswith(ARCHIVE + "\\"), row
         assert row["coverage"] in {"whole_folder", "listed_files"}, row
+        if row.get("categories") in ALIAS_CATEGORIES:
+            # release/vast_pending.tsv: a byte-identical copy (or the folder a symlink
+            # points at) already kept elsewhere in the archive, so not under its own path
+            assert row["coverage"] == "whole_folder", row
+            continue
         original = row["original_prefix"]
         if original.startswith("\\\\wsl.localhost\\"):
             tail = original.split("\\derekt\\", 1)[1]
@@ -160,6 +166,16 @@ def test_the_per_file_index_settles_a_file_in_a_partial_folder(tables, tmp_path)
     assert dl.resolve(in_archive + "\\kept.txt", files).status == "archived"
     assert dl.resolve(in_archive, files).status == "archived"
     assert dl.resolve(in_archive + "\\missing.txt", files).status == "not_archived"
+
+
+def test_an_archive_path_in_a_folder_moved_whole_is_archived_without_index_rows(tables, tmp_path):
+    # A folder moved to the archive whole is not in the per-file index; its map row
+    # (release/vast_pending.tsv) still makes every archive path under it archived.
+    index = tmp_path / "path_map.tsv"
+    index.write_text("vast_path\toriginal_path\tbytes\tfigures\tcategory\n", encoding="utf-8")
+    files = dl.load_archive_index(index)
+    assert dl.resolve(FIG + "\\repro\\v5\\fig2\\CTC", files).status == "archived"
+    assert dl.resolve(ARCHIVE + "\\Fig1\\inputs\\caax\\other.txt", files).status == "not_archived"
 
 
 def _archived(relative: str) -> Path:

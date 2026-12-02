@@ -5,8 +5,8 @@ produced_by: uv run python scripts/extract_review_views.py && uv run python scri
 source_path: 'F: workstation acquisitions; source paths and SHA-256 in data/review_views/metadata.json'
 local_path: data/review_views/
 related_figures:
-- figure_2
-- figure_3
+- historical_figure_2
+- historical_figure_3
 files:
   h2b_high_planes.npz: high-power nuclear images and masks, paired at two depths
   h2b_planes.npz: two depths, raw/restored nuclear intensities and real mask slices

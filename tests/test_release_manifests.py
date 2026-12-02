@@ -1,5 +1,6 @@
 """Release manifests must not conflate inaccessible sources with verified files."""
 
+import ast
 import csv
 import importlib.util
 import json
@@ -196,3 +197,108 @@ def test_s4_lists_every_source_file_it_draws():
     # 24 views, 22 files: cpdino's restored prediction is the reference it is drawn against
     assert len(drawn) == 22
     assert drawn <= listed
+
+
+def test_current_sources_skip_superseded_runs_code_and_outputs(tmp_path, monkeypatch):
+    """A committed input's sources exclude earlier runs, code and what the step wrote."""
+    monkeypatch.setattr(module, "ROOT", tmp_path)
+    work = tmp_path / "mnt_f"
+    work.mkdir()
+    files = {
+        name: work / name for name in ("mask.tif", "old.tif", "out.pdf", "tool.py", "image.tif")
+    }
+    for path in files.values():
+        path.write_text("x", encoding="utf-8")
+    monkeypatch.setattr(
+        module,
+        "_workstation_file",
+        lambda v: (
+            v
+            if isinstance(v, str) and Path(v).is_file() and not v.endswith(module.CODE_SUFFIXES)
+            else None
+        ),
+    )
+    record = tmp_path / "data" / "provenance.json"
+    record.parent.mkdir()
+    record.write_text(
+        json.dumps(
+            {
+                "source": {"path": str(files["image.tif"])},
+                "prediction_path": str(files["mask.tif"]),
+                "published_prediction_path": str(files["old.tif"]),
+                "renderer": {"path": str(files["tool.py"])},
+                "outputs": [{"path": str(files["out.pdf"])}],
+            }
+        ),
+        encoding="utf-8",
+    )
+    inventory = module.Inventory({"proposed_key_prefix": "bfs2/v1"}, {})
+    module.current_sources(inventory, record, ["figure_2"])
+    listed = {Path(s).name for s in inventory.rows}
+    assert listed == {"image.tif", "mask.tif"}
+
+
+def _scored_masks(table, columns):
+    with (ROOT / table).open(encoding="utf-8") as f:
+        return {module.normalize(r[c]) for r in csv.DictReader(f) for c in columns}
+
+
+def test_figures_2_to_4_list_the_masks_their_scores_come_from():
+    """Every republished prediction and reference a committed score table names is listed."""
+    for figure, table, columns in [
+        (
+            "figure_2",
+            "data/figure2_reference_options_2026-09-23/matched_cpdino/stack_scores.csv",
+            ("prediction_path", "reference_path"),
+        ),
+        (
+            "figure_3",
+            "data/figure3_reference_options_2026-09-23/matched_cpdino/stack_scores.csv",
+            ("prediction_path", "reference_path"),
+        ),
+        ("figure_4", "data/figure4_ablation_2026-09-23/mask_manifest.csv", ("path",)),
+    ]:
+        listed = {module.normalize(r["source_uri"]) for r in _rows(f"by-figure/{figure}.csv")}
+        masks = _scored_masks(table, columns)
+        assert masks and all("/republish_v5/" in m for m in masks), figure
+        assert masks <= listed, figure
+
+
+def test_the_superseded_september_run_is_not_listed():
+    """From the September study only what is still read is listed: no other old masks."""
+    old = [r for r in _rows("files.csv") if "/BFS_final_figures_20260921/" in r["source_uri"]]
+    assert old
+    for row in old:
+        uri = row["source_uri"]
+        rest = uri.split("/BFS_final_figures_20260921/", 1)[1]
+        assert (
+            rest.endswith(("/nuclei/complete.json", "/cell_by_nuclei_expand/complete.json"))
+            or (rest.startswith("analysis/reference/") and rest.endswith("/metadata.json"))
+            or rest == "diagnostics/cross_model_agreement/scores.csv"
+            # the settings each republished case read (jobs/, or diagnostics/ for replacements)
+            or rest.endswith("/processing_parameters.csv")
+            # the original references S5's perimeter rescore matches its reviewed cells in
+            or (row["roles"] == "reference_mask" and row["figures"] == "supp_figure_5")
+        ), uri
+
+
+def test_every_listed_file_is_archived_kept_by_fms_or_committed():
+    statuses = {r["archive_status"] for r in _rows("files.csv")}
+    assert statuses <= {"archived", "fms", "repository"}, statuses
+
+
+def test_s5_lists_the_reference_masks_its_perimeter_rescore_matches_in():
+    listed = {module.normalize(r["source_uri"]) for r in _rows("by-figure/supp_figure_5.csv")}
+    refs = set()
+    for manifest in (ROOT / "reviews/perimeter-rescore-defadd9e6-2026-10-30").glob(
+        "round*/manifest.json"
+    ):
+        for case in json.loads(manifest.read_text(encoding="utf-8"))["cases"]:
+            paths = case["source_paths"]
+            refs.add(
+                module.normalize(
+                    (ast.literal_eval(paths) if isinstance(paths, str) else paths)["reference"]
+                )
+            )
+    assert len(refs) == 8
+    assert refs <= listed

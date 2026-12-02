@@ -106,10 +106,41 @@ set aside JSON keys that record the run rather than the data; the line says so, 
 one workstation, 21 of them for `boundary_alignment`, which recomputes the shape tables from the
 Figure 2 and 3 masks on VAST. Tables derived from raw acquisitions, or
 from runs not archived as processed outputs, are left to reprocessing from raw data (below). So is
-the perimeter rescore in [`reviews/perimeter-rescore-defadd9e6-2026-10-30/`](reviews/perimeter-rescore-defadd9e6-2026-10-30/README.md),
-which also reads the original review's eight reference masks, and those are not on VAST. Each
+the perimeter rescore in [`reviews/perimeter-rescore-defadd9e6-2026-10-30/`](reviews/perimeter-rescore-defadd9e6-2026-10-30/README.md);
+the eight original reference masks it reads are on VAST and listed in `supp_figure_5.csv`. Each
 manifest's `produced_by` ([`src/bfs_figures/manifests/`](src/bfs_figures/manifests/)) names the
 script that made its table.
+
+## Every file a figure uses, on VAST
+
+[`release/manifests/`](release/README.md) lists every file each display item uses: its raw
+acquisitions, its committed inputs and every source those name (the masks a score table was
+computed from, the images a panel was cut from, the receipts and settings of the runs). Each row
+says where the file is kept now: `archived` with its VAST path, `fms` with the public Allen file
+management system URL of a raw acquisition, or `repository`. Superseded runs are not listed.
+`scripts/vast_assets.py` reads these lists, with the VAST share mounted as above:
+
+```bash
+uv run python scripts/vast_assets.py                                # every item: files and bytes by status
+uv run python scripts/vast_assets.py --figure figure_5 --list       # one row per file and where it is
+uv run python scripts/vast_assets.py --figure figure_5 --check      # each archived file is there, at its size
+uv run python scripts/vast_assets.py --figure figure_5 --check --hash   # and at its recorded sha256
+uv run python scripts/vast_assets.py --figure figure_5 --copy-to DIR    # copy them, in the archive's layout
+```
+
+`--figure` takes the names of [`release/manifests/by-figure/`](release/manifests/by-figure/)
+(`figure_1` to `figure_7`, `supp_figure_1` to `supp_figure_14`, `graphical_abstract`, …) and may
+repeat; without it every item is used. The figure code reads a recorded workstation path
+(`F:\…`, `D:\…`) from its archived copy through
+[`data_locations.readable`](src/bfs_figures/library/data_locations.py), using
+[`release/vast_path_map.tsv`](release/vast_path_map.tsv) and the archive's own index, so the scripts
+above run unchanged on any machine with the share mounted. The raw acquisitions are read from their
+public URL. `--list` prints, per file, its mounted VAST path and its public URL. Today the public
+URL is the FMS one, for raw acquisitions only. When the release deposit is public, each row's
+`destination_s3_uri` holds its public copy and `--list` prints that instead; when the raw
+acquisitions move to the Allen Institute's new public buckets, `fms_s3_url` changes in the same
+rows (refresh [`release/external_sources.tsv`](release/external_sources.tsv) from the public data
+manifest, then `build_release_manifests.py --relocate-only`). Either way the scripts do not change.
 
 ## From a new run
 
