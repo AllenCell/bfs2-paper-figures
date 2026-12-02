@@ -161,9 +161,19 @@ uv run python scripts/build_release_manifests.py \
 ```
 
 It reads `figures/provenance/` for each figure's committed inputs, so run it on a checkout with
-published figures. `--benchmark-root` defaults to the archived copy of the matched benchmark run,
-which holds only its figure files; the complete run stayed on the acquisition workstation, which is
-the only place a full re-inventory of it can run. The default hashes local files up to 16 MiB and preserves full historical hashes separately.
+published figures. Every file is recorded by its workstation path (`source_uri`), wherever it is
+read from: a workstation file or folder that is not on this machine is read from its copy on the
+mounted archive, and a selector whose workstation root is absent is matched against the archive's
+per-file index. `--benchmark-root` and `--republish-root` name the matched benchmark run and
+`republish_v5` by their workstation folders (`F:\BFS_final_figures_20260921`,
+`D:\BFS_repro_main_20261027\republish_v5`); the archive holds only their figure files.
+`--from-archive` reads every file from the archive even where the workstation still has it: run
+with it, the build gives the committed inventory, which shows the inventory can be rebuilt once
+the workstation drives are gone. The one difference is the modification time of a file the
+archive keeps as a single copy of several identical workstation files
+(`C:\dev\BFS2_2.31.2_3.14t\BFS\models\segmentation_models\nuclei\H2B_3D_compare_cpdino`, not
+hashed by default at 1.2 GB). `--workers` (default 16) sets the threads that stat, hash and list
+files: on the archive share the time goes to waiting on the network. The default hashes local files up to 16 MiB and preserves full historical hashes separately.
 Larger inputs receive `pending_full_hash`; a recorded historical hash is not represented as a
 fresh verification. For a complete pre-upload pass:
 
@@ -174,7 +184,9 @@ uv run python scripts/build_release_manifests.py --hash-all --locations /path/to
 `locations.json` maps an exact `source_uri` from the CSV to its readable local download or mounted
 path. For example, map a `//allen/.../raw.nd2` key to `/mnt/archive/raw.nd2`. The generator does
 not download files or attempt implicit network-drive access. Re-running reuses a previously
-verified full hash only when local file size and nanosecond modification time still match.
+verified full hash only when the file's size and modification time still match (to the
+microsecond, as the archive keeps it); a file of this repository, whose modification time is that
+of its checkout, keeps its row when its sha256 is unchanged.
 
 Resolve every unavailable source and changed-receipt flag relevant to the release. For each
 copied object, verify the full SHA-256 against the uploaded object or a downloaded verification
