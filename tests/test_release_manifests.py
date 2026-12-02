@@ -77,6 +77,17 @@ def test_a_directory_container_is_sized_and_counted_but_never_claims_a_hash(tmp_
     assert row["sha256"] == ""
 
 
+def test_a_nested_directory_is_counted_whole_and_symlinked_folders_are_not_entered(tmp_path):
+    zarr = tmp_path / "fused.ome.zarr"
+    for i in range(3):
+        (zarr / "0" / "c" / str(i)).mkdir(parents=True)
+        (zarr / "0" / "c" / str(i) / "0").write_bytes(b"x" * (i + 1))
+    (tmp_path / "elsewhere").mkdir()
+    (tmp_path / "elsewhere" / "big").write_bytes(b"y" * 100)
+    (zarr / "linked").symlink_to(tmp_path / "elsewhere")
+    assert module.scan_directory(zarr) == (3, 6, [])
+
+
 def test_a_dangling_symlink_in_a_directory_is_skipped_not_fatal(tmp_path):
     zarr = tmp_path / "fused.ome.zarr"
     zarr.mkdir()
@@ -93,13 +104,16 @@ def test_a_directory_that_cannot_be_fully_scanned_is_marked_incomplete(tmp_path,
     zarr = tmp_path / "fused.ome.zarr"
     zarr.mkdir()
     (zarr / "zarr.json").write_bytes(b"{}")
-    real_walk = module.os.walk
+    (zarr / "0").mkdir()
+    (zarr / "0" / "c0").write_bytes(b"chunk")
+    real_scandir = module.os.scandir
 
-    def walk_with_unreadable_subdirectory(top, onerror=None):
-        onerror(PermissionError(13, "Permission denied", str(zarr / "0")))
-        yield from real_walk(top, onerror=onerror)
+    def scandir_with_unreadable_subdirectory(folder):
+        if Path(folder) == zarr / "0":
+            raise PermissionError(13, "Permission denied", str(folder))
+        return real_scandir(folder)
 
-    monkeypatch.setattr(module.os, "walk", walk_with_unreadable_subdirectory)
+    monkeypatch.setattr(module.os, "scandir", scandir_with_unreadable_subdirectory)
     inventory = module.Inventory({"proposed_key_prefix": "bfs2/v1"}, {})
     inventory.add(zarr, ["figure_6"], "original_acquisition", "file-list")
     row = inventory.materialize()[0]
@@ -120,6 +134,115 @@ def test_an_explicit_receipt_path_absent_here_is_kept_as_unavailable():
     assert row["source_uri"] == absent
     assert row["checksum_status"] == "unavailable_in_this_environment"
     assert row["exists_local"] is False
+
+
+def test_a_workstation_file_absent_here_is_read_from_its_archive_copy(tmp_path, monkeypatch):
+    """Rebuilt without the workstation, a row keeps its workstation path and its hash."""
+    absent = "/mnt/f/moved-to-the-archive/mask.tif"
+    archive = tmp_path / "archive"
+    copy = archive / "Fig2/inputs/moved-to-the-archive/mask.tif"
+    copy.parent.mkdir(parents=True)
+    copy.write_bytes(b"archived mask")
+    monkeypatch.setattr(module, "archive_path", lambda rel: archive / rel)
+
+    def readable(p):
+        if p != absent:
+            raise FileNotFoundError(p)
+        return copy
+
+    monkeypatch.setattr(module, "readable", readable)
+    monkeypatch.setattr(module, "workstation_path", lambda p: absent if Path(p) == copy else str(p))
+    inventory = module.Inventory({"proposed_key_prefix": "bfs2/v1"}, {})
+    inventory.walk({"mask": {"path": absent}}, ["supp_figure_3"], "reference_mask", "receipt")
+    inventory.add(copy, ["supp_figure_5"], "reference_mask", "found on the archive")
+    (row,) = inventory.materialize()
+    assert row["source_uri"] == absent
+    assert row["local_path"] == absent
+    assert row["figures"] == "supp_figure_3;supp_figure_5"
+    assert row["exists_local"] is True
+    assert row["sha256"] == module.digest(copy)
+
+
+def test_a_selector_whose_root_is_gone_matches_the_archive_index(monkeypatch):
+    monkeypatch.setattr(
+        module,
+        "_ORIGINALS",
+        sorted(
+            [
+                "/mnt/f/gone/jobs/F2_a/runs/F2-H-S00/nuclei.tif",
+                "/mnt/f/gone/jobs/F2_a/runs/F2-H-S00/cell.tif",
+                "/mnt/f/gone/jobs/F2_a/runs/deeper/F2-H-S00/nuclei.tif",
+                "/mnt/f/gone-too/jobs/F2_a/runs/F2-H-S01/nuclei.tif",
+            ]
+        ),
+    )
+    found = module.find("/mnt/f/gone/jobs", "F2_*/runs/F2-*/nuclei.tif")
+    assert found == [Path("/mnt/f/gone/jobs/F2_a/runs/F2-H-S00/nuclei.tif")]
+
+
+def test_a_selector_finds_files_archived_outside_the_index(tmp_path, monkeypatch):
+    """release/vast_pending.tsv: a byte-identical copy elsewhere, and a folder moved whole."""
+    archive = tmp_path / "archive"
+    (archive / "elsewhere").mkdir(parents=True)
+    (archive / "elsewhere" / "crops.csv").write_text("x")
+    (archive / "moved" / "runs" / "a").mkdir(parents=True)
+    (archive / "moved" / "runs" / "a" / "result.json").write_text("{}")
+    (archive / "moved" / "other").mkdir()
+    (archive / "moved" / "other" / "result.json").write_text("{}")
+    repo = tmp_path / "repo"
+    (repo / "release").mkdir(parents=True)
+    (repo / "release/vast_pending.tsv").write_text(
+        "original_prefix\tvast_prefix\tcoverage\n"
+        "F:\\bench\\configs\\crops.csv\telsewhere/crops.csv\twhole_folder\n"
+        "D:\\tracking\tmoved\twhole_folder\n"
+    )
+    monkeypatch.setattr(module, "ROOT", repo)
+    monkeypatch.setattr(module, "mounted", lambda vast: archive / vast)
+    monkeypatch.setattr(module, "_ORIGINALS", [])
+    monkeypatch.setattr(module, "_PENDING_FILES", {})
+    monkeypatch.setattr(module, "FROM_ARCHIVE", True)
+    assert module.find("/mnt/f/bench", "configs/*.csv") == [Path("/mnt/f/bench/configs/crops.csv")]
+    assert module.find("/mnt/d", "tracking/runs/*/result.json") == [
+        Path("/mnt/d/tracking/runs/a/result.json")
+    ]
+    assert module.find("/mnt/d/tracking/other", "*.json") == [
+        Path("/mnt/d/tracking/other/result.json")
+    ]
+    # a pattern that cannot reach into the moved folder does not list it
+    module._PENDING_FILES.clear()
+    assert module.find("/mnt/d", "features/*.csv") == []
+    assert module._PENDING_FILES == {}
+
+
+def test_an_unchanged_file_keeps_its_row(tmp_path):
+    """A fresh checkout or an archive copy changes mtime_ns, not the file: no churn."""
+    path = tmp_path / "table.csv"
+    path.write_bytes(b"a,b\n1,2\n")
+    st = path.stat()
+    sha = module.digest(path)
+    # the archive keeps mtimes to the microsecond: a sub-microsecond difference is the same file
+    old = {
+        "bytes": str(st.st_size),
+        "mtime_ns": str(st.st_mtime_ns // 1000 * 1000 + 999),
+        "sha256": sha,
+        "checksum_status": "verified_full_content",
+    }
+    inventory = module.Inventory({"proposed_key_prefix": "bfs2/v1"}, {str(path): old})
+    inventory.add(path, ["figure_2"], "table", "receipt")
+    (row,) = inventory.materialize()
+    assert (row["mtime_ns"], row["checksum_status"]) == (
+        int(old["mtime_ns"]),
+        old["checksum_status"],
+    )
+    # a different mtime with the same content (a fresh checkout) keeps the row too
+    old["mtime_ns"] = str(st.st_mtime_ns - 10**12)
+    inventory = module.Inventory({"proposed_key_prefix": "bfs2/v1"}, {str(path): old})
+    inventory.add(path, ["figure_2"], "table", "receipt")
+    (row,) = inventory.materialize()
+    assert (row["mtime_ns"], row["checksum_status"]) == (
+        int(old["mtime_ns"]),
+        old["checksum_status"],
+    )
 
 
 def test_a_repository_file_is_recorded_by_its_repository_path():

@@ -1,31 +1,31 @@
 {
-  "unique_files": 6967,
-  "local_bytes": 2293614695730,
+  "unique_files": 8006,
+  "local_bytes": 2307679737208,
   "original_containers": 268,
   "black_reference_files": 5,
   "hash_status": {
-    "changed_since_recorded_receipt": 1,
+    "changed_since_recorded_receipt": 3,
     "directory_present_200_files": 1,
     "directory_present_8246_files": 1,
-    "pending_full_hash": 2812,
-    "unavailable_in_this_environment": 808,
+    "pending_full_hash": 2809,
+    "unavailable_in_this_environment": 799,
     "verified_cached_size_mtime": 3325,
-    "verified_full_content": 19
+    "verified_full_content": 1068
   },
-  "gaps": 0,
+  "gaps": 3,
   "archive_status": {
-    "archived": 6288,
+    "archived": 7327,
     "fms": 272,
     "repository": 407
   },
   "figures": [
     {
       "figure": "figure_1",
-      "files": 110,
-      "local_bytes": 5591527564,
+      "files": 112,
+      "local_bytes": 6811982491,
       "original_containers": 4,
-      "unavailable": 9,
-      "pending_hash": 42
+      "unavailable": 8,
+      "pending_hash": 33
     },
     {
       "figure": "figure_2",
@@ -38,9 +38,9 @@
     {
       "figure": "figure_3",
       "files": 736,
-      "local_bytes": 92178473093,
+      "local_bytes": 92178641281,
       "original_containers": 2,
-      "unavailable": 12,
+      "unavailable": 4,
       "pending_hash": 300
     },
     {
@@ -53,8 +53,8 @@
     },
     {
       "figure": "figure_5",
-      "files": 261,
-      "local_bytes": 1539790176609,
+      "files": 385,
+      "local_bytes": 1540148809768,
       "original_containers": 0,
       "unavailable": 0,
       "pending_hash": 200
@@ -77,11 +77,11 @@
     },
     {
       "figure": "supp_figure_1",
-      "files": 64,
-      "local_bytes": 3933073515,
+      "files": 65,
+      "local_bytes": 5147062586,
       "original_containers": 1,
       "unavailable": 2,
-      "pending_hash": 17
+      "pending_hash": 18
     },
     {
       "figure": "supp_figure_2",
@@ -102,9 +102,9 @@
     {
       "figure": "supp_figure_4",
       "files": 438,
-      "local_bytes": 2447209829,
+      "local_bytes": 2447378017,
       "original_containers": 2,
-      "unavailable": 12,
+      "unavailable": 4,
       "pending_hash": 4
     },
     {
@@ -133,19 +133,19 @@
     },
     {
       "figure": "supp_figure_8",
-      "files": 172,
-      "local_bytes": 5542123,
+      "files": 1034,
+      "local_bytes": 18935504,
       "original_containers": 0,
       "unavailable": 1,
       "pending_hash": 0
     },
     {
       "figure": "supp_figure_9",
-      "files": 408,
-      "local_bytes": 1540041028845,
+      "files": 1242,
+      "local_bytes": 1552526503714,
       "original_containers": 0,
       "unavailable": 0,
-      "pending_hash": 201
+      "pending_hash": 207
     },
     {
       "figure": "supp_figure_10",
@@ -177,15 +177,15 @@
       "local_bytes": 1463066521,
       "original_containers": 1,
       "unavailable": 2,
-      "pending_hash": 10
+      "pending_hash": 8
     },
     {
       "figure": "supp_figure_14",
-      "files": 414,
-      "local_bytes": 1540041042974,
+      "files": 1327,
+      "local_bytes": 1552526828178,
       "original_containers": 0,
       "unavailable": 1,
-      "pending_hash": 201
+      "pending_hash": 207
     },
     {
       "figure": "graphical_abstract",
@@ -206,9 +206,9 @@
     {
       "figure": "figure_3_matched_review",
       "files": 678,
-      "local_bytes": 64084832025,
+      "local_bytes": 64085000213,
       "original_containers": 2,
-      "unavailable": 12,
+      "unavailable": 4,
       "pending_hash": 204
     }
   ],

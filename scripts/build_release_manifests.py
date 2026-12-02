@@ -2,8 +2,15 @@
 
 No uploads, downloads or access-policy changes. Large local files are statted;
 pass --hash-all to stream their full SHA-256. Prior hashes are reused only when
-size and mtime_ns still match. Network/URL sources remain explicit unresolved
-rows until a --locations JSON maps each source URI to a readable local file.
+size and mtime_ns (to the microsecond) still match. Network/URL sources remain explicit
+unresolved rows until a --locations JSON maps each source URI to a readable local file.
+
+Every file is recorded by its workstation path (source_uri), wherever it is read from.
+A workstation file or folder that is not on this machine is read from its copy on the
+mounted VAST archive (bfs_figures.library.data_locations.readable), and a selector
+whose workstation root is absent is matched against the archive's per-file index.
+--from-archive reads the archive copies even where the workstation still has the file,
+which checks that the inventory can be rebuilt once the workstation drives are gone.
 
 Every row also says where its source is kept now (archive_status, vast_path,
 fms_s3_url), resolved through release/vast_path_map.tsv and
@@ -21,12 +28,26 @@ import json
 import os
 import re
 from collections import Counter
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from pathlib import Path
 
-from bfs_figures.library.data_locations import archive_path, load_archive_index, resolve
+from bfs_figures.library.data_locations import ARCHIVE_INDEX as ARCHIVE_INDEX_PATH
+from bfs_figures.library.data_locations import (
+    archive_path,
+    load_archive_index,
+    mounted,
+    readable,
+    resolve,
+    workstation_path,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE_FIELDS = ["archive_status", "vast_path", "fms_s3_url"]
+# Where the inventory records the two runs Figures 2-4 are built from (their workstation folders).
+BENCHMARK_ROOT = "/mnt/f/BFS_final_figures_20260921"
+REPUBLISH_ROOT = "/mnt/d/BFS_repro_main_20261027/republish_v5"
+# --from-archive: read every workstation file from its archive copy, even where it is still here.
+FROM_ARCHIVE = False
 FIGURES = [
     *[f"figure_{n}" for n in range(1, 8)],
     *[f"supp_figure_{n}" for n in range(1, 15)],
@@ -54,6 +75,155 @@ def normalize(value):
     return prefix + re.sub(r"/+", "/", value.lstrip("/"))
 
 
+def on_disk(source):
+    """The path to read for a recorded source: the workstation file where it is here (and
+    not --from-archive), else its copy on the mounted archive, else the path itself (absent)."""
+    path = Path(source)
+    workstation = str(source).startswith("/mnt/")
+    if path.exists() and not (FROM_ARCHIVE and workstation):
+        return path
+    if workstation:
+        try:
+            return readable(str(source))
+        except (FileNotFoundError, ValueError):
+            pass
+    return path
+
+
+def recorded(path):
+    """The source_uri of a file found on the mounted archive: the workstation path it was
+    copied from. Any other path is recorded as it is."""
+    return workstation_path(path) if Path(path).is_relative_to(archive_path("")) else path
+
+
+# Whether each recorded path is a file here (or on the archive), checked once. The scan of the
+# committed inputs collects every path first and checks them on a thread pool (prefetch).
+_FILE_HERE: dict[str, bool] = {}
+_COLLECT: set[str] | None = None
+WORKERS = 16
+
+
+def is_file_here(path):
+    key = str(path)
+    if key not in _FILE_HERE:
+        _FILE_HERE[key] = on_disk(key).is_file()
+    return _FILE_HERE[key]
+
+
+def scan_directory(path):
+    """The number and total size of the files under a folder, and the folders that could not be
+    listed. Symlinks are followed to files, not into folders; dangling ones are skipped. Folders
+    are listed on a thread pool: on the archive share each listing waits on the network."""
+
+    def scan(folder):
+        files, size, subfolders, errors = 0, 0, [], []
+        try:
+            with os.scandir(folder) as entries:
+                for entry in entries:
+                    try:
+                        if entry.is_dir(follow_symlinks=False):
+                            subfolders.append(entry.path)
+                        elif entry.is_file():
+                            size += entry.stat().st_size
+                            files += 1
+                    except OSError:  # gone while scanning
+                        continue
+        except OSError as error:
+            errors.append(error)
+        return files, size, subfolders, errors
+
+    count = total = 0
+    errors = []
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        pending = {pool.submit(scan, str(path))}
+        while pending:
+            done, pending = wait(pending, return_when=FIRST_COMPLETED)
+            for future in done:
+                files, size, subfolders, errs = future.result()
+                count, total = count + files, total + size
+                errors += errs
+                pending |= {pool.submit(scan, folder) for folder in subfolders}
+    return count, total, errors
+
+
+def prefetch(paths):
+    todo = sorted({str(p) for p in paths} - _FILE_HERE.keys())
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        for key, hit in zip(todo, pool.map(lambda k: on_disk(k).is_file(), todo), strict=True):
+            _FILE_HERE[key] = hit
+
+
+_ORIGINALS = None
+
+
+def archived_originals():
+    """Every workstation file the archive's per-file index lists, as /mnt/<drive>/ paths."""
+    global _ORIGINALS
+    if _ORIGINALS is None:
+        index = INDEX_PATH or archive_path(ARCHIVE_INDEX_PATH)
+        with Path(index).open(encoding="utf-8", newline="") as f:
+            reader = csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
+            _ORIGINALS = sorted({normalize(r["original_path"]) for r in reader})
+    return _ORIGINALS
+
+
+def _could_hold(relative, pattern):
+    """Whether files a pattern matches can lie under a folder (relative to the root)."""
+    parts, wanted = Path(relative).parts, Path(pattern).parts
+    return len(parts) < len(wanted) and Path(*parts).full_match(str(Path(*wanted[: len(parts)])))
+
+
+_PENDING_FILES: dict[str, list[str]] = {}
+
+
+def pending_files(root, pattern):
+    """Workstation files archived outside the index (release/vast_pending.tsv: byte-identical
+    copies under another path, the folder moved whole, symlinked folders) that a pattern under
+    root may match. A pending folder is listed on the archive only when the pattern reaches it."""
+    prefix = str(root).rstrip("/") + "/"
+    found = []
+    with (ROOT / "release/vast_pending.tsv").open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    for r in rows:
+        original = normalize(r["original_prefix"])
+        copy = mounted(r["vast_prefix"])
+        if prefix.startswith(original + "/"):  # the root lies inside a pending folder
+            original, copy = prefix.rstrip("/"), copy / prefix[len(original) + 1 :]
+        elif not original.startswith(prefix):
+            continue
+        if copy.is_file():
+            found.append(original)
+        elif copy.is_dir() and (
+            original + "/" == prefix or _could_hold(original[len(prefix) :], pattern)
+        ):
+            if original not in _PENDING_FILES:
+                listed = []
+                for parent, _, names in os.walk(copy):
+                    rel = Path(parent).relative_to(copy)
+                    listed += [f"{original}/{(rel / n).as_posix()}" for n in names]
+                _PENDING_FILES[original] = listed
+            found += _PENDING_FILES[original]
+    return found
+
+
+def find(root, pattern):
+    """The files under a recorded root that match a glob pattern, as recorded paths.
+
+    Globbed on the workstation where the root is here; otherwise (or with --from-archive)
+    matched against the workstation paths the archive holds: those of its per-file index and
+    of release/vast_pending.tsv.
+    """
+    root = Path(root)
+    if root.is_dir() and not (FROM_ARCHIVE and str(root).startswith("/mnt/")):
+        return sorted(p for p in root.glob(pattern) if p.is_file())
+    if not str(root).startswith("/mnt/"):
+        return []
+    prefix = str(root).rstrip("/") + "/"
+    candidates = [o for o in archived_originals() if o.startswith(prefix)]
+    candidates += pending_files(root, pattern)
+    return [Path(o) for o in sorted(set(candidates)) if Path(o[len(prefix) :]).full_match(pattern)]
+
+
 class Inventory:
     def __init__(self, plan, previous, hash_all=False, locations=None):
         self.plan = plan
@@ -64,7 +234,7 @@ class Inventory:
         self.gaps = []
 
     def add(self, source, figures, role, evidence, scope="", recorded_sha=""):
-        source = normalize(source)
+        source = normalize(recorded(source))
         key = hashlib.sha256(source.encode()).hexdigest()[:20]
         if source not in self.rows:
             self.rows[source] = dict(
@@ -101,7 +271,7 @@ class Inventory:
                     normalized = normalize(value)
                     if normalized.startswith(("/mnt/", "F:/", "C:/")) and "\n" not in value:
                         path = Path(normalized)
-                        if path.is_file() or (keep_missing and not path.exists()):
+                        if is_file_here(path) or (keep_missing and not on_disk(path).exists()):
                             checksum = (
                                 obj.get("sha256", "")
                                 if key in ("path", "source")
@@ -111,91 +281,111 @@ class Inventory:
                 elif isinstance(value, (dict, list)):
                     self.walk(value, figures, role, evidence, keep_missing)
 
-    def materialize(self):
+    def materialize(self, workers=16):
+        """One row per source, in source order. Sources are statted and hashed on a thread pool:
+        the time goes to waiting on the drives and the archive share."""
+        items = sorted(self.rows.items())
         output = []
-        for i, (source, row) in enumerate(sorted(self.rows.items())):
-            path = Path(self.locations.get(source, source))
-            if not path.is_absolute() and not source.startswith(("http:", "https:", "//")):
-                path = ROOT / path
-            # Never attempt implicit SMB/network access. Locations must be explicit.
-            accessible = (
-                not source.startswith(("http:", "https:", "//")) or source in self.locations
-            )
-            exists = accessible and path.is_file()
-            old = self.previous.get(source, {})
-            size = path.stat().st_size if exists else ""
-            mtime = path.stat().st_mtime_ns if exists else ""
-            checksum = ""
-            state = "unavailable_in_this_environment"
-            present_dir = accessible and path.is_dir()
-            if present_dir:
-                # a container such as an OME-Zarr: present, sized, not content-hashed
-                files, errors = [], []
-                for parent, _, names in os.walk(path, onerror=errors.append):
-                    # is_file() also drops dangling symlinks, which stat() would raise on
-                    files.extend(f for f in (Path(parent, n) for n in names) if f.is_file())
-                size = sum(p.stat().st_size for p in files)
-                state = f"directory_present_{len(files)}_files"
-                if errors:
-                    # a partial count is not the container's size
-                    state = f"directory_incomplete_{len(files)}_files_scanned"
-                    self.gaps.append(
-                        {
-                            "kind": "directory_scan_failed",
-                            "source": source,
-                            "detail": ";".join(sorted(str(e) for e in errors)),
-                        }
-                    )
-            if exists:
-                if (
-                    old.get("bytes") == str(size)
-                    and old.get("mtime_ns") == str(mtime)
-                    and old.get("sha256")
-                ):
-                    checksum, state = old["sha256"], "verified_cached_size_mtime"
-                elif self.hash_all or size <= (16 << 20):
-                    checksum, state = digest(path), "verified_full_content"
-                else:
-                    state = "pending_full_hash"
-            if checksum and row["recorded_sha256"] and checksum not in row["recorded_sha256"]:
-                state = "changed_since_recorded_receipt"
-            if len(row["recorded_sha256"]) > 1:
-                self.gaps.append(
+        with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+            for i, (out, gaps) in enumerate(pool.map(lambda item: self._materialize(*item), items)):
+                output.append(out)
+                self.gaps.extend(gaps)
+                if i % 500 == 0:
+                    print(f"Inventoried {i}/{len(items)} files", flush=True)
+        return output
+
+    def _materialize(self, source, row):
+        gaps = []
+        path = Path(self.locations[source]) if source in self.locations else on_disk(source)
+        if not path.is_absolute() and not source.startswith(("http:", "https:", "//")):
+            path = ROOT / path
+        # Never attempt implicit SMB/network access. Locations must be explicit.
+        accessible = not source.startswith(("http:", "https:", "//")) or source in self.locations
+        exists = accessible and path.is_file()
+        old = self.previous.get(source, {})
+        size = path.stat().st_size if exists else ""
+        mtime = path.stat().st_mtime_ns if exists else ""
+        checksum = ""
+        state = "unavailable_in_this_environment"
+        present_dir = accessible and path.is_dir()
+        if present_dir:
+            # a container such as an OME-Zarr: present, sized, not content-hashed
+            count, size, errors = scan_directory(path)
+            state = f"directory_present_{count}_files"
+            if errors:
+                # a partial count is not the container's size
+                state = f"directory_incomplete_{count}_files_scanned"
+                gaps.append(
                     {
-                        "kind": "conflicting_historical_hashes",
+                        "kind": "directory_scan_failed",
                         "source": source,
-                        "detail": ";".join(sorted(row["recorded_sha256"])),
+                        "detail": ";".join(sorted(str(e) for e in errors)),
                     }
                 )
-            is_raw = bool(
-                row["roles"] & {"original_acquisition", "black_reference", "acquisition_input"}
+        if exists:
+            # An unchanged file keeps its row: same size and mtime (to the microsecond, as
+            # the archive keeps it) or, for a file of this repository, whose mtime is that
+            # of its checkout, the same content.
+            verified = old.get("checksum_status", "").startswith("verified_")
+            same_size = old.get("bytes") == str(size) and bool(old.get("sha256"))
+            in_repository = path.is_relative_to(ROOT)
+            # the archive keeps mtimes to the microsecond, or to the second where its copy
+            # was made by a tool that keeps whole seconds
+            unit = 10**9 if path.is_relative_to(archive_path("")) and mtime % 10**9 == 0 else 1000
+            same_mtime = (
+                old.get("bytes") == str(size)
+                and old.get("mtime_ns", "").isdigit()
+                and int(old["mtime_ns"]) // unit == mtime // unit
             )
-            name = Path(source).name
-            category = "acquisitions" if is_raw else "analysis"
-            object_key = f"{self.plan['proposed_key_prefix']}/{category}/{row['file_id']}/{name}"
-            # A file in this repository is recorded by its repository path, so the
-            # manifests do not depend on where the checkout that built them lived.
-            local = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
-            output.append(
+            if same_mtime:
+                mtime = int(old["mtime_ns"])  # the workstation's, to the nanosecond
+            if same_mtime and same_size:
+                checksum = old["sha256"]
+                state = old["checksum_status"] if verified else "verified_cached_size_mtime"
+            elif self.hash_all or size <= (16 << 20) or in_repository:
+                checksum, state = digest(path), "verified_full_content"
+                if same_size and checksum == old["sha256"] and old.get("mtime_ns"):
+                    mtime = int(old["mtime_ns"])
+                    state = old["checksum_status"] if verified else state
+            else:
+                state = "pending_full_hash"
+        if checksum and row["recorded_sha256"] and checksum not in row["recorded_sha256"]:
+            state = "changed_since_recorded_receipt"
+        if len(row["recorded_sha256"]) > 1:
+            gaps.append(
                 {
-                    **{k: ";".join(sorted(v)) if isinstance(v, set) else v for k, v in row.items()},
-                    "local_path": str(local) if exists or present_dir else "",
-                    "exists_local": exists or present_dir,
-                    "bytes": size,
-                    "mtime_ns": mtime,
-                    "sha256": checksum,
-                    "checksum_status": state,
-                    "proposed_s3_key": object_key,
-                    "destination_s3_uri": "",
-                    "public_access_verified": False,
+                    "kind": "conflicting_historical_hashes",
+                    "source": source,
+                    "detail": ";".join(sorted(row["recorded_sha256"])),
                 }
             )
-            if i % 500 == 0:
-                print(f"Inventoried {i}/{len(self.rows)} files", flush=True)
-        return output
+        is_raw = bool(
+            row["roles"] & {"original_acquisition", "black_reference", "acquisition_input"}
+        )
+        name = Path(source).name
+        category = "acquisitions" if is_raw else "analysis"
+        object_key = f"{self.plan['proposed_key_prefix']}/{category}/{row['file_id']}/{name}"
+        # A file in this repository is recorded by its repository path, so the
+        # manifests do not depend on where the checkout that built them lived.
+        local = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
+        if path.is_relative_to(archive_path("")):
+            local = source  # read from its archive copy: recorded by its workstation path
+        return {
+            **{k: ";".join(sorted(v)) if isinstance(v, set) else v for k, v in row.items()},
+            "local_path": str(local) if exists or present_dir else "",
+            "exists_local": exists or present_dir,
+            "bytes": size,
+            "mtime_ns": mtime,
+            "sha256": checksum,
+            "checksum_status": state,
+            "proposed_s3_key": object_key,
+            "destination_s3_uri": "",
+            "public_access_verified": False,
+        }, gaps
 
 
 ARCHIVE_INDEX = None
+INDEX_PATH = None  # --archive-index; the mounted archive's index otherwise
 
 
 def archive_location(source):
@@ -288,7 +478,10 @@ def _workstation_file(value):
         return None
     if normalized.startswith(OLD_CHECKOUT) and (ROOT / normalized[len(OLD_CHECKOUT) :]).is_file():
         return None
-    if Path(normalized).is_file():
+    if _COLLECT is not None:  # the collecting pass: remember the path, check it later
+        _COLLECT.add(normalized)
+        return None
+    if is_file_here(normalized):
         return normalized
     return None
 
@@ -374,7 +567,7 @@ def build(args):
             "release/source-plan.json",
             a["scope"],
         )
-        with Path(a["file_list"]).open(encoding="utf-8-sig") as f:
+        with on_disk(a["file_list"]).open(encoding="utf-8-sig") as f:
             records = list(csv.DictReader(f))
         wanted = {normalize(u) for u in uris}
         for r in records:
@@ -395,13 +588,31 @@ def build(args):
             )
 
     # Exact committed inputs for each canonical export. Publication records are
-    # authoritative; do not silently substitute an unapproved scratch build.
+    # authoritative; do not silently substitute an unapproved scratch build. A first pass
+    # only collects the paths they name as sources, which are then checked on a thread pool.
+    global _COLLECT
+    inputs = []
     for fig in FIGURES:
         if fig == "figure_3_matched_review":
             continue
         record_path = ROOT / f"figures/provenance/{fig}.json"
-        record = json.loads(record_path.read_text())["versions"][-1]
-        for item in record["inputs"]:
+        inputs += [
+            (fig, item) for item in json.loads(record_path.read_text())["versions"][-1]["inputs"]
+        ]
+    _COLLECT = set()
+    try:
+        for fig, item in inputs:
+            if not item["path"].startswith("external:"):
+                current_sources(inv, ROOT / item["path"], [fig])
+        named = _COLLECT
+    finally:
+        _COLLECT = None
+    print(f"Checking {len(named)} paths the committed inputs name", flush=True)
+    prefetch(named)
+    for fig in FIGURES:
+        if fig == "figure_3_matched_review":
+            continue
+        for item in [item for f, item in inputs if f == fig]:
             if item["path"].startswith("external:"):
                 inv.gaps.append(
                     dict(kind="unresolved_published_input", source=item["path"], detail=fig)
@@ -421,7 +632,7 @@ def build(args):
             source_root = Path(s["root"])
             if not source_root.is_absolute():
                 source_root = ROOT / source_root
-            paths = sorted(p for p in source_root.glob(pattern) if p.is_file())
+            paths = find(source_root, pattern)
             if not paths:
                 inv.gaps.append(
                     dict(
@@ -485,12 +696,10 @@ def build(args):
                         str(study_path.relative_to(ROOT)),
                         r["id"] + ":" + name,
                     )
-        for p in sorted((benchmark / "analysis/reference").glob(f"F{num}-*/metadata.json")):
+        for p in find(benchmark / "analysis/reference", f"F{num}-*/metadata.json"):
             inv.add(p, [fig], "reference_scoring_cache", "read by the republish assembly")
         name = current_receipt[num]
-        casefiles = sorted(
-            (benchmark / "analysis/cases").glob(f"F{num}-*/*/*/{name}/complete.json")
-        )
+        casefiles = find(benchmark / "analysis/cases", f"F{num}-*/*/*/{name}/complete.json")
         if not casefiles:
             inv.gaps.append(dict(kind="missing_case_receipts", source=str(benchmark), detail=fig))
         for p in casefiles:
@@ -506,7 +715,7 @@ def build(args):
     # What each republished case read: its settings, input image and checkpoint.
     republish = Path(args.republish_root)
     evidence = "republish_v5 case table"
-    with (republish / "fig2/cases.csv").open(encoding="utf-8", newline="") as f:
+    with on_disk(republish / "fig2/cases.csv").open(encoding="utf-8", newline="") as f:
         for c in csv.DictReader(f):
             figs = ["figure_2", "supp_figure_2"]
             inv.add(c["published_params_csv"], figs, "inference_settings", evidence)
@@ -520,14 +729,14 @@ def build(args):
                 evidence,
                 recorded_sha=c["checkpoint_sha256"],
             )
-    with (republish / "fig3/tools/cases.jsonl").open(encoding="utf-8") as f:
+    with on_disk(republish / "fig3/tools/cases.jsonl").open(encoding="utf-8") as f:
         for line in f:
             c = json.loads(line)
             figs = ["figure_3", "figure_3_matched_review", "supp_figure_4"]
             inv.add(c["params"], figs, "inference_settings", evidence)
     # A Figure 4 case is built from its published job's project.json (records and base_params)
-    for case_file in sorted(republish.glob("fig4/fig4_*/case.json")):
-        c = json.loads(case_file.read_text(encoding="utf-8"))
+    for case_file in find(republish, "fig4/fig4_*/case.json"):
+        c = json.loads(on_disk(case_file).read_text(encoding="utf-8"))
         for source in c["sources"]:
             job = Path(normalize(source))
             inv.add(
@@ -584,7 +793,7 @@ def build(args):
             r["prediction_sha256"],
         )
 
-    rows = with_archive_locations(inv.materialize())
+    rows = with_archive_locations(inv.materialize(WORKERS))
     scenes = with_archive_locations(scenes)
     write_csv(output / "files.csv", rows)
     raw = [
@@ -646,22 +855,26 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=ROOT / "release/manifests")
     parser.add_argument(
         "--benchmark-root",
-        default=str(
-            archive_path(
-                "Fig2-4_S2-S6_TablesS1-S2_segmentation_benchmarks/inputs/BFS_final_figures_20260921"
-            )
-        ),
-        help="the matched benchmark run (complete on the workstation; its figure files archived)",
+        default=BENCHMARK_ROOT,
+        help="the matched benchmark run, by its workstation folder (read from the archive "
+        "where it is not here; its figure files are archived)",
     )
     parser.add_argument(
         "--republish-root",
-        default=str(
-            archive_path(
-                "Fig2-4_S2-S6_TablesS1-S2_segmentation_benchmarks/regen_run_outputs/"
-                "BFS_repro_main_20261027/republish_v5"
-            )
-        ),
-        help="the republish_v5 run Figures 2-4 draw (its case tables name each case's inputs)",
+        default=REPUBLISH_ROOT,
+        help="the republish_v5 run Figures 2-4 draw, by its workstation folder (read from the "
+        "archive where it is not here; its case tables name each case's inputs)",
+    )
+    parser.add_argument(
+        "--workers",
+        type=int,
+        default=16,
+        help="threads that stat and hash files (the time goes to waiting on the drives)",
+    )
+    parser.add_argument(
+        "--from-archive",
+        action="store_true",
+        help="read every workstation file from its archive copy, even where it is here",
     )
     parser.add_argument("--hash-all", action="store_true")
     parser.add_argument(
@@ -680,7 +893,10 @@ if __name__ == "__main__":
         help="only refresh the archive columns of the existing CSVs in --output",
     )
     args = parser.parse_args()
+    FROM_ARCHIVE = args.from_archive
+    WORKERS = args.workers
     if args.archive_index:
+        INDEX_PATH = args.archive_index
         ARCHIVE_INDEX = load_archive_index(args.archive_index)
     if args.relocate_only:
         relocate(args.output)
