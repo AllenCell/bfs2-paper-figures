@@ -1546,6 +1546,38 @@
         "//allen/aics/bfs/BFS_paper_2026/CTC_Tracking_Data/BFS_tracking_figure/CTC"
       ],
       "scope": "Public Cell Tracking Challenge training, development and held-out sequences (S7) and the CE/TRIF series of the tracking scaling runs (S8, S14), archived whole with the tracking workspace"
+    },
+    {
+      "root": "/mnt/f/seg_boundary_alignment_score",
+      "patterns": [
+        "optimized/manifest.json",
+        "optimized/manifest_preharmonization.json",
+        "apoptotic_debris/hand_reviewed_exclusions.csv"
+      ],
+      "figures": [
+        "supp_figure_3",
+        "supp_figure_5"
+      ],
+      "role": "reproduction_input",
+      "scope": "Read by the BFS reproduction's Figure 3 post (reproducibility/regen/jobs/fig2_4/post.py fig3) to rebuild the S3/S5 inputs: the S3/S5 manifests and the September hand-reviewed exclusions it remaps onto the regenerated masks"
+    },
+    {
+      "root": "/mnt/f/BFS_final_figures_20260921/jobs",
+      "patterns": [
+        "F2_cpdino_restored_00/runs/F2-H-S00/nuclei.tif",
+        "F2_cpdino_restored_00/runs/F2-H-S24/nuclei.tif",
+        "F2_cpdino_restored_00/runs/F2-L-S21/nuclei.tif",
+        "F2_cpdino_restored_10/runs/F2-H-S05/nuclei.tif",
+        "F2_cpdino_restored_15/runs/F2-L-S05/nuclei.tif",
+        "F2_cpdino_restored_25/runs/F2-L-S11/nuclei.tif",
+        "F2_cpdino_restored_30/runs/F2-L-S14/nuclei.tif",
+        "F2_cpdino_restored_35/runs/F2-H-S17/nuclei.tif"
+      ],
+      "figures": [
+        "supp_figure_3"
+      ],
+      "role": "reproduction_input",
+      "scope": "Published Figure 2 reference masks named by seg_boundary_alignment_score/optimized/manifest.json; the BFS reproduction's Figure 3 post reads them to remap the hand-reviewed exclusions onto the regenerated masks"
     }
   ],
   "figure_versions": {

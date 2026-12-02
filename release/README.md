@@ -115,6 +115,9 @@ was cut from, the run receipts and settings a staged table records. Paths named 
 superseded run (`published_*`, `original_*`, `previous`, `superseded_*` and the like), code (kept
 in git) and a step's own outputs are not sources. A file the earlier checkout of this repository
 held is listed by its path here when this repository commits it.
+Role `reproduction_input` marks the files the BFS reproduction's Figure 3 post
+(`reproducibility/regen/jobs/fig2_4/post.py fig3` in the BFS repository) reads to rebuild the S3/S5 inputs: the S3/S5
+manifests, the September hand-reviewed exclusions and the 8 published Figure 2 reference masks it remaps them from.
 
 `figure_2.csv` describes the approved matched r09 Figure 2 now drawn by `bfs-figures figure-2`.
 Every mask behind Figures 2 to 4 was regenerated on BFS main defadd9e6 (`republish_v5`) and

@@ -279,6 +279,14 @@ def test_the_superseded_september_run_is_not_listed():
             or rest.endswith("/processing_parameters.csv")
             # the original references S5's perimeter rescore matches its reviewed cells in
             or (row["roles"] == "reference_mask" and row["figures"] == "supp_figure_5")
+            # the published Figure 2 reference masks the BFS reproduction's Figure 3 post reads
+            # to remap S3's hand-reviewed exclusions onto the regenerated masks
+            or (
+                row["roles"] == "reproduction_input"
+                and row["figures"] == "supp_figure_3"
+                and rest.startswith("jobs/F2_cpdino_restored_")
+                and rest.endswith("/nuclei.tif")
+            )
         ), uri
 
 
