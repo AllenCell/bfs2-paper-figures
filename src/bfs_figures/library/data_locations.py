@@ -62,6 +62,10 @@ __all__ = [
 
 VAST_SHARE = "\\\\allen\\aics\\bfs"
 ARCHIVE_ROOT = VAST_SHARE + "\\BFS_paper_2026"
+# Since 2026-12-02 ARCHIVE_ROOT holds only the files released with the paper; the rest of the
+# archive is in NOT_RELEASED_ROOT, at the same relative paths (00_index/path_map.tsv lists those
+# as ..\\BFS_paper_2026_not_released\\...).
+NOT_RELEASED_ROOT = VAST_SHARE + "\\BFS_paper_2026_not_released"
 MOUNT_ENV = "BFS_REPRO_VAST_MOUNT"
 """Where VAST_SHARE is mounted here (the variable BFS reproducibility/ uses too)."""
 DEFAULT_MOUNT = "/allen/aics/bfs"
@@ -208,7 +212,7 @@ def load_archive_index(path: Path) -> dict[tuple[str, ...], tuple[str, ...]]:
     copies: dict[tuple[str, ...], list[str]] = {}
     with Path(path).open(encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
-            vast = "\\".join([ARCHIVE_ROOT, r["vast_path"]])
+            vast = ntpath.normpath("\\".join([ARCHIVE_ROOT, r["vast_path"]]))
             copies.setdefault(_key(r["original_path"]), []).append(vast)
     return {k: tuple(v) for k, v in copies.items()}
 
@@ -343,12 +347,22 @@ def describe_text(text: str) -> str:
 
 
 def mounted(vast: str) -> Path:
-    """Where one archive path (``\\\\allen\\aics\\bfs\\BFS_paper_2026\\...``) is mounted here."""
+    """Where one archive path is mounted here.
+
+    The path is ``\\\\allen\\aics\\bfs\\BFS_paper_2026\\...``, or for a file that is not released,
+    ``\\\\allen\\aics\\bfs\\BFS_paper_2026_not_released\\...``.
+    """
     parts = _components(vast)
     root = _components(ARCHIVE_ROOT)
-    if [p.casefold() for p in parts[: len(root)]] != [p.casefold() for p in root]:
-        raise ValueError(f"{vast} is not inside the paper archive {ARCHIVE_ROOT}")
-    return archive_path("\\".join(parts[len(root) :]))
+    if [p.casefold() for p in parts[: len(root)]] == [p.casefold() for p in root]:
+        return archive_path("\\".join(parts[len(root) :]))
+    other = _components(NOT_RELEASED_ROOT)
+    if [p.casefold() for p in parts[: len(other)]] == [p.casefold() for p in other]:
+        mount = os.environ.get(MOUNT_ENV) or DEFAULT_MOUNT
+        return Path(mount, other[-1], *parts[len(other) :])
+    raise ValueError(
+        f"{vast} is not inside the paper archive {ARCHIVE_ROOT} (or {NOT_RELEASED_ROOT})"
+    )
 
 
 @cache

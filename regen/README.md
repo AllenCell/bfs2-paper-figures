@@ -68,7 +68,7 @@ or once at the end, over every collected run, for one combined report:
 
 ```bash
 uv run python scripts/rebuild_from_run.py <run> <run> ... \
-  --out '\\allen\aics\bfs\BFS_paper_2026\reproduction_runs\<YYYYMMDD>_figures_rebuild'
+  --out '\\allen\aics\bfs\BFS_paper_2026_not_released\reproduction_runs\<YYYYMMDD>_figures_rebuild'
 ```
 
 `--fail-on-diff` makes it exit 3 when a figure differs, for a queue that should stop there.

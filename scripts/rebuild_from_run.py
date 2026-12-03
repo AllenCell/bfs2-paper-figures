@@ -5,7 +5,7 @@
 
 A run folder is what BFS's reproducibility tools deliver (``beaker_run.py collect``
 or ``repro_out.py run``): local, on the VAST mount, or a UNC path such as
-``\\\\allen\\aics\\bfs\\BFS_paper_2026\\reproduction_runs\\<run>``. Its
+``\\\\allen\\aics\\bfs\\BFS_paper_2026_not_released\\reproduction_runs\\<run>``. Its
 ``figures_stage/`` (``stage/`` in the older workstation runs) holds the data the
 figures read, laid out like ``data/<dataset>/``.
 
