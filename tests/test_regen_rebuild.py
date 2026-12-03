@@ -65,8 +65,8 @@ def make_run(
 
 def test_unc_paths_translate_through_the_vast_mount(tmp_path, monkeypatch):
     monkeypatch.setenv(regen.MOUNT_ENV, str(tmp_path))
-    unc = r"\\allen\aics\bfs\BFS_paper_2026\reproduction_runs\run1"
-    assert regen.unc_to_mount(unc) == tmp_path / "BFS_paper_2026/reproduction_runs/run1"
+    unc = r"\\allen\aics\bfs\BFS_paper_2026_not_released\reproduction_runs\run1"
+    assert regen.unc_to_mount(unc) == tmp_path / "BFS_paper_2026_not_released/reproduction_runs/run1"
     assert regen.unc_to_mount("//allen/aics/bfs/x") == tmp_path / "x"
     assert regen.unc_to_mount(r"\\allen\aics\other\x") is None
     assert regen.unc_to_mount(r"\\allen\aics\bfs_archive\x") is None

@@ -122,12 +122,16 @@ def test_a_pattern_maps_through_its_literal_folder(tables):
 
 
 def test_committed_map_rows_keep_the_original_path_under_the_archive():
-    """The archive keeps each file's original path minus the drive letter."""
+    """The archive keeps each file's original path minus the drive letter.
+
+    In BFS_paper_2026, or for a file that is not released, at the same relative path in
+    BFS_paper_2026_not_released.
+    """
     with dl.PATH_MAP.open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
     assert rows, "release/vast_path_map.tsv is empty"
     for row in rows:
-        assert row["vast_prefix"].startswith(ARCHIVE + "\\"), row
+        assert row["vast_prefix"].startswith((ARCHIVE + "\\", dl.NOT_RELEASED_ROOT + "\\")), row
         assert row["coverage"] in {"whole_folder", "listed_files"}, row
         if row.get("categories") in ALIAS_CATEGORIES:
             # release/vast_pending.tsv: a byte-identical copy (or the folder a symlink

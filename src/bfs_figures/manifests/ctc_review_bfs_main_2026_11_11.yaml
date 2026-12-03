@@ -10,9 +10,9 @@ produced_by: >-
   data/ctc_review_2026-11-11_main/run.sh (run_bfs.sh ctc, then scripts/score_ctc_reusing_identical.py);
   scripts/audit_ctc_validation.py --accept-settings-change; scripts/stage_current_ctc_review.py
 primary_data:
-  previous_run: '\\allen\aics\bfs\BFS_paper_2026\CTC_Tracking_Data\BFS_tracking_figure\supp7_validation_20261022\bfs_ctc'
+  previous_run: '\\allen\aics\bfs\BFS_paper_2026_not_released\CTC_Tracking_Data\BFS_tracking_figure\supp7_validation_20261022\bfs_ctc'
   ctc_data: 'F:\BFS_tracking_figure\CTC'
-  tric_data: '\\allen\aics\bfs\BFS_paper_2026\CTC_Tracking_Data\BFS_tracking_figure\CTC\heldout'
+  tric_data: '\\allen\aics\bfs\BFS_paper_2026_not_released\CTC_Tracking_Data\BFS_tracking_figure\CTC\heldout'
 notes: >-
   The 2026-10-22 run (data/ctc_review_2026-10-22_current, BFS 2f8bea617) repeated on BFS main 1f79d49aa with
   the same detections, images, link models and harness (sha256 e8d1c047...) and the same bfs2 conda

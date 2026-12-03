@@ -2,7 +2,7 @@
 
 A regeneration run (BFS PR #841: ``beaker_run.py collect`` or ``repro_out.py run``)
 is one folder, on the workstation or on VAST under
-``\\\\allen\\aics\\bfs\\BFS_paper_2026\\reproduction_runs\\<run>``, holding the run's
+``\\\\allen\\aics\\bfs\\BFS_paper_2026_not_released\\reproduction_runs\\<run>``, holding the run's
 outputs, ``RUN_INFO.json`` (release, image and the Beaker workload and job),
 ``REGEN_REPORT.md`` and ``SHA256SUMS``. The figure's assemble step adds the data the
 figures read, laid out exactly like this repository's ``data/<dataset>/``::

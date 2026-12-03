@@ -1543,7 +1543,7 @@
       ],
       "root": "//allen/aics/bfs/BFS_paper_2026/CTC_Tracking_Data/BFS_tracking_figure",
       "sources": [
-        "//allen/aics/bfs/BFS_paper_2026/CTC_Tracking_Data/BFS_tracking_figure/CTC"
+        "//allen/aics/bfs/BFS_paper_2026_not_released/CTC_Tracking_Data/BFS_tracking_figure/CTC"
       ],
       "scope": "Public Cell Tracking Challenge training, development and held-out sequences (S7) and the CE/TRIF series of the tracking scaling runs (S8, S14), archived whole with the tracking workspace"
     },

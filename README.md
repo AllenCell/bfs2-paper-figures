@@ -155,7 +155,7 @@ uv run --frozen python scripts/stage_from_run.py <run> --figure figure_5   # --f
 uv run --frozen python scripts/rebuild_from_run.py <run>                   # --dry-run prints the plan
 ```
 
-None of the runs archived on VAST (`BFS_paper_2026/reproduction_runs/`) has these handoff files, so
+None of the runs archived on VAST (`BFS_paper_2026_not_released/reproduction_runs/`) has these handoff files, so
 this route is for fresh runs. There are stagers for Figures 2 to 7 and Figures S1, S5, S7, S8 (which
 also stages S9 and S14) and S10. Figure 1 and the graphical abstract read datasets these stagers
 own; Figures S11 to S13 draw screenshots, a recorded session and fitted attenuation tables that no
