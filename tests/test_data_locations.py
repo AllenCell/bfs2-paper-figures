@@ -10,6 +10,16 @@ from bfs_figures.library import data_locations as dl
 ARCHIVE = dl.ARCHIVE_ROOT
 FIG = ARCHIVE + "\\Fig2-4\\regen_run_outputs"
 ALIAS_CATEGORIES = {"same_content", "same_content_recorded_hash", "symlinked_folder"}
+# Folders renamed in the archive on 2026-12-07 so that released paths carry no user name:
+# original prefix -> its archive folder.
+RENAMED_OUT_OF_HOME = {
+    "C:\\Users\\derekt\\.cellpose\\models": ARCHIVE
+    + "\\Fig6_S1_S8-S11_TableS4_organoid_and_scaling\\models\\cellpose_models",
+    "C:\\Users\\derekt\\Documents\\GitHub\\bfs-paper-figures\\reviews\\lattice-annotations-2026-10-06"
+    "\\user_annotations": ARCHIVE
+    + "\\Fig1_Fig5_S7_TableS3_lattice_and_CTC_tracking\\annotations\\bfs-paper-figures\\reviews"
+    "\\lattice-annotations-2026-10-06\\user_annotations",
+}
 
 
 @pytest.fixture
@@ -125,7 +135,7 @@ def test_committed_map_rows_keep_the_original_path_under_the_archive():
     """The archive keeps each file's original path minus the drive letter.
 
     In BFS_paper_2026, or for a file that is not released, at the same relative path in
-    BFS_paper_2026_not_released.
+    BFS_paper_2026_not_released. The folders in RENAMED_OUT_OF_HOME are the exception.
     """
     with dl.PATH_MAP.open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
@@ -139,6 +149,9 @@ def test_committed_map_rows_keep_the_original_path_under_the_archive():
             assert row["coverage"] == "whole_folder", row
             continue
         original = row["original_prefix"]
+        if original in RENAMED_OUT_OF_HOME:
+            assert row["vast_prefix"] == RENAMED_OUT_OF_HOME[original], row
+            continue
         if original.startswith("\\\\wsl.localhost\\"):
             tail = original.split("\\derekt\\", 1)[1]
         elif original.startswith("\\\\"):
