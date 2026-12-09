@@ -4,7 +4,8 @@ Writes the table mapping every figure to its primary data and the exact command
 that produced it, so the provenance table can never drift from the manifests the
 loaders actually read. Each workstation path is also resolved, through
 release/vast_path_map.tsv and release/external_sources.tsv, to where the data are
-kept now: the VAST paper archive or Allen FMS S3.
+kept now: the VAST paper archive (public since 2026-12-09 as the paper's data
+release) or, for raw acquisitions, their public S3 URL.
 
 #production #provenance
 
@@ -93,8 +94,10 @@ def render(manifests: list[dict]) -> str:
         "happened, on the acquisition and analysis workstation (under WSL, `F:\\` is",
         "`/mnt/f/`). Readers cannot open those drives. The **Archive** column gives where",
         f"the data are kept now: the Allen Institute VAST paper archive `{ARCHIVE_ROOT}`",
-        "(internal to the Allen Institute), or, for raw acquisitions, the public S3 URL",
-        "of the Allen file management system (FMS). It is resolved through",
+        "(internal to the Allen Institute; its released files are public at the same paths in",
+        "`s3://allencell/aics/bfs2_segmentation_tracking_datasets/` since 2026-12-09), or, for raw",
+        "acquisitions, their public S3 URL in that release (the earlier Allen file management",
+        "system (FMS) URLs still answer). It is resolved through",
         "[`release/vast_path_map.tsv`](../release/vast_path_map.tsv), the archive's",
         "per-file index collapsed to folders, and",
         "[`release/external_sources.tsv`](../release/external_sources.tsv). The archive",

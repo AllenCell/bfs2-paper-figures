@@ -14,14 +14,17 @@ which checks that the inventory can be rebuilt once the workstation drives are g
 
 Every row also says where its source is kept now (archive_status, vast_path,
 fms_s3_url), resolved through release/vast_path_map.tsv and
-release/external_sources.tsv. --relocate-only refreshes just those columns in the
-committed CSVs, without reading any source file.
+release/external_sources.tsv, and where the paper's public data release holds it
+(destination_s3_uri). --relocate-only refreshes just those columns in the
+committed CSVs, without reading any source file; with --public-listing (the release
+bucket's anonymous listing, key<TAB>size) it also sets public_access_verified.
 """
 
 from __future__ import annotations
 
 import argparse
 import ast
+import bisect
 import csv
 import hashlib
 import json
@@ -37,6 +40,7 @@ from bfs_figures.library.data_locations import (
     load_archive_index,
     mounted,
     readable,
+    release_copy,
     resolve,
     workstation_path,
 )
@@ -386,6 +390,7 @@ class Inventory:
 
 ARCHIVE_INDEX = None
 INDEX_PATH = None  # --archive-index; the mounted archive's index otherwise
+PUBLIC_KEYS = None  # --public-listing: sorted keys of the release bucket's anonymous listing
 
 
 def archive_location(source):
@@ -394,24 +399,49 @@ def archive_location(source):
     if not source.startswith(("/", "//", "http://", "https://")) and not re.match(
         r"^[A-Za-z]:[\\/]", source
     ):
-        return {"archive_status": "repository", "vast_path": "", "fms_s3_url": ""}
+        return {
+            "archive_status": "repository",
+            "vast_path": "",
+            "fms_s3_url": "",
+            "destination_s3_uri": "",
+        }
     location = resolve(source, ARCHIVE_INDEX)
     return {
         "archive_status": location.status,
         "vast_path": ";".join(location.vast),
         "fms_s3_url": location.s3,
+        "destination_s3_uri": release_copy(location),
     }
 
 
+def publicly_listed(uris, keys):
+    """Whether every ``s3://`` URI is an object, or a folder holding one, in the sorted listing."""
+    if not uris or keys is None:
+        return False
+    for uri in uris.split(";"):
+        key = uri.split("/", 3)[3]  # s3://<bucket>/<key>
+        i = bisect.bisect_left(keys, key)
+        if not (i < len(keys) and (keys[i] == key or keys[i].startswith(key.rstrip("/") + "/"))):
+            return False
+    return True
+
+
 def with_archive_locations(rows):
-    """Add or refresh the archive columns on rows that carry a source_uri."""
-    return [
-        {
-            **{k: v for k, v in r.items() if k not in ARCHIVE_FIELDS},
-            **archive_location(r["source_uri"]),
-        }
-        for r in rows
-    ]
+    """Add or refresh the archive columns on rows that carry a source_uri.
+
+    destination_s3_uri and public_access_verified are refreshed where a CSV has them
+    (the file inventories; acquisition-scenes.csv has neither); columns keep their order.
+    """
+    out = []
+    for r in rows:
+        found = archive_location(r["source_uri"])
+        destination = found.pop("destination_s3_uri")
+        row = {**{k: v for k, v in r.items() if k not in ARCHIVE_FIELDS}, **found}
+        if "destination_s3_uri" in row:
+            row["destination_s3_uri"] = destination
+            row["public_access_verified"] = publicly_listed(destination, PUBLIC_KEYS)
+        out.append(row)
+    return out
 
 
 def archive_summary(rows):
@@ -892,12 +922,21 @@ if __name__ == "__main__":
         action="store_true",
         help="only refresh the archive columns of the existing CSVs in --output",
     )
+    parser.add_argument(
+        "--public-listing",
+        type=Path,
+        help="the release bucket's anonymous listing (key<TAB>size, header row), "
+        "to set public_access_verified",
+    )
     args = parser.parse_args()
     FROM_ARCHIVE = args.from_archive
     WORKERS = args.workers
     if args.archive_index:
         INDEX_PATH = args.archive_index
         ARCHIVE_INDEX = load_archive_index(args.archive_index)
+    if args.public_listing:
+        with args.public_listing.open(encoding="utf-8", newline="") as f:
+            PUBLIC_KEYS = sorted(r["key"] for r in csv.DictReader(f, delimiter="\t"))
     if args.relocate_only:
         relocate(args.output)
     else:

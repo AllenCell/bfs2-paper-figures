@@ -1,11 +1,13 @@
-"""Where a workstation data path is kept now: the VAST paper archive or Allen FMS S3.
+"""Where a workstation data path is kept now: the VAST paper archive, its public release, or FMS.
 
 The manifests and release inventories record where each run happened, on the
 acquisition and analysis workstation (``D:\\``, ``F:\\``, ``C:\\``, the WSL home).
 Readers cannot open those drives. The data the final figures read are archived on
 the Allen Institute VAST storage under ``\\\\allen\\aics\\bfs\\BFS_paper_2026``, and
-raw acquisitions stay in the Allen file management system (FMS), which serves them
-from public S3 URLs.
+raw acquisitions stay in the Allen file management system (FMS). Since 2026-12-09 both are
+public in the paper's data release, ``RELEASE_URI`` (``s3://allencell/aics/...``): an archive
+file at its path below ``BFS_paper_2026``, a raw file under ``raw_nd2/`` or ``raw_czi/``. The FMS
+URLs recorded earlier still answer; ``external_sources.tsv`` maps each to its release copy.
 
 Two committed tables make the translation:
 
@@ -17,8 +19,9 @@ Two committed tables make the translation:
   their own. A path below a ``listed_files`` row with no row of its own was not
   archived, except possibly as a file directly in that folder.
 - ``release/external_sources.tsv``: the raw sources the display items use, which were not
-  copied: FMS files with their public S3 URL and ``\\\\allen`` path, Cell Tracking Challenge
-  datasets with their download URL, and sources not public yet (no URL).
+  copied into the archive: FMS files with their public URL in the release (``previous_urls``:
+  the FMS URL) and ``\\\\allen`` path, Cell Tracking Challenge datasets with their download URL,
+  folder sources deposited with the release, and sources not public (no URL).
 
 :func:`resolve` touches neither the network nor the drives; it only reads the two tables.
 :func:`archive_path` turns an archive path into where the share is mounted on this
@@ -40,6 +43,7 @@ import re
 from dataclasses import dataclass, field
 from functools import cache
 from pathlib import Path, PureWindowsPath
+from urllib.parse import unquote
 
 from bfs_figures.settings.panels import repo_root
 
@@ -55,6 +59,7 @@ __all__ = [
     "mounted",
     "path_tokens",
     "readable",
+    "release_copy",
     "resolve",
     "windows_form",
     "workstation_path",
@@ -66,6 +71,11 @@ ARCHIVE_ROOT = VAST_SHARE + "\\BFS_paper_2026"
 # archive is in NOT_RELEASED_ROOT, at the same relative paths (00_index/path_map.tsv lists those
 # as ..\\BFS_paper_2026_not_released\\...).
 NOT_RELEASED_ROOT = VAST_SHARE + "\\BFS_paper_2026_not_released"
+RELEASE_URI = "s3://allencell/aics/bfs2_segmentation_tracking_datasets/"
+"""The paper's public data release: ARCHIVE_ROOT's files at their paths; raw_nd2/, raw_czi/."""
+_RELEASE_HTTPS = re.compile(
+    r"^https://s3[.-][a-z0-9-]+\.amazonaws\.com/allencell/(aics/bfs2_segmentation_tracking_datasets/.+)$"
+)
 MOUNT_ENV = "BFS_REPRO_VAST_MOUNT"
 """Where VAST_SHARE is mounted here (the variable BFS reproducibility/ uses too)."""
 DEFAULT_MOUNT = "/allen/aics/bfs"
@@ -169,16 +179,20 @@ def _children() -> dict[tuple[str, ...], tuple[tuple[str, ...], ...]]:
 
 
 @cache
-def _external() -> tuple[dict[tuple[str, ...], dict], dict[str, list[dict]]]:
-    """The FMS sources, by \\\\allen path and by file name."""
+def _external() -> tuple[dict[tuple[str, ...], dict], dict[str, list[dict]], dict[str, dict]]:
+    """The FMS sources, by \\\\allen path, by file name and by any URL they have had."""
     by_path: dict[tuple[str, ...], dict] = {}
     by_name: dict[str, list[dict]] = {}
+    by_url: dict[str, dict] = {}
     with EXTERNAL_SOURCES.open(encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f, delimiter="\t"):
             if r.get("allen_path"):
                 by_path[_key(r["allen_path"])] = r
             by_name.setdefault(r["file"].casefold(), []).append(r)
-    return by_path, by_name
+            for url in [r["s3_url"], *(r.get("previous_urls") or "").split(";")]:
+                if url.strip():
+                    by_url[url.strip()] = r
+    return by_path, by_name, by_url
 
 
 def _join(prefix: str, rest: tuple[str, ...]) -> str:
@@ -201,10 +215,18 @@ def _components(path: str) -> list[str]:
 
 
 def _archive_key(path: str) -> tuple[str, ...] | None:
-    """The normalised key of a path inside the archive root, or None for any other path."""
+    """The normalised key of a path inside the archive (either root), or None for any other path."""
     key = _key(ntpath.normpath(_literal(path)))
-    root = _key(ARCHIVE_ROOT)
-    return key if key[: len(root)] == root else None
+    for root in (_key(ARCHIVE_ROOT), _key(NOT_RELEASED_ROOT)):
+        if key[: len(root)] == root:
+            return key
+    return None
+
+
+def _with_not_released(key: tuple[str, ...]) -> tuple[tuple[str, ...], ...]:
+    """An archive key and, below ARCHIVE_ROOT, its twin at the same path below NOT_RELEASED_ROOT."""
+    root, other = _key(ARCHIVE_ROOT), _key(NOT_RELEASED_ROOT)
+    return (key, other + key[len(root) :]) if key[: len(root)] == root else (key,)
 
 
 def load_archive_index(path: Path) -> dict[tuple[str, ...], tuple[str, ...]]:
@@ -236,12 +258,14 @@ def resolve(path: str, index: dict[tuple[str, ...], tuple[str, ...]] | None = No
             if any(_key(v)[: len(held)] == held for vs in index.values() for v in vs):
                 return Location(text, "archived", (windows_form(text),))
             # A folder moved to the archive whole (release/vast_pending.tsv) is not in
-            # the index, but everything under it is archived.
+            # the index, but everything under it is archived: its released files at its
+            # path, the rest at the same path below NOT_RELEASED_ROOT (the 2026-12-02 split).
             if any(
-                held[: len(_key(r.vast))] == _key(r.vast)
+                held[: len(twin)] == twin
                 for rs in _rows().values()
                 for r in rs
                 if r.coverage == "whole_folder"
+                for twin in _with_not_released(_key(r.vast))
             ):
                 return Location(text, "archived", (windows_form(text),))
             return Location(text, "not_archived")
@@ -250,6 +274,9 @@ def resolve(path: str, index: dict[tuple[str, ...], tuple[str, ...]] | None = No
             return Location(text, "not_archived")
         return found
     if text.startswith(("https://", "http://", "s3://")):
+        # A recorded URL is read from where its source is public now (FMS: its release copy).
+        if source := _external()[2].get(text):
+            return Location(text, "fms", s3=source["s3_url"])
         return Location(text, "fms" if "allencell.org" in text else "not_archived", s3=text)
     literal = _literal(text)
     key = _key(literal)
@@ -259,7 +286,7 @@ def resolve(path: str, index: dict[tuple[str, ...], tuple[str, ...]] | None = No
         return Location(text, "archived", (windows_form(text),))
     rows = _rows()
 
-    by_path, by_name = _external()
+    by_path, by_name, _ = _external()
     if key in by_path:
         return Location(text, "fms", s3=by_path[key]["s3_url"])
 
@@ -299,6 +326,25 @@ def resolve(path: str, index: dict[tuple[str, ...], tuple[str, ...]] | None = No
     return Location(text, "not_archived")
 
 
+def release_copy(location: Location) -> str:
+    """Where the paper's data release holds a location: ``s3://`` URIs, ``;``-joined, or ``""``.
+
+    An archived path below ``ARCHIVE_ROOT`` is at its relative path (the archive holds exactly
+    the released files there since 2026-12-02; ``BFS_paper_2026_not_released`` is not released);
+    a raw file whose public URL is in the release is at that URL's key.
+    """
+    if location.status == "fms":
+        m = _RELEASE_HTTPS.match(location.s3)
+        return "s3://allencell/" + unquote(m.group(1)) if m else ""
+    root = _key(ARCHIVE_ROOT)
+    copies = []
+    for vast in location.vast:
+        key = _key(vast)
+        if key[: len(root)] == root and len(key) > len(root) and key[len(root)] != "00_index":
+            copies.append(RELEASE_URI + "/".join(_components(vast)[len(root) :]))
+    return ";".join(copies) if location.status in ("archived", "partial") else ""
+
+
 def describe(location: Location) -> str:
     """One short markdown phrase for a resolved location."""
     vast = "; ".join(f"`{v}`" for v in location.vast)
@@ -306,7 +352,7 @@ def describe(location: Location) -> str:
         "archived": f"VAST {vast}",
         "partial": f"VAST, figure files only: {vast}",
         "in_partial_folder": f"VAST if a figure reads it: {vast}",
-        "fms": f"FMS S3 {location.s3}",
+        "fms": f"public S3 {location.s3}",
         "not_archived": "not archived",
     }[location.status]
 

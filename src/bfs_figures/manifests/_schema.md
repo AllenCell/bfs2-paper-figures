@@ -7,7 +7,7 @@ repository hard-codes an `F:` path.
 `source_path` stays the workstation path where the run happened. Do not rewrite it to
 the archive: `build-data-provenance` resolves it through `release/vast_path_map.tsv` and
 `release/external_sources.tsv` and prints where the data are kept now (the VAST paper
-archive or Allen FMS S3) beside it.
+archive, or a raw acquisition's public URL in the paper's data release) beside it.
 
 ```yaml
 name:          # slug, matches the filename

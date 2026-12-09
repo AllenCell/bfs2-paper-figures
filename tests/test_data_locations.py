@@ -260,3 +260,54 @@ def test_mounted_refuses_a_path_outside_the_archive(tables):
     assert dl.mounted(ARCHIVE + "\\Fig7\\a.csv") == dl.archive_path("Fig7/a.csv")
     with pytest.raises(ValueError):
         dl.mounted("\\\\allen\\aics\\other\\a.csv")
+
+
+RELEASE = dl.RELEASE_URI
+NEW = "https://s3.us-east-1.amazonaws.com/allencell/aics/bfs2_segmentation_tracking_datasets/raw_nd2/x/raw%20a.nd2"
+OLD = "https://s3.us-west-2.amazonaws.com/production.files.allencell.org/ab/raw a.nd2"
+
+
+def _external_with_release(tmp_path, monkeypatch):
+    external = tmp_path / "external_sources_release.tsv"
+    external.write_text(
+        "file\ts3_url\tprevious_urls\tallen_path\twhere\tnamed_in\n"
+        f"raw a.nd2\t{NEW}\t{OLD}\t\\\\allen\\aics\\microscopy\\raw a.nd2"
+        "\tpublic release S3\tFigure 2\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(dl, "EXTERNAL_SOURCES", external)
+    dl._external.cache_clear()
+
+
+def test_a_recorded_fms_url_resolves_to_its_release_copy(tables, tmp_path, monkeypatch):
+    _external_with_release(tmp_path, monkeypatch)
+    for recorded in (OLD, NEW):
+        location = dl.resolve(recorded)
+        assert (location.status, location.s3) == ("fms", NEW)
+        assert dl.release_copy(location) == RELEASE + "raw_nd2/x/raw a.nd2"
+    assert dl.resolve("\\\\allen\\aics\\microscopy\\raw a.nd2").s3 == NEW
+    # an FMS URL the table does not know keeps its own URL, which is not in the release
+    unknown = dl.resolve(
+        "https://s3.us-west-2.amazonaws.com/production.files.allencell.org/cd/b.nd2"
+    )
+    assert unknown.status == "fms" and dl.release_copy(unknown) == ""
+
+
+def test_release_copy_names_released_archive_paths_only(tables):
+    released = dl.resolve(ARCHIVE + "\\Fig7\\inputs\\masks\\a.tif")
+    assert dl.release_copy(released) == RELEASE + "Fig7/inputs/masks/a.tif"
+    split = dl.Location("x", "partial", (ARCHIVE + "\\Fig1\\a", ARCHIVE + "\\Fig2\\a"))
+    assert dl.release_copy(split) == RELEASE + "Fig1/a;" + RELEASE + "Fig2/a"
+    for unreleased in (dl.NOT_RELEASED_ROOT + "\\CTC\\a.tif", ARCHIVE + "\\00_index\\path_map.tsv"):
+        assert dl.release_copy(dl.Location("x", "archived", (unreleased,))) == ""
+    assert dl.release_copy(dl.Location("x", "in_partial_folder", (ARCHIVE + "\\Fig1\\b",))) == ""
+
+
+def test_a_path_below_the_unreleased_root_is_an_archive_path(tables):
+    path = dl.NOT_RELEASED_ROOT + "\\Fig1\\inputs\\caax\\old.tif"
+    assert dl.resolve(path) == dl.Location(path, "archived", (path,))
+    # with the per-file index, a folder archived whole also holds its unreleased twin
+    whole = FIG + "\\repro\\v5\\fig2"
+    twin = dl.NOT_RELEASED_ROOT + whole[len(ARCHIVE) :] + "\\S09"
+    assert dl.resolve(twin, {}).status == "archived"
+    assert dl.resolve(dl.NOT_RELEASED_ROOT + "\\Elsewhere\\x", {}).status == "not_archived"
