@@ -2,10 +2,12 @@
 
 This folder inventories the files behind each figure. Original acquisition files are distinguished
 from cropped TIFF inputs, restored images, reference/prediction labels, model checkpoints, settings
-and analysis tables. The raw acquisitions themselves are public through the Allen file management
-system (FMS): [`external_sources.tsv`](external_sources.tsv) gives the public URL of every raw source a
-display item uses, or says that it is not public yet. The `proposed_s3_key`, `destination_s3_uri` and `public_access_verified` columns of
-the inventory CSVs belong to an earlier plan for a separate deposit, which was not carried out.
+and analysis tables. Since 2026-12-09 the paper's data release is public at
+`s3://allencell/aics/bfs2_segmentation_tracking_datasets/`: the archive's released files at their paths below `BFS_paper_2026`,
+and the raw acquisitions (kept by the Allen file management system, FMS) under `raw_nd2/` and `raw_czi/`.
+[`external_sources.tsv`](external_sources.tsv) gives the public URL of every raw source a display item uses,
+or says that it is not public. The `proposed_s3_key` column of the inventory CSVs belongs to an earlier plan
+for a separate deposit, which was not carried out.
 
 - [Original acquisitions and black references](manifests/raw-acquisitions.csv): deduplicated
   source containers shared across figures, their original network/cloud locations and proposed keys.
@@ -33,7 +35,9 @@ cannot open. Three columns at the end of every inventory CSV say where it is kep
 | --- | --- |
 | `archive_status` | `archived` (in a folder archived whole), `partial` (a folder archived with only the figure files), `in_partial_folder` (in such a folder; archived only if a figure reads it), `fms` (raw file kept by the Allen file management system), `not_archived`, or `repository` (a file in this repository) |
 | `vast_path` | the archive path under `\\allen\aics\bfs\BFS_paper_2026` (internal to the Allen Institute); `;`-separated when a folder was split across figure folders |
-| `fms_s3_url` | the public FMS S3 URL of a raw acquisition or black reference |
+| `fms_s3_url` | the public URL of a raw acquisition or black reference, in the paper's data release since 2026-12-09 (its earlier FMS URL: `previous_urls` of `external_sources.tsv`) |
+| `destination_s3_uri` | the file's public copy in the data release (`s3://`; `;`-separated like `vast_path`): an archived file below `BFS_paper_2026` at its path, a raw file at its key; empty for a file the release does not hold (`BFS_paper_2026_not_released`) |
+| `public_access_verified` | `True` when every `destination_s3_uri` was found in an anonymous listing of the bucket (`--public-listing`) |
 
 They are resolved through two tables copied from the archive's `00_index\`:
 
@@ -61,12 +65,15 @@ They are resolved through two tables copied from the archive's `00_index\`:
   with a non-empty `used_by_figures`. The Figure 5 input is the stitched OME-TIFF folder and its OME-Zarr copy (the
   copy to deposit); the lattice tile CZIs they were stitched from, which no BFS run read, are in the archive's
   `00_index/public_data_manifest_provenance_20261202.csv`, not here. FMS keeps the raw acquisitions, so they are not copied into
-  the archive. `s3_url` is the public URL: the FMS S3 object, or the Cell Tracking Challenge download
-  for its datasets; it is empty for a source that is not public yet. `allen_path` is the file's
-  `\\allen` location. `where` is `Allen FMS (S3 + \\allen)` for the FMS copy,
-  `\\allen (same file name is on FMS S3)` for an acquisition-folder copy of an FMS file
-  (`br_20260622.nd2` has one row of each), `external public (...)` or `not public yet`, and
-  `named_in` lists the display items that use the source. Rows are sorted by `file`.
+  the archive. `s3_url` is the public URL: the object (or, ending in `/`, the folder) in the paper's data
+  release, or the Cell Tracking Challenge download for its datasets; it is empty for a source that is not
+  public. `previous_urls` holds the earlier URL (the FMS S3 object), which still answers. `allen_path` is the
+  file's `\\allen` location. `where` is `public release S3 (+ Allen FMS, \\allen)` for a raw file FMS keeps,
+  `\\allen (same file name is in the public release)` for an acquisition-folder copy of one
+  (`br_20260622.nd2` has one row of each), `public release S3` for a source deposited only with the release,
+  `external public (...)` or `not public yet`, and `named_in` lists the display items that use the source.
+  Rows are sorted by `file`. `scripts/refresh_external_sources.py` refreshes `s3_url`, `previous_urls` and
+  `where` from the public data manifest.
   The full public data manifest, which also covers the data behind model training and the
   recipes, is `reproducibility/public_data_manifest.csv` in the BFS2 repository and
   `00_index\public_data_manifest.csv` in the archive; it is not copied here.
@@ -75,7 +82,7 @@ With `--archive-index` (the archive's per-file index), every file is settled exa
 `archived` or `not_archived`; without it, a file directly in a partially archived folder stays
 `in_partial_folder`. The archive keeps the data behind the final figures, not the workstation
 drives. Every listed file is archived (or kept by FMS or this repository); the 200 stitched
-Figure 5 OME-TIFFs were archived on 2026-11-25 and are also to be deposited on public S3. After the
+Figure 5 OME-TIFFs were archived on 2026-11-25 and are public in the release since 2026-12-09. After the
 archive index changes, refresh
 the map and the columns without touching any source file:
 

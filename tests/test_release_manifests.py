@@ -433,3 +433,43 @@ def test_s5_lists_the_reference_masks_its_perimeter_rescore_matches_in():
             )
     assert len(refs) == 8
     assert refs <= listed
+
+
+def test_relocation_fills_the_release_copy_and_verifies_it_against_a_listing(monkeypatch):
+    archived = "//allen/aics/bfs/BFS_paper_2026/Fig7/inputs/a.tif"  # as the inventories record it
+    row = {
+        "file_id": "1",
+        "source_uri": archived,
+        "destination_s3_uri": "",
+        "public_access_verified": False,
+    }
+    scene = {"acquisition_id": "1", "source_uri": archived}
+    monkeypatch.setattr(module, "ARCHIVE_INDEX", None)
+    monkeypatch.setattr(module, "PUBLIC_KEYS", None)
+    files, scenes = module.with_archive_locations([row]), module.with_archive_locations([scene])
+    key = "aics/bfs2_segmentation_tracking_datasets/Fig7/inputs/a.tif"
+    assert files[0]["destination_s3_uri"] == "s3://allencell/" + key
+    assert files[0]["public_access_verified"] is False  # no listing given
+    assert list(files[0])[:4] == [
+        "file_id",
+        "source_uri",
+        "destination_s3_uri",
+        "public_access_verified",
+    ]
+    assert "destination_s3_uri" not in scenes[0]  # acquisition-scenes.csv has no such column
+    monkeypatch.setattr(module, "PUBLIC_KEYS", sorted([key, "aics/other/b.txt"]))
+    assert module.with_archive_locations([row])[0]["public_access_verified"] is True
+    assert module.publicly_listed("s3://allencell/aics/other/", module.PUBLIC_KEYS)
+    assert not module.publicly_listed("s3://allencell/aics/oth", module.PUBLIC_KEYS)
+    assert not module.publicly_listed("", module.PUBLIC_KEYS)
+
+
+def test_every_archived_file_has_a_verified_public_copy_unless_unreleased():
+    for r in _rows("files.csv"):
+        if r["archive_status"] in ("archived", "fms"):
+            unreleased = (
+                r["archive_status"] == "archived"
+                and "BFS_paper_2026_not_released" in r["vast_path"]
+            )
+            assert bool(r["destination_s3_uri"]) != unreleased, r["source_uri"]
+            assert (r["public_access_verified"] == "True") != unreleased, r["source_uri"]

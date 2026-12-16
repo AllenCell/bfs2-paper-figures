@@ -9,8 +9,10 @@ Primary-data paths are given in Windows form because that is where each run
 happened, on the acquisition and analysis workstation (under WSL, `F:\` is
 `/mnt/f/`). Readers cannot open those drives. The **Archive** column gives where
 the data are kept now: the Allen Institute VAST paper archive `\\allen\aics\bfs\BFS_paper_2026`
-(internal to the Allen Institute), or, for raw acquisitions, the public S3 URL
-of the Allen file management system (FMS). It is resolved through
+(internal to the Allen Institute; its released files are public at the same paths in
+`s3://allencell/aics/bfs2_segmentation_tracking_datasets/` since 2026-12-09), or, for raw
+acquisitions, their public S3 URL in that release (the earlier Allen file management
+system (FMS) URLs still answer). It is resolved through
 [`release/vast_path_map.tsv`](../release/vast_path_map.tsv), the archive's
 per-file index collapsed to folders, and
 [`release/external_sources.tsv`](../release/external_sources.tsv). The archive
@@ -193,9 +195,9 @@ data/ctc_review_2026-11-11_main/run.sh (run_bfs.sh ctc, then scripts/score_ctc_r
 
 Primary data:
 
-- **previous_run**, `\\allen\aics\bfs\BFS_paper_2026_not_released\CTC_Tracking_Data\BFS_tracking_figure\supp7_validation_20261022\bfs_ctc`; archive: not archived
+- **previous_run**, `\\allen\aics\bfs\BFS_paper_2026_not_released\CTC_Tracking_Data\BFS_tracking_figure\supp7_validation_20261022\bfs_ctc`; archive: VAST `\\allen\aics\bfs\BFS_paper_2026_not_released\CTC_Tracking_Data\BFS_tracking_figure\supp7_validation_20261022\bfs_ctc`
 - **ctc_data**, `F:\BFS_tracking_figure\CTC`; archive: not archived
-- **tric_data**, `\\allen\aics\bfs\BFS_paper_2026_not_released\CTC_Tracking_Data\BFS_tracking_figure\CTC\heldout`; archive: not archived
+- **tric_data**, `\\allen\aics\bfs\BFS_paper_2026_not_released\CTC_Tracking_Data\BFS_tracking_figure\CTC\heldout`; archive: VAST `\\allen\aics\bfs\BFS_paper_2026_not_released\CTC_Tracking_Data\BFS_tracking_figure\CTC\heldout`
 
 > **Read before using.** The 2026-10-22 run (data/ctc_review_2026-10-22_current, BFS 2f8bea617) repeated on BFS main 1f79d49aa with the same detections, images, link models and harness (sha256 e8d1c047...) and the same bfs2 conda environment. Main's defaults differ from 2f8bea617's in every sequence alike: the audit accepted that one change and lists it in settings_changes.json. Scores of sequences whose exported masks and lineage are byte-identical to the 2026-10-22 run are reused after the ground truth is checked against the archived manifest; changed sequences are scored fresh with py-ctcmetrics 1.3.3. HOCT results and the published hidden-test context are retained. These development sequences do not establish an official hidden-test ranking. This is the dataset S7 reads (CURRENT_CTC in bfs_figures.library.visualize.ctc_detail) and the validated run scripts/stage_s7_from_run.py checks a new run against and stages into. bfs_settings.json, the per-sequence settings that stager compares, was added afterwards and derived without a rerun: the 2026-10-22 run's settings (bfs_settings.json of bfs-paper-figures commit 8935e61, each equal to its settings_sha256 there) with settings_changes.json applied. Every sequence hashes to its settings_sha256 in sequence_validation.csv and equals the run's own bfs_params.json in D:\BFS_s7_main_20261111\bfs_ctc, less the two settings checked separately (track_link_model, track_intensity_image_folder).
 
@@ -364,7 +366,7 @@ Primary data:
 - **preprocessed_stages**, `F:\Labelfree_8816_3D_BoundingBox\preprocessed`; archive: VAST, figure files only: `\\allen\aics\bfs\BFS_paper_2026\Fig7_mitotic_phase_classifier\inputs\Labelfree_8816_3D_BoundingBox\preprocessed`; `\\allen\aics\bfs\BFS_paper_2026\Fig7_mitotic_phase_classifier\scripts_and_settings\Labelfree_8816_3D_BoundingBox\preprocessed`
 - **masks**, `\\allen\aics\bfs\BFS_paper_2026\Fig7_mitotic_phase_classifier\inputs\bfs_projects\3500008816\segmented\BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows`; archive: VAST `\\allen\aics\bfs\BFS_paper_2026\Fig7_mitotic_phase_classifier\inputs\bfs_projects\3500008816\segmented\BROffsetCorrected_AttenuationCorrected_Denoised_Crop_3d_flows`
 - **file_list**, `F:\Labelfree_8816_3D_BoundingBox\paths_csv\file_list_20260808_213231.csv`; archive: VAST `\\allen\aics\bfs\BFS_paper_2026\Fig7_mitotic_phase_classifier\inputs\Labelfree_8816_3D_BoundingBox\paths_csv\file_list_20260808_213231.csv`
-- **black_reference**, `\\allen\aics\microscopy\PRODUCTION\OpticalControl\BlackReference\Nikon0\br_20260622\br_20260622.nd2`; archive: FMS S3 https://s3.us-west-2.amazonaws.com/production.files.allencell.org/28e/25e/983/159/08c/488/045/965/dde/313/4d/br_20260622.nd2
+- **black_reference**, `\\allen\aics\microscopy\PRODUCTION\OpticalControl\BlackReference\Nikon0\br_20260622\br_20260622.nd2`; archive: public S3 https://s3.us-east-1.amazonaws.com/allencell/aics/bfs2_segmentation_tracking_datasets/raw_nd2/black_reference/br_20260622.nd2
 
 > **Read before using.** The headline is data/mitotic_ablation_leaf3_sisters_reviewed_2026-11-10/. data/mitotic_ablation_leaf1_sisters_reviewed_2026-11-10/ is the same data version, written by the same build command with the default forest (min_samples_leaf=1). The other folders are the earlier data versions that bfs-figures figure-7 also draws, built from earlier annotation exports or from the superseded feature tables in features\old_20261106\ and features\denoised_july_20261106\. The raw ND2s are one file per scene of plate 3500008816 (263 of the 379 rows of the file list, the scenes with a segmentation), kept by FMS. The four preprocessed stages and the nucleus and cell masks of those 263 scenes, the annotation exports and the feature tables are in the VAST archive under Fig7_mitotic_phase_classifier\ (the archive's 00_index\path_map.tsv lists each file). The masks are given at their archive copy. Their working copy on E: failed in November 2026, and the archive copied them from the lumenoid backup \\allen\aics\lumenoid\bfs_workflow_outputs\3500008816_nikon_mitotic_classifier\3500008816\segmented\. The file list is also in BFS reproducibility/fig7_mitotic/paper_params/file_lists/, byte for byte. Reproduction from the ND2s: BFS reproducibility/fig7_mitotic/.
 

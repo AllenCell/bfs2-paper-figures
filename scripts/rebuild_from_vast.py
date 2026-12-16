@@ -1,6 +1,7 @@
 """Re-derive the committed tables computed from processed outputs archived on VAST.
 
     uv run python scripts/rebuild_from_vast.py [--list] [--only NAME ...] [--out DIR]
+    uv run python scripts/rebuild_from_vast.py --from-public DIR [--only NAME ...]
 
 Each covered table is re-derived by the stager or scorer that wrote it, reading only the paper
 archive under ``$BFS_REPRO_VAST_MOUNT/BFS_paper_2026`` (default ``/allen/aics/bfs``; on Windows
@@ -15,6 +16,13 @@ written in its zip headers, so one counts as identical when its arrays (names, d
 are, and a JSON file that records such an archive's sha256 is compared with that hash taken as
 the committed one. A table can also name JSON keys that record the run rather than the data
 (``ignore``); the printed line says which were set aside.
+
+``--from-public DIR`` needs no VAST mount: it first downloads each table's sources from the
+paper's public data release (``s3://allencell/aics/bfs2_segmentation_tracking_datasets/``, which
+holds the archive's released files at their paths below ``BFS_paper_2026``) into
+``DIR/BFS_paper_2026/``, skipping files already there at their size, and then reads that copy as the
+archive. A table's sources are the folders and files it lists and the workstation paths its
+``recorded`` JSON names (resolved to their archive copies); every one is public, about 11 GB in all.
 
 ``--list`` prints the covered tables, their VAST sources and committed outputs without reading
 any data. Tables this does not cover are derived from raw acquisitions or from runs that are
@@ -38,10 +46,15 @@ REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "src"))
 
 from bfs_figures.library.data_locations import (  # noqa: E402
+    ARCHIVE_ROOT,
     DEFAULT_MOUNT,
     MOUNT_ENV,
+    RELEASE_URI,
     archive_path,
+    path_tokens,
+    resolve,
 )
+from bfs_figures.library.public_release import fetch, https_url, list_files  # noqa: E402
 
 SEG = "Fig2-4_S2-S6_TablesS1-S2_segmentation_benchmarks"
 V5 = f"{SEG}/regen_run_outputs/BFS_repro_main_20261027/republish_v5"
@@ -94,6 +107,8 @@ class Table:
     """Python arguments, run from the repository root; ``{out}`` is the output folder."""
     ignore: tuple[str, ...] = field(default_factory=tuple)
     """JSON keys (dotted) that record the run, not the data."""
+    recorded: tuple[str, ...] = field(default_factory=tuple)
+    """Committed JSON files whose recorded workstation paths the derivation also reads."""
 
 
 TABLES = (
@@ -113,7 +128,10 @@ TABLES = (
     ),
     Table(
         "tracking_fresh",
-        ("CTC_Tracking_Data/BFS_tracking_figure/fresh_2026-10-22",),
+        (
+            "CTC_Tracking_Data/BFS_tracking_figure/fresh_2026-10-22",
+            "CTC_Tracking_Data/BFS_tracking_figure/work/fresh_queue",  # JOBS.md
+        ),
         "data/tracking_fresh_2026-10-24",
         (),
         (("scripts/stage_fresh_queue_tracking.py", "--out", "{out}"),),
@@ -158,10 +176,18 @@ TABLES = (
         "data/figure4_overlays",
         (),
         (("scripts/stage_figure4_overlays.py", "--output", "{out}"),),
+        recorded=("data/figure4_overlays/metadata.json",),  # the sectioned images and masks
     ),
     Table(
         "boundary_alignment",
-        (S3S5, f"{V5}/fig2", f"{V5}/fig3"),
+        (
+            S3S5,
+            f"{V5}/fig2",
+            f"{V5}/fig3",
+            # the edge metric, whose sha256 the provenance records
+            f"{ORGANOID}/published_run_records/seg_boundary_alignment_score/optimized/"
+            "boundary_alignment_metric.py",
+        ),
         "data/boundary_alignment_2026-10-15",
         (
             "figure2/curves.csv",
@@ -185,6 +211,58 @@ TABLES = (
 
 def vast_root() -> Path:
     return archive_path("")
+
+
+def recorded_copies(table: Table) -> list[tuple[str, ...]]:
+    """Per workstation path the table's ``recorded`` files name: its archive copies.
+
+    Each copy is a path below BFS_paper_2026; a path in a folder split across figure folders has
+    one candidate per folder, of which the release holds at least one.
+    """
+    root = ARCHIVE_ROOT.casefold() + "\\"
+    found = []
+    for name in table.recorded:
+        values = []
+        stack = [json.loads((REPO / name).read_text(encoding="utf-8"))]
+        while stack:
+            value = stack.pop()
+            if isinstance(value, dict):
+                stack += value.values()
+            elif isinstance(value, list):
+                stack += value
+            elif isinstance(value, str):
+                values += path_tokens(value)
+        for token in dict.fromkeys(values):
+            copies = tuple(
+                v[len(root) :].replace("\\", "/")
+                for v in resolve(token).vast
+                if v.casefold().startswith(root)
+            )
+            if copies:
+                found.append(copies)
+    return found
+
+
+def fetch_public(tables: list[Table], root: Path, workers: int = 16) -> tuple[int, int]:
+    """Download the tables' sources from the public release into ``root/BFS_paper_2026``.
+
+    A file already there at its size is kept. Returns (files, bytes) downloaded; raises
+    FileNotFoundError when a source has no public files.
+    """
+    jobs = {}
+    wanted = [(s,) for s in dict.fromkeys(s for t in tables for s in t.sources)]
+    wanted += [copies for t in tables for copies in recorded_copies(t)]
+    for copies in dict.fromkeys(wanted):
+        found = [f for c in copies for f in list_files(c)]
+        if not found:
+            raise FileNotFoundError(f"the public release holds none of {', '.join(copies)}")
+        for relative, size in found:
+            jobs[relative] = (
+                https_url(RELEASE_URI + relative),
+                root / "BFS_paper_2026" / relative,
+                size,
+            )
+    return fetch(list(jobs.values()), workers)
 
 
 def committed_files(table: Table) -> list[str]:
@@ -313,12 +391,24 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--list", action="store_true", help="print the tables; read no data")
     parser.add_argument("--only", nargs="+", metavar="NAME", help="re-derive only these tables")
     parser.add_argument("--out", type=Path, default=REPO / "results/from_vast")
+    parser.add_argument(
+        "--from-public",
+        type=Path,
+        metavar="DIR",
+        help="download the sources from the public data release into DIR and read them there",
+    )
     args = parser.parse_args(argv)
     names = [t.name for t in TABLES]
     unknown = sorted(set(args.only or ()) - set(names))
     if unknown:
         parser.error(f"unknown table(s) {', '.join(unknown)}; choose from {', '.join(names)}")
     tables = [t for t in TABLES if not args.only or t.name in args.only]
+    if args.from_public and not args.list:
+        files, size = fetch_public(tables, args.from_public)
+        print(
+            f"public release: {files} files ({size / 1e9:.2f} GB) downloaded to {args.from_public}"
+        )
+        os.environ[MOUNT_ENV] = str(args.from_public.resolve())
     mount = os.environ.get(MOUNT_ENV) or DEFAULT_MOUNT
     if args.list:
         print(f"VAST archive: {vast_root()} ({MOUNT_ENV}={mount})")
