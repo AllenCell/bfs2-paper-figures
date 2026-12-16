@@ -6,6 +6,8 @@ kept now: ``archived`` (``vast_path``, on the Allen Institute VAST archive
 \\\\allen\\aics\\bfs\\BFS_paper_2026), ``fms`` (``fms_s3_url``, the public Allen file management
 system URL), ``repository`` (this repository) or ``not_archived``. Once the release deposit is
 public, ``destination_s3_uri`` holds each file's public copy and takes precedence over FMS.
+Since 2026-12-09 the release is public, so ``--copy-to DIR --from-public`` downloads the archived
+files from it instead, with no mount.
 
 Mount \\\\allen\\aics\\bfs and set BFS_REPRO_VAST_MOUNT to the mount point (default
 /allen/aics/bfs), then:
@@ -15,6 +17,7 @@ Mount \\\\allen\\aics\\bfs and set BFS_REPRO_VAST_MOUNT to the mount point (defa
     uv run python scripts/vast_assets.py --figure figure_5 --check # archived files there, at size
     uv run python scripts/vast_assets.py --figure figure_5 --check --hash  # and at their sha256
     uv run python scripts/vast_assets.py --figure figure_5 --copy-to DIR   # copy, archive layout
+    uv run python scripts/vast_assets.py --figure figure_5 --copy-to DIR --from-public  # download
 
 ``--figure`` may repeat (names as in release/manifests/by-figure/, e.g. supp_figure_8); without it
 every display item is used. ``--check`` exits 1 when an archived file is missing or differs.
@@ -30,7 +33,14 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from bfs_figures.library.data_locations import ARCHIVE_ROOT, MOUNT_ENV, archive_path, mounted
+from bfs_figures.library.data_locations import (
+    ARCHIVE_ROOT,
+    MOUNT_ENV,
+    RELEASE_URI,
+    archive_path,
+    mounted,
+)
+from bfs_figures.library.public_release import fetch, https_url, list_files
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFESTS = ROOT / "release" / "manifests"
@@ -165,6 +175,28 @@ def copy_to(rows: list[dict], dest: Path) -> None:
     print(f"copied {copied} files under {dest} (archive layout; already present files skipped)")
 
 
+def copy_public(rows: list[dict], dest: Path) -> None:
+    """Download the archived files from the public release into ``dest``, archive layout.
+
+    A row whose public copy is a folder (an OME-Zarr store, a stitched series) has no sha256;
+    such a row is listed and every file below it downloaded.
+    """
+    jobs = []
+    for r in rows:
+        uri = r["destination_s3_uri"].split(";")[0]  # one copy is enough
+        if r["archive_status"] != "archived" or not uri.startswith(RELEASE_URI):
+            continue
+        relative = uri.removeprefix(RELEASE_URI)
+        inside = [] if expected_sha(r) else list_files(relative)
+        for path, size in inside or [(relative, int(r["bytes"] or 0))]:
+            jobs.append((https_url(RELEASE_URI + path), dest / path, size))
+    files, size = fetch(jobs)
+    print(
+        f"downloaded {files} files ({size / 1e9:.2f} GB) from the public release under {dest} "
+        "(archive layout; already present files skipped)"
+    )
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
@@ -176,7 +208,14 @@ def main() -> int:
     )
     parser.add_argument("--hash", action="store_true", help="with --check: also compare sha256")
     parser.add_argument("--copy-to", type=Path, help="copy the archived files under this folder")
+    parser.add_argument(
+        "--from-public",
+        action="store_true",
+        help="with --copy-to: download from the public release instead of the mount",
+    )
     args = parser.parse_args()
+    if args.from_public and (not args.copy_to or args.check):
+        parser.error("--from-public goes with --copy-to only (--check reads the mount)")
     rows = rows_for(args.figure)
     if args.list:
         try:
@@ -186,6 +225,9 @@ def main() -> int:
         return 0
     summary(rows)
     status = 0
+    if args.copy_to and args.from_public:
+        copy_public(rows, args.copy_to)
+        return 0
     if (args.check or args.copy_to) and not archive_path("").is_dir():
         raise SystemExit(f"{ARCHIVE_ROOT} is not mounted at {archive_path('')} (set {MOUNT_ENV})")
     if args.check:

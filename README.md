@@ -6,7 +6,8 @@ classification of cells in one unified workflow*: Figures 1 to 7, Figures S1 to 
 and the graphical abstract, published in [`figures/`](figures/). Video S1 is a recorded session,
 committed as captured ([`video_s1.mp4`](data/assistant_screenshots_2026-10-27/video_s1.mp4)).
 The software the paper describes is [BFS2](https://github.com/derekthirstrup/BFS). The figures
-rebuild from the committed tables, from processed BFS2 outputs on VAST, or from a fresh BFS2 run.
+rebuild from the committed tables, from processed BFS2 outputs in the public data release (or on
+VAST), or from a fresh BFS2 run.
 
 ## Requirements
 
@@ -82,12 +83,26 @@ the newest complete build into `figures/`. `bfs-figures` lists every command; `b
 transcribed from the manuscript ([`capabilities.csv`](data/table_s5/capabilities.csv)). The
 companions are enlarged review pages, not journal display items.
 
-## Check the tables against processed data on VAST
+## Check the tables against processed data in the public release
 
-The committed tables are reductions of BFS2 outputs, which are archived on the Allen Institute VAST
-storage at `\\allen\aics\bfs\BFS_paper_2026`, one folder per figure group. Mount `\\allen\aics\bfs`
-and set `BFS_REPRO_VAST_MOUNT` to the mount point (default `/allen/aics/bfs` on Linux; on Windows
-`\\allen\aics\bfs`):
+The committed tables are reductions of BFS2 outputs. The paper's public data release holds them
+(`s3://allencell/aics/bfs2_segmentation_tracking_datasets/`, anonymous reads, browsable at
+<https://app.quilt.bio/b/allencell/tree/aics/bfs2_segmentation_tracking_datasets/>), so no Allen
+Institute access is needed:
+
+```bash
+uv run python scripts/rebuild_from_vast.py --from-public DIR    # download the sources, then check
+```
+
+`--from-public` downloads each table's sources (about 11 GB for all of them; files already in `DIR`
+at their size are kept) into `DIR/BFS_paper_2026/`, the archive's layout, and reads that copy as
+the archive. `--only` limits both the download and the check. Run it on Linux or macOS (on Windows,
+in WSL): the comparison is byte for byte, and Windows writes the CSVs with CRLF line endings. On
+2026-12-15 every table came out identical this way, in a Linux session that could not see the
+workstation drives or the Allen share. Inside the Allen Institute the same files are archived on the
+VAST storage at `\\allen\aics\bfs\BFS_paper_2026`, one folder per figure group; mount
+`\\allen\aics\bfs` and set `BFS_REPRO_VAST_MOUNT` to the mount point (default `/allen/aics/bfs` on
+Linux; on Windows `\\allen\aics\bfs`):
 
 ```bash
 export BFS_REPRO_VAST_MOUNT=/allen/aics/bfs
@@ -119,7 +134,8 @@ computed from, the images a panel was cut from, the receipts and settings of the
 says where the file is kept now: `archived` with its VAST path, `fms` with the public URL of a raw
 acquisition, or `repository`, and `destination_s3_uri` gives its public copy in the paper's data
 release. Superseded runs are not listed.
-`scripts/vast_assets.py` reads these lists, with the VAST share mounted as above:
+`scripts/vast_assets.py` reads these lists, with the VAST share mounted as above, or with
+`--from-public` downloads a display item's archived files from the public release:
 
 ```bash
 uv run python scripts/vast_assets.py                                # every item: files and bytes by status
@@ -127,6 +143,7 @@ uv run python scripts/vast_assets.py --figure figure_5 --list       # one row pe
 uv run python scripts/vast_assets.py --figure figure_5 --check      # each archived file is there, at its size
 uv run python scripts/vast_assets.py --figure figure_5 --check --hash   # and at its recorded sha256
 uv run python scripts/vast_assets.py --figure figure_5 --copy-to DIR    # copy them, in the archive's layout
+uv run python scripts/vast_assets.py --figure figure_5 --copy-to DIR --from-public   # download them, same layout
 ```
 
 `--figure` takes the names of [`release/manifests/by-figure/`](release/manifests/by-figure/)
@@ -183,9 +200,11 @@ run layout and the report.
 Reprocessing the acquisitions with BFS2 (preprocessing, segmentation, tracking, features and
 classification) is described figure by figure in the BFS2 reproducibility guide, `reproducibility/`
 in the BFS2 repository (pull request [#841](https://github.com/derekthirstrup/BFS/pull/841)). It
-reads its inputs from their public URLs (the release above; the FMS URLs it names resolve to it) and
-the same VAST archive, and ends with a run folder for the route above. Every raw source is in the public
-data manifest, with its public URL or a note that it is not public: `00_index\public_data_manifest.csv` in the VAST archive and
+reads its inputs from their public URLs in the release above (BFS2 pull request
+[#987](https://github.com/derekthirstrup/BFS/pull/987) pointed it there), apart from the few the
+manifest still lists as `vast_only` or `not_public_yet`, which are on the VAST archive only, and ends
+with a run folder for the route above. Every raw source is in the public data manifest, with its
+public URL or a note that it is not public: `00_index\public_data_manifest.csv` in the VAST archive and
 `reproducibility/public_data_manifest.csv` in BFS2. The manifest also covers the data behind model
 training and the recipes; [`release/external_sources.tsv`](release/external_sources.tsv) is the part
 the display items use.
